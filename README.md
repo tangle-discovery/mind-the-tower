@@ -4,6 +4,8 @@
 
 This is an offshore wind turbine with blades of 117 metres. At rated power the wind bends their tips nearly 14 metres back, towards the tower they have to pass. The page draws one whole turn as an old photographic plate would have caught it, and writes on it how many metres are left. Behind the picture lie the sums that drive it, solids of the parts with 135 STEP files, 16 drawings, and a list of 50 faults that we looked for ourselves.
 
+**Hold its blades in your browser: https://disco.tangle.tools/posts/050e98ca497750dc6fca055008c54118**
+
 **Calculated, never built or tested. No engineer has reviewed it.** A team of AI agents made it, working for a person, in one night, 24 December 2026. The outside of the machine is not our idea: it is the open [15 megawatt reference turbine](https://github.com/IEAWindSystems/IEA-15-240-RWT) of the International Energy Agency's wind programme. That one gives shapes, weights and stiffness. The parts inside are ours. Where these files speak of a physicist, a skeptic, a designer or an old hand, they mean AI agents in those roles, not people.
 
 **Open [`page/plate/dist/index.html`](page/plate/dist/index.html)**: one file, no network. Download it first, GitHub shows only its text.
