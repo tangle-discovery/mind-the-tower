@@ -1,0 +1,52 @@
+{
+ "id": "cars-on-trains-1937",
+ "verdict": "cannot say",
+ "number": 2400,
+ "unit": "load swings an hour on a locked bearing",
+ "says": "Locked in a 25 m/s gale the bearing feels 2400 swings of load an hour, so the 1000 that marked the test bearing are reached in 0.42 hours. In 310 of them an hour the blade twists hard enough to slip against the bearing's friction, and the rollers move.",
+ "inputs": {
+  "wind": "25 m/s, 600 s, normal turbulence, rotor held, pitch 90",
+  "bearing": "cad/rotor/params.py",
+  "friction": "coefficient 0.004, the guide value for a crossed roller bearing"
+ },
+ "assumed": [
+  "swings under 5 percent of the mean moment not counted",
+  "no play in the pitch gears"
+ ],
+ "would_change_it": "play in the pitch gear: then every change of sign in the twist is a rock",
+ "numbers": [
+  {
+   "mean_moment_MNm": 2.87,
+   "contact_width_mm": 0.595,
+   "friction_MNm": 0.0253,
+   "largest_twist_swing_MNm": 0.114,
+   "rocks_past_friction_per_hour": 312,
+   "load_swings_per_hour": 2360
+  },
+  {
+   "mean_moment_MNm": 12.9,
+   "contact_width_mm": 1.26,
+   "friction_MNm": 0.114,
+   "largest_twist_swing_MNm": 0.121,
+   "rocks_past_friction_per_hour": 0,
+   "load_swings_per_hour": 1360
+  },
+  {
+   "mean_moment_MNm": 10.5,
+   "contact_width_mm": 1.14,
+   "friction_MNm": 0.0927,
+   "largest_twist_swing_MNm": 0.114,
+   "rocks_past_friction_per_hour": 0,
+   "load_swings_per_hour": 1530
+  }
+ ],
+ "file": "analysis/frontier/standing.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "6d2308c3192d"
+}

@@ -1,0 +1,16 @@
+item,front_mm,middle_mm,rear_mm,where,kind,source
+magnetic pull squeezes rotor in and stator out,0.12,0.53,0.13,all round,computed,"shell model, 120 elements round, pull 194 kPa"
+"heat, steady at full power",0.48,0.48,0.48,all round,computed,"stator ring 62 C from the thermal network, rotor rim 55 C assumed; expansion 11.5e-6 per K"
+extra when a cold rotor meets a hot stator (start in cold wind),2.63,2.63,2.63,all round,computed,"rotor rim still at 10 C, assumed; a thermometer on the rim settles it"
+rotor and stator sag under their own weight,0.06,0.48,0.93,top,computed,"same shell model, first harmonic"
+and lose their round shape,0.0,0.0,0.0,top and bottom,computed,"same, second harmonic"
+nose bends under rotor and hub,0.77,0.4,0.03,top,computed,"cantilever with shear, bearing forces 7.9 and -1.3 MN at rated wind"
+bearings give way,0.51,0.28,0.06,top,computed,"strip model of the two rows, tables.json"
+"strongest gust, rotor pushed nose down",1.69,0.87,0.06,top,computed,extreme turbulence without load factors
+"strongest gust, rotor pushed nose up",-2.24,-1.16,-0.07,top (minus: bottom),computed,same
+"bedplate flange goes out of flat, nose and stator part",1.8,1.8,1.8,top,computed,"solid model of the casting, 150 mm elements, worst gust; the stator frame holds the flange"
+"rotor bore out of round and out of size, plus or minus",0.8,0.8,0.8,anywhere,assumed,limit written on the drawing; the shop measures it
+"stator outside out of round and out of size, plus or minus",0.6,0.6,0.6,anywhere,assumed,limit written on the drawing; the shop measures it
+"magnet, glue and hood thickness, plus or minus",0.3,0.3,0.3,anywhere,assumed,limit written on the drawing; the shop measures it
+"stator set off centre when built, plus or minus",0.3,0.3,0.3,anywhere,assumed,limit written on the drawing; the shop measures it
+"bearing seats out of centre, plus or minus",0.1,0.1,0.1,anywhere,assumed,limit written on the drawing; the shop measures it

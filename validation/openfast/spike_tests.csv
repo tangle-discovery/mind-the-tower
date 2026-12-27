@@ -1,0 +1,9 @@
+test,what_changed,seconds_watched,spike_samples,first_spike_s,max_power_coefficient_any_sample,largest_torque_jump_MNm_per_sample,mean_aero_thrust_MN,max_root_flap_moment_MNm
+dt0100,"full mesh, 0.01 s",30,17,10.05,0.77,12.7,1.88,94.8
+dt0100_ray,"full mesh, 0.01 s, monopile damping",30,11,10.05,0.78,25.1,1.88,94.8
+dt0063_ray,"full mesh, 0.00625 s, monopile damping",30,34,12.65,4.23,277.9,1.87,94.7
+dt0050,"full mesh, 0.005 s",30,25,12.65,0.78,38.2,1.88,94.5
+as_published,"coarse mesh, 0.01 s, AeroDyn switches as published",30,177,12.85,1.04,46.9,1.78,93.7
+no_skew,no skewed wake correction (SkewMod 1),30,27,15.90,0.79,17.4,2.04,77.7
+no_stall,no dynamic stall (AFAeroMod 1),30,0,none,0.71,4.1,1.96,97.5
+dbemt,"dynamic inflow (WakeMod 2, DBEMT_Mod 2)",30,135,10.05,1.63,56.7,1.90,102.9

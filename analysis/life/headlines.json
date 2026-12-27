@@ -1,0 +1,132 @@
+{
+ "note": "Written by check.py --accept.",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "site": {
+  "name": "Generic US East Coast site of the reference report",
+  "weibull_A_m_s": 9.767,
+  "weibull_k": 2.12,
+  "air_density_kg_m3": 1.225,
+  "turbulence_Iref": 0.14,
+  "shear_exponent": 0.11,
+  "Vref_m_s": 50,
+  "source": "NREL/TP-5000-75698 page 7: Weibull [9.767, 2.12], mean 8.65 m/s, Hs 1.4 m and Tp 7.9 s at the mean wind",
+  "Hs_at_mean_m": 1.4,
+  "Tp_at_mean_s": 7.9
+ },
+ "numbers": {
+  "energy_gross_GWh": {
+   "value": 67.87,
+   "unit": "GWh a year",
+   "what": "energy a year before losses",
+   "tol": 0.02
+  },
+  "erosion_tip_years": {
+   "value": 3.139,
+   "unit": "years",
+   "what": "rain to first damage of the topcoat at the tip",
+   "tol": 0.02
+  },
+  "edge_swing_live_MNm": {
+   "value": 37.49,
+   "unit": "MNm",
+   "what": "blade root edge swing per turn, 12 m/s, run just now",
+   "tol": 0.03
+  },
+  "main_bearing_years": {
+   "value": 9.856,
+   "unit": "years",
+   "what": "main bearings, the two rows we drew, as drawn",
+   "tol": 0.02
+  },
+  "root_stud_years": {
+   "value": 541.3,
+   "unit": "years",
+   "what": "blade root studs, 160 M48, as drawn",
+   "tol": 0.05
+  },
+  "root_laminate_damage": {
+   "value": 2.93e-06,
+   "unit": "lives in 25 years",
+   "what": "blade root laminate, as drawn",
+   "tol": 0.1
+  },
+  "trailing_edge_years": {
+   "value": 36.25,
+   "unit": "years",
+   "what": "trailing edge at 0.25 of the span, as drawn",
+   "tol": 0.1
+  },
+  "spar_cap_damage": {
+   "value": 4.549e-06,
+   "unit": "lives in 25 years",
+   "what": "spar cap, as drawn",
+   "tol": 0.15
+  },
+  "tower_base_weld_years": {
+   "value": 97.46,
+   "unit": "years",
+   "what": "tower base weld, as drawn",
+   "tol": 0.05
+  },
+  "pile_weld_years": {
+   "value": 28.49,
+   "unit": "years",
+   "what": "pile weld, a third of the damage allowed, as drawn",
+   "tol": 0.05
+  },
+  "main_bearing_years_published_weights": {
+   "value": 12.63,
+   "unit": "years",
+   "what": "main bearings, the two rows we drew, published weights",
+   "tol": 0.02
+  },
+  "main_bearing_published_years_published_weights": {
+   "value": 0.3446,
+   "unit": "years",
+   "what": "main bearings as published, published weights",
+   "tol": 0.02
+  },
+  "root_stud_years_published_weights": {
+   "value": 739.3,
+   "unit": "years",
+   "what": "blade root studs, 160 M48, published weights",
+   "tol": 0.05
+  },
+  "root_laminate_damage_published_weights": {
+   "value": 1.667e-06,
+   "unit": "lives in 25 years",
+   "what": "blade root laminate, published weights",
+   "tol": 0.1
+  },
+  "trailing_edge_years_published_weights": {
+   "value": 58.01,
+   "unit": "years",
+   "what": "trailing edge at 0.25 of the span, published weights",
+   "tol": 0.1
+  },
+  "spar_cap_damage_published_weights": {
+   "value": 3.755e-06,
+   "unit": "lives in 25 years",
+   "what": "spar cap, published weights",
+   "tol": 0.15
+  },
+  "tower_base_weld_years_published_weights": {
+   "value": 53.21,
+   "unit": "years",
+   "what": "tower base weld, published weights",
+   "tol": 0.05
+  },
+  "pile_weld_years_published_weights": {
+   "value": 5.165,
+   "unit": "years",
+   "what": "pile weld, a third of the damage allowed, published weights",
+   "tol": 0.05
+  }
+ }
+}

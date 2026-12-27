@@ -1,0 +1,49 @@
+{
+ "tag": "p1_140",
+ "mass_t": 111.5,
+ "mesh_mm": 140.0,
+ "regions": [
+  {
+   "region": "skin",
+   "wall_mm": "52",
+   "mass_t": 41.0,
+   "peak_MPa": 191,
+   "case": "gust on all three"
+  },
+  {
+   "region": "rear belt",
+   "wall_mm": "102",
+   "mass_t": 20.6,
+   "peak_MPa": 185,
+   "case": "one blade at its peak, level"
+  },
+  {
+   "region": "bearing pads",
+   "wall_mm": "170 deep, 313 wide",
+   "mass_t": 23.0,
+   "peak_MPa": 107,
+   "case": "one blade at its peak, down"
+  },
+  {
+   "region": "blend from pad to skin",
+   "wall_mm": "radius 250",
+   "mass_t": 2.6,
+   "peak_MPa": 182,
+   "case": "gust on all three"
+  },
+  {
+   "region": "shaft flange and its throat",
+   "wall_mm": "480 long, radius 200 outside",
+   "mass_t": 21.0,
+   "peak_MPa": 187,
+   "case": "one blade at its peak, up"
+  },
+  {
+   "region": "front collar",
+   "wall_mm": "240 deep, 180 wide",
+   "mass_t": 3.4,
+   "peak_MPa": 100,
+   "case": "one blade at its peak, up"
+  }
+ ]
+}

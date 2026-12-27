@@ -1,0 +1,12 @@
+line,plus_minus_deg,in_the_sum,kind,source
+"zero line of the blade marked on its root, against the chord of the mould",0.1,True,assumed,a laser scan of the first three blades settles it
+"twist of the finished blade against the drawing, outer third",0.2,True,assumed,the same scan
+"twist under load, blades 5% apart in stiffness",0.05,True,assumed,a static pull test of the three blades
+stud pattern turned in its holes,0.0009,True,computed,"stud_position.csv, two standard deviations"
+blade turned as far as the holes allow while it is hung,0.045,True,computed,2 mm of room on a radius of 2550 mm; two dowels take it out
+play between pinion and ring,0.0191,True,computed,analysis/rotor/pitch_drive.json
+zero of the encoder set by a pin in the ring,0.05,True,assumed,a mechanic setting it ten times over
+zero set by eye on the degree strip instead,0.3,False,assumed,the same trial; not used in the sum
+"one blade, root of the sum of squares",0.24,,computed,lines above
+one blade against another,0.339,,computed,times root two
+what design rules allow one blade,0.3,,published,"older GL, DIBt and DS rules as quoted by Saathoff and others, Wind Energ. Sci. 6, 1079, 2021"

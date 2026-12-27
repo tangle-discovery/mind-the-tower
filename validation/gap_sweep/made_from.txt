@@ -1,0 +1,12 @@
+Model: commit 1132399 (ten blade shapes, pitch drive with lag, fast twist shapes damped), published weights and tower, build/derived.json made by node model/derive.mjs from the same model files.
+on_0.csv to on_3.csv: node validation/gap_sweep.mjs on 0..3 4, 120 runs, started 04:49:50 and finished 04:57:50 on 2026-12-24 UTC. No run broke. Smallest gap 15.20 m, at 11.5 m/s, seed 6.
+The same 120 runs on the model before it (dbf3db2, finished 04:44) gave the same gaps: the largest difference in any run is 0.02 m.
+Later model commits up to 496bcd4 add the two towers in sand and leave the published machine as it was.
+fine_0..3.csv, 36 runs, finished 04:59: the pitch frozen at 0 deg. Up to 12 m/s no run breaks; from 13 m/s up every run ends in overspeed. Smallest gap 13.40 m, at 11.5 and at 14 m/s.
+On the model before it (dbf3db2) all runs from 10.7 m/s up ended in overspeed. The message of commit 1132399 says why: fast twist shapes shook by themselves when the rotor ran away. This set, unlike the on set, does depend on that commit.
+One run still stands out: 14 m/s, seed 2 reaches 0.99 of the blade strain limit where its neighbours reach 0.31 to 0.47, in the second before it stops at 12 rpm. Worth a look by whoever owns the model.
+stuck_0..3.csv, 36 runs, finished 05:00: the pitch frozen at the angle the mean wind calls for. No run breaks. Smallest gap 14.44 m, at 10.7 m/s.
+stuck_rot_0..3.csv, fine_rot_0..3.csv, 27 runs each, finished 05:03: the same with Snel's correction for turning blades. No stuck_rot run breaks (smallest gap 16.55 m, at 10.7 m/s); fine_rot holds to 12 m/s and overspeeds from 13, as fine does (smallest gap 13.37 m, at 11.5 m/s).
+more_0..3.csv, 18 runs at 11.5 m/s, seeds 7 to 24, finished 05:04: smallest gap 16.10 m, so 15.20 m stays the smallest of 24 seeds (four hours of wind).
+on_instant_0.csv: node validation/gap_sweep.mjs on_instant 0 1 12+11.5+10.7+13+10, 30 runs, and as_built_0.csv: as_built 0 1 11.5, 6 runs. Same commit 1132399, run on another computer, finished 05:03.
+All of these runs were made before the wind's push on the tower itself was in the model (added 05:00 the same day). In the run with the smallest gap it moves the gap by 2 mm; the columns of the tower moments (del_base, del_mudline, max_tower_use) are too low above 25 m/s: at 50 m/s, first five minutes of seed 1, the repeated moment at the tower base goes from 80 to 115 MN m.

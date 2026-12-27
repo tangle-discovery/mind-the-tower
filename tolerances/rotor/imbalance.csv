@@ -1,0 +1,21 @@
+wind_m_s,rotor_rpm,blade_error_deg,case,thrust_off_one_blade_kN,turning_moment_at_hub_MNm,pull_in_rotor_plane_kN,nods_fore_and_aft_mm,sways_side_to_side_mm,peak_milli_g,swing_from_end_to_end_mm,seconds_a_swing,power_lost_kW
+8.0,5.7,0.24,one blade off by our own stack,6.9,0.58,0.0,5.0,0.0,0.18,10,10.5,1
+8.0,5.7,0.3,"the limit of the old rules: one blade up, one down",8.6,1.27,0.0,10.9,0.0,0.4,22,10.5,1
+8.0,5.7,1.0,"one blade 1 degree off, seen on running turbines",28.7,2.44,0.1,21.0,0.1,0.76,42,10.5,4
+8.0,5.7,2.0,"one blade 2 degrees off, the worst the field study counts as normal",57.4,4.87,0.2,42.1,0.2,1.53,84,10.5,7
+11.0,7.52,0.24,one blade off by our own stack,14.0,1.18,1.0,15.9,1.5,1.0,32,8.0,0
+11.0,7.52,0.3,"the limit of the old rules: one blade up, one down",17.5,2.55,2.2,34.4,3.2,2.17,69,8.0,0
+11.0,7.52,1.0,"one blade 1 degree off, seen on running turbines",58.4,4.91,4.3,66.2,6.1,4.18,132,8.0,0
+11.0,7.52,2.0,"one blade 2 degrees off, the worst the field study counts as normal",116.8,9.82,8.5,132.5,12.1,8.37,265,8.0,0
+14.0,7.52,0.24,one blade off by our own stack,16.8,1.39,3.2,18.8,4.5,1.19,38,8.0,0
+14.0,7.52,0.3,"the limit of the old rules: one blade up, one down",21.0,3.02,6.9,40.8,9.8,2.58,82,8.0,0
+14.0,7.52,1.0,"one blade 1 degree off, seen on running turbines",69.9,5.82,13.3,78.5,18.9,4.96,157,8.0,0
+14.0,7.52,2.0,"one blade 2 degrees off, the worst the field study counts as normal",139.9,11.63,26.6,157.0,37.8,9.92,314,8.0,0
+18.0,7.52,0.24,one blade off by our own stack,17.8,1.48,4.8,20.0,6.9,1.26,40,8.0,0
+18.0,7.52,0.3,"the limit of the old rules: one blade up, one down",22.3,3.21,10.5,43.3,14.9,2.74,87,8.0,0
+18.0,7.52,1.0,"one blade 1 degree off, seen on running turbines",74.4,6.18,20.2,83.4,28.8,5.27,167,8.0,0
+18.0,7.52,2.0,"one blade 2 degrees off, the worst the field study counts as normal",148.8,12.36,40.5,166.8,57.5,10.54,334,8.0,0
+24.0,7.52,0.24,one blade off by our own stack,18.9,1.57,7.1,21.2,10.1,1.34,42,8.0,0
+24.0,7.52,0.3,"the limit of the old rules: one blade up, one down",23.6,3.4,15.4,45.9,21.8,2.9,92,8.0,0
+24.0,7.52,1.0,"one blade 1 degree off, seen on running turbines",78.7,6.55,29.6,88.4,42.0,5.58,177,8.0,0
+24.0,7.52,2.0,"one blade 2 degrees off, the worst the field study counts as normal",157.4,13.09,59.1,176.7,84.0,11.16,353,8.0,0

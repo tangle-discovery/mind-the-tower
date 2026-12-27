@@ -1,0 +1,39 @@
+{
+ "id": "rollers-in-the-gap",
+ "verdict": "agrees",
+ "number": 225.9,
+ "unit": "t to pull it off again",
+ "says": "With the 1.5 mm of play the patent leaves, our rotor can lean 0.75 mm and is pulled aside with 0.16 MN, the weight of 16 tonnes. With no stop it runs on until it touches, and then holds with 2.2 MN, 226 tonnes. The roller must be longer than our 61 mm slot, which is nearly as wide as the 72 mm tooth.",
+ "inputs": {
+  "pull": "no load field, finite element stiffness 0.302 MN/mm beside our hand value 0.210",
+  "gap_mm": 10.16
+ },
+ "assumed": [
+  "iron not saturated on the closing side, so the last figure is an upper one",
+  "a roller 120 mm across and 100 mm long would press 647 MPa on the tooth, 1032 while it bridges a slot"
+ ],
+ "numbers": {
+  "pull_MN_at_offset_mm": {
+   "0.5": 0.10515,
+   "0.75": 0.15775,
+   "1": 0.21036,
+   "2": 0.42116,
+   "5": 1.0606,
+   "10.16": 2.2153
+  },
+  "steadying_stiffness_needed_MN_per_mm": 0.21804,
+  "roller_pressure_MPa": [
+   646.86,
+   1031.8
+  ]
+ },
+ "file": "analysis/frontier/generator.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15.0,
+  "tip_speed_m_s": 95.0,
+  "hub_height_m": 150.0,
+  "water_depth_m": 30.0
+ },
+ "script_sha": "df454046157c"
+}

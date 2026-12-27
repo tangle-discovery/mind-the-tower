@@ -1,0 +1,106 @@
+{
+ "id": "too-little-wind-to-lock-me",
+ "verdict": "agrees",
+ "number": 1.8,
+ "unit": "cm/s of wind between not turning at all and turning too fast for the pin, blades at 60 degrees",
+ "says": "With the blades at 60 degrees our rotor begins to turn at 1.3 m/s, at 80 degrees only at 1.4. In less wind the hole never comes. But from the wind that moves it to the wind that carries the hole past the pin faster than a centimetre a second is only 1.8 cm/s. So he is right about the calm, and the wind that helps is hardly a wind you can wait for: on a rotor this heavy it takes the brake or a turning drive to stop at the hole.",
+ "why_this_test": "Two numbers: the wind that moves the rotor at all, and the wind that moves it too fast.",
+ "inputs": {
+  "friction_kNm": 82.1,
+  "unevenness_kNm": 18.478,
+  "blade_angles_deg": [
+   0,
+   30,
+   45,
+   60,
+   70,
+   80,
+   85
+  ],
+  "inertia_kgm2": 353380000
+ },
+ "assumed": [
+  "24 holes on a circle of 4.9 m radius: our drawing names no number",
+  "steady wind on the nose, rotor at rest",
+  "one blade a thousandth heavier than the others",
+  "bearings start as they run; twice the friction tried"
+ ],
+ "would_change_it": "The pull of the magnets as the poles pass the teeth: it is not in our sum and can hold a rotor still.",
+ "numbers": {
+  "window": [
+   {
+    "pitch": 0,
+    "torque_at_8_m_s_kNm": 143,
+    "turns_from_m_s": 6.71,
+    "if_it_sticks_twice_as_hard": 9.04,
+    "too_fast_above_m_s": 6.8,
+    "window_cm_s": 9.31
+   },
+   {
+    "pitch": 30,
+    "torque_at_8_m_s_kNm": 2130,
+    "turns_from_m_s": 1.74,
+    "if_it_sticks_twice_as_hard": 2.34,
+    "too_fast_above_m_s": 1.76,
+    "window_cm_s": 2.41
+   },
+   {
+    "pitch": 45,
+    "torque_at_8_m_s_kNm": 2930,
+    "turns_from_m_s": 1.48,
+    "if_it_sticks_twice_as_hard": 2,
+    "too_fast_above_m_s": 1.5,
+    "window_cm_s": 2.06
+   },
+   {
+    "pitch": 60,
+    "torque_at_8_m_s_kNm": 3790,
+    "turns_from_m_s": 1.3,
+    "if_it_sticks_twice_as_hard": 1.76,
+    "too_fast_above_m_s": 1.32,
+    "window_cm_s": 1.81
+   },
+   {
+    "pitch": 70,
+    "torque_at_8_m_s_kNm": 4540,
+    "turns_from_m_s": 1.19,
+    "if_it_sticks_twice_as_hard": 1.61,
+    "too_fast_above_m_s": 1.21,
+    "window_cm_s": 1.65
+   },
+   {
+    "pitch": 80,
+    "torque_at_8_m_s_kNm": 3440,
+    "turns_from_m_s": 1.37,
+    "if_it_sticks_twice_as_hard": 1.84,
+    "too_fast_above_m_s": 1.39,
+    "window_cm_s": 1.9
+   },
+   {
+    "pitch": 85,
+    "torque_at_8_m_s_kNm": 2020,
+    "turns_from_m_s": 1.79,
+    "if_it_sticks_twice_as_hard": 2.41,
+    "too_fast_above_m_s": 1.81,
+    "window_cm_s": 2.48
+   }
+  ],
+  "widest": {
+   "pitch": 0,
+   "torque_at_8_m_s_kNm": 143,
+   "turns_from_m_s": 6.71,
+   "if_it_sticks_twice_as_hard": 9.04,
+   "too_fast_above_m_s": 6.8,
+   "window_cm_s": 9.31
+  }
+ },
+ "file": "analysis/frontier/still.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "476602689096"
+}

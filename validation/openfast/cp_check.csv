@@ -1,0 +1,4 @@
+case,conditions,CP_aero,CT_aero,rotor_speed_rpm
+cp/square_on,"no tilt, no cone, no shear, no tower",0.4908,0.8003,7.105
+cp/like_table,"tilt 6 deg, cone 4 deg, shear 0.12, no tower",0.4637,0.7758,7.105
+cp/deck_no_shear,"tilt 6 deg, cone 4 deg, no shear, no tower",0.4747,0.7832,7.105

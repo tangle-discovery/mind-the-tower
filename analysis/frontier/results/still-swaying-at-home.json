@@ -1,0 +1,101 @@
+{
+ "id": "still-swaying-at-home",
+ "verdict": "cannot say",
+ "number": 1.8,
+ "unit": "% of gravity, sideways, all the time at 12.5 m/s",
+ "says": "At 12.5 m/s our nacelle wanders 48 cm to and fro while it runs, and pushes a standing man sideways with 1.8 percent of his weight, once every 1.5 s. Stop it and feather it, which is when a fitter is up there, and it is 17 cm and 0.74 percent. The running push is the harder one. But seasickness lives between two and ten seconds, and there the stopped tower sways, once every 5.6 s. Whether his floor moves at home, a model without an inner ear cannot tell.",
+ "why_this_test": "The same wind and sea, once running and once stopped with the blades feathered: which is the worse day?",
+ "run": "short version",
+ "inputs": {
+  "winds_m_s": [
+   9,
+   12.5
+  ],
+  "seconds_each": 200,
+  "seeds": 1,
+  "felt": "push and lean together, root mean square"
+ },
+ "assumed": [
+  "people begin to feel slow swaying somewhere between 0.3 and 1 percent of gravity: a rule from memory, not looked up"
+ ],
+ "missing": "A body: our model gives the push on a standing man, not what his balance keeps of it at night.",
+ "would_change_it": "A small motion meter in his pocket for a day up there, and a note in the evening whether the floor moved. His own machine is smaller than ours and stands on land.",
+ "numbers": {
+  "all": [
+   {
+    "V": 9,
+    "stopped": false,
+    "f1_Hz": 0.172,
+    "rpm": 6.54,
+    "sway_wind_cm": 27.7,
+    "sway_side_cm": 6.95,
+    "swing_s": 10.5,
+    "felt_beat_s": 2.02,
+    "felt_rms_g": 0.0149,
+    "felt_peak_g": 0.0446
+   },
+   {
+    "V": 9,
+    "stopped": true,
+    "f1_Hz": 0.172,
+    "rpm": 0.0186,
+    "sway_wind_cm": 21.1,
+    "sway_side_cm": 4.28,
+    "swing_s": 5.88,
+    "felt_beat_s": 5.88,
+    "felt_rms_g": 0.00811,
+    "felt_peak_g": 0.0161
+   },
+   {
+    "V": 12.5,
+    "stopped": false,
+    "f1_Hz": 0.172,
+    "rpm": 7.66,
+    "sway_wind_cm": 48,
+    "sway_side_cm": 8.02,
+    "swing_s": 11.1,
+    "felt_beat_s": 1.46,
+    "felt_rms_g": 0.0182,
+    "felt_peak_g": 0.056
+   },
+   {
+    "V": 12.5,
+    "stopped": true,
+    "f1_Hz": 0.172,
+    "rpm": 0.0801,
+    "sway_wind_cm": 16.9,
+    "sway_side_cm": 8.34,
+    "swing_s": 5.88,
+    "felt_beat_s": 5.56,
+    "felt_rms_g": 0.00736,
+    "felt_peak_g": 0.0148
+   }
+  ],
+  "wind_at_which_it_is_first_felt": [
+   {
+    "felt_from_g": 0.003,
+    "running": 9,
+    "stopped": 9
+   },
+   {
+    "felt_from_g": 0.005,
+    "running": 9,
+    "stopped": 9
+   },
+   {
+    "felt_from_g": 0.01,
+    "running": 9,
+    "stopped": null
+   }
+  ]
+ },
+ "file": "analysis/frontier/days.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "d8af3ccbc861"
+}

@@ -1,0 +1,17 @@
+what,wind_m_s,pitch_low_deg,pitch_high_deg,rpm_each_side,period_s
+"as published, drive without lag",12,4.38,4.41,0.004,
+"drive without lag, gains x 1.15",12,3.13,5.48,0.166,10.8
+"drive without lag, gains x 1.3",12,0.34,7.30,0.501,10.9
+"drive with lag, 3.14 rad/s",12,3.03,5.56,0.202,12.2
+time step halved,12,2.97,5.60,0.211,12.2
+gains x 0.85,12,4.39,4.40,0.004,
+gains x 0.7,12,4.39,4.40,0.003,
+kp x 1.5,12,-0.02,8.28,0.721,12.8
+ki x 0.5,12,4.28,4.51,0.020,11.7
+gain table read 2.1 deg higher,12,4.39,4.40,0.003,
+wake without memory,12,4.39,4.40,0.003,
+tower damping 30 %,12,4.18,4.59,0.033,12.3
+set point smoother off,12,2.56,6.22,0.306,11.7
+twist locked,12,6.53,6.54,0.003,
+twist locked and gains x 1.3,12,5.90,7.11,0.091,12.7
+"twist locked and gains x 1.3, drive without lag",12,6.53,6.54,0.003,

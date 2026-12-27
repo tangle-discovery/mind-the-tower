@@ -1,0 +1,68 @@
+{
+ "id": "waves-shorter-than-the-ship",
+ "verdict": "agrees",
+ "number": 0.87582,
+ "unit": "ship lengths: the wave at which pitching is half its worst",
+ "says": "By hand for a long box: it pitches worst in waves 1.5 times its own length, half as much when the wave is 0.88 of its length, and hardly at all at 0.7. So their rule, wave shorter than the ship, is right almost to the metre. For the 70 m ship that means waves of less than 7 s. At our pile the usual sea has 8 s and 94 m from crest to crest: a crane ship of 140 m lies still in it, a boat of 26 m rides every wave. The ship must fit the sea, not only the load.",
+ "why_this_test": "Is the rule of the two crews a rule of thumb or a law?",
+ "inputs": {
+  "ships": {
+   "crane ship 70 m, 12 m of water": 70.0,
+   "service boat 22 m, 12 m of water": 22.0,
+   "crane ship 140 m at our pile": 140.0,
+   "service boat 26 m at our pile": 26.0
+  },
+  "usual_sea_at_our_site_s": 7.9
+ },
+ "assumed": [
+  "waves along the ship, a box floating high, no swing of its own",
+  "the ship lies still in the water before the wave comes"
+ ],
+ "would_change_it": "Waves from the side: then the width counts, not the length.",
+ "numbers": {
+  "ships": {
+   "crane ship 70 m, 12 m of water": {
+    "worst_wave_m": 105.61,
+    "worst_period_s": 10.505,
+    "half_as_bad_below_m": 61.307,
+    "half_as_bad_below_s": 6.828,
+    "still_at_m": 48.941
+   },
+   "service boat 22 m, 12 m of water": {
+    "worst_wave_m": 33.191,
+    "worst_period_s": 4.6608,
+    "half_as_bad_below_m": 19.268,
+    "half_as_bad_below_s": 3.515,
+    "still_at_m": 15.381
+   },
+   "crane ship 140 m at our pile": {
+    "worst_wave_m": 211.22,
+    "worst_period_s": 13.781,
+    "half_as_bad_below_m": 122.61,
+    "half_as_bad_below_s": 9.2829,
+    "still_at_m": 97.882
+   },
+   "service boat 26 m at our pile": {
+    "worst_wave_m": 39.226,
+    "worst_period_s": 5.0136,
+    "half_as_bad_below_m": 22.771,
+    "half_as_bad_below_s": 3.8196,
+    "still_at_m": 18.178
+   }
+  },
+  "usual_wave_at_our_site_m": 93.948,
+  "swell_at_Choshi_m": [
+   63.471,
+   75.834
+  ]
+ },
+ "file": "analysis/frontier/foot.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "599574ac8792"
+}

@@ -1,0 +1,135 @@
+{
+ "id": "pitch-ipc-kills-or-saves",
+ "verdict": "cannot say",
+ "leans": "side_b",
+ "number": 19,
+ "unit": "contact widths in the usual rock",
+ "says": "Our count does not decide it, but it does not support the side that says it kills: with each blade pitched on its own at 15 m/s the usual rock grows from 2.8 to 19 contact widths and the longest row of rocks without a protecting sweep goes from 84 to 15, where the tests allow about 50. The worst wear in the tests sat at 8 widths. Wear itself we cannot compute.",
+ "why_this_test": "We counted the sweeps, which nobody had printed for this machine; wear itself is out of our reach.",
+ "inputs": {
+  "bearing": "cad/rotor/params.py: raceway 5333 mm, 228 rollers of 65 mm",
+  "contact_width_mm": 2.08,
+  "sweep_for_29_widths_deg": 2.59,
+  "sweep_to_the_next_roller_deg": 3.13,
+  "one_width_deg": 0.0892,
+  "wind": "15 m/s, turbulence 8 percent, as Hummel and others 2025",
+  "cyclic_gain_MNm_per_deg": 5.46
+ },
+ "assumed": [
+  "integral control of tilt and yaw moment, crossover as listed",
+  "actuator lag made up by 0.36 rad of lead"
+ ],
+ "numbers": {
+  "outside_check": {
+   "printed_duty": {
+    "none": "0.036 (their two points carried back)",
+    "half_relief": 0.055,
+    "most_relief": 0.094,
+    "full_effort": "0.152 (carried on)"
+   },
+   "ours": [
+    [
+     0,
+     0.0287
+    ],
+    [
+     0.05,
+     0.188
+    ],
+    [
+     0.1,
+     0.198
+    ],
+    [
+     0.2,
+     0.209
+    ],
+    [
+     0.3,
+     0.214
+    ]
+   ]
+  },
+  "per_gain": [
+   {
+    "crossover": 0,
+    "duty": 0.0287,
+    "flap_DEL_drop": 0,
+    "median_x2b": 2.81,
+    "below_2": 0.179,
+    "wear_window_2_to_15": 0.756,
+    "between": 0.0655,
+    "protecting_over_29": 0,
+    "below_one_roller_pitch": 1,
+    "rocks": 84,
+    "longest": 84,
+    "longest_next": 84
+   },
+   {
+    "crossover": 0.05,
+    "duty": 0.188,
+    "flap_DEL_drop": 0.169,
+    "median_x2b": 16.5,
+    "below_2": 0.00358,
+    "wear_window_2_to_15": 0.394,
+    "between": 0.53,
+    "protecting_over_29": 0.0717,
+    "below_one_roller_pitch": 0.975,
+    "rocks": 46.5,
+    "longest": 16,
+    "longest_next": 29
+   },
+   {
+    "crossover": 0.1,
+    "duty": 0.198,
+    "flap_DEL_drop": 0.216,
+    "median_x2b": 17.4,
+    "below_2": 0.0108,
+    "wear_window_2_to_15": 0.38,
+    "between": 0.548,
+    "protecting_over_29": 0.0609,
+    "below_one_roller_pitch": 0.971,
+    "rocks": 46.5,
+    "longest": 14,
+    "longest_next": 18.5
+   },
+   {
+    "crossover": 0.2,
+    "duty": 0.209,
+    "flap_DEL_drop": 0.257,
+    "median_x2b": 18.5,
+    "below_2": 0.00707,
+    "wear_window_2_to_15": 0.403,
+    "between": 0.534,
+    "protecting_over_29": 0.0565,
+    "below_one_roller_pitch": 0.968,
+    "rocks": 47.167,
+    "longest": 15,
+    "longest_next": 17
+   },
+   {
+    "crossover": 0.3,
+    "duty": 0.214,
+    "flap_DEL_drop": 0.258,
+    "median_x2b": 18.7,
+    "below_2": 0.0105,
+    "wear_window_2_to_15": 0.39,
+    "between": 0.523,
+    "protecting_over_29": 0.0767,
+    "below_one_roller_pitch": 0.969,
+    "rocks": 47.833,
+    "longest": 16,
+    "longest_next": 17
+   }
+  ]
+ },
+ "file": "analysis/frontier/pitch-rocks.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "18b492d0774c"
+}

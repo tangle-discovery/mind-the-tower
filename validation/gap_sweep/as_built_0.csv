@@ -1,0 +1,7 @@
+way,wind_m_s,seed,min_gap_tip_m,min_gap_anywhere_m,t_min_s,mean_rpm,max_rpm,max_strain_use,max_tower_use,end_mode,broke_at_s,broke_what,wind_at_break_m_s,del_base_MNm,del_mudline_MNm,del_top_MNm
+as_built,11.5,1,18.00,17.36,193.3,7.50,7.83,0.254,0.446,run,,,,50.49,92.03,16.85
+as_built,11.5,2,18.30,17.21,286.3,7.50,7.91,0.255,0.448,run,,,,54.83,93.97,18.15
+as_built,11.5,3,16.29,16.29,85.0,7.50,8.01,0.272,0.457,run,,,,53.96,92.28,17.06
+as_built,11.5,4,17.80,17.44,453.8,7.50,7.92,0.260,0.449,run,,,,51.30,90.71,16.81
+as_built,11.5,5,17.36,16.94,654.7,7.49,7.87,0.271,0.475,run,,,,53.14,93.86,18.96
+as_built,11.5,6,15.38,15.38,414.1,7.49,7.95,0.265,0.457,run,,,,58.47,99.24,16.68

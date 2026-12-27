@@ -1,0 +1,117 @@
+{
+ "id": "never-hold-it-still",
+ "verdict": "agrees",
+ "number": 13,
+ "unit": "% less at the root when free to turn",
+ "says": "Feathered in the fifty year storm, the worst blade root carries 100 MNm with the rotor held and 88 with it free, 13 percent less; in 1945 they reckoned about 10.",
+ "inputs": {
+  "wind": "50 m/s, turbulence 11 percent, wind off the nose by -20 to 20 degrees, two seeds of 240 s each",
+  "pitch": "90 degrees on all blades"
+ },
+ "assumed": [
+  "the model has no vortex shedding from a standing blade",
+  "Putnam compared a rotor locked in rotation and pitch; ours is feathered in both cases"
+ ],
+ "would_change_it": "blades that cannot feather",
+ "numbers": {
+  "average_drop_over_directions": 0.0468,
+  "per_direction": [
+   0.13,
+   0.2,
+   -0.03,
+   -0.04,
+   -0.024
+  ],
+  "runs": [
+   {
+    "yaw": -20,
+    "seed": 1,
+    "held_top_blade": 94.5,
+    "held_any": 94.5,
+    "free_any": 84.5,
+    "free_turns": 2.32
+   },
+   {
+    "yaw": -20,
+    "seed": 2,
+    "held_top_blade": 106,
+    "held_any": 106,
+    "free_any": 90.6,
+    "free_turns": 2.4
+   },
+   {
+    "yaw": -10,
+    "seed": 1,
+    "held_top_blade": 75.4,
+    "held_any": 75.4,
+    "free_any": 58.1,
+    "free_turns": 1.12
+   },
+   {
+    "yaw": -10,
+    "seed": 2,
+    "held_top_blade": 75.9,
+    "held_any": 75.9,
+    "free_any": 62.7,
+    "free_turns": 1.19
+   },
+   {
+    "yaw": 0,
+    "seed": 1,
+    "held_top_blade": 30.9,
+    "held_any": 30.9,
+    "free_any": 30.7,
+    "free_turns": 0.476
+   },
+   {
+    "yaw": 0,
+    "seed": 2,
+    "held_top_blade": 33.1,
+    "held_any": 33.1,
+    "free_any": 35.2,
+    "free_turns": 0.431
+   },
+   {
+    "yaw": 10,
+    "seed": 1,
+    "held_top_blade": 51.4,
+    "held_any": 51.4,
+    "free_any": 50.7,
+    "free_turns": 0.46
+   },
+   {
+    "yaw": 10,
+    "seed": 2,
+    "held_top_blade": 46.4,
+    "held_any": 48.3,
+    "free_any": 53,
+    "free_turns": 0.423
+   },
+   {
+    "yaw": 20,
+    "seed": 1,
+    "held_top_blade": 68.2,
+    "held_any": 68.2,
+    "free_any": 68.8,
+    "free_turns": 0.0242
+   },
+   {
+    "yaw": 20,
+    "seed": 2,
+    "held_top_blade": 60,
+    "held_any": 63.5,
+    "free_any": 66.1,
+    "free_turns": 0.0151
+   }
+  ]
+ },
+ "file": "analysis/frontier/standing.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "6d2308c3192d"
+}

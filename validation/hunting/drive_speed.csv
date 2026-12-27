@@ -1,0 +1,23 @@
+drive_rad_s,blade,damping_ratio,period_s,share_not_fitted
+1.6,cannot twist,0.0533,15.0,0.093
+2,cannot twist,0.0773,14.5,0.112
+2.5,cannot twist,0.0979,14.1,0.129
+3.14,cannot twist,0.1157,13.8,0.142
+4,cannot twist,0.1316,13.6,0.155
+5,cannot twist,0.1438,13.4,0.164
+6.28,cannot twist,0.1540,13.3,0.171
+8,cannot twist,0.1629,13.2,0.178
+12,cannot twist,0.1740,13.0,0.186
+20,cannot twist,0.1832,12.9,0.193
+instant,cannot twist,0.1907,12.7,0.201
+1.6,can twist,-0.0606,13.3,0.030
+2,can twist,-0.0413,12.8,0.030
+2.5,can twist,-0.0252,12.5,0.032
+3.14,can twist,-0.0116,12.2,0.037
+4,can twist,0.0000,11.9,0.044
+5,can twist,0.0088,11.8,0.049
+6.28,can twist,0.0160,11.6,0.054
+8,can twist,0.0222,11.5,0.058
+12,can twist,0.0299,11.4,0.064
+20,can twist,0.0362,11.3,0.069
+instant,can twist,0.0409,11.1,0.073

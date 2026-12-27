@@ -1,0 +1,54 @@
+{
+ "id": "bedplate-goes-oval",
+ "verdict": "agrees",
+ "number": 2.64,
+ "unit": "times the peak of the same tube held round",
+ "says": "At rest the published elbow peaks at 429 MPa in shells; held round it peaks at 162, on the beam sum of 147. Its mouth loses 47 mm of height.",
+ "inputs": {
+  "shape": "report table 5-3, taper from WISDEM layout.py",
+  "load": "the reference masses at their own places, no wind",
+  "check": {
+   "case": "check",
+   "wall_mm": 50,
+   "nt": 32,
+   "ns": 18,
+   "nodes": 4672,
+   "tube_mass_t": 27.48,
+   "stiffener_mass_t": 0.0,
+   "h": 0.1,
+   "flexibility_factor": 14.98,
+   "ornl_1p30_over_h": 13.0,
+   "von_karman_1p65_over_h": 16.5,
+   "stress_factor": 9.1,
+   "ornl_1p95_over_h23": 9.05,
+   "clark_reissner_1p8_over_h23": 8.35,
+   "s": 3
+  }
+ },
+ "assumed": [
+  "foot held all round",
+  "a 100 mm ring at the nose flange, no stiffeners inside"
+ ],
+ "numbers": {
+  "free": {
+   "dead_peak_MPa": 428.8,
+   "height_change_mm": -47.39,
+   "width_change_mm": 51.59,
+   "nodes": 7584
+  },
+  "held_round": {
+   "dead_peak_MPa": 162.5,
+   "height_change_mm": -0.44,
+   "nodes": 9280
+  }
+ },
+ "file": "analysis/frontier/bedplate-goes-oval.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15.0,
+  "tip_speed_m_s": 95.0,
+  "hub_height_m": 150.0,
+  "water_depth_m": 30.0
+ },
+ "script_sha": "a4fe1e7ff88c"
+}

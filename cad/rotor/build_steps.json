@@ -1,0 +1,923 @@
+{
+ "note": "Blades and hub ashore, before the quay. Made by cad/rotor/build_order.py. Hours are assumed unless a line says computed. The blade works steps are for one mould and one blade at a time where they say each; three blades run one behind the other in the mould.",
+ "hours_on_the_longest_path": {
+  "one_blade": 340,
+  "hub": 1060
+ },
+ "comes_later": {
+  "hub_front_cover": "q_spinner",
+  "main_joint_cover_screws": "q_spinner",
+  "spinner": "q_spinner",
+  "main_shaft_bolt": "q_hub_on",
+  "spinner_collar": "q_spinner",
+  "nut_washer": "blade_bolts_2"
+ },
+ "steps": [
+  {
+   "id": "b_inserts",
+   "phase": "blade works",
+   "what": "Turn 468 steel inserts, cut their threads, blast them and wind them with dry glass",
+   "parts": [],
+   "waits_for": [],
+   "duration_h": {
+    "value": 90,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "blade works",
+   "crane": "by hand and cart",
+   "lift": {
+    "mass_t": 0.0,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "turners 4, assumed",
+   "tools": [
+    "thread gauge",
+    "grit blast"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Touch a blasted insert with a bare hand and the resin does not hold there. Gloves, and glass on it within the hour.",
+   "how_it_feels": "One insert weighs 12 kg, lifted 468 times.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "b_root",
+   "phase": "blade works",
+   "what": "Screw 156 inserts on the steel ring of the root mould and lay the root laminate round them",
+   "parts": [
+    "root_insert"
+   ],
+   "waits_for": [
+    "b_inserts"
+   ],
+   "duration_h": {
+    "value": 48,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "blade works",
+   "crane": "gantry",
+   "lift": {
+    "mass_t": 1.9,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "mould crew 6, assumed",
+   "tools": [
+    "mould ring with 156 bores",
+    "laser tracker"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The ring is the truth. Every insert must stand within 1 mm of its place. Let that grow to 2 mm and 4 blades in 100 do not go on at sea.",
+   "how_it_feels": null,
+   "who_says": "tolerances/rotor/stud_position.csv",
+   "earliest_start_h": 90
+  },
+  {
+   "id": "b_caps",
+   "phase": "blade works",
+   "what": "Stack the carbon planks of both caps in their own tray, tapered ends staggered",
+   "parts": [
+    "blade_spar_cap",
+    "cap_bonding_strap"
+   ],
+   "waits_for": [],
+   "duration_h": {
+    "value": 24,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "blade works",
+   "crane": "long gantry with ten hooks",
+   "lift": {
+    "mass_t": 14.7,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "mould crew 6, assumed",
+   "tools": [
+    "planks off the reel",
+    "tray 105 m long",
+    "copper straps every 9 m"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "One plank with a kink has lost much of its strength in compression, and it looks like all the others. Each reel is bent over a drum before it is used.",
+   "how_it_feels": null,
+   "who_says": "our own reasoning",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "b_skins",
+   "phase": "blade works",
+   "what": "Gelcoat, outer glass, caps, edge glass, foam and inner glass in both half moulds; draw the resin in under vacuum, cure warm",
+   "parts": [
+    "blade_skin",
+    "blade_core",
+    "blade_edges"
+   ],
+   "waits_for": [
+    "b_root",
+    "b_caps"
+   ],
+   "duration_h": {
+    "value": 72,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "blade works",
+   "crane": "gantry",
+   "lift": {
+    "mass_t": 66.5,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "mould crew 14, assumed",
+   "tools": [
+    "two half moulds 117 m long",
+    "vacuum pumps",
+    "leak finder",
+    "heated moulds"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "A leak as thin as a hair leaves a dry white patch. Hunt leaks with the pump off before a drop of resin goes in: afterwards there is only the grinder.",
+   "how_it_feels": "Two people at the two ends of the mould are 117 m apart and talk by radio.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 138
+  },
+  {
+   "id": "b_webs",
+   "phase": "blade works",
+   "what": "Infuse the two webs on their own tool, feet turned out at both edges",
+   "parts": [
+    "blade_web"
+   ],
+   "waits_for": [],
+   "duration_h": {
+    "value": 36,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "blade works",
+   "crane": "gantry",
+   "lift": {
+    "mass_t": 1.3,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "mould crew 4, assumed",
+   "tools": [
+    "web tool",
+    "vacuum pumps"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "A web 1 cm too tall holds the mould open. A web 1 cm too short hangs on glue alone.",
+   "how_it_feels": null,
+   "who_says": "our own reasoning",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "b_dry_close",
+   "phase": "blade works",
+   "what": "Close the mould once without glue, strips of putty on every glue line, open it and measure the putty",
+   "parts": [],
+   "waits_for": [
+    "b_skins",
+    "b_webs"
+   ],
+   "duration_h": {
+    "value": 6,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "blade works",
+   "crane": "mould hinges",
+   "lift": null,
+   "crew": "mould crew 8, assumed",
+   "tools": [
+    "putty",
+    "calliper",
+    "web jig"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The glue is drawn 10 mm thick. At 20 mm it weighs 1.4 t more a blade and nobody would know from outside.",
+   "how_it_feels": null,
+   "who_says": "tolerances/rotor/bond_line.csv",
+   "earliest_start_h": 210
+  },
+  {
+   "id": "b_close",
+   "phase": "blade works",
+   "what": "Glue the webs in, glue the edges, close, cure",
+   "parts": [
+    "blade_bond",
+    "blade_down_conductor",
+    "blade_walkway"
+   ],
+   "waits_for": [
+    "b_dry_close"
+   ],
+   "duration_h": {
+    "value": 24,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "blade works",
+   "crane": "mould hinges",
+   "lift": {
+    "mass_t": 70.5,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "mould crew 14, assumed",
+   "tools": [
+    "glue machine",
+    "closing frame",
+    "clock"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The glue starts to set while the far end is still being filled. Whoever is slow at the tip end makes a joint that looks closed and is not. Every glue line is read by ultrasound afterwards.",
+   "how_it_feels": "The down conductor and the walkway go in now, while there is no roof. Later a person crawls.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 216
+  },
+  {
+   "id": "b_mill",
+   "phase": "blade works",
+   "what": "Lift the blade out, stand the root before the mill, cut the root face flat to 0.3 mm",
+   "parts": [],
+   "waits_for": [
+    "b_close"
+   ],
+   "duration_h": {
+    "value": 16,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "blade works",
+   "crane": "two gantries, yoke and root ring",
+   "lift": {
+    "mass_t": 72.4,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "finishers 6, assumed",
+   "tools": [
+    "ring mill",
+    "laser tracker",
+    "dust hood"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Skip it and the face is wavy: at 1 mm the worst stud loses 132 of its 858 kN, at 0.3 mm 46.",
+   "how_it_feels": null,
+   "who_says": "tolerances/rotor/flatness.csv",
+   "earliest_start_h": 240
+  },
+  {
+   "id": "b_finish",
+   "phase": "blade works",
+   "what": "Trim the edges, coat, glue on the leading edge shell, set receptors, drain and fins",
+   "parts": [
+    "blade_le_shell",
+    "blade_receptor",
+    "blade_vortex_generators",
+    "blade_drain"
+   ],
+   "waits_for": [
+    "b_mill"
+   ],
+   "duration_h": {
+    "value": 60,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "blade works",
+   "crane": "two trolleys",
+   "lift": null,
+   "crew": "finishers 8, assumed",
+   "tools": [
+    "paint robot",
+    "resistance meter",
+    "laser scanner"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Measure the copper from the tip to the root after the coat is dry. A receptor under paint is no receptor.",
+   "how_it_feels": "The zero line on the root is scribed from the laser scan now. Half of the angle error a blade carries for 25 years is made with this scriber.",
+   "who_says": "tolerances/rotor/pitch_angle.csv",
+   "earliest_start_h": 256
+  },
+  {
+   "id": "b_weigh",
+   "phase": "blade works",
+   "what": "Weigh the three blades at root and tip, fill the balance boxes until they agree, keep the three together as a set",
+   "parts": [],
+   "waits_for": [
+    "b_finish"
+   ],
+   "duration_h": {
+    "value": 8,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "blade works",
+   "crane": "two gantries",
+   "lift": {
+    "mass_t": 72.4,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "finishers 4, assumed",
+   "tools": [
+    "two weighing frames",
+    "iron shot in resin"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Agree within 0.1 percent and the leftover push is 1.4 kN once a turn. Unweighed, 5 mm of extra glue in one blade pushes with 25 kN and the tower top sways 36 mm to each side.",
+   "how_it_feels": null,
+   "who_says": "tolerances/rotor/bond_line.csv",
+   "earliest_start_h": 316
+  },
+  {
+   "id": "b_studs",
+   "phase": "blade works",
+   "what": "Screw 156 studs into each root, bolt the round frame over them",
+   "parts": [
+    "blade_stud"
+   ],
+   "waits_for": [
+    "b_weigh"
+   ],
+   "duration_h": {
+    "value": 16,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "blade works",
+   "crane": "hoist",
+   "lift": {
+    "mass_t": 1.6,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "fitters 2, assumed",
+   "tools": [
+    "stud driver",
+    "depth gauge",
+    "thread caps",
+    "round steel frame"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The frame is not packing. Laid bare on one support the root sinks 22 mm out of round, and the holes in the bearing give 2.",
+   "how_it_feels": "A stud weighs 10 kg. One blade's worth is 1.6 t, one by one.",
+   "who_says": "tolerances/rotor/stacks.json",
+   "earliest_start_h": 324
+  },
+  {
+   "id": "r_pour",
+   "phase": "foundry",
+   "what": "Mould the ball round three cores and one ball core, pour 159 t of ductile iron in one go, leave it in the sand",
+   "parts": [],
+   "waits_for": [],
+   "duration_h": {
+    "value": 504,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "foundry and machine shop",
+   "crane": "two foundry cranes, two ladles",
+   "lift": {
+    "mass_t": 159.0,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "foundry crew 12, assumed",
+   "tools": [
+    "resin bonded sand",
+    "chills behind the bearing pads",
+    "two ladles",
+    "thermocouples"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Break the sand open too early and the thin front cools before the thick belt: the ball pulls itself oval and keeps the stress. Three weeks of patience, assumed.",
+   "how_it_feels": "22 cubic metres of white iron go into a hole in the floor in a few minutes, and then nothing happens for three weeks.",
+   "who_says": "our own reasoning; yield of the pour 70%, assumed",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "r_clean",
+   "phase": "foundry",
+   "what": "Knock it out, blast it, listen to it by ultrasound, cut off the risers, heat it once more to let the stress go",
+   "parts": [],
+   "waits_for": [
+    "r_pour"
+   ],
+   "duration_h": {
+    "value": 120,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "foundry and machine shop",
+   "crane": "foundry crane",
+   "lift": {
+    "mass_t": 111.3,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "fettlers 6, assumed",
+   "tools": [
+    "shot blast",
+    "ultrasound",
+    "magnetic powder",
+    "furnace 9 m"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Look hardest where the iron works hardest, at the fillet under the bearing pads: 190 MPa at the design load and 200 allowed.",
+   "how_it_feels": null,
+   "who_says": "analysis/rotor/hub_mass.md",
+   "earliest_start_h": 504
+  },
+  {
+   "id": "r_machine",
+   "phase": "foundry",
+   "what": "Mill the shaft face, both nut seats, three bearing seats and all holes without letting go of the casting",
+   "parts": [],
+   "waits_for": [
+    "r_clean"
+   ],
+   "duration_h": {
+    "value": 160,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "foundry and machine shop",
+   "crane": "shop crane 150 t",
+   "lift": {
+    "mass_t": 111.3,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "millers 3, two shifts, assumed",
+   "tools": [
+    "floor borer with turntable",
+    "probe in the spindle",
+    "drawing R-303"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Unclamp it between two faces and the three blades no longer meet in one point. The angle between the seats sets the angle between the blades, and no bolt can correct it.",
+   "how_it_feels": "A ball 9 m across turns slowly under a cutter the size of a dinner plate.",
+   "who_says": "drawings/rotor/R-303",
+   "earliest_start_h": 624
+  },
+  {
+   "id": "r_paint",
+   "phase": "foundry",
+   "what": "Paint inside and outside, leave every machined face bare and oiled",
+   "parts": [],
+   "waits_for": [
+    "r_machine"
+   ],
+   "duration_h": {
+    "value": 48,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "foundry and machine shop",
+   "crane": "shop crane",
+   "lift": null,
+   "crew": "painters 3, assumed",
+   "tools": [
+    "masks for the faces",
+    "thickness gauge"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Paint under a nut creeps for a year and the bolt goes slack with it.",
+   "how_it_feels": null,
+   "who_says": "our own reasoning",
+   "earliest_start_h": 784
+  },
+  {
+   "id": "r_hub",
+   "phase": "hub hall",
+   "what": "Set the hub on a stand with its shaft face down and measure the three seats again",
+   "parts": [
+    "hub",
+    "hub_rungs"
+   ],
+   "waits_for": [
+    "r_paint"
+   ],
+   "duration_h": {
+    "value": 16,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "hub hall",
+   "crane": "hall crane 200 t",
+   "lift": {
+    "mass_t": 111.3,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "stand with 84 pins",
+    "laser tracker"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "A hub that rode on a lorry is measured again. 0.15 mm on a ring of nearly 6 m is the thickness of a sheet of paper and a half.",
+   "how_it_feels": "Inside is a round room 9.0 m across. The rungs go in first, because everyone after this climbs.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 832
+  },
+  {
+   "id": "r_rollers",
+   "phase": "hub hall",
+   "what": "Lay the rollers in: 216 below the nose of the inner ring, 264 round it, 216 above, then close the outer ring",
+   "parts": [
+    "pitch_bearing_inner",
+    "pitch_bearing_outer_upper",
+    "pitch_bearing_outer_lower",
+    "pitch_roller_axial",
+    "pitch_roller_radial",
+    "pitch_cage",
+    "pitch_seal"
+   ],
+   "waits_for": [],
+   "duration_h": {
+    "value": 60,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "hub hall",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 25.5,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "bearing fitters 3, assumed",
+   "tools": [
+    "clean tent",
+    "roller lifter",
+    "feeler gauges",
+    "grease gun"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "One roller put in on its head runs on its edge. Sort them by size to a few thousandths and turn the ring by hand before the last segment goes in.",
+   "how_it_feels": "One bearing takes 696 rollers, each 2.1 kg.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "r_bearings",
+   "phase": "hub hall",
+   "what": "Turn the hub so that a seat looks up, lower the bearing on, pull 140 studs tight; three times",
+   "parts": [
+    "hub_stud"
+   ],
+   "waits_for": [
+    "r_hub",
+    "r_rollers"
+   ],
+   "duration_h": {
+    "value": 62.0,
+    "kind": "computed in part",
+    "source": "the pulls as in bolts_to_tension; turning and lifting assumed"
+   },
+   "place": "hub hall",
+   "crane": "hall crane with turning stand",
+   "lift": {
+    "mass_t": 25.5,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "hall crew 6, assumed",
+   "tools": [
+    "three guide studs",
+    "three tensioners 150 mm wide",
+    "feeler gauges"
+   ],
+   "bolts_to_tension": {
+    "joint": "pitch bearing to hub, three rings",
+    "count": 420,
+    "size": "M64",
+    "grade": "10.9",
+    "preload_kN": 1771,
+    "tensioner_mm": 150,
+    "tools": 3,
+    "rounds": 2,
+    "hours": 14.0,
+    "kind": "computed",
+    "source": "2 rounds, 3 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them"
+   },
+   "what_goes_wrong": "Pull in a star, never round the ring. After each round turn the inner ring by hand and feel for a heavy place. A wave of the size the drawings allow puts 34 kN more on single rollers and takes the static factor from 1.51 to 1.44.",
+   "how_it_feels": "Each stud is as thick as a wrist.",
+   "who_says": "tolerances/rotor/flatness.csv",
+   "earliest_start_h": 848
+  },
+  {
+   "id": "r_plate",
+   "phase": "hub hall",
+   "what": "Drop the plate on the inner ring, pin it with the round frame until the blade comes, screw its hatch on",
+   "parts": [
+    "stiffener_plate",
+    "blade_hatch"
+   ],
+   "waits_for": [
+    "r_bearings"
+   ],
+   "duration_h": {
+    "value": 6,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "hub hall",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 4.8,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "hall crew 3, assumed",
+   "tools": [
+    "clean dry faces",
+    "two dowels",
+    "short screws"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "This plate keeps the hub round. Without it the seat goes 29 mm oval under the blade. Only friction between dry faces hands the load over, so an oily rag here is a structural fault.",
+   "how_it_feels": null,
+   "who_says": "analysis/rotor/plate_grip.json, hub_runs.json",
+   "earliest_start_h": 910.0
+  },
+  {
+   "id": "r_nut_ring",
+   "phase": "hub hall",
+   "what": "Push the nut ring up under the inner ring in six pieces, dowel and screw each one",
+   "parts": [
+    "pitch_bearing_nut_ring"
+   ],
+   "waits_for": [
+    "r_plate"
+   ],
+   "duration_h": {
+    "value": 12,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "hub hall",
+   "crane": "chain hoist inside the hub",
+   "lift": {
+    "mass_t": 0.9,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "fitters 2, assumed",
+   "tools": [
+    "hoist hooked in the eye holes",
+    "dowels"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The holes must line up with the ring above within half a millimetre. The blade brings 156 studs at once and none of them can wait.",
+   "how_it_feels": "One piece weighs 941 kg and hangs over your head while you look for the dowel.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 916.0
+  },
+  {
+   "id": "r_brackets",
+   "phase": "hub hall",
+   "what": "Bolt 12 brackets under the bearing pads, four a blade",
+   "parts": [
+    "pitch_drive_bracket",
+    "drive_bracket_bolt"
+   ],
+   "waits_for": [
+    "r_bearings"
+   ],
+   "duration_h": {
+    "value": 18,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "hub hall",
+   "crane": "hoist through the front opening",
+   "lift": {
+    "mass_t": 0.4,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "fitters 2, assumed",
+   "tools": [
+    "torque wrench with multiplier",
+    "blasted faces"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "If one of four drives dies the other three push 493 kN along the bracket. The screws hold that by friction, 1.22 times. Paint on the face and they do not.",
+   "how_it_feels": null,
+   "who_says": "analysis/rotor/pitch_drive.json",
+   "earliest_start_h": 910.0
+  },
+  {
+   "id": "r_spinner_frame",
+   "phase": "hub hall",
+   "what": "Bolt twelve feet to the outside of the casting, pin the 24 struts to them, close the two hoops in the clamps, set 60 rubber mounts",
+   "parts": [
+    "spinner_frame",
+    "spinner_mount"
+   ],
+   "waits_for": [
+    "r_bearings"
+   ],
+   "duration_h": {
+    "value": 20,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "hub hall",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 2.3,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "fitters 3, assumed",
+   "tools": [
+    "template for the feet",
+    "torque wrench M20",
+    "long straight edge"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Weld a strut to a hoop because its clamp does not line up, and the frame is lost: the weight swings round it 84 million times, and a weld there bears about half of what the bare tube does.",
+   "how_it_feels": "The whole frame is 2.3 t of tube, and it has to carry a shell of 4.4 t.",
+   "who_says": "analysis/rotor/spinner_frame.json",
+   "earliest_start_h": 910.0
+  },
+  {
+   "id": "r_spinner_try",
+   "phase": "hub hall",
+   "what": "Bolt the six panels and the nose cap together once on the floor of the hall, screw the hatch in, drill the 60 screw holes through from the mounts, then part the shell into three pairs and a nose for the road",
+   "parts": [
+    "spinner_hatch",
+    "spinner_seam_screw"
+   ],
+   "waits_for": [
+    "r_spinner_frame"
+   ],
+   "duration_h": {
+    "value": 24,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "hub hall",
+   "crane": "hall crane, two slings",
+   "lift": {
+    "mass_t": 1.2,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "fitters 3, assumed",
+   "tools": [
+    "192 screws M12",
+    "drill with depth stop",
+    "numbered tags"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Leave the first fit to the quay and one seam that is 3 mm out keeps a ship and a crane waiting.",
+   "how_it_feels": "The loose screws travel in a tin inside the nose cap.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 930.0
+  },
+  {
+   "id": "r_drives",
+   "phase": "hub hall",
+   "what": "Lift 12 gearboxes into their brackets, pinions up, set the play, hang the motors on",
+   "parts": [
+    "pitch_gearbox",
+    "pitch_pinion",
+    "pitch_motor"
+   ],
+   "waits_for": [
+    "r_brackets",
+    "r_nut_ring"
+   ],
+   "duration_h": {
+    "value": 48,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "hub hall",
+   "crane": "hoist through the front opening",
+   "lift": {
+    "mass_t": 0.9,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "fitters 3, assumed",
+   "tools": [
+    "lead wire",
+    "dial gauge",
+    "eccentric spigot"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Find the high spot of the ring first and set the play there: 0.8 mm, which the blade feels as 0.019 degrees. Set on a low tooth, one drive carries the work of four.",
+   "how_it_feels": null,
+   "who_says": "analysis/rotor/pitch_drive.json",
+   "earliest_start_h": 928.0
+  },
+  {
+   "id": "r_wiring",
+   "phase": "hub hall",
+   "what": "Set cabinets, pull and clip the cables, connect motors, brakes, encoders and batteries",
+   "parts": [
+    "hub_cabinet",
+    "hub_cable_loom"
+   ],
+   "waits_for": [
+    "r_drives"
+   ],
+   "duration_h": {
+    "value": 60,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "hub hall",
+   "crane": "hoist",
+   "lift": {
+    "mass_t": 0.3,
+    "kind": "computed",
+    "source": "cad/rotor/parts.csv"
+   },
+   "crew": "electricians 3, assumed",
+   "tools": [
+    "crimp tool",
+    "insulation tester",
+    "cable ties by the hundred"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Everything in here turns 7 times a minute for 25 years. A cable that can swing will saw through.",
+   "how_it_feels": "Tie it, then hang on it with your weight.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 976.0
+  },
+  {
+   "id": "r_grease",
+   "phase": "hub hall",
+   "what": "Fit pump, distributor and tubes, fill the bearings until grease comes out of the drain",
+   "parts": [
+    "grease_pump",
+    "grease_lines"
+   ],
+   "waits_for": [
+    "r_drives"
+   ],
+   "duration_h": {
+    "value": 16,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "hub hall",
+   "crane": null,
+   "lift": null,
+   "crew": "fitters 2, assumed",
+   "tools": [
+    "tube cutter",
+    "grease drum on a scale"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "A blocked tube looks like a full one. Weigh the drum before and after.",
+   "how_it_feels": null,
+   "who_says": "our own reasoning",
+   "earliest_start_h": 976.0
+  },
+  {
+   "id": "r_run",
+   "phase": "hub hall",
+   "what": "Turn each bearing through 95 degrees, first by hand, then by its drives, then on batteries with the power cut; set the zero with the pin",
+   "parts": [],
+   "waits_for": [
+    "r_wiring",
+    "r_grease"
+   ],
+   "duration_h": {
+    "value": 24,
+    "kind": "assumed",
+    "source": "no source on file; a timed trial in the works settles it"
+   },
+   "place": "hub hall",
+   "crane": null,
+   "lift": null,
+   "crew": "electricians 2, fitter 1, assumed",
+   "tools": [
+    "locking pin",
+    "power meter",
+    "dummy weight not on file"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Set the zero with the pin, never by eye on the scale. A third of a degree between blades makes the nacelle nod 92 mm from end to end every 8 seconds.",
+   "how_it_feels": "The last time these bearings turn without 70 t hanging on each.",
+   "who_says": "tolerances/rotor/imbalance.csv",
+   "earliest_start_h": 1036.0
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+group,what,value,unit,kind,note,file
+whole,rotor across,241.94,m,published,IEA 15 MW reference,machine.json
+whole,rated power,15,MW,published,,machine.json
+whole,tip speed at rated,95,m/s,published,,machine.json
+whole,turns a minute at rated,7.50,1/min,computed,the report prints 7.56,model/headlines.mjs
+whole,hub above the sea,150,m,published,,machine.json
+whole,water depth,30,m,published,,machine.json
+whole,mean wind at the hub,8.65,m/s,published,Weibull A 9.767 m/s and k 2.12,machine.json
+whole,energy in a year before losses,67.9,GWh,computed,the report prints 77.4 for a wind it does not name,analysis/life/energy/README.md
+whole,weight on the tower in the physics,948,t,published,from the reference's own files,model/API.md
+whole,weight on the tower in the parts list,1265,t,computed,sum of rotor and nacelle rows,parts.csv
+whole,weight on the tower in the dense model,1301,t,computed,from closed solids,machine/WEIGHT.md
+whole,smallest gap between tip and tower,15.2,m,computed,120 runs of ten minutes; at 11.5 m/s,validation/gap_sweep.csv
+whole,the same with the pitch frozen,13.4,m,computed,from 13 m/s on the rotor runs too fast,validation/gap_sweep.csv
+blade,length,117,m,published,,machine.json
+blade,root across,5.2,m,published,,drawings/rotor/R-301_blade_arrangement.pdf
+blade,tip bent forward when made,4.0,m,published,,drawings/rotor/R-301_blade_arrangement.pdf
+blade,weight in the physics,68.5,t,computed,summed from the reference's mass per metre; its report prints 65.25,model/headlines.mjs
+blade,weight as drawn,70.5,t,computed,and 3.7 t of steel at the root,drawings/rotor/R-301_blade_arrangement.pdf
+blade,studs at the root,156 x M48 x 982,mm,computed,on a circle of 5100 mm,cad/rotor/design.json
+blade,tip bend at rated in steady wind,13.86,m,computed,OpenFAST 14.21 with a blade that cannot twist,model/headlines.mjs
+hub,ball across,9116,mm,computed,,drawings/rotor/R-303_hub_casting.pdf
+hub,wall,52,mm,computed,102 in the belt behind,drawings/rotor/R-303_hub_casting.pdf
+hub,weight of the casting,111.3,t,computed,undrilled,drawings/rotor/R-303_hub_casting.pdf
+hub,studs to the main shaft,84 x M64,,computed,on a circle of 4200 mm,cad/rotor/design.json
+pitch bearing,studs to the hub,140 x M64,,computed,for each blade,cad/rotor/design.json
+pitch bearing,rollers,70 x 70,mm,computed,216 in each of the two rows that carry the pull,drawings/rotor/R-305_pitch_bearing.pdf
+main bearing,rollers in a row,61,,computed,two rows; tapered,parts.csv
+main bearing,seat on the nose and in the shaft,2850 and 3980,mm,computed,,tolerances/nacelle/fits.csv
+main bearing,life of the worse row,26.6,years,computed,recomputed on 27 December; the stored 9.9 belongs to an older bearing,analysis/life/fatigue/lives.csv
+generator,air gap,10.16,mm,published,,reference/iea15.json
+generator,face of the magnets,5078.89,mm radius,computed,,drawings/nacelle/N-202_generator.pdf
+generator,magnet rows,200,,published,100 pole pairs,parts.csv
+generator,coils,240,,published,,parts.csv
+bedplate,weight of the casting,166.6,t,computed,the report has 74 t and its tables 42 t,parts.csv
+bedplate,wall,165,mm,computed,with a bulkhead of 120 mm half way,cad/nacelle/design.json
+yaw bearing,balls,120,mm,computed,two rows on a circle of 5912 mm,cad/nacelle/design.json
+yaw bearing,studs up and down,108 x M64 and 112 x M72,,computed,,parts.csv
+tower,across at the foot,10,m,published,,parts.csv
+tower,wall as redrawn,56 to 36.5,mm,computed,from foot to top,parts.csv
+tower,weight with everything in it,1376,t,computed,the report has 860 t,machine/WEIGHT.md
+tower,base joint,176 x M72,,computed,on a circle of 9651 mm,cad/support/interface.json
+tower,slowest swing,0.172,Hz,computed,clamped at the sea bed with the published weight; 0.151 with the drawn weight,faults.md
+pile,across,10,m,published,,parts.csv
+pile,below the sea bed,45,m,published,,cad/support/NOTES.md
+pile,wall,70 to 87,mm,computed,130 mm in the first 2.7 m,parts.csv

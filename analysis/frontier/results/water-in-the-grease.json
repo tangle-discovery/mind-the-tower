@@ -1,0 +1,307 @@
+{
+ "id": "water-in-the-grease",
+ "verdict": "disagrees",
+ "number": 1.58,
+ "unit": "times rated speed after sixteen seconds of stuck blades, at 10 m/s",
+ "says": "Lose the load and hold our blades still for sixteen seconds, and the rotor runs to 1.58 times rated speed at worst, not 2.9: it is 10 m/s that does it, not the gale, and our heavy rotor gathers speed slowly. The tip still passes the tower 18 m clear, as in a clean stop. She is no safer for it: 1.6 times is where we say our blades go. The drives have 1.6 s before the rotor passes the 1.2 of its overspeed trip.",
+ "inputs": {
+  "wind": "smooth, 10, 12, 20 and 25 m/s",
+  "late": "pitch frozen 0 to 16 s, then feathered at 2 degrees a second"
+ },
+ "assumed": [
+  "strength limits lifted so that the run goes on",
+  "the shaft brake does nothing"
+ ],
+ "would_change_it": "A gust that arrives in the same seconds.",
+ "numbers": {
+  "runs": {
+   "10": [
+    {
+     "V": 10,
+     "late_s": 0,
+     "pitch_deg": 0,
+     "start_over_rated": 0.923,
+     "peak_over_rated": 1.09,
+     "at_s": 3.72,
+     "root_pull_MN": 2.22,
+     "root_bending_MNm": 54.7,
+     "least_gap_m": 18.3
+    },
+    {
+     "V": 10,
+     "late_s": 1,
+     "pitch_deg": 0,
+     "start_over_rated": 0.923,
+     "peak_over_rated": 1.14,
+     "at_s": 5.22,
+     "root_pull_MN": 2.33,
+     "root_bending_MNm": 58.1,
+     "least_gap_m": 18
+    },
+    {
+     "V": 10,
+     "late_s": 2,
+     "pitch_deg": 0,
+     "start_over_rated": 0.923,
+     "peak_over_rated": 1.19,
+     "at_s": 6,
+     "root_pull_MN": 2.5,
+     "root_bending_MNm": 58.9,
+     "least_gap_m": 18
+    },
+    {
+     "V": 10,
+     "late_s": 4,
+     "pitch_deg": 0,
+     "start_over_rated": 0.923,
+     "peak_over_rated": 1.28,
+     "at_s": 7.44,
+     "root_pull_MN": 2.75,
+     "root_bending_MNm": 61.3,
+     "least_gap_m": 17.8
+    },
+    {
+     "V": 10,
+     "late_s": 8,
+     "pitch_deg": 0,
+     "start_over_rated": 0.923,
+     "peak_over_rated": 1.41,
+     "at_s": 10.3,
+     "root_pull_MN": 3.25,
+     "root_bending_MNm": 62.8,
+     "least_gap_m": 17.8
+    },
+    {
+     "V": 10,
+     "late_s": 16,
+     "pitch_deg": 0,
+     "start_over_rated": 0.923,
+     "peak_over_rated": 1.58,
+     "at_s": 17.5,
+     "root_pull_MN": 3.95,
+     "root_bending_MNm": 62.8,
+     "least_gap_m": 17.8
+    }
+   ],
+   "12": [
+    {
+     "V": 12,
+     "late_s": 0,
+     "pitch_deg": 4.5,
+     "start_over_rated": 1.01,
+     "peak_over_rated": 1.14,
+     "at_s": 2.96,
+     "root_pull_MN": 2.27,
+     "root_bending_MNm": 48.4,
+     "least_gap_m": 19.4
+    },
+    {
+     "V": 12,
+     "late_s": 1,
+     "pitch_deg": 4.5,
+     "start_over_rated": 1.01,
+     "peak_over_rated": 1.18,
+     "at_s": 3.72,
+     "root_pull_MN": 2.43,
+     "root_bending_MNm": 48.5,
+     "least_gap_m": 18.8
+    },
+    {
+     "V": 12,
+     "late_s": 2,
+     "pitch_deg": 4.5,
+     "start_over_rated": 1.01,
+     "peak_over_rated": 1.21,
+     "at_s": 4.4,
+     "root_pull_MN": 2.58,
+     "root_bending_MNm": 48.5,
+     "least_gap_m": 19
+    },
+    {
+     "V": 12,
+     "late_s": 4,
+     "pitch_deg": 4.5,
+     "start_over_rated": 1.01,
+     "peak_over_rated": 1.29,
+     "at_s": 6,
+     "root_pull_MN": 2.8,
+     "root_bending_MNm": 48.5,
+     "least_gap_m": 19
+    },
+    {
+     "V": 12,
+     "late_s": 8,
+     "pitch_deg": 4.5,
+     "start_over_rated": 1.01,
+     "peak_over_rated": 1.38,
+     "at_s": 8.98,
+     "root_pull_MN": 3.13,
+     "root_bending_MNm": 48.5,
+     "least_gap_m": 18.6
+    },
+    {
+     "V": 12,
+     "late_s": 16,
+     "pitch_deg": 4.5,
+     "start_over_rated": 1.01,
+     "peak_over_rated": 1.45,
+     "at_s": 16.4,
+     "root_pull_MN": 3.4,
+     "root_bending_MNm": 48.5,
+     "least_gap_m": 19
+    }
+   ],
+   "20": [
+    {
+     "V": 20,
+     "late_s": 0,
+     "pitch_deg": 15.1,
+     "start_over_rated": 1,
+     "peak_over_rated": 1.08,
+     "at_s": 1.7,
+     "root_pull_MN": 2.1,
+     "root_bending_MNm": 28.9,
+     "least_gap_m": 19.4
+    },
+    {
+     "V": 20,
+     "late_s": 1,
+     "pitch_deg": 15.1,
+     "start_over_rated": 1,
+     "peak_over_rated": 1.12,
+     "at_s": 2.42,
+     "root_pull_MN": 2.21,
+     "root_bending_MNm": 29,
+     "least_gap_m": 18.9
+    },
+    {
+     "V": 20,
+     "late_s": 2,
+     "pitch_deg": 15.1,
+     "start_over_rated": 1,
+     "peak_over_rated": 1.14,
+     "at_s": 3.12,
+     "root_pull_MN": 2.24,
+     "root_bending_MNm": 29,
+     "least_gap_m": 19.3
+    },
+    {
+     "V": 20,
+     "late_s": 4,
+     "pitch_deg": 15.1,
+     "start_over_rated": 1,
+     "peak_over_rated": 1.17,
+     "at_s": 4.6,
+     "root_pull_MN": 2.4,
+     "root_bending_MNm": 29,
+     "least_gap_m": 19.2
+    },
+    {
+     "V": 20,
+     "late_s": 8,
+     "pitch_deg": 15.1,
+     "start_over_rated": 1,
+     "peak_over_rated": 1.19,
+     "at_s": 8,
+     "root_pull_MN": 2.45,
+     "root_bending_MNm": 29,
+     "least_gap_m": 19
+    },
+    {
+     "V": 20,
+     "late_s": 16,
+     "pitch_deg": 15.1,
+     "start_over_rated": 1,
+     "peak_over_rated": 1.2,
+     "at_s": 12.5,
+     "root_pull_MN": 2.48,
+     "root_bending_MNm": 29,
+     "least_gap_m": 18.6
+    }
+   ],
+   "25": [
+    {
+     "V": 25,
+     "late_s": 0,
+     "pitch_deg": 20.2,
+     "start_over_rated": 0.997,
+     "peak_over_rated": 1.07,
+     "at_s": 1.06,
+     "root_pull_MN": 2.03,
+     "root_bending_MNm": 25.5,
+     "least_gap_m": 19.2
+    },
+    {
+     "V": 25,
+     "late_s": 1,
+     "pitch_deg": 20.2,
+     "start_over_rated": 0.997,
+     "peak_over_rated": 1.1,
+     "at_s": 1.76,
+     "root_pull_MN": 2.15,
+     "root_bending_MNm": 26.2,
+     "least_gap_m": 18.6
+    },
+    {
+     "V": 25,
+     "late_s": 2,
+     "pitch_deg": 20.2,
+     "start_over_rated": 0.997,
+     "peak_over_rated": 1.12,
+     "at_s": 2.48,
+     "root_pull_MN": 2.19,
+     "root_bending_MNm": 25.6,
+     "least_gap_m": 19
+    },
+    {
+     "V": 25,
+     "late_s": 4,
+     "pitch_deg": 20.2,
+     "start_over_rated": 0.997,
+     "peak_over_rated": 1.13,
+     "at_s": 4.34,
+     "root_pull_MN": 2.29,
+     "root_bending_MNm": 25.7,
+     "least_gap_m": 18.9
+    },
+    {
+     "V": 25,
+     "late_s": 8,
+     "pitch_deg": 20.2,
+     "start_over_rated": 0.997,
+     "peak_over_rated": 1.15,
+     "at_s": 8.18,
+     "root_pull_MN": 2.29,
+     "root_bending_MNm": 26.3,
+     "least_gap_m": 18.6
+    },
+    {
+     "V": 25,
+     "late_s": 16,
+     "pitch_deg": 20.2,
+     "start_over_rated": 0.997,
+     "peak_over_rated": 1.15,
+     "at_s": 12.5,
+     "root_pull_MN": 2.31,
+     "root_bending_MNm": 26,
+     "least_gap_m": 19
+    }
+   ]
+  },
+  "longest_delay_under_1_2_s": {
+   "10": 2.31,
+   "12": 1.61,
+   "20": null,
+   "25": null
+  }
+ },
+ "file": "analysis/frontier/runaway.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "931243ab591b"
+}

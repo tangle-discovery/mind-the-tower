@@ -1,0 +1,59 @@
+{
+ "about": "Made by machine/look/sea.py. A computed cloud field, not a photograph. Page axes: x down wind along the shaft, y to the side, z up.",
+ "picture": {
+  "file": "sky_storm.webp",
+  "width": 4096,
+  "height": 1024,
+  "u": "atan2(y, x) / (2 pi) + 0.5, left to right",
+  "azimuth_left_deg": -180,
+  "azimuth_right_deg": 180,
+  "elevation_top_deg": 60,
+  "elevation_bottom_deg": -2,
+  "horizon_v_from_top": 0.96774,
+  "tone": "AgX, medium high contrast, as the other pictures; sRGB 8 bit"
+ },
+ "sun": {
+  "azimuth_deg": -104.0,
+  "elevation_deg": 12.0,
+  "direction_to_sun": [
+   -0.2366,
+   -0.9491,
+   0.2079
+  ],
+  "colour_linear": [
+   1.0,
+   0.82,
+   0.62
+  ],
+  "irradiance_scene": [
+   8.0,
+   6.56,
+   4.96
+  ],
+  "kind": "assumed: a winter midday sun at about 54 degrees north, through a hole behind the camera"
+ },
+ "sky_linear_scene": {
+  "mean_radiance_0_to_60_deg": [
+   0.1541,
+   0.1645,
+   0.1752
+  ],
+  "sun_to_sky": 12.58,
+  "zenith": [
+   0.1035,
+   0.1081,
+   0.1141
+  ],
+  "horizon_at_the_break": [
+   0.6325,
+   0.6679,
+   0.6836
+  ],
+  "horizon_away_from_it": [
+   0.1557,
+   0.1812,
+   0.2059
+  ]
+ },
+ "break_azimuth_deg": 42.5
+}

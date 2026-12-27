@@ -1,0 +1,9 @@
+joint,stud_mm,hole_mm,radial_clearance_mm,sum_of_errors_worst_mm,likely_mm,left_mm,left_if_all_errors_add_mm,moves_plus_minus_mm,times_the_room,time_over_hole_ms,side_push_pct_g,floor_seems_to_tilt_deg,from_
+tower lower half on the transition piece,72,78,3.0,2.8,1.42,1.58,0.2,250.0,158,11,,,"hook motion of a jacked up ship: plus or minus 0.25 m and 0.3 m/s assumed, a crane test would settle it"
+tower upper half on the lower,64,70,3.0,2.8,1.42,1.58,0.2,250.0,158,11,,,"hook motion of a jacked up ship: plus or minus 0.25 m and 0.3 m/s assumed, a crane test would settle it"
+nacelle on the tower,72,78,3.0,2.8,1.42,1.58,0.2,250.0,158,11,,,"hook motion of a jacked up ship: plus or minus 0.25 m and 0.3 m/s assumed, a crane test would settle it"
+"blade on the hub, bare Hs1.0 Tp7.9",48,52,2.0,3.0,1.58,0.42,-1.0,142.9,341,5,1.8,1.0,"analysis/support/lift.py; stud from cad/rotor/interface.json, hole by ISO 273 medium"
+"blade on the hub, bare Hs1.0 Tp6",48,52,2.0,3.0,1.58,0.42,-1.0,277.4,662,3,3.5,2.0,"analysis/support/lift.py; stud from cad/rotor/interface.json, hole by ISO 273 medium"
+"blade on the hub, with damper Hs1.6 Tp7.9",48,52,2.0,3.0,1.58,0.42,-1.0,122.4,292,6,1.5,0.8,"analysis/support/lift.py; stud from cad/rotor/interface.json, hole by ISO 273 medium"
+"blade on the hub of the published machine, bare Hs1.0 Tp7.9",48,52,2.0,3.0,1.58,0.42,-1.0,210.9,504,4,2.6,1.5,analysis/support/results_reference.json; same stud and hole
+"blade on the hub of the published machine, bare Hs1.0 Tp6",48,52,2.0,3.0,1.58,0.42,-1.0,416.2,994,2,5.1,2.9,analysis/support/results_reference.json; same stud and hole

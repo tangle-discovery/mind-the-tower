@@ -1,0 +1,4 @@
+# main_bearing: from commit 09d999a2, checked 07:56 UTC. 3 overlaps, 0 loose, 0 islands
+overlap        1.4 cm3, 3.2 mm deep: main_bearing.rotor_lock_housing  x  stator.manway_clamp   at [-7405, -2409, 149663]
+overlap        1.2 cm3, 2.9 mm deep: main_bearing.speed_sensor_cable  x  main_bearing.speed_sensor_cable   at [-5140, -1059, 149848]
+overlap        0.6 cm3, 2.8 mm deep: main_bearing.nose_lamp_conduit  x  main_bearing.speed_sensor_cable   at [-5133, -1019, 149914]

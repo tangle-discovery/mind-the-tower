@@ -1,0 +1,12 @@
+{
+ "hub_shell_mass_kg": 21440.5,
+ "sphere_diameter_m": 7.94,
+ "wall_mm": 12.62,
+ "shaft_flange_mm": 75.7,
+ "torque_that_gives_this_wall_MNm_per_MPa": 1.24,
+ "iron_counted_where_the_blades_go_kg": 6595,
+ "bending_stress_at_the_blade_mouth_MPa": 489,
+ "note": "last line: blade root design moment 131 MN m over a round tube of the blade root diameter with this wall, M / (pi r2 t), before any bending of the shell itself",
+ "report_190t": "NREL/TP-5000-75698 table 5-1 has one line, Hub 190.0 t. Section 5.2 says the shell is sized for an emergency stop and the pitch system mass comes from regression. No split is printed, so the line covers the hub shell and the pitch system; whether the spinner is in it is not on file.",
+ "repository_69t": "Hub system 69.0 t = hub shell 21.4 t + pitch system and spinner 47.6 t (the tool has one line for each; the split of the 47.6 t is not in our reference file)."
+}

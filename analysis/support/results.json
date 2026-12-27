@@ -1,0 +1,2215 @@
+{
+ "buckling": {
+  "loads": {
+   "base_MNm": 461.6,
+   "governs": "OpenFAST gust",
+   "note": "characteristic, load factor 1.35 taken off again",
+   "top_MNm": 155.15216033397468,
+   "torsion_MNm": 66.09
+  },
+  "pile_D_over_t": 119.76047904191617,
+  "pile_class_B": {
+   "D_t": 118.76047904191616,
+   "M_MNm": 815.6603622930265,
+   "bending_only": 0.7489672347830441,
+   "can": "MP-08",
+   "chi": 0.8717309256656741,
+   "t_mm": 83.5,
+   "twist_only": 0.053190799966556415,
+   "utilisation": 0.7525137503530963,
+   "z": -47.77777777777778
+  },
+  "pile_class_B_no_twist": {
+   "D_t": 118.76047904191616,
+   "M_MNm": 815.6603622930265,
+   "bending_only": 0.7489672347830441,
+   "can": "MP-08",
+   "chi": 0.8717309256656741,
+   "t_mm": 83.5,
+   "twist_only": 0.0,
+   "utilisation": 0.7489672347830527,
+   "z": -47.77777777777778
+  },
+  "pile_class_B_top25": {
+   "D_t": 118.76047904191616,
+   "M_MNm": 815.6603622930265,
+   "bending_only": 0.7489672347830441,
+   "can": "MP-08",
+   "chi": 0.8717309256656741,
+   "t_mm": 83.5,
+   "twist_only": 0.0,
+   "utilisation": 0.7489672347830527,
+   "z": -47.77777777777778
+  },
+  "pile_class_B_top4": {
+   "D_t": 118.76047904191616,
+   "M_MNm": 815.6603622930265,
+   "bending_only": 0.7489672347830441,
+   "can": "MP-08",
+   "chi": 0.8717309256656741,
+   "t_mm": 83.5,
+   "twist_only": 0.0,
+   "utilisation": 0.7489672347830527,
+   "z": -47.77777777777778
+  },
+  "pile_class_C": {
+   "D_t": 118.76047904191616,
+   "M_MNm": 815.6603622930265,
+   "bending_only": 0.7647120179980431,
+   "can": "MP-08",
+   "chi": 0.8537827123208023,
+   "t_mm": 83.5,
+   "twist_only": 0.05653871733081893,
+   "utilisation": 0.7690596633121154,
+   "z": -47.77777777777778
+  },
+  "tower_class_B": {
+   "D_t": 184.80554542625495,
+   "M_MNm": 184.48812359200406,
+   "bending_only": 0.8465461324217679,
+   "can": "T4-09",
+   "chi": 0.7757804304395393,
+   "t_mm": 36.5,
+   "twist_only": 0.36601124990910233,
+   "utilisation": 0.9746093424177462,
+   "z": 132.0
+  },
+  "tower_class_B_no_twist": {
+   "D_t": 190.12924404931124,
+   "M_MNm": 215.27833208178137,
+   "bending_only": 0.8635536395102168,
+   "can": "T4-05",
+   "chi": 0.7702372340009503,
+   "t_mm": 37.5,
+   "twist_only": 0.0,
+   "utilisation": 0.8635536395102181,
+   "z": 119.0
+  },
+  "tower_class_B_top25": {
+   "D_t": 190.63453647462288,
+   "M_MNm": 227.36377969795805,
+   "bending_only": 0.6991388029001144,
+   "can": "T3-09",
+   "chi": 0.775185536920042,
+   "t_mm": 41.5,
+   "twist_only": 0.0,
+   "utilisation": 0.6991388029001213,
+   "z": 93.0
+  },
+  "tower_class_B_top4": {
+   "D_t": 195.18137449205219,
+   "M_MNm": 254.209765095657,
+   "bending_only": 0.6179305499008653,
+   "can": "T3-01",
+   "chi": 0.7704258726263875,
+   "t_mm": 44.5,
+   "twist_only": 0.0,
+   "utilisation": 0.6179305499008674,
+   "z": 67.21888888888888
+  },
+  "tower_class_C": {
+   "D_t": 184.80554542625495,
+   "M_MNm": 184.48812359200406,
+   "bending_only": 0.892052087201909,
+   "can": "T4-09",
+   "chi": 0.7362058027990912,
+   "t_mm": 36.5,
+   "twist_only": 0.46021658071826194,
+   "utilisation": 1.0824699021937088,
+   "z": 132.0
+  },
+  "tp_class_B": {
+   "D_t": 162.9344262295082,
+   "M_MNm": 499.04488888888886,
+   "bending_only": 0.6449441646748176,
+   "can": "TP-01",
+   "chi": 0.8112023384458925,
+   "t_mm": 61.0,
+   "twist_only": 0.06486410440214037,
+   "utilisation": 0.6505807028962409,
+   "z": 5.26
+  },
+  "tp_class_B_no_twist": {
+   "D_t": 162.9344262295082,
+   "M_MNm": 499.04488888888886,
+   "bending_only": 0.6449441646748176,
+   "can": "TP-01",
+   "chi": 0.8112023384458925,
+   "t_mm": 61.0,
+   "twist_only": 0.0,
+   "utilisation": 0.6449441646748204,
+   "z": 5.26
+  },
+  "tp_class_B_top25": {
+   "D_t": 162.9344262295082,
+   "M_MNm": 499.04488888888886,
+   "bending_only": 0.6449441646748176,
+   "can": "TP-01",
+   "chi": 0.8112023384458925,
+   "t_mm": 61.0,
+   "twist_only": 0.0,
+   "utilisation": 0.6449441646748204,
+   "z": 5.26
+  },
+  "tp_class_B_top4": {
+   "D_t": 162.9344262295082,
+   "M_MNm": 499.04488888888886,
+   "bending_only": 0.6449441646748176,
+   "can": "TP-01",
+   "chi": 0.8112023384458925,
+   "t_mm": 61.0,
+   "twist_only": 0.0,
+   "utilisation": 0.6449441646748204,
+   "z": 5.26
+  },
+  "tp_class_C": {
+   "D_t": 162.9344262295082,
+   "M_MNm": 499.04488888888886,
+   "bending_only": 0.6707799658769619,
+   "can": "TP-01",
+   "chi": 0.7799580207605804,
+   "t_mm": 61.0,
+   "twist_only": 0.06797896138638748,
+   "utilisation": 0.6773503000619454,
+   "z": 5.26
+  },
+  "wall_API_driving_mm": 106.35,
+  "wall_for_D_over_t_120_mm": 83.33333333333333
+ },
+ "case": {
+  "stamp": "7d193a135fd6",
+  "support_design": "corrected",
+  "tower_top_mass": "drawn"
+ },
+ "compare": {
+  "causes": {
+   "corrected": [],
+   "published": [
+    {
+     "cause": "wall of pile and transition piece too thin",
+     "checks_over": 8,
+     "drawn_by": "published",
+     "limit": 1,
+     "method": "shell buckling EN 1993-1-6 annex D; weld lines DNVGL-RP-C203 with two fatigue loads; dent growth Abadias 2025; all by hand",
+     "unit": "lives",
+     "value": 18.093,
+     "worst_check": "pile welds, wind and waves, factor 3 and driving"
+    },
+    {
+     "cause": "upper tower wall too thin for bending with twist",
+     "checks_over": 2,
+     "drawn_by": "published",
+     "limit": 1,
+     "method": "shell buckling EN 1993-1-6 annex D with OpenFAST gust loads; welds EN 1993-1-9; by hand",
+     "unit": "lives",
+     "value": 11.7944,
+     "worst_check": "tower ring welds, factor 1.15 on stress"
+    },
+    {
+     "cause": "first swing too close to once a turn",
+     "checks_over": 1,
+     "drawn_by": "published",
+     "limit": 0.1375,
+     "method": "beam finite elements on PISA sand springs",
+     "unit": "Hz",
+     "value": 0.1373,
+     "worst_check": "same with a hole of 2 pile widths"
+    },
+    {
+     "cause": "studs and rings between the tower sections and on the pile",
+     "checks_over": 11,
+     "drawn_by": "our first draft, the report draws no joints",
+     "limit": 1,
+     "method": "Petersen strength and Seidel fatigue as printed in the IEC 61400-6 amendment draft; base joint also by solid elements",
+     "unit": "lives",
+     "value": 5.8131,
+     "worst_check": "F0_pile_tp: bolts, flanges as the drawing allows"
+    },
+    {
+     "cause": "tower top joint",
+     "checks_over": 2,
+     "drawn_by": "our first draft, the report draws no joints",
+     "limit": 1,
+     "method": "the same, no solid elements",
+     "unit": "lives",
+     "value": 5.4503,
+     "worst_check": "F5_tower_top: bolts, flanges as the drawing allows"
+    }
+   ],
+   "published walls, tower top as drawn": [
+    {
+     "cause": "wall of pile and transition piece too thin",
+     "checks_over": 8,
+     "drawn_by": "published",
+     "limit": 1,
+     "method": "shell buckling EN 1993-1-6 annex D; weld lines DNVGL-RP-C203 with two fatigue loads; dent growth Abadias 2025; all by hand",
+     "unit": "lives",
+     "value": 28.5592,
+     "worst_check": "pile welds, side waves, factor 3 and driving"
+    },
+    {
+     "cause": "upper tower wall too thin for bending with twist",
+     "checks_over": 2,
+     "drawn_by": "published",
+     "limit": 1,
+     "method": "shell buckling EN 1993-1-6 annex D with OpenFAST gust loads; welds EN 1993-1-9; by hand",
+     "unit": "lives",
+     "value": 11.7944,
+     "worst_check": "tower ring welds, factor 1.15 on stress"
+    },
+    {
+     "cause": "first swing too close to once a turn",
+     "checks_over": 3,
+     "drawn_by": "published",
+     "limit": 0.1375,
+     "method": "beam finite elements on PISA sand springs",
+     "unit": "Hz",
+     "value": 0.1182,
+     "worst_check": "same with a hole of 2 pile widths"
+    },
+    {
+     "cause": "studs and rings between the tower sections and on the pile",
+     "checks_over": 8,
+     "drawn_by": "our first draft, the report draws no joints",
+     "limit": 1,
+     "method": "Petersen strength and Seidel fatigue as printed in the IEC 61400-6 amendment draft; base joint also by solid elements",
+     "unit": "lives",
+     "value": 7.3352,
+     "worst_check": "F4_section: bolts, flanges as the drawing allows"
+    },
+    {
+     "cause": "tower top joint",
+     "checks_over": 3,
+     "drawn_by": "our first draft, the report draws no joints",
+     "limit": 1,
+     "method": "the same, no solid elements",
+     "unit": "lives",
+     "value": 16.0374,
+     "worst_check": "F5_tower_top: bolts, flanges as the drawing allows"
+    }
+   ]
+  },
+  "over": {
+   "corrected": [],
+   "published": [
+    "same with a hole of 2 pile widths 0.137 Hz",
+    "buckling, tower 271 %",
+    "buckling, transition piece 102 %",
+    "buckling, pile 114 %",
+    "pile width over wall in the driven part 180",
+    "pile welds, side waves, factor 3 and driving 7.92 lives",
+    "pile welds, wind and waves, factor 3 and driving 18.1 lives",
+    "weld under the hammered flange 9.97 lives",
+    "transition piece welds, wind and waves, factor 3 11.6 lives",
+    "tower ring welds, factor 1.15 on stress 11.8 lives",
+    "foot of the pile: sand in which a 25 mm dent grows 18.7 MPa",
+    "F0_pile_tp: strength 100 %",
+    "F0_pile_tp: bolts, flanges flat 3.44 lives",
+    "F0_pile_tp: bolts, flanges as the drawing allows 5.81 lives",
+    "F1_tower_base: bolts, flanges flat 1.46 lives",
+    "F1_tower_base: bolts, flanges as the drawing allows 2.49 lives",
+    "F2_section: bolts, flanges as the drawing allows 1.29 lives",
+    "F3_section: strength 111 %",
+    "F3_section: bolts, flanges as the drawing allows 1.63 lives",
+    "F4_section: strength 153 %",
+    "F4_section: bolts, flanges as the drawing allows 1.49 lives",
+    "F4_section: preload kept in the worst gust 111 %",
+    "F5_tower_top: bolts, flanges flat 3.24 lives",
+    "F5_tower_top: bolts, flanges as the drawing allows 5.45 lives"
+   ],
+   "published walls, tower top as drawn": [
+    "first frequency, dense sand 0.134 Hz",
+    "same with a scour hole of 1.3 pile widths 0.124 Hz",
+    "same with a hole of 2 pile widths 0.118 Hz",
+    "buckling, tower 292 %",
+    "buckling, transition piece 103 %",
+    "buckling, pile 115 %",
+    "pile width over wall in the driven part 180",
+    "pile welds, side waves, factor 3 and driving 28.6 lives",
+    "pile welds, wind and waves, factor 3 and driving 18.1 lives",
+    "weld under the hammered flange 9.97 lives",
+    "transition piece welds, wind and waves, factor 3 11.6 lives",
+    "tower ring welds, factor 1.15 on stress 11.8 lives",
+    "foot of the pile: sand in which a 25 mm dent grows 18.7 MPa",
+    "F0_pile_tp: bolts, flanges flat 1.83 lives",
+    "F0_pile_tp: bolts, flanges as the drawing allows 3.28 lives",
+    "F1_tower_base: bolts, flanges as the drawing allows 1.31 lives",
+    "F3_section: strength 113 %",
+    "F4_section: strength 162 %",
+    "F4_section: bolts, flanges flat 5.06 lives",
+    "F4_section: bolts, flanges as the drawing allows 7.34 lives",
+    "F4_section: preload kept in the worst gust 114 %",
+    "F5_tower_top: strength 113 %",
+    "F5_tower_top: bolts, flanges flat 10.8 lives",
+    "F5_tower_top: bolts, flanges as the drawing allows 16 lives"
+   ]
+  },
+  "rows": [
+   {
+    "check": "tower top on the flange",
+    "corrected": 1311.4614,
+    "limit": "",
+    "published": 947.785,
+    "published walls, tower top as drawn": 1311.4614,
+    "unit": "t"
+   },
+   {
+    "check": "pile shell",
+    "corrected": 1603.0607,
+    "limit": "",
+    "published": 1034.4301,
+    "published walls, tower top as drawn": 1034.4301,
+    "unit": "t"
+   },
+   {
+    "check": "transition piece shell",
+    "corrected": 140.2291,
+    "limit": "",
+    "published": 96.3799,
+    "published walls, tower top as drawn": 96.3799,
+    "unit": "t"
+   },
+   {
+    "check": "tower shell",
+    "corrected": 1198.1962,
+    "limit": "",
+    "published": 792.2789,
+    "published walls, tower top as drawn": 792.2789,
+    "unit": "t"
+   },
+   {
+    "check": "plate altogether",
+    "corrected": 2941.486,
+    "limit": "",
+    "published": 1923.0889,
+    "published walls, tower top as drawn": 1923.0889,
+    "unit": "t"
+   },
+   {
+    "check": "ring flanges",
+    "corrected": 125.3927,
+    "limit": "",
+    "published": 104.9877,
+    "published walls, tower top as drawn": 104.9877,
+    "unit": "t"
+   },
+   {
+    "check": "sway damper",
+    "corrected": 35.3,
+    "limit": "",
+    "published": 0.0,
+    "published walls, tower top as drawn": 0.0,
+    "unit": "t"
+   },
+   {
+    "check": "steel made, dollars of 2024",
+    "corrected": 10.5296,
+    "limit": "",
+    "published": 6.961,
+    "published walls, tower top as drawn": 6.961,
+    "unit": "M USD"
+   },
+   {
+    "check": "first frequency, dense sand",
+    "corrected": 0.1626,
+    "limit": 0.1375,
+    "published": 0.1563,
+    "published walls, tower top as drawn": 0.1341,
+    "unit": "Hz"
+   },
+   {
+    "check": "least it may be: 1.1 times once a turn",
+    "corrected": 0.1375,
+    "limit": "",
+    "published": 0.1375,
+    "published walls, tower top as drawn": 0.1375,
+    "unit": "Hz"
+   },
+   {
+    "check": "same with a scour hole of 1.3 pile widths",
+    "corrected": 0.1494,
+    "limit": 0.1375,
+    "published": 0.144,
+    "published walls, tower top as drawn": 0.1239,
+    "unit": "Hz"
+   },
+   {
+    "check": "same with a hole of 2 pile widths",
+    "corrected": 0.1418,
+    "limit": 0.1375,
+    "published": 0.1373,
+    "published walls, tower top as drawn": 0.1182,
+    "unit": "Hz"
+   },
+   {
+    "check": "buckling, tower",
+    "corrected": 97.4609,
+    "limit": 100,
+    "published": 271.0318,
+    "published walls, tower top as drawn": 292.4633,
+    "unit": "%"
+   },
+   {
+    "check": "buckling, transition piece",
+    "corrected": 65.0581,
+    "limit": 100,
+    "published": 101.792,
+    "published walls, tower top as drawn": 103.1697,
+    "unit": "%"
+   },
+   {
+    "check": "buckling, pile",
+    "corrected": 75.2514,
+    "limit": 100,
+    "published": 113.9391,
+    "published walls, tower top as drawn": 114.8919,
+    "unit": "%"
+   },
+   {
+    "check": "pile width over wall in the driven part",
+    "corrected": 119.7605,
+    "limit": 120.5,
+    "published": 180.1802,
+    "published walls, tower top as drawn": 180.1802,
+    "unit": ""
+   },
+   {
+    "check": "pile welds, side waves, factor 3 and driving",
+    "corrected": 0.147,
+    "limit": 1,
+    "published": 7.9227,
+    "published walls, tower top as drawn": 28.5592,
+    "unit": "lives"
+   },
+   {
+    "check": "pile welds, wind and waves, factor 3 and driving",
+    "corrected": 0.897,
+    "limit": 1,
+    "published": 18.093,
+    "published walls, tower top as drawn": 18.093,
+    "unit": "lives"
+   },
+   {
+    "check": "  the same, our own load, no factor at all",
+    "corrected": 0.266,
+    "limit": "",
+    "published": 5.998,
+    "published walls, tower top as drawn": 5.998,
+    "unit": "lives"
+   },
+   {
+    "check": "  the same, 22 MW report scaled, no factor at all",
+    "corrected": 0.266,
+    "limit": "",
+    "published": 4.461,
+    "published walls, tower top as drawn": 4.461,
+    "unit": "lives"
+   },
+   {
+    "check": "  the same, worse load, wind from all sides alike, no factor",
+    "corrected": 0.091,
+    "limit": "",
+    "published": 2.124,
+    "published walls, tower top as drawn": 2.124,
+    "unit": "lives"
+   },
+   {
+    "check": "weld under the hammered flange",
+    "corrected": 0.8521,
+    "limit": 1,
+    "published": 9.9685,
+    "published walls, tower top as drawn": 9.9685,
+    "unit": "lives"
+   },
+   {
+    "check": "transition piece welds, wind and waves, factor 3",
+    "corrected": 0.877,
+    "limit": 1,
+    "published": 11.568,
+    "published walls, tower top as drawn": 11.568,
+    "unit": "lives"
+   },
+   {
+    "check": "tower ring welds, factor 1.15 on stress",
+    "corrected": 0.8892,
+    "limit": 1,
+    "published": 11.7944,
+    "published walls, tower top as drawn": 11.7944,
+    "unit": "lives"
+   },
+   {
+    "check": "ring welds ground flush, pile and transition piece",
+    "corrected": 31,
+    "limit": "",
+    "published": 0,
+    "published walls, tower top as drawn": 0,
+    "unit": "welds"
+   },
+   {
+    "check": "foot of the pile: sand in which a 25 mm dent grows",
+    "corrected": 115.4693,
+    "limit": 40,
+    "published": 18.6743,
+    "published walls, tower top as drawn": 18.6743,
+    "unit": "MPa"
+   },
+   {
+    "check": "F0_pile_tp: strength",
+    "corrected": 85.4695,
+    "limit": 100,
+    "published": 100.2504,
+    "published walls, tower top as drawn": 98.9865,
+    "unit": "%"
+   },
+   {
+    "check": "F0_pile_tp: bolts, flanges flat",
+    "corrected": 0.2425,
+    "limit": 1,
+    "published": 3.4377,
+    "published walls, tower top as drawn": 1.8347,
+    "unit": "lives"
+   },
+   {
+    "check": "F0_pile_tp: bolts, flanges as the drawing allows",
+    "corrected": 0.7395,
+    "limit": 1,
+    "published": 5.8131,
+    "published walls, tower top as drawn": 3.2813,
+    "unit": "lives"
+   },
+   {
+    "check": "F0_pile_tp: preload kept in the worst gust",
+    "corrected": 97.9884,
+    "limit": 100,
+    "published": 94.8148,
+    "published walls, tower top as drawn": 94.4102,
+    "unit": "%"
+   },
+   {
+    "check": "F1_tower_base: strength",
+    "corrected": 85.0641,
+    "limit": 100,
+    "published": 92.874,
+    "published walls, tower top as drawn": 91.6071,
+    "unit": "%"
+   },
+   {
+    "check": "F1_tower_base: bolts, flanges flat",
+    "corrected": 0.1998,
+    "limit": 1,
+    "published": 1.4579,
+    "published walls, tower top as drawn": 0.7176,
+    "unit": "lives"
+   },
+   {
+    "check": "F1_tower_base: bolts, flanges as the drawing allows",
+    "corrected": 0.6708,
+    "limit": 1,
+    "published": 2.4883,
+    "published walls, tower top as drawn": 1.3098,
+    "unit": "lives"
+   },
+   {
+    "check": "F1_tower_base: preload kept in the worst gust",
+    "corrected": 98.2883,
+    "limit": 100,
+    "published": 92.8833,
+    "published walls, tower top as drawn": 92.5206,
+    "unit": "%"
+   },
+   {
+    "check": "F2_section: strength",
+    "corrected": 89.8784,
+    "limit": 100,
+    "published": 92.8663,
+    "published walls, tower top as drawn": 92.6335,
+    "unit": "%"
+   },
+   {
+    "check": "F2_section: bolts, flanges flat",
+    "corrected": 0.1108,
+    "limit": 1,
+    "published": 0.6679,
+    "published walls, tower top as drawn": 0.2419,
+    "unit": "lives"
+   },
+   {
+    "check": "F2_section: bolts, flanges as the drawing allows",
+    "corrected": 0.4592,
+    "limit": 1,
+    "published": 1.292,
+    "published walls, tower top as drawn": 0.5247,
+    "unit": "lives"
+   },
+   {
+    "check": "F2_section: preload kept in the worst gust",
+    "corrected": 99.2009,
+    "limit": 100,
+    "published": 92.8483,
+    "published walls, tower top as drawn": 92.7187,
+    "unit": "%"
+   },
+   {
+    "check": "F3_section: strength",
+    "corrected": 94.5144,
+    "limit": 100,
+    "published": 111.0691,
+    "published walls, tower top as drawn": 112.7388,
+    "unit": "%"
+   },
+   {
+    "check": "F3_section: bolts, flanges flat",
+    "corrected": 0.0177,
+    "limit": 1,
+    "published": 0.8887,
+    "published walls, tower top as drawn": 0.2015,
+    "unit": "lives"
+   },
+   {
+    "check": "F3_section: bolts, flanges as the drawing allows",
+    "corrected": 0.0862,
+    "limit": 1,
+    "published": 1.6298,
+    "published walls, tower top as drawn": 0.4347,
+    "unit": "lives"
+   },
+   {
+    "check": "F3_section: preload kept in the worst gust",
+    "corrected": 99.785,
+    "limit": 100,
+    "published": 97.65,
+    "published walls, tower top as drawn": 97.9748,
+    "unit": "%"
+   },
+   {
+    "check": "F4_section: strength",
+    "corrected": 93.4613,
+    "limit": 100,
+    "published": 152.8589,
+    "published walls, tower top as drawn": 162.1727,
+    "unit": "%"
+   },
+   {
+    "check": "F4_section: bolts, flanges flat",
+    "corrected": 0.0219,
+    "limit": 1,
+    "published": 0.9004,
+    "published walls, tower top as drawn": 5.0642,
+    "unit": "lives"
+   },
+   {
+    "check": "F4_section: bolts, flanges as the drawing allows",
+    "corrected": 0.0714,
+    "limit": 1,
+    "published": 1.4863,
+    "published walls, tower top as drawn": 7.3352,
+    "unit": "lives"
+   },
+   {
+    "check": "F4_section: preload kept in the worst gust",
+    "corrected": 99.399,
+    "limit": 100,
+    "published": 111.0422,
+    "published walls, tower top as drawn": 114.1886,
+    "unit": "%"
+   },
+   {
+    "check": "F5_tower_top: strength",
+    "corrected": 74.8188,
+    "limit": 100,
+    "published": 96.7901,
+    "published walls, tower top as drawn": 113.4156,
+    "unit": "%"
+   },
+   {
+    "check": "F5_tower_top: bolts, flanges flat",
+    "corrected": 0.2474,
+    "limit": 1,
+    "published": 3.2447,
+    "published walls, tower top as drawn": 10.8226,
+    "unit": "lives"
+   },
+   {
+    "check": "F5_tower_top: bolts, flanges as the drawing allows",
+    "corrected": 0.4654,
+    "limit": 1,
+    "published": 5.4503,
+    "published walls, tower top as drawn": 16.0374,
+    "unit": "lives"
+   },
+   {
+    "check": "F5_tower_top: preload kept in the worst gust",
+    "corrected": 96.3238,
+    "limit": 100,
+    "published": 93.5899,
+    "published walls, tower top as drawn": 97.7155,
+    "unit": "%"
+   }
+  ]
+ },
+ "damper_stops": {
+  "buffer_stroke_used": 0.685,
+  "buffers_sharing_a_hit": 4,
+  "check_peak_over_sigma": 3.848952101216976,
+  "free_swing_m": 1.85,
+  "mild_gain": 1.5232358003442341,
+  "mild_storm_no_stops": {
+   "hit_speed_m_s": 0.0,
+   "hits_an_hour": 0.0,
+   "stop_force_MN": 0.0,
+   "swing_m": 1.904,
+   "tower_base_MNm": 138.598,
+   "tower_top_m": 0.7
+  },
+  "one_percent_waves_only_m": 2.324,
+  "raised_storm_gain": 3.2447129909365557,
+  "raised_storm_no_stops": {
+   "hit_speed_m_s": 0.0,
+   "hits_an_hour": 0.0,
+   "stop_force_MN": 0.0,
+   "swing_m": 4.056,
+   "tower_base_MNm": 295.234,
+   "tower_top_m": 1.491
+  },
+  "raised_storm_with_stops": {
+   "hit_speed_m_s": 1.632,
+   "hits_an_hour": 253.778,
+   "stop_force_MN": 0.526,
+   "swing_m": 1.987,
+   "tower_base_MNm": 435.727,
+   "tower_top_m": 1.976
+  },
+  "running_24_m_s": {
+   "hit_speed_m_s": 0.0,
+   "hits_an_hour": 0.0,
+   "stop_force_MN": 0.0,
+   "swing_m": 1.684,
+   "tower_base_MNm": 120.3,
+   "tower_top_m": 0.52
+  },
+  "running_with_stops": {
+   "hit_speed_m_s": 0.0,
+   "hits_an_hour": 0.0,
+   "stop_force_MN": 0.0,
+   "swing_m": 1.684,
+   "tower_base_MNm": 120.3,
+   "tower_top_m": 0.52
+  },
+  "storm_no_stops": {
+   "hit_speed_m_s": 0.0,
+   "hits_an_hour": 0.0,
+   "stop_force_MN": 0.0,
+   "swing_m": 1.25,
+   "tower_base_MNm": 90.989,
+   "tower_top_m": 0.459
+  },
+  "storm_with_stops": {
+   "hit_speed_m_s": 0.0,
+   "hits_an_hour": 0.0,
+   "stop_force_MN": 0.0,
+   "swing_m": 1.25,
+   "tower_base_MNm": 90.989,
+   "tower_top_m": 0.459
+  },
+  "t28_waves_only_m": 1.655
+ },
+ "docking_stack": [
+  {
+   "floor_seems_to_tilt_deg": "",
+   "from_": "hook motion of a jacked up ship: plus or minus 0.25 m and 0.3 m/s assumed, a crane test would settle it",
+   "hole_mm": 78,
+   "joint": "tower lower half on the transition piece",
+   "left_if_all_errors_add_mm": 0.2,
+   "left_mm": 1.58,
+   "likely_mm": 1.42,
+   "moves_plus_minus_mm": 250.0,
+   "radial_clearance_mm": 3.0,
+   "side_push_pct_g": "",
+   "stud_mm": 72,
+   "sum_of_errors_worst_mm": 2.8,
+   "time_over_hole_ms": 11,
+   "times_the_room": 158
+  },
+  {
+   "floor_seems_to_tilt_deg": "",
+   "from_": "hook motion of a jacked up ship: plus or minus 0.25 m and 0.3 m/s assumed, a crane test would settle it",
+   "hole_mm": 70,
+   "joint": "tower upper half on the lower",
+   "left_if_all_errors_add_mm": 0.2,
+   "left_mm": 1.58,
+   "likely_mm": 1.42,
+   "moves_plus_minus_mm": 250.0,
+   "radial_clearance_mm": 3.0,
+   "side_push_pct_g": "",
+   "stud_mm": 64,
+   "sum_of_errors_worst_mm": 2.8,
+   "time_over_hole_ms": 11,
+   "times_the_room": 158
+  },
+  {
+   "floor_seems_to_tilt_deg": "",
+   "from_": "hook motion of a jacked up ship: plus or minus 0.25 m and 0.3 m/s assumed, a crane test would settle it",
+   "hole_mm": 78,
+   "joint": "nacelle on the tower",
+   "left_if_all_errors_add_mm": 0.2,
+   "left_mm": 1.58,
+   "likely_mm": 1.42,
+   "moves_plus_minus_mm": 250.0,
+   "radial_clearance_mm": 3.0,
+   "side_push_pct_g": "",
+   "stud_mm": 72,
+   "sum_of_errors_worst_mm": 2.8,
+   "time_over_hole_ms": 11,
+   "times_the_room": 158
+  },
+  {
+   "floor_seems_to_tilt_deg": 1.0,
+   "from_": "analysis/support/lift.py; stud from cad/rotor/interface.json, hole by ISO 273 medium",
+   "hole_mm": 52,
+   "joint": "blade on the hub, bare Hs1.0 Tp7.9",
+   "left_if_all_errors_add_mm": -1.0,
+   "left_mm": 0.42,
+   "likely_mm": 1.58,
+   "moves_plus_minus_mm": 142.9,
+   "radial_clearance_mm": 2.0,
+   "side_push_pct_g": 1.8,
+   "stud_mm": 48,
+   "sum_of_errors_worst_mm": 3.0,
+   "time_over_hole_ms": 5,
+   "times_the_room": 341
+  },
+  {
+   "floor_seems_to_tilt_deg": 2.0,
+   "from_": "analysis/support/lift.py; stud from cad/rotor/interface.json, hole by ISO 273 medium",
+   "hole_mm": 52,
+   "joint": "blade on the hub, bare Hs1.0 Tp6",
+   "left_if_all_errors_add_mm": -1.0,
+   "left_mm": 0.42,
+   "likely_mm": 1.58,
+   "moves_plus_minus_mm": 277.4,
+   "radial_clearance_mm": 2.0,
+   "side_push_pct_g": 3.5,
+   "stud_mm": 48,
+   "sum_of_errors_worst_mm": 3.0,
+   "time_over_hole_ms": 3,
+   "times_the_room": 662
+  },
+  {
+   "floor_seems_to_tilt_deg": 0.8,
+   "from_": "analysis/support/lift.py; stud from cad/rotor/interface.json, hole by ISO 273 medium",
+   "hole_mm": 52,
+   "joint": "blade on the hub, with damper Hs1.6 Tp7.9",
+   "left_if_all_errors_add_mm": -1.0,
+   "left_mm": 0.42,
+   "likely_mm": 1.58,
+   "moves_plus_minus_mm": 122.4,
+   "radial_clearance_mm": 2.0,
+   "side_push_pct_g": 1.5,
+   "stud_mm": 48,
+   "sum_of_errors_worst_mm": 3.0,
+   "time_over_hole_ms": 6,
+   "times_the_room": 292
+  },
+  {
+   "floor_seems_to_tilt_deg": 1.5,
+   "from_": "analysis/support/results_reference.json; same stud and hole",
+   "hole_mm": 52,
+   "joint": "blade on the hub of the published machine, bare Hs1.0 Tp7.9",
+   "left_if_all_errors_add_mm": -1.0,
+   "left_mm": 0.42,
+   "likely_mm": 1.58,
+   "moves_plus_minus_mm": 210.9,
+   "radial_clearance_mm": 2.0,
+   "side_push_pct_g": 2.6,
+   "stud_mm": 48,
+   "sum_of_errors_worst_mm": 3.0,
+   "time_over_hole_ms": 4,
+   "times_the_room": 504
+  },
+  {
+   "floor_seems_to_tilt_deg": 2.9,
+   "from_": "analysis/support/results_reference.json; same stud and hole",
+   "hole_mm": 52,
+   "joint": "blade on the hub of the published machine, bare Hs1.0 Tp6",
+   "left_if_all_errors_add_mm": -1.0,
+   "left_mm": 0.42,
+   "likely_mm": 1.58,
+   "moves_plus_minus_mm": 416.2,
+   "radial_clearance_mm": 2.0,
+   "side_push_pct_g": 5.1,
+   "stud_mm": 48,
+   "sum_of_errors_worst_mm": 3.0,
+   "time_over_hole_ms": 2,
+   "times_the_room": 994
+  }
+ ],
+ "fatigue": {
+  "at_the_mud_line": {
+   "own_MNm": 273.53959178607056,
+   "report_22MW_straight_MNm": 235.18440317230016,
+   "scaled_MNm": 257.28619731094506,
+   "wave_part_MNm": 156.2,
+   "z_m": -30.0
+  },
+  "at_the_tower_base": {
+   "own_MNm": 167.9245500143364,
+   "report_22MW_straight_MNm": 140.46765615338222,
+   "scaled_MNm": 152.5541743572056,
+   "wave_part_MNm": 89.1
+  },
+  "pile": {
+   "ground": 26,
+   "line": "C1",
+   "lives_own": 0.266,
+   "lives_scaled": 0.266,
+   "lives_wind_from_all_sides_alike": 0.091,
+   "lives_with_factor_3_and_driving": 0.897,
+   "offset_factor": 1.103,
+   "part": "pile",
+   "range_own_MNm": 273.5,
+   "range_scaled_MNm": 257.3,
+   "wall_beside_mm": 87.0,
+   "wall_mm": 87.0,
+   "weld": "MP-13",
+   "welds": 26,
+   "welds_over": 0,
+   "welds_over_without_any_factor": 0,
+   "z_m": -30.0
+  },
+  "tower": {
+   "line": "EN 1993-1-9 category 90, partial factor 1.15",
+   "lives": 0.8892118495772046,
+   "wall_mm": 43.0,
+   "weld": "T3-05",
+   "welds": 44,
+   "welds_over": 0,
+   "z_m": 80.0
+  },
+  "transition_piece": {
+   "ground": 5,
+   "line": "C1",
+   "lives_own": 0.292,
+   "lives_scaled": 0.215,
+   "lives_wind_from_all_sides_alike": 0.099,
+   "lives_with_factor_3_and_driving": 0.877,
+   "offset_factor": 1.185,
+   "part": "transition piece",
+   "range_own_MNm": 179.6,
+   "range_scaled_MNm": 164.2,
+   "wall_beside_mm": 61.0,
+   "wall_mm": 59.5,
+   "weld": "TP-03",
+   "welds": 5,
+   "welds_over": 0,
+   "welds_over_without_any_factor": 0,
+   "z_m": 10.0
+  },
+  "which_way_it_pushes": [
+   {
+    "assumption": "wind and waves always from one side",
+    "damage_times": 0.34402044420318484,
+    "meaning": "share of the damage left if they came from every side equally, the kindest wind rose there is",
+    "side": "harsh"
+   },
+   {
+    "assumption": "life factor 3, because nobody can look at the weld",
+    "damage_times": 0.3333333333333333,
+    "meaning": "without it",
+    "side": "harsh"
+   },
+   {
+    "assumption": "hammer damage 0.10",
+    "damage_times": null,
+    "meaning": "adds 0.10 of a life, 0.40 at the flange that is hit",
+    "side": "harsh"
+   },
+   {
+    "assumption": "our load for 3 to 7 m/s is the load at 8 m/s",
+    "damage_times": 0.7936752617513428,
+    "meaning": "if ranges below 8 m/s were 0.6 as big",
+    "side": "harsh"
+   },
+   {
+    "assumption": "five minutes of one random sea and wind per wind speed",
+    "damage_times": null,
+    "meaning": "the standard asks for six times ten minutes",
+    "side": "either way"
+   },
+   {
+    "assumption": "soil damping left out of the runs",
+    "damage_times": null,
+    "meaning": "the turning rotor damps this direction far more than the soil does",
+    "side": "harsh, small"
+   },
+   {
+    "assumption": "starts, stops and idling left out",
+    "damage_times": null,
+    "meaning": "nobody ran them",
+    "side": "kind"
+   },
+   {
+    "assumption": "zinc or aluminium keeps the steel from rusting for 25 years",
+    "damage_times": null,
+    "meaning": "bare steel in sea water has no kind part of the curve",
+    "side": "kind"
+   },
+   {
+    "assumption": "clean plates, offset at the ring welds as drawn",
+    "damage_times": null,
+    "meaning": "3 mm on the drawing",
+    "side": "kind"
+   }
+  ]
+ },
+ "fixes": {
+  "pile_120": {
+   "extra_t_mud_part": 343.3448338984245,
+   "extra_t_whole": 598.0968459147242,
+   "first_mode_Hz": 0.17161075151277227,
+   "wall_mm": 83.5
+  },
+  "tower_top25": {
+   "cans": 23,
+   "extra_t": 65.55818748756697,
+   "thickest": [
+    119,
+    21.0,
+    30.0
+   ]
+  },
+  "tower_top4": {
+   "cans": 4,
+   "extra_t": 2.4618759886172668,
+   "thickest": [
+    119,
+    21.0,
+    22.5
+   ]
+  }
+ },
+ "flange": {
+  "DEL_tower_base_MNm": 167.9245500143364,
+  "base_butt_weld": {
+   "category": 76.59367466460665,
+   "damage": 0.616989162705777,
+   "note": "category 90, slope 3 then 5, no cut-off, factor 1.15",
+   "range_MPa": 38.82747643907528
+  },
+  "base_gap_limit_2005_mm": {
+   "120": 3.4488987028598785,
+   "30": 1.3460572138428688,
+   "60": 2.139121077954769,
+   "90": 2.582771897315979
+  },
+  "base_gap_limit_from": "hand curve (Seidel)",
+  "base_gap_limit_hand_mm": {
+   "120": 2.938128687441349,
+   "30": 1.6562024876475334,
+   "60": 2.170291669666767,
+   "90": 2.4370640739798546
+  },
+  "base_gap_limit_mm": {
+   "120": 2.938128687441349,
+   "30": 1.6562024876475334,
+   "60": 2.170291669666767,
+   "90": 2.4370640739798546
+  },
+  "drawing_gap_mm": {
+   "120": 2.38683251942796,
+   "30": 0.48041628536930303,
+   "60": 0.9394679729711983,
+   "90": 1.5698768773888543
+  },
+  "gap_pull_kN_per_mm": {
+   "120": 135.27871087644846,
+   "30": 346.6142189814079,
+   "60": 218.10947295692392,
+   "90": 180.64412538309733
+  },
+  "joints": {
+   "F0_pile_tp": {
+    "Mk_MNm": 500.0444444444444,
+    "R_kN": 1861.756226702516,
+    "Zd_kN": 1591.2336541092618,
+    "bolt": "M80",
+    "damage_2005_no_gap": 0.5943974193282499,
+    "damage_36star_no_gap": 1.882442595543735,
+    "damage_at_drawing_flatness": 0.7394548688693876,
+    "damage_no_gap": 0.24246401234966314,
+    "damage_old_curve_new_line": 0.16893698574942806,
+    "embedding_loss_kN": 48.5449228049226,
+    "gap_limit_30_mm": 1.644540697336197,
+    "id": "F0_pile_tp",
+    "load_factor": 0.18022924416454783,
+    "mode": "D",
+    "n": 156,
+    "preload_kN": 3040.834806661088,
+    "preload_kept_bolt": 0.9798838435646375,
+    "preload_kept_flange": 0.7213098101049102,
+    "to_edge_mm": 258.4,
+    "to_shell_mm": 166.0,
+    "util": 0.8546949548425062,
+    "washer_pressure_MPa": 366.4230046869421,
+    "worst_gap_arc_deg": 120,
+    "z": 5.0
+   },
+   "F1_tower_base": {
+    "Mk_MNm": 461.6,
+    "R_kN": 1530.7521435431959,
+    "Zd_kN": 1302.1198956314595,
+    "bolt": "M72",
+    "damage_2005_no_gap": 0.5358082181667745,
+    "damage_36star_no_gap": 1.596160944617584,
+    "damage_at_drawing_flatness": 0.6708086724177924,
+    "damage_no_gap": 0.1998122141809006,
+    "damage_old_curve_new_line": 0.14112651850221122,
+    "embedding_loss_kN": 43.19687683343998,
+    "gap_limit_30_mm": 1.6562024876475334,
+    "id": "F1_tower_base",
+    "load_factor": 0.18227194620516995,
+    "mode": "B",
+    "n": 176,
+    "preload_kN": 2421.8209194008255,
+    "preload_kept_bolt": 0.9828827567960781,
+    "preload_kept_flange": 0.7076715790830841,
+    "to_edge_mm": 231.60000000000025,
+    "to_shell_mm": 146.5,
+    "util": 0.850640582882003,
+    "washer_pressure_MPa": 373.28473749077045,
+    "worst_gap_arc_deg": 120,
+    "z": 15
+   },
+   "F2_section": {
+    "Mk_MNm": 400.01958302044534,
+    "R_kN": 1135.4749502307761,
+    "Zd_kN": 1020.5465637578375,
+    "bolt": "M64",
+    "damage_2005_no_gap": 0.2953528612838889,
+    "damage_36star_no_gap": 1.0797042836699204,
+    "damage_at_drawing_flatness": 0.4592395746894399,
+    "damage_no_gap": 0.11080731172211508,
+    "damage_old_curve_new_line": 0.08484407755020669,
+    "embedding_loss_kN": 38.05319584607536,
+    "gap_limit_30_mm": 1.7848032116889954,
+    "id": "F2_section",
+    "load_factor": 0.17024052618974156,
+    "mode": "B",
+    "n": 196,
+    "preload_kN": 1873.178707580974,
+    "preload_kept_bolt": 0.9920092111400743,
+    "preload_kept_flange": 0.6991289654490903,
+    "to_edge_mm": 160.62499999999957,
+    "to_shell_mm": 130.5,
+    "util": 0.8987838644528615,
+    "washer_pressure_MPa": 330.8926140059388,
+    "worst_gap_arc_deg": 120,
+    "z": 41.0
+   },
+   "F3_section": {
+    "Mk_MNm": 338.4391660408907,
+    "R_kN": 1180.4475616906198,
+    "Zd_kN": 1115.6924859704282,
+    "bolt": "M64",
+    "damage_2005_no_gap": 0.3419235652519859,
+    "damage_36star_no_gap": 1.2573279701999194,
+    "damage_at_drawing_flatness": 0.08624249762475335,
+    "damage_no_gap": 0.017705284175503874,
+    "damage_old_curve_new_line": 0.10003650004233317,
+    "embedding_loss_kN": 38.05319584607536,
+    "gap_limit_30_mm": 2.234034761786461,
+    "id": "F3_section",
+    "load_factor": 0.17024052618974156,
+    "mode": "B",
+    "n": 172,
+    "preload_kN": 1873.178707580974,
+    "preload_kept_bolt": 0.9978500449678058,
+    "preload_kept_flange": 0.7494217170555411,
+    "to_edge_mm": 200.40000000000015,
+    "to_shell_mm": 125.75,
+    "util": 0.9451436236375886,
+    "washer_pressure_MPa": 330.8926140059388,
+    "worst_gap_arc_deg": 120,
+    "z": 67.0
+   },
+   "F4_section": {
+    "Mk_MNm": 246.06854057155869,
+    "R_kN": 1166.7018433712174,
+    "Zd_kN": 1090.414918014882,
+    "bolt": "M64",
+    "damage_2005_no_gap": 0.18435126680627245,
+    "damage_36star_no_gap": 0.747598061603594,
+    "damage_at_drawing_flatness": 0.07135565008198039,
+    "damage_no_gap": 0.021926829210173433,
+    "damage_old_curve_new_line": 0.06275813924664182,
+    "embedding_loss_kN": 38.05319584607536,
+    "gap_limit_30_mm": 2.042995758354664,
+    "id": "F4_section",
+    "load_factor": 0.17024052618974156,
+    "mode": "B",
+    "n": 148,
+    "preload_kN": 1873.178707580974,
+    "preload_kept_bolt": 0.9939898735586197,
+    "preload_kept_flange": 0.7446592382997511,
+    "to_edge_mm": 197.20000000000005,
+    "to_shell_mm": 124.5,
+    "util": 0.9346131783456326,
+    "washer_pressure_MPa": 330.8926140059388,
+    "worst_gap_arc_deg": 120,
+    "z": 106.0
+   },
+   "F5_tower_top": {
+    "Mk_MNm": 155.15216033397468,
+    "R_kN": 1417.3821950844695,
+    "Zd_kN": 1060.4685156103753,
+    "bolt": "M72",
+    "damage_2005_no_gap": 0.07434004109944439,
+    "damage_36star_no_gap": 0.3411423415921582,
+    "damage_at_drawing_flatness": 0.46543755933420283,
+    "damage_no_gap": 0.24743844627738756,
+    "damage_old_curve_new_line": 0.023910519034423875,
+    "embedding_loss_kN": 61.705839962541475,
+    "gap_limit_30_mm": 1.204026274383068,
+    "id": "F5_tower_top",
+    "load_factor": 0.20203446787480359,
+    "mode": "B",
+    "n": 112,
+    "preload_kN": 2421.8209194008255,
+    "preload_kept_bolt": 0.9632379485325223,
+    "preload_kept_flange": 0.5733558751706,
+    "to_edge_mm": 166.50000000000009,
+    "to_shell_mm": 133.25,
+    "util": 0.7481881170005642,
+    "washer_pressure_MPa": 373.28473749077045,
+    "worst_gap_arc_deg": 120,
+    "z": 144.386
+   }
+  },
+  "shim_above_mm": {
+   "120": 2.9,
+   "30": 1.3,
+   "60": 2.1,
+   "90": 2.4
+  }
+ },
+ "frequency": {
+  "api_dense": 0.15838428019363332,
+  "arany_closed_form": 0.16873689674257747,
+  "bare_tower_no_rna_on_pile": 0.3852902924754109,
+  "f1P_high_Hz": 0.1249873488776561,
+  "f3P_low_Hz": 0.2500005846087492,
+  "fixed": 0.1800996036291087,
+  "fixed_no_gravity": 0.1851044920146477,
+  "fixed_no_water": 0.18011851426973513,
+  "mesh_0.5": 0.1625319091664998,
+  "mesh_1": 0.16260289658800478,
+  "mesh_2": 0.16271121997852175,
+  "mesh_4": 0.16319092353995354,
+  "mode2_Hz": 0.9391162365418075,
+  "mudline_K": {
+   "KLR_GN": -42.22162951067067,
+   "KL_GN_m": 6.038087686011108,
+   "KR_GNm_rad": 676.9140020411055
+  },
+  "pisa_dense": 0.16260289658800478,
+  "pisa_dense_damper_locked": 0.16106598568993857,
+  "pisa_dense_reference_top": 0.18652368237758374,
+  "pisa_dense_steel_210GPa_plate": 0.16670867071521447,
+  "pisa_medium_DR50": 0.16221871655563627,
+  "published_Hz": 0.17,
+  "rayleigh_fixed": 0.18579598973275846,
+  "report_soil": 0.1797188596607935,
+  "rna_t": 1311.4613929999527,
+  "scour_1p3D_Hz": 0.14940359430641417,
+  "scour_1p3D_drop_pct": 8.117507472843089,
+  "scour_2D_Hz": 0.14183251696526794,
+  "tower_top_from": "build/masses.json"
+ },
+ "gap_stack": {
+  "common rule, 1.0 in 30 degrees, 2.0 round": {
+   "damage_95_hand": 0.38754321504276307,
+   "damage_median_solver": 0.3187711647300081,
+   "flat_30_mm": 1.0,
+   "flat_all_round_mm": 2.0,
+   "gap30_95_mm": 0.7137819826285066,
+   "gap30_median_mm": 0.5147947454243758,
+   "gap90_95_mm": 1.401413664345704,
+   "joints_over_life_hand_pct": 0.0,
+   "joints_over_life_solver_pct": 0.0,
+   "needs_shims_pct": 0.0,
+   "rule": "common rule, 1.0 in 30 degrees, 2.0 round",
+   "shims": false
+  },
+  "common rule, 1.0 in 30 degrees, 2.0 round shimmed": {
+   "damage_95_hand": 0.38754321504276307,
+   "damage_median_solver": 0.3187711647300081,
+   "flat_30_mm": 1.0,
+   "flat_all_round_mm": 2.0,
+   "gap30_95_mm": 0.7137819826285066,
+   "gap30_median_mm": 0.5147947454243758,
+   "gap90_95_mm": 1.401413664345704,
+   "joints_over_life_hand_pct": 0.0,
+   "joints_over_life_solver_pct": 0.0,
+   "needs_shims_pct": 0.0,
+   "rule": "common rule, 1.0 in 30 degrees, 2.0 round",
+   "shims": true
+  },
+  "loosest the draft allows, 1.4 mm a metre": {
+   "damage_95_hand": 1.692,
+   "damage_median_solver": 0.8221498658958795,
+   "flat_30_mm": 2.27,
+   "flat_all_round_mm": 3.4,
+   "gap30_95_mm": 1.6193566543342974,
+   "gap30_median_mm": 1.1575447222274933,
+   "gap90_95_mm": 3.1291322968836606,
+   "joints_over_life_hand_pct": 34.050000000000004,
+   "joints_over_life_solver_pct": 34.050000000000004,
+   "needs_shims_pct": 50.875,
+   "rule": "loosest the draft allows, 1.4 mm a metre",
+   "shims": false
+  },
+  "loosest the draft allows, 1.4 mm a metre shimmed": {
+   "damage_95_hand": 0.9190335419892515,
+   "damage_median_solver": 0.6625095517027815,
+   "flat_30_mm": 2.27,
+   "flat_all_round_mm": 3.4,
+   "gap30_95_mm": 1.2608855939267334,
+   "gap30_median_mm": 0.9743753374115324,
+   "gap90_95_mm": 2.315343893152317,
+   "joints_over_life_hand_pct": 0.0,
+   "joints_over_life_solver_pct": 0.0,
+   "needs_shims_pct": 50.875,
+   "rule": "loosest the draft allows, 1.4 mm a metre",
+   "shims": true
+  },
+  "ours, 0.7 mm a metre": {
+   "damage_95_hand": 0.44903599914047054,
+   "damage_median_solver": 0.3344375683344053,
+   "flat_30_mm": 1.13,
+   "flat_all_round_mm": 1.7,
+   "gap30_95_mm": 0.8049245182123742,
+   "gap30_median_mm": 0.5757023271235341,
+   "gap90_95_mm": 1.573163724670226,
+   "joints_over_life_hand_pct": 0.0,
+   "joints_over_life_solver_pct": 0.0,
+   "needs_shims_pct": 0.025,
+   "rule": "ours, 0.7 mm a metre",
+   "shims": false
+  },
+  "ours, 0.7 mm a metre shimmed": {
+   "damage_95_hand": 0.44903599914047054,
+   "damage_median_solver": 0.3344375683344053,
+   "flat_30_mm": 1.13,
+   "flat_all_round_mm": 1.7,
+   "gap30_95_mm": 0.8049245182123742,
+   "gap30_median_mm": 0.5757023271235341,
+   "gap90_95_mm": 1.573163724670226,
+   "joints_over_life_hand_pct": 0.0,
+   "joints_over_life_solver_pct": 0.0,
+   "needs_shims_pct": 0.025,
+   "rule": "ours, 0.7 mm a metre",
+   "shims": true
+  }
+ },
+ "lift": {
+  "blade_hang": {
+   "edge_10": {
+    "force_kN": 14.46049527127017,
+    "offset_m": 0.2734221448385989,
+    "period_s": 10.030333403553236
+   },
+   "edge_12": {
+    "force_kN": 20.823113190629044,
+    "offset_m": 0.39372788856758234,
+    "period_s": 10.030333403553236
+   },
+   "edge_13": {
+    "force_kN": 24.438237008446585,
+    "offset_m": 0.46208342477723197,
+    "period_s": 10.030333403553236
+   },
+   "edge_8": {
+    "force_kN": 9.25471697361291,
+    "offset_m": 0.17499017269670328,
+    "period_s": 10.030333403553236
+   },
+   "flat_10": {
+    "force_kN": 68.40614657272535,
+    "offset_m": 1.2934380852928593,
+    "period_s": 10.030333403553236
+   },
+   "flat_12": {
+    "force_kN": 98.5048510647245,
+    "offset_m": 1.8625508428217172,
+    "period_s": 10.030333403553236
+   },
+   "flat_13": {
+    "force_kN": 115.60638770790584,
+    "offset_m": 2.1859103641449322,
+    "period_s": 10.030333403553236
+   },
+   "flat_8": {
+    "force_kN": 43.77993380654423,
+    "offset_m": 0.8278003745874298,
+    "period_s": 10.030333403553236
+   }
+  },
+  "crane": {
+   "hook_above_deck_m": 160,
+   "load_t": 1600,
+   "radius_m": 40,
+   "ship": "Wind Orca",
+   "source": "rules.json 19.2"
+  },
+  "deck_above_sea_m": 18.0,
+  "docking": {
+   "bare_Hs0.5_Tp6": {
+    "f_Hz": 0.1771,
+    "max15_mm": 256.6,
+    "speed_mm_s": 153.7,
+    "two_sigma_mm": 138.7
+   },
+   "bare_Hs1.0_Tp6": {
+    "f_Hz": 0.1771,
+    "max15_mm": 513.2,
+    "speed_mm_s": 307.4,
+    "two_sigma_mm": 277.4
+   },
+   "bare_Hs1.0_Tp7.9": {
+    "f_Hz": 0.1771,
+    "max15_mm": 264.5,
+    "speed_mm_s": 157.1,
+    "two_sigma_mm": 142.9
+   },
+   "bare_Hs1.4_Tp7.9": {
+    "f_Hz": 0.1771,
+    "max15_mm": 370.2,
+    "speed_mm_s": 220.0,
+    "two_sigma_mm": 200.1
+   },
+   "bare_Hs1.6_Tp6": {
+    "f_Hz": 0.1771,
+    "max15_mm": 821.1,
+    "speed_mm_s": 491.9,
+    "two_sigma_mm": 443.8
+   },
+   "bare_Hs1.6_Tp7.9": {
+    "f_Hz": 0.1771,
+    "max15_mm": 423.1,
+    "speed_mm_s": 251.4,
+    "two_sigma_mm": 228.7
+   },
+   "with damper_Hs0.5_Tp6": {
+    "f_Hz": 0.1771,
+    "max15_mm": 126.8,
+    "speed_mm_s": 75.3,
+    "two_sigma_mm": 68.6
+   },
+   "with damper_Hs1.0_Tp6": {
+    "f_Hz": 0.1771,
+    "max15_mm": 253.7,
+    "speed_mm_s": 150.7,
+    "two_sigma_mm": 137.1
+   },
+   "with damper_Hs1.0_Tp7.9": {
+    "f_Hz": 0.1771,
+    "max15_mm": 141.5,
+    "speed_mm_s": 81.6,
+    "two_sigma_mm": 76.5
+   },
+   "with damper_Hs1.4_Tp7.9": {
+    "f_Hz": 0.1771,
+    "max15_mm": 198.2,
+    "speed_mm_s": 114.3,
+    "two_sigma_mm": 107.1
+   },
+   "with damper_Hs1.6_Tp6": {
+    "f_Hz": 0.1771,
+    "max15_mm": 405.8,
+    "speed_mm_s": 241.1,
+    "two_sigma_mm": 219.4
+   },
+   "with damper_Hs1.6_Tp7.9": {
+    "f_Hz": 0.1771,
+    "max15_mm": 226.5,
+    "speed_mm_s": 130.6,
+    "two_sigma_mm": 122.4
+   }
+  },
+  "lifts": {
+   "blade": {
+    "hook_above_deck_m": 150.0,
+    "hook_above_sea_m": 168.0,
+    "mass_t": 134.77845799999997
+   },
+   "monopile, upending": {
+    "hook_above_deck_m": 42.5,
+    "hook_above_sea_m": 60.5,
+    "mass_t": 1620.7698957834366
+   },
+   "nacelle with hub": {
+    "hook_above_deck_m": 154.386,
+    "hook_above_sea_m": 172.386,
+    "mass_t": 1087.1260189999525
+   },
+   "tower lower half (sections 1 and 2)": {
+    "hook_above_deck_m": 58.5,
+    "hook_above_sea_m": 76.5,
+    "mass_t": 690.4426934567614
+   },
+   "tower upper half (sections 3 and 4)": {
+    "hook_above_deck_m": 135.886,
+    "hook_above_sea_m": 153.886,
+    "mass_t": 647.8530990842105
+   },
+   "transition piece": {
+    "hook_above_deck_m": 11.5,
+    "hook_above_sea_m": 29.5,
+    "mass_t": null
+   },
+   "whole tower": {
+    "hook_above_deck_m": 135.886,
+    "hook_above_sea_m": 153.886,
+    "mass_t": 1325.3937292309677
+   }
+  },
+  "radius_m": 35.0,
+  "rna_no_blades_t": 1087.1260189999525,
+  "ship_hook_margin_m": 5.614000000000004,
+  "tower_mass_t": {
+   "bolts": 14.880421988011207,
+   "flanges": 76.3712289554489,
+   "shell": 1198.1961925121434
+  },
+  "viv": {
+   "on the pile, no nacelle": {
+    "U_crit_m_s": 15.304826974499543,
+    "amplitude_m": 0.4562345894746869,
+    "f_Hz": 0.3852902924754109,
+    "log_decrement": 0.041999999999999996,
+    "reynolds": 7295415.429683615,
+    "scruton": 9.602241394077593
+   },
+   "on the quay, clamped foot": {
+    "U_crit_m_s": 29.329610850910854,
+    "amplitude_m": 1.5058063394396812,
+    "f_Hz": 0.7383562298199026,
+    "log_decrement": 0.015,
+    "reynolds": 13980667.40021723,
+    "scruton": 3.429371926456283
+   }
+  }
+ },
+ "pile_foot": {
+  "check_against_paper_MPa": 74.33465919262538,
+  "our_wall": {
+   "D_over_t": 119.76047904191616,
+   "boulder_dent_1pct_grows_in_MPa": 25.475212260048618,
+   "boulder_dent_height_m": 2.6995306482949384,
+   "collapse_pressure_kPa": 238.69497875000008,
+   "dent_allowed_by_tolerance_mm": 25.0,
+   "dent_height_m": 1.7080171929395778,
+   "dent_that_grows_mm": {
+    "medium to dense sand, Rotterdam piles found crumpled": 52,
+    "very dense sand, Valhall piles stopped short": 7
+   },
+   "grows_in_sand_of_MPa": 44.86645693702673,
+   "pressed_to_mm": 140.07664079882068,
+   "soil_at_rest_at_the_foot_kPa": 181.62000000000003,
+   "stiffness_MPa": 1.1934748937500004,
+   "wall_mm": 83.5
+  },
+  "our_wall_with_shoe": {
+   "D_over_t": 76.92307692307692,
+   "boulder_dent_1pct_grows_in_MPa": 60.82192037726021,
+   "boulder_dent_height_m": 2.697939995433879,
+   "collapse_pressure_kPa": 900.7700000000001,
+   "dent_allowed_by_tolerance_mm": 25.0,
+   "dent_height_m": 1.6801924005351012,
+   "dent_that_grows_mm": {
+    "medium to dense sand, Rotterdam piles found crumpled": null,
+    "very dense sand, Valhall piles stopped short": 97
+   },
+   "grows_in_sand_of_MPa": 115.46927061048906,
+   "pressed_to_mm": 122.08023978103017,
+   "soil_at_rest_at_the_foot_kPa": 181.62000000000003,
+   "stiffness_MPa": 4.503850000000001,
+   "wall_mm": 130.0
+  },
+  "published_wall": {
+   "D_over_t": 180.18018018018017,
+   "boulder_dent_1pct_grows_in_MPa": 11.203833934742606,
+   "boulder_dent_height_m": 2.699906644848124,
+   "collapse_pressure_kPa": 70.09108875000001,
+   "dent_allowed_by_tolerance_mm": 25.0,
+   "dent_height_m": 1.7203688711860299,
+   "dent_that_grows_mm": {
+    "medium to dense sand, Rotterdam piles found crumpled": 0,
+    "very dense sand, Valhall piles stopped short": 0
+   },
+   "grows_in_sand_of_MPa": 18.67428498224618,
+   "pressed_to_mm": 151.87834928803574,
+   "soil_at_rest_at_the_foot_kPa": 181.62000000000003,
+   "stiffness_MPa": 0.3504554437500001,
+   "wall_mm": 55.5
+  },
+  "sand_MPa": {
+   "medium to dense sand, Rotterdam piles found crumpled": 40.0,
+   "very dense sand, Valhall piles stopped short": 80.0
+  },
+  "shoe": {
+   "high_enough": true,
+   "length": 2.7,
+   "t": 0.13,
+   "taper": 0.14
+  },
+  "stiffness_ratio_ours_to_published": 3.405496804328068
+ },
+ "scour_rock": {
+  "bed_speed_m_s": 2.014747633524369,
+  "d50_m_at_shields": {
+   "0.035": 2.7820183486238528,
+   "0.056": 1.7267889908256882
+  },
+  "d50_still_by_pile_tests_m": 0.7049999999999997,
+  "design_hole_m": 20.0,
+  "note": "1.3 diameters is the mean of laboratory tests in a steady current; the same tests say to design for 2.0, or 2.7 at two spreads (rules.json 8.1)",
+  "shields_of_design_rock": 0.07102560208718885,
+  "unprotected_hole_m": 13.0
+ },
+ "soil_stiffness": {
+  "limit": "1.1 times once a turn at full speed",
+  "limit_Hz": 0.1374860837654217,
+  "pile we would build, tower top as drawn": {
+   "clamped_at_the_sea_floor_Hz": 0.17837186286055645,
+   "damper_t": 35.3,
+   "scour_0_m": {
+    "Hz": {
+     "1": 0.16106598568993857,
+     "10": 0.16623676867101161,
+     "1000": 0.16996322461069033,
+     "2": 0.16300597977527373,
+     "5": 0.1650185052144552
+    },
+    "base_spring_left_alone_Hz": {
+     "1": 0.16106598568993857,
+     "10": 0.1662256003049808,
+     "1000": 0.1699880843553649,
+     "2": 0.16298100208732755,
+     "5": 0.16502677292443096
+    },
+    "least_k": 0.1
+   },
+   "scour_15_m": {
+    "Hz": {
+     "1": 0.14599237113106237,
+     "10": 0.15111656756042405,
+     "1000": 0.15470177710666394,
+     "2": 0.1480090967251927,
+     "5": 0.1499532700806808
+    },
+    "base_spring_left_alone_Hz": {
+     "1": 0.14599237113106237,
+     "10": 0.1510835333505064,
+     "1000": 0.15469989580717752,
+     "2": 0.1479403881192451,
+     "5": 0.1499278609137512
+    },
+    "least_k": 0.226
+   },
+   "scour_20_m": {
+    "Hz": {
+     "1": 0.1405411482026246,
+     "10": 0.14626360538573288,
+     "1000": 0.149788150760538,
+     "2": 0.1429745894733569,
+     "5": 0.14507595977957152
+    },
+    "base_spring_left_alone_Hz": {
+     "1": 0.1405411482026246,
+     "10": 0.14613795028980142,
+     "1000": 0.14975672255390893,
+     "2": 0.1427570698220984,
+     "5": 0.14495336905144696
+    },
+    "least_k": 0.572
+   }
+  },
+  "published pile, published tower top": {
+   "clamped_at_the_sea_floor_Hz": 0.17159380534889954,
+   "damper_t": 0,
+   "scour_0_m": {
+    "Hz": {
+     "1": 0.1563407505052047,
+     "10": 0.16062701667943358,
+     "1000": 0.16367504221200713,
+     "2": 0.15791085908944846,
+     "5": 0.15960977223575024
+    },
+    "base_spring_left_alone_Hz": {
+     "1": 0.1563407505052047,
+     "10": 0.16059524666729005,
+     "1000": 0.16366386138500136,
+     "2": 0.1579471234988571,
+     "5": 0.15960914510324706
+    },
+    "least_k": 0.1
+   },
+   "scour_15_m": {
+    "Hz": {
+     "1": 0.14218078251538196,
+     "10": 0.1463749560557926,
+     "1000": 0.14932686003305015,
+     "2": 0.14379844358556299,
+     "5": 0.14542794449323954
+    },
+    "base_spring_left_alone_Hz": {
+     "1": 0.14218078251538196,
+     "10": 0.14635243163287054,
+     "1000": 0.1493130285349204,
+     "2": 0.14376256042736243,
+     "5": 0.14541753143077732
+    },
+    "least_k": 0.29
+   },
+   "scour_20_m": {
+    "Hz": {
+     "1": 0.13725341831630386,
+     "10": 0.14175752862193344,
+     "1000": 0.14469651748041584,
+     "2": 0.1390925365938335,
+     "5": 0.14081068621515935
+    },
+    "base_spring_left_alone_Hz": {
+     "1": 0.13725341831630386,
+     "10": 0.1417068518239342,
+     "1000": 0.1446501928175274,
+     "2": 0.1389785366156197,
+     "5": 0.14072060344337495
+    },
+    "least_k": 1.08
+   }
+  },
+  "published pile, tower top as drawn": {
+   "clamped_at_the_sea_floor_Hz": 0.1469771009411826,
+   "damper_t": 0,
+   "scour_0_m": {
+    "Hz": {
+     "1": 0.13412471416897767,
+     "10": 0.13768674664690758,
+     "1000": 0.14029043289361479,
+     "2": 0.13547821265481375,
+     "5": 0.1368523493792012
+    },
+    "base_spring_left_alone_Hz": {
+     "1": 0.13412471416897767,
+     "10": 0.13771819844752367,
+     "1000": 0.14027917002779233,
+     "2": 0.1354786662810587,
+     "5": 0.13685510612374752
+    },
+    "least_k": 8.124
+   },
+   "scour_15_m": {
+    "Hz": {
+     "1": 0.12233398663258321,
+     "10": 0.12583655993857884,
+     "1000": 0.1282727767414144,
+     "2": 0.12367959462269984,
+     "5": 0.12502153761162516
+    },
+    "base_spring_left_alone_Hz": {
+     "1": 0.12233398663258321,
+     "10": 0.12581187419604428,
+     "1000": 0.12827247483370185,
+     "2": 0.12362386524356227,
+     "5": 0.1249866977161638
+    },
+    "least_k": null
+   },
+   "scour_20_m": {
+    "Hz": {
+     "1": 0.11822474105220358,
+     "10": 0.12199077634809823,
+     "1000": 0.12441116328285226,
+     "2": 0.1197534134619767,
+     "5": 0.12117931642772543
+    },
+    "base_spring_left_alone_Hz": {
+     "1": 0.11822474105220358,
+     "10": 0.12192931943113118,
+     "1000": 0.12436935199020917,
+     "2": 0.11965882205163968,
+     "5": 0.12111238425576787
+    },
+    "least_k": null
+   }
+  },
+  "what_moves_it_as_much": {
+   "base_Hz": 0.13412471416897767,
+   "k_10": 0.13768674664690758,
+   "k_2": 0.13547821265481375,
+   "published_tower_top": 0.1563407505052047,
+   "sand_medium_dense": 0.13387008982771276,
+   "scour_1p3_widths": 0.12391230149568651,
+   "steel_210_not_200_GPa": 0.13764058412390348,
+   "water_mass_left_out": 0.13432126747008466
+  }
+ },
+ "top_joint": {
+  "drawn_top": {
+   "M48": {
+    "bolt_circle_mm": 6269,
+    "bolts": "164 M48",
+    "bore_mm": 6026,
+    "lives_at_flatness": 14.68,
+    "lives_flat": 8.27,
+    "ring_mm": 140,
+    "ring_t": 5.13,
+    "strength_used": 1.135,
+    "stud_pitch_mm": 120.1,
+    "tool_to_shell_spare_mm": 8
+   },
+   "M56": {
+    "bolt_circle_mm": 6246,
+    "bolts": "144 M56",
+    "bore_mm": 5974,
+    "lives_at_flatness": 3.81,
+    "lives_flat": 2.22,
+    "ring_mm": 140,
+    "ring_t": 5.64,
+    "strength_used": 0.962,
+    "stud_pitch_mm": 136.3,
+    "tool_to_shell_spare_mm": 8
+   },
+   "M64": {
+    "bolt_circle_mm": 6222,
+    "bolts": "124 M64",
+    "bore_mm": 5920,
+    "lives_at_flatness": 1.43,
+    "lives_flat": 0.83,
+    "ring_mm": 140,
+    "ring_t": 6.21,
+    "strength_used": 0.86,
+    "stud_pitch_mm": 157.6,
+    "tool_to_shell_spare_mm": 8
+   },
+   "M72": {
+    "bolt_circle_mm": 6197,
+    "bolts": "112 M72",
+    "bore_mm": 5864,
+    "lives_at_flatness": 0.38,
+    "lives_flat": 0.22,
+    "ring_mm": 145,
+    "ring_t": 7.0,
+    "strength_used": 0.746,
+    "stud_pitch_mm": 173.8,
+    "tool_to_shell_spare_mm": 8
+   },
+   "M80": {
+    "bolt_circle_mm": 6174,
+    "bolts": "100 M80",
+    "bore_mm": 5812,
+    "lives_at_flatness": 0.14,
+    "lives_flat": 0.08,
+    "ring_mm": 160,
+    "ring_t": 8.21,
+    "strength_used": 0.671,
+    "stud_pitch_mm": 194.0,
+    "tool_to_shell_spare_mm": 8
+   },
+   "nacelle_file": {
+    "bolt_circle_mm": 6301,
+    "bolts": "172 M48",
+    "bore_mm": 6137,
+    "lives_at_flatness": 18.19,
+    "lives_flat": 10.18,
+    "ring_mm": 140,
+    "ring_t": 3.95,
+    "strength_used": 1.16,
+    "stud_pitch_mm": 115.1,
+    "tool_to_shell_spare_mm": -8
+   },
+   "overhang_MNm": 91.5,
+   "tower_top_t": 1245.6
+  },
+  "reference_top": {
+   "M48": {
+    "bolt_circle_mm": 6269,
+    "bolts": "164 M48",
+    "bore_mm": 6026,
+    "lives_at_flatness": 5.13,
+    "lives_flat": 2.41,
+    "ring_mm": 140,
+    "ring_t": 5.13,
+    "strength_used": 0.971,
+    "stud_pitch_mm": 120.1,
+    "tool_to_shell_spare_mm": 8
+   },
+   "M56": {
+    "bolt_circle_mm": 6246,
+    "bolts": "144 M56",
+    "bore_mm": 5974,
+    "lives_at_flatness": 1.16,
+    "lives_flat": 0.53,
+    "ring_mm": 140,
+    "ring_t": 5.64,
+    "strength_used": 0.823,
+    "stud_pitch_mm": 136.3,
+    "tool_to_shell_spare_mm": 8
+   },
+   "M64": {
+    "bolt_circle_mm": 6222,
+    "bolts": "124 M64",
+    "bore_mm": 5920,
+    "lives_at_flatness": 0.4,
+    "lives_flat": 0.18,
+    "ring_mm": 140,
+    "ring_t": 6.21,
+    "strength_used": 0.736,
+    "stud_pitch_mm": 157.6,
+    "tool_to_shell_spare_mm": 8
+   },
+   "M72": {
+    "bolt_circle_mm": 6197,
+    "bolts": "112 M72",
+    "bore_mm": 5864,
+    "lives_at_flatness": 0.1,
+    "lives_flat": 0.04,
+    "ring_mm": 145,
+    "ring_t": 7.0,
+    "strength_used": 0.638,
+    "stud_pitch_mm": 173.8,
+    "tool_to_shell_spare_mm": 8
+   },
+   "M80": {
+    "bolt_circle_mm": 6174,
+    "bolts": "100 M80",
+    "bore_mm": 5812,
+    "lives_at_flatness": 0.03,
+    "lives_flat": 0.01,
+    "ring_mm": 160,
+    "ring_t": 8.21,
+    "strength_used": 0.574,
+    "stud_pitch_mm": 194.0,
+    "tool_to_shell_spare_mm": 8
+   },
+   "nacelle_file": {
+    "bolt_circle_mm": 6301,
+    "bolts": "172 M48",
+    "bore_mm": 6137,
+    "lives_at_flatness": 6.42,
+    "lives_flat": 3.06,
+    "ring_mm": 140,
+    "ring_t": 3.95,
+    "strength_used": 0.992,
+    "stud_pitch_mm": 115.1,
+    "tool_to_shell_spare_mm": -8
+   },
+   "overhang_MNm": 68.1,
+   "tower_top_t": 947.8
+  }
+ },
+ "turning_gear": {
+  "blade_mass_t": 74.778458,
+  "cg_from_root_m": 27.5343028538014,
+  "flat_no_tilt_no_cone_MNm": 23.11082167204595,
+  "one_blade_level_MNm": 22.928229772515124,
+  "rated_torque_MNm": 19.947080408318513,
+  "share_of_rated": 1.1494529175785237,
+  "wind_on_level_blade_12_m_s_MNm": 0.5090873617876347,
+  "worst_with_one_blade_MNm": 22.928229772515124,
+  "worst_with_two_blades_MNm": 22.92822977251513
+ },
+ "waves": {
+  "F50_wave_MN": 11.393666197248665,
+  "Hmax_m": 21.03102,
+  "M50_wave_MNm": 223.2572607446713,
+  "breaking_limit_m": 23.400000000000002,
+  "crest_airy_m": 10.51551,
+  "crest_steep_m": 13.670163000000002,
+  "damage": {
+   "all_crosswind": {
+    "damage": 0.867602217173242,
+    "weld_damage": 0.867602217173242,
+    "weld_z_m": 4.74,
+    "with_design_factor_3": 2.6028066515197263,
+    "worst_weld": "MP-26 to flange",
+    "z_m": 4.74
+   },
+   "side_damper_10pct_too_fast": {
+    "damage": 0.015668785767534558,
+    "weld_damage": 0.015668785767534558,
+    "weld_z_m": -33.333333333333336,
+    "with_design_factor_3": 0.04700635730260368,
+    "worst_weld": "MP-12",
+    "z_m": -33.333333333333336
+   },
+   "side_damper_10pct_too_slow": {
+    "damage": 0.012633773611539343,
+    "weld_damage": 0.012633773611539343,
+    "weld_z_m": -33.333333333333336,
+    "with_design_factor_3": 0.03790132083461803,
+    "worst_weld": "MP-12",
+    "z_m": -33.333333333333336
+   },
+   "side_no_damper": {
+    "damage": 0.17385854941363577,
+    "weld_damage": 0.17385854941363577,
+    "weld_z_m": 4.74,
+    "with_design_factor_3": 0.5215756482409073,
+    "worst_weld": "MP-26 to flange",
+    "z_m": 4.74
+   },
+   "side_no_damper_measured_damping": {
+    "damage": 0.058266391574028326,
+    "damping": 0.0127,
+    "weld_damage": 0.058266391574028326,
+    "weld_z_m": 4.74,
+    "with_design_factor_3": 0.17479917472208498,
+    "worst_weld": "MP-26 to flange",
+    "z_m": 4.74
+   },
+   "side_no_damper_scour_1p3D": {
+    "damage": 5.5351375750469805,
+    "weld_damage": 5.5351375750469805,
+    "weld_z_m": -40.0,
+    "with_design_factor_3": 16.60541272514094,
+    "worst_weld": "MP-10",
+    "z_m": -40.0
+   },
+   "side_point": {
+    "damage": 0.009078596732826948,
+    "weld_damage": 0.009078596732826948,
+    "weld_z_m": -33.333333333333336,
+    "with_design_factor_3": 0.027235790198480846,
+    "worst_weld": "MP-12",
+    "z_m": -33.333333333333336
+   },
+   "side_point_at_our_welds": {
+    "all_welds": {},
+    "damage": 0.009078596732826948,
+    "damage_without_damper": 0.17385854941363577,
+    "under_can": "MP-12",
+    "with_design_factor_3": 0.027235790198480846,
+    "z_m": -33.333333333333336
+   },
+   "side_with_damper": {
+    "damage": 0.009078596732826948,
+    "weld_damage": 0.009078596732826948,
+    "weld_z_m": -33.333333333333336,
+    "with_design_factor_3": 0.027235790198480846,
+    "worst_weld": "MP-12",
+    "z_m": -33.333333333333336
+   },
+   "side_with_damper_scour_1p3D": {
+    "damage": 0.6490113658336372,
+    "weld_damage": 0.6490113658336372,
+    "weld_z_m": -40.0,
+    "with_design_factor_3": 1.9470340975009115,
+    "worst_weld": "MP-10",
+    "z_m": -40.0
+   },
+   "waves_alone_fore_aft": {
+    "damage": 0.013210288089874449,
+    "weld_damage": 0.013210288089874449,
+    "weld_z_m": -33.333333333333336,
+    "with_design_factor_3": 0.039630864269623346,
+    "worst_weld": "MP-12",
+    "z_m": -33.333333333333336
+   },
+   "wind_and_waves_fore_aft": {
+    "driving": 0.1,
+    "life_factor": 3.0,
+    "line": "C1",
+    "lives_without_factor": 0.26583069116216507,
+    "use": 0.8974920734864952,
+    "weld_under_the_hammered_flange": 0.8520729972557616,
+    "welds": 31,
+    "welds_ground_flush": 31,
+    "worst_weld": "MP-13",
+    "z_m": -30.0
+   }
+  },
+  "damper": {
+   "f_Hz": 0.1595,
+   "mass_t": 35.3,
+   "modal_mass_t": 1764.471970745502,
+   "own_damping": 0.12,
+   "pendulum_m": 9.77,
+   "side_damage": 0.009078596732826948,
+   "side_damage_without": 0.17385854941363577,
+   "stroke_per_sway": 4.110215506400185
+  },
+  "deck_m": 14.7,
+  "side_damage_by_damping": {
+   "0.0082": 0.17385854941363577,
+   "0.0127": 0.058266391574028326,
+   "0.0150": 0.04101752351661745,
+   "0.0200": 0.023458244856858147,
+   "0.0218": 0.019961979467850645,
+   "0.0300": 0.011258291563181318,
+   "0.0400": 0.006948489403668212
+  },
+  "sway_two_sigma_side_waves": {
+   "10": {
+    "damper_mm": 415.5550462096909,
+    "top_mm": 121.63849169019491,
+    "top_without_mm": 241.92402296499316
+   },
+   "12": {
+    "damper_mm": 531.8581238038524,
+    "top_mm": 154.38288788742523,
+    "top_without_mm": 304.43940697908835
+   },
+   "14": {
+    "damper_mm": 629.2624412894547,
+    "top_mm": 182.84578724357215,
+    "top_without_mm": 360.7514863478782
+   },
+   "16": {
+    "damper_mm": 704.0749501684982,
+    "top_mm": 206.0454730337736,
+    "top_without_mm": 409.63098766047847
+   },
+   "18": {
+    "damper_mm": 751.6380791219242,
+    "top_mm": 221.1764121864981,
+    "top_without_mm": 448.4640785761404
+   },
+   "20": {
+    "damper_mm": 815.1143620540928,
+    "top_mm": 240.03598437019542,
+    "top_without_mm": 491.8299059602552
+   },
+   "22": {
+    "damper_mm": 841.0200649045682,
+    "top_mm": 248.14437335135773,
+    "top_without_mm": 508.5946505217902
+   },
+   "24": {
+    "damper_mm": 875.0433654227844,
+    "top_mm": 259.1782643372999,
+    "top_without_mm": 529.2336651362176
+   },
+   "4": {
+    "damper_mm": 248.592388892403,
+    "top_mm": 73.20498029732,
+    "top_without_mm": 149.98809530828726
+   },
+   "6": {
+    "damper_mm": 275.4905261794348,
+    "top_mm": 81.10447214585827,
+    "top_without_mm": 165.69838852881318
+   },
+   "8": {
+    "damper_mm": 325.8993318918129,
+    "top_mm": 95.8816713190518,
+    "top_without_mm": 194.09644193113965
+   }
+  },
+  "wave_only_range_MNm": {
+   "mud_line": 157.76182133486867,
+   "tower_base": 88.96983457428064
+  }
+ }
+}

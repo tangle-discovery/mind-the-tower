@@ -1,0 +1,371 @@
+{
+ "id": "blade-mating-waves",
+ "verdict": "agrees",
+ "number": 1.6976,
+ "unit": "times the wave height for the same hub motion, with a damper",
+ "says": "In a one metre sea our bare tower, two blades on, rocks its hub by 16 to 38 cm each way. A blade on 25 m of rope in 8 m/s swings 9 cm if it hangs edge to the wind, but 27 cm if it hangs flat to it. So the hub is what moves, as long as you hang the blade the right way. A damper lets the sea be 1.4 to 1.9 times higher; at sea they measured 1.6.",
+ "why_this_test": "First mode of tower and pile under a JONSWAP sea of Hs 1.0 m, peak period 4 to 7.9 s, damping 1 and 3 percent; the blade as a pendulum in Kaimal gusts.",
+ "inputs": {
+  "Hs_m": 1.0,
+  "turbulence": 0.1,
+  "yoke_t": 60,
+  "tower_Hz_two_blades": 0.163
+ },
+ "assumed": [
+  "no tag lines on the blade: with them it swings less",
+  "waves from one direction, along the rotor axis",
+  "damping 1 percent bare, 3 percent with damper, as in the row",
+  "gusts averaged over the face of the blade (Vickery)"
+ ],
+ "would_change_it": "Waves shorter than 4.5 s: then the hub moves less than the blade. A longer rope: at 60 m the blade swings further than the hub.",
+ "numbers": {
+  "hub": [
+   {
+    "blades_on": 0,
+    "damping": 0.01,
+    "Tp": 4,
+    "tower_Hz": 0.17552,
+    "hub_two_sigma_m": 0.070284,
+    "limit_Hs_for_0_3_m": 4.2684
+   },
+   {
+    "blades_on": 0,
+    "damping": 0.01,
+    "Tp": 5,
+    "tower_Hz": 0.17552,
+    "hub_two_sigma_m": 0.22431,
+    "limit_Hs_for_0_3_m": 1.3374
+   },
+   {
+    "blades_on": 0,
+    "damping": 0.01,
+    "Tp": 6,
+    "tower_Hz": 0.17552,
+    "hub_two_sigma_m": 0.37497,
+    "limit_Hs_for_0_3_m": 0.80007
+   },
+   {
+    "blades_on": 0,
+    "damping": 0.01,
+    "Tp": 7,
+    "tower_Hz": 0.17552,
+    "hub_two_sigma_m": 0.22692,
+    "limit_Hs_for_0_3_m": 1.322
+   },
+   {
+    "blades_on": 0,
+    "damping": 0.01,
+    "Tp": 7.9,
+    "tower_Hz": 0.17552,
+    "hub_two_sigma_m": 0.19137,
+    "limit_Hs_for_0_3_m": 1.5676
+   },
+   {
+    "blades_on": 0,
+    "damping": 0.03,
+    "Tp": 4,
+    "tower_Hz": 0.17552,
+    "hub_two_sigma_m": 0.042818,
+    "limit_Hs_for_0_3_m": 7.0065
+   },
+   {
+    "blades_on": 0,
+    "damping": 0.03,
+    "Tp": 5,
+    "tower_Hz": 0.17552,
+    "hub_two_sigma_m": 0.12911,
+    "limit_Hs_for_0_3_m": 2.3236
+   },
+   {
+    "blades_on": 0,
+    "damping": 0.03,
+    "Tp": 6,
+    "tower_Hz": 0.17552,
+    "hub_two_sigma_m": 0.20374,
+    "limit_Hs_for_0_3_m": 1.4724
+   },
+   {
+    "blades_on": 0,
+    "damping": 0.03,
+    "Tp": 7,
+    "tower_Hz": 0.17552,
+    "hub_two_sigma_m": 0.13506,
+    "limit_Hs_for_0_3_m": 2.2212
+   },
+   {
+    "blades_on": 0,
+    "damping": 0.03,
+    "Tp": 7.9,
+    "tower_Hz": 0.17552,
+    "hub_two_sigma_m": 0.11272,
+    "limit_Hs_for_0_3_m": 2.6616
+   },
+   {
+    "blades_on": 2,
+    "damping": 0.01,
+    "Tp": 4,
+    "tower_Hz": 0.163,
+    "hub_two_sigma_m": 0.037459,
+    "limit_Hs_for_0_3_m": 8.0087
+   },
+   {
+    "blades_on": 2,
+    "damping": 0.01,
+    "Tp": 5,
+    "tower_Hz": 0.163,
+    "hub_two_sigma_m": 0.16145,
+    "limit_Hs_for_0_3_m": 1.8582
+   },
+   {
+    "blades_on": 2,
+    "damping": 0.01,
+    "Tp": 6,
+    "tower_Hz": 0.163,
+    "hub_two_sigma_m": 0.38131,
+    "limit_Hs_for_0_3_m": 0.78675
+   },
+   {
+    "blades_on": 2,
+    "damping": 0.01,
+    "Tp": 7,
+    "tower_Hz": 0.163,
+    "hub_two_sigma_m": 0.27512,
+    "limit_Hs_for_0_3_m": 1.0904
+   },
+   {
+    "blades_on": 2,
+    "damping": 0.01,
+    "Tp": 7.9,
+    "tower_Hz": 0.163,
+    "hub_two_sigma_m": 0.20911,
+    "limit_Hs_for_0_3_m": 1.4347
+   },
+   {
+    "blades_on": 2,
+    "damping": 0.03,
+    "Tp": 4,
+    "tower_Hz": 0.163,
+    "hub_two_sigma_m": 0.026036,
+    "limit_Hs_for_0_3_m": 11.523
+   },
+   {
+    "blades_on": 2,
+    "damping": 0.03,
+    "Tp": 5,
+    "tower_Hz": 0.163,
+    "hub_two_sigma_m": 0.094211,
+    "limit_Hs_for_0_3_m": 3.1844
+   },
+   {
+    "blades_on": 2,
+    "damping": 0.03,
+    "Tp": 6,
+    "tower_Hz": 0.163,
+    "hub_two_sigma_m": 0.20224,
+    "limit_Hs_for_0_3_m": 1.4834
+   },
+   {
+    "blades_on": 2,
+    "damping": 0.03,
+    "Tp": 7,
+    "tower_Hz": 0.163,
+    "hub_two_sigma_m": 0.16054,
+    "limit_Hs_for_0_3_m": 1.8687
+   },
+   {
+    "blades_on": 2,
+    "damping": 0.03,
+    "Tp": 7.9,
+    "tower_Hz": 0.163,
+    "hub_two_sigma_m": 0.12318,
+    "limit_Hs_for_0_3_m": 2.4355
+   }
+  ],
+  "blade": [
+   {
+    "wind": 6,
+    "rope_m": 10,
+    "side": "edge",
+    "blade_two_sigma_m": 0.016919,
+    "period_s": 6.3448
+   },
+   {
+    "wind": 6,
+    "rope_m": 10,
+    "side": "flat",
+    "blade_two_sigma_m": 0.054997,
+    "period_s": 6.3448
+   },
+   {
+    "wind": 6,
+    "rope_m": 25,
+    "side": "edge",
+    "blade_two_sigma_m": 0.048765,
+    "period_s": 10.032
+   },
+   {
+    "wind": 6,
+    "rope_m": 25,
+    "side": "flat",
+    "blade_two_sigma_m": 0.14723,
+    "period_s": 10.032
+   },
+   {
+    "wind": 6,
+    "rope_m": 60,
+    "side": "edge",
+    "blade_two_sigma_m": 0.12659,
+    "period_s": 15.542
+   },
+   {
+    "wind": 6,
+    "rope_m": 60,
+    "side": "flat",
+    "blade_two_sigma_m": 0.36692,
+    "period_s": 15.542
+   },
+   {
+    "wind": 8,
+    "rope_m": 10,
+    "side": "edge",
+    "blade_two_sigma_m": 0.033132,
+    "period_s": 6.3448
+   },
+   {
+    "wind": 8,
+    "rope_m": 10,
+    "side": "flat",
+    "blade_two_sigma_m": 0.10253,
+    "period_s": 6.3448
+   },
+   {
+    "wind": 8,
+    "rope_m": 25,
+    "side": "edge",
+    "blade_two_sigma_m": 0.091965,
+    "period_s": 10.032
+   },
+   {
+    "wind": 8,
+    "rope_m": 25,
+    "side": "flat",
+    "blade_two_sigma_m": 0.26985,
+    "period_s": 10.032
+   },
+   {
+    "wind": 8,
+    "rope_m": 60,
+    "side": "edge",
+    "blade_two_sigma_m": 0.22972,
+    "period_s": 15.542
+   },
+   {
+    "wind": 8,
+    "rope_m": 60,
+    "side": "flat",
+    "blade_two_sigma_m": 0.65673,
+    "period_s": 15.542
+   },
+   {
+    "wind": 10,
+    "rope_m": 10,
+    "side": "edge",
+    "blade_two_sigma_m": 0.054939,
+    "period_s": 6.3448
+   },
+   {
+    "wind": 10,
+    "rope_m": 10,
+    "side": "flat",
+    "blade_two_sigma_m": 0.16513,
+    "period_s": 6.3448
+   },
+   {
+    "wind": 10,
+    "rope_m": 25,
+    "side": "edge",
+    "blade_two_sigma_m": 0.14776,
+    "period_s": 10.032
+   },
+   {
+    "wind": 10,
+    "rope_m": 25,
+    "side": "flat",
+    "blade_two_sigma_m": 0.4271,
+    "period_s": 10.032
+   },
+   {
+    "wind": 10,
+    "rope_m": 60,
+    "side": "edge",
+    "blade_two_sigma_m": 0.35895,
+    "period_s": 15.542
+   },
+   {
+    "wind": 10,
+    "rope_m": 60,
+    "side": "flat",
+    "blade_two_sigma_m": 1.0198,
+    "period_s": 15.542
+   },
+   {
+    "wind": 12,
+    "rope_m": 10,
+    "side": "edge",
+    "blade_two_sigma_m": 0.082109,
+    "period_s": 6.3448
+   },
+   {
+    "wind": 12,
+    "rope_m": 10,
+    "side": "flat",
+    "blade_two_sigma_m": 0.24231,
+    "period_s": 6.3448
+   },
+   {
+    "wind": 12,
+    "rope_m": 25,
+    "side": "edge",
+    "blade_two_sigma_m": 0.21528,
+    "period_s": 10.032
+   },
+   {
+    "wind": 12,
+    "rope_m": 25,
+    "side": "flat",
+    "blade_two_sigma_m": 0.61695,
+    "period_s": 10.032
+   },
+   {
+    "wind": 12,
+    "rope_m": 60,
+    "side": "edge",
+    "blade_two_sigma_m": 0.51214,
+    "period_s": 15.542
+   },
+   {
+    "wind": 12,
+    "rope_m": 60,
+    "side": "flat",
+    "blade_two_sigma_m": 1.4505,
+    "period_s": 15.542
+   }
+  ],
+  "damper_gain": {
+   "4": 1.4388,
+   "5": 1.7137,
+   "6": 1.8855,
+   "7": 1.7137,
+   "7.9": 1.6976
+  }
+ },
+ "file": "analysis/frontier/sea.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15.0,
+  "tip_speed_m_s": 95.0,
+  "hub_height_m": 150.0,
+  "water_depth_m": 30.0
+ },
+ "script_sha": "abf365691f1b"
+}

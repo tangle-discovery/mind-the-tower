@@ -1,0 +1,252 @@
+{
+ "id": "did-they-know-it-was-cracked",
+ "verdict": "cannot say",
+ "leans": "neither",
+ "number": 73.333,
+ "unit": "% of the cases need a crack over 100 mm on the first day",
+ "says": "Run backwards from the break, the crack was already between 139 and 501 mm long on the first day if the stress range was 40 MPa, and over 100 mm at every range below about 54 MPa. That is long enough to see if anybody could look; whether the bulkhead hid it is not something a sum can say.",
+ "inputs": {
+  "law": "da/dN = 5.21e-13 dK^3, one cycle a turn, 247 000 turns",
+  "swept": "stress range 20 to 80 MPa, spar width 400 to 800 mm, crack across one face or round the whole box",
+  "end": "90 percent of the section"
+ },
+ "assumed": [
+  "one cycle a turn; gusts on top would shorten the time and make the first crack longer still",
+  "the stress range at the repair weld is not on file",
+  "finite width correction of a centre crack"
+ ],
+ "would_change_it": "the stress range at the repair weld from the project's strain records",
+ "numbers": {
+  "first_day_crack_mm": [
+   {
+    "range_MPa": 20,
+    "width_mm": 400,
+    "kind": "edge",
+    "mm": 260.85
+   },
+   {
+    "range_MPa": 20,
+    "width_mm": 400,
+    "kind": "box",
+    "mm": 742.66
+   },
+   {
+    "range_MPa": 20,
+    "width_mm": 600,
+    "kind": "edge",
+    "mm": 376.98
+   },
+   {
+    "range_MPa": 20,
+    "width_mm": 600,
+    "kind": "box",
+    "mm": 1060.5
+   },
+   {
+    "range_MPa": 20,
+    "width_mm": 800,
+    "kind": "edge",
+    "mm": 488.5
+   },
+   {
+    "range_MPa": 20,
+    "width_mm": 800,
+    "kind": "box",
+    "mm": 1361.4
+   },
+   {
+    "range_MPa": 30,
+    "width_mm": 400,
+    "kind": "edge",
+    "mm": 195.52
+   },
+   {
+    "range_MPa": 30,
+    "width_mm": 400,
+    "kind": "box",
+    "mm": 506.34
+   },
+   {
+    "range_MPa": 30,
+    "width_mm": 600,
+    "kind": "edge",
+    "mm": 274.3
+   },
+   {
+    "range_MPa": 30,
+    "width_mm": 600,
+    "kind": "box",
+    "mm": 694.48
+   },
+   {
+    "range_MPa": 30,
+    "width_mm": 800,
+    "kind": "edge",
+    "mm": 347.39
+   },
+   {
+    "range_MPa": 30,
+    "width_mm": 800,
+    "kind": "box",
+    "mm": 863.44
+   },
+   {
+    "range_MPa": 40,
+    "width_mm": 400,
+    "kind": "edge",
+    "mm": 139.35
+   },
+   {
+    "range_MPa": 40,
+    "width_mm": 400,
+    "kind": "box",
+    "mm": 320.85
+   },
+   {
+    "range_MPa": 40,
+    "width_mm": 600,
+    "kind": "edge",
+    "mm": 188.43
+   },
+   {
+    "range_MPa": 40,
+    "width_mm": 600,
+    "kind": "box",
+    "mm": 418.55
+   },
+   {
+    "range_MPa": 40,
+    "width_mm": 800,
+    "kind": "edge",
+    "mm": 231.82
+   },
+   {
+    "range_MPa": 40,
+    "width_mm": 800,
+    "kind": "box",
+    "mm": 500.52
+   },
+   {
+    "range_MPa": 50,
+    "width_mm": 400,
+    "kind": "edge",
+    "mm": 94.511
+   },
+   {
+    "range_MPa": 50,
+    "width_mm": 400,
+    "kind": "box",
+    "mm": 190.6
+   },
+   {
+    "range_MPa": 50,
+    "width_mm": 600,
+    "kind": "edge",
+    "mm": 122.52
+   },
+   {
+    "range_MPa": 50,
+    "width_mm": 600,
+    "kind": "box",
+    "mm": 235.56
+   },
+   {
+    "range_MPa": 50,
+    "width_mm": 800,
+    "kind": "edge",
+    "mm": 145.86
+   },
+   {
+    "range_MPa": 50,
+    "width_mm": 800,
+    "kind": "box",
+    "mm": 270.72
+   },
+   {
+    "range_MPa": 60,
+    "width_mm": 400,
+    "kind": "edge",
+    "mm": 61.422
+   },
+   {
+    "range_MPa": 60,
+    "width_mm": 400,
+    "kind": "box",
+    "mm": 108.31
+   },
+   {
+    "range_MPa": 60,
+    "width_mm": 600,
+    "kind": "edge",
+    "mm": 76.129
+   },
+   {
+    "range_MPa": 60,
+    "width_mm": 600,
+    "kind": "box",
+    "mm": 127.37
+   },
+   {
+    "range_MPa": 60,
+    "width_mm": 800,
+    "kind": "edge",
+    "mm": 87.718
+   },
+   {
+    "range_MPa": 60,
+    "width_mm": 800,
+    "kind": "box",
+    "mm": 141.44
+   },
+   {
+    "range_MPa": 80,
+    "width_mm": 400,
+    "kind": "edge",
+    "mm": 24.018
+   },
+   {
+    "range_MPa": 80,
+    "width_mm": 400,
+    "kind": "box",
+    "mm": 33.889
+   },
+   {
+    "range_MPa": 80,
+    "width_mm": 600,
+    "kind": "edge",
+    "mm": 27.574
+   },
+   {
+    "range_MPa": 80,
+    "width_mm": 600,
+    "kind": "box",
+    "mm": 37.023
+   },
+   {
+    "range_MPa": 80,
+    "width_mm": 800,
+    "kind": "edge",
+    "mm": 30.052
+   },
+   {
+    "range_MPa": 80,
+    "width_mm": 800,
+    "kind": "box",
+    "mm": 39.389
+   }
+  ],
+  "range_below_which_over_100mm": {
+   "edge": 54,
+   "box": 63
+  }
+ },
+ "file": "analysis/frontier/cracks.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15.0,
+  "tip_speed_m_s": 95.0,
+  "hub_height_m": 150.0,
+  "water_depth_m": 30.0
+ },
+ "script_sha": "bde80d34668d"
+}

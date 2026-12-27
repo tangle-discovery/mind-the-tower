@@ -1,0 +1,1011 @@
+{
+ "about": "made by model/headlines.mjs; do not edit",
+ "machine": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "reference_machine": true,
+ "numbers": {
+  "rated_power_MW": {
+   "value": 15,
+   "unit": "MW",
+   "kind": "published",
+   "how": "dial in machine.json",
+   "tol": 0.01,
+   "source": "NREL/TP-5000-75698"
+  },
+  "tip_speed_m_s": {
+   "value": 95,
+   "unit": "m/s",
+   "kind": "published",
+   "how": "dial in machine.json",
+   "tol": 0.01,
+   "source": "NREL/TP-5000-75698"
+  },
+  "rated_rpm": {
+   "value": 7.4992,
+   "unit": "rpm",
+   "kind": "computed",
+   "how": "tip speed over rotor radius",
+   "tol": 0.01,
+   "against": {
+    "value": 7.56,
+    "source": "NREL/TP-5000-75698"
+   }
+  },
+  "blade_mass_t": {
+   "value": 68.516,
+   "unit": "t",
+   "kind": "computed",
+   "how": "summed from the published mass per metre of the turbine's current files",
+   "tol": 0.01,
+   "against": {
+    "value": 65.25,
+    "source": "NREL/TP-5000-75698, an earlier blade; the turbine files record the later growth"
+   }
+  },
+  "annual_energy_GWh": {
+   "value": 67.865,
+   "unit": "GWh a year",
+   "kind": "computed",
+   "how": "before losses, at the site in machine.json: analysis/life/energy",
+   "tol": 0.01,
+   "source": "power coefficient and Weibull wind published"
+  },
+  "blade_flap_Hz": {
+   "value": 0.53547,
+   "unit": "Hz",
+   "kind": "computed",
+   "how": "our beam, blade stopped",
+   "tol": 0.01,
+   "against": {
+    "value": 0.555,
+    "source": "NREL/TP-5000-75698"
+   },
+   "openfast": 0.5456
+  },
+  "blade_edge_Hz": {
+   "value": 0.71792,
+   "unit": "Hz",
+   "kind": "computed",
+   "how": "our beam, blade stopped",
+   "tol": 0.01,
+   "against": {
+    "value": 0.642,
+    "source": "NREL/TP-5000-75698, an earlier blade"
+   },
+   "openfast": 0.7152
+  },
+  "tower_Hz": {
+   "value": 0.17179,
+   "unit": "Hz",
+   "kind": "computed",
+   "how": "tower and pile clamped at the seabed, rotor mass on top",
+   "tol": 0.01,
+   "against": {
+    "value": 0.17,
+    "source": "NREL/TP-5000-75698"
+   },
+   "openfast": 0.1794
+  },
+  "tip_deflection_rated_m": {
+   "value": 13.856,
+   "unit": "m",
+   "kind": "computed",
+   "how": "our model, 10.66 m/s steady wind, controller on, mean over 50 s",
+   "tol": 0.01,
+   "against": {
+    "value": 14.209,
+    "source": "OpenFAST 3.5.3, validation/openfast/steady.csv, its blade cannot twist"
+   }
+  },
+  "tip_gap_rated_m": {
+   "value": 18.001,
+   "unit": "m",
+   "kind": "computed",
+   "how": "our model, 10.66 m/s steady wind, controller on, mean over 50 s; smallest value; blade thickness counted",
+   "tol": 0.01,
+   "against": {
+    "value": 17.673,
+    "source": "OpenFAST 3.5.3, validation/openfast/steady.csv, its blade cannot twist, blade thickness not counted"
+   }
+  },
+  "thrust_rated_MN": {
+   "value": 2.188,
+   "unit": "MN",
+   "kind": "computed",
+   "how": "our model, 10.66 m/s steady wind, controller on, mean over 50 s",
+   "tol": 0.01,
+   "against": {
+    "value": 2.2065,
+    "source": "OpenFAST 3.5.3, validation/openfast/steady.csv, its blade cannot twist"
+   }
+  },
+  "root_flap_moment_rated_MNm": {
+   "value": 57.357,
+   "unit": "MN m",
+   "kind": "computed",
+   "how": "our model, 10.66 m/s steady wind, controller on, mean over 50 s",
+   "tol": 0.01,
+   "against": {
+    "value": 58.849,
+    "source": "OpenFAST 3.5.3, validation/openfast/steady.csv, its blade cannot twist"
+   }
+  },
+  "tip_twist_rated_deg": {
+   "value": -3.6931,
+   "unit": "deg",
+   "kind": "computed",
+   "how": "our model, 10.66 m/s steady wind, controller on, mean over 50 s; negative: the leading edge turns into the wind, which sheds lift",
+   "tol": 0.03
+  },
+  "power_points_within_3pct": {
+   "value": 42,
+   "unit": "of 50",
+   "kind": "computed",
+   "how": "rigid blades at the table's own pitch and speed",
+   "tol": 0,
+   "source": "reference/iea15.json, 50 point steady table of the reference turbine"
+  },
+  "thrust_points_within_3pct": {
+   "value": 45,
+   "unit": "of 50",
+   "kind": "computed",
+   "how": "rigid blades at the table's own pitch and speed",
+   "tol": 0,
+   "source": "reference/iea15.json, 50 point steady table of the reference turbine"
+  },
+  "power_error_at_25_pct": {
+   "value": -5.5971,
+   "unit": "%",
+   "kind": "computed",
+   "how": "ours over the table, minus one",
+   "tol": 0.02,
+   "source": "reference/iea15.json, 50 point steady table of the reference turbine"
+  },
+  "thrust_error_at_25_pct": {
+   "value": -4.4424,
+   "unit": "%",
+   "kind": "computed",
+   "how": "ours over the table, minus one",
+   "tol": 0.02,
+   "source": "reference/iea15.json, 50 point steady table of the reference turbine"
+  },
+  "phase6_torque_error_7_pct": {
+   "value": -0.44281,
+   "unit": "%",
+   "kind": "computed",
+   "how": "our aero code on a measured 10 m rotor, 7 m/s, shaft torque over measured, minus one",
+   "tol": 0.5,
+   "source": "measured: NREL Phase VI in the NASA Ames tunnel, read from ECN-C--03-025 figures 6.2 and 6.3; rotor and section data NREL/TP-500-29955"
+  },
+  "phase6_torque_error_10_pct": {
+   "value": -11.148,
+   "unit": "%",
+   "kind": "computed",
+   "how": "our aero code on a measured 10 m rotor, 10 m/s, shaft torque over measured, minus one",
+   "tol": 0.03,
+   "source": "measured: NREL Phase VI in the NASA Ames tunnel, read from ECN-C--03-025 figures 6.2 and 6.3; rotor and section data NREL/TP-500-29955"
+  },
+  "phase6_torque_error_13_pct": {
+   "value": -32.966,
+   "unit": "%",
+   "kind": "computed",
+   "how": "our aero code on a measured 10 m rotor, 13.1 m/s, shaft torque over measured, minus one",
+   "tol": 0.03,
+   "source": "measured: NREL Phase VI in the NASA Ames tunnel, read from ECN-C--03-025 figures 6.2 and 6.3; rotor and section data NREL/TP-500-29955"
+  },
+  "phase6_torque_error_17_pct": {
+   "value": -77.419,
+   "unit": "%",
+   "kind": "computed",
+   "how": "our aero code on a measured 10 m rotor, 17.1 m/s, shaft torque over measured, minus one",
+   "tol": 0.03,
+   "source": "measured: NREL Phase VI in the NASA Ames tunnel, read from ECN-C--03-025 figures 6.2 and 6.3; rotor and section data NREL/TP-500-29955"
+  },
+  "phase6_torque_error_20_pct": {
+   "value": -68.109,
+   "unit": "%",
+   "kind": "computed",
+   "how": "our aero code on a measured 10 m rotor, 20.1 m/s, shaft torque over measured, minus one",
+   "tol": 0.03,
+   "source": "measured: NREL Phase VI in the NASA Ames tunnel, read from ECN-C--03-025 figures 6.2 and 6.3; rotor and section data NREL/TP-500-29955"
+  },
+  "phase6_torque_error_25_pct": {
+   "value": -43.412,
+   "unit": "%",
+   "kind": "computed",
+   "how": "our aero code on a measured 10 m rotor, 25.1 m/s, shaft torque over measured, minus one",
+   "tol": 0.03,
+   "source": "measured: NREL Phase VI in the NASA Ames tunnel, read from ECN-C--03-025 figures 6.2 and 6.3; rotor and section data NREL/TP-500-29955"
+  },
+  "phase6_flap_error_7_pct": {
+   "value": 26.612,
+   "unit": "%",
+   "kind": "computed",
+   "how": "the same, root bending moment, 7 m/s",
+   "tol": 0.03,
+   "source": "measured: NREL Phase VI in the NASA Ames tunnel, read from ECN-C--03-025 figures 6.2 and 6.3; rotor and section data NREL/TP-500-29955"
+  },
+  "phase6_flap_error_10_pct": {
+   "value": 12.689,
+   "unit": "%",
+   "kind": "computed",
+   "how": "the same, root bending moment, 10 m/s",
+   "tol": 0.03,
+   "source": "measured: NREL Phase VI in the NASA Ames tunnel, read from ECN-C--03-025 figures 6.2 and 6.3; rotor and section data NREL/TP-500-29955"
+  },
+  "phase6_flap_error_15_pct": {
+   "value": -5.0166,
+   "unit": "%",
+   "kind": "computed",
+   "how": "the same, root bending moment, 15.1 m/s",
+   "tol": 0.03,
+   "source": "measured: NREL Phase VI in the NASA Ames tunnel, read from ECN-C--03-025 figures 6.2 and 6.3; rotor and section data NREL/TP-500-29955"
+  },
+  "phase6_flap_error_25_pct": {
+   "value": 10.773,
+   "unit": "%",
+   "kind": "computed",
+   "how": "the same, root bending moment, 25.1 m/s",
+   "tol": 0.03,
+   "source": "measured: NREL Phase VI in the NASA Ames tunnel, read from ECN-C--03-025 figures 6.2 and 6.3; rotor and section data NREL/TP-500-29955"
+  },
+  "gap_runs": {
+   "value": 120,
+   "unit": "runs of ten minutes",
+   "kind": "computed",
+   "how": "counted in validation/gap_sweep/on_*.csv",
+   "tol": 0
+  },
+  "gap_runs_per_wind": {
+   "value": 6,
+   "unit": "runs of ten minutes",
+   "kind": "computed",
+   "how": "counted in validation/gap_sweep.csv",
+   "tol": 0
+  },
+  "smallest_gap_m": {
+   "value": 15.2,
+   "unit": "m",
+   "kind": "computed",
+   "how": "smallest of 120 runs of ten minutes, 6 at each of 20 wind speeds from 3 to 50 m/s, so 60 minutes of wind a speed and not a gap for fifty years; class B turbulence with waves, controller on, pitch drive with an assumed lag: validation/gap_sweep.mjs",
+   "tol": 0.02
+  },
+  "smallest_gap_at_wind_m_s": {
+   "value": 11.5,
+   "unit": "m/s",
+   "kind": "computed",
+   "how": "smallest of 120 runs of ten minutes, 6 at each of 20 wind speeds from 3 to 50 m/s, so 60 minutes of wind a speed and not a gap for fifty years; class B turbulence with waves, controller on, pitch drive with an assumed lag: validation/gap_sweep.mjs",
+   "tol": 0
+  },
+  "smallest_gap_any_part_m": {
+   "value": 15.2,
+   "unit": "m",
+   "kind": "computed",
+   "how": "smallest of 120 runs of ten minutes, 6 at each of 20 wind speeds from 3 to 50 m/s, so 60 minutes of wind a speed and not a gap for fifty years; class B turbulence with waves, controller on, pitch drive with an assumed lag: validation/gap_sweep.mjs; any part of the outer 40 % of the blade",
+   "tol": 0.02
+  },
+  "smallest_gap_instant_drive_m": {
+   "value": 15.49,
+   "unit": "m",
+   "kind": "computed",
+   "how": "30 of the same runs, 10 to 13 m/s, with a pitch drive that follows its order at once, as the published controller file sets it",
+   "tol": 0.02
+  },
+  "gap_gain_instant_drive_most_m": {
+   "value": 1.45,
+   "unit": "m",
+   "kind": "computed",
+   "how": "30 of the same runs, 10 to 13 m/s, with a pitch drive that follows its order at once, as the published controller file sets it; the run that gains most",
+   "tol": 0.05
+  },
+  "gap_gain_instant_drive_least_m": {
+   "value": -0.36,
+   "unit": "m",
+   "kind": "computed",
+   "how": "30 of the same runs, 10 to 13 m/s, with a pitch drive that follows its order at once, as the published controller file sets it; the run that gains least, below zero it loses",
+   "tol": 0.2
+  },
+  "smallest_gap_frozen_pitch_m": {
+   "value": 13.4,
+   "unit": "m",
+   "kind": "computed",
+   "how": "pitch frozen at 0 deg, generator on, 3 runs of ten minutes at each of 12 wind speeds from 7 to 24 m/s, up to the moment the machine breaks; our section data give too little torque in stall",
+   "tol": 0.02
+  },
+  "frozen_pitch_breaks_from_m_s": {
+   "value": 13,
+   "unit": "m/s",
+   "kind": "computed",
+   "how": "pitch frozen at 0 deg, generator on, 3 runs of ten minutes at each of 12 wind speeds from 7 to 24 m/s, up to the moment the machine breaks; our section data give too little torque in stall; first break: overspeed",
+   "tol": 0
+  },
+  "smallest_gap_rerun_m": {
+   "value": 15.197,
+   "unit": "m",
+   "kind": "computed",
+   "how": "the run with the smallest gap, seed 6, done again now up to its closest pass",
+   "tol": 0.02
+  }
+ },
+ "tables": {
+  "phase6": {
+   "columns": [
+    "quantity",
+    "wind_m_s",
+    "measured_kNm",
+    "ours_kNm",
+    "ours_with_rotation_correction_kNm"
+   ],
+   "rows": [
+    [
+     "shaft_torque",
+     6,
+     0.596,
+     0.521,
+     0.523
+    ],
+    [
+     "shaft_torque",
+     7,
+     0.801,
+     0.797,
+     0.813
+    ],
+    [
+     "shaft_torque",
+     8,
+     1.091,
+     1.007,
+     1.06
+    ],
+    [
+     "shaft_torque",
+     9,
+     1.303,
+     1.197,
+     1.299
+    ],
+    [
+     "shaft_torque",
+     10,
+     1.34,
+     1.191,
+     1.489
+    ],
+    [
+     "shaft_torque",
+     11,
+     1.305,
+     1.133,
+     1.508
+    ],
+    [
+     "shaft_torque",
+     12.1,
+     1.318,
+     1.03,
+     1.501
+    ],
+    [
+     "shaft_torque",
+     13.1,
+     1.309,
+     0.877,
+     1.459
+    ],
+    [
+     "shaft_torque",
+     14.1,
+     1.259,
+     0.648,
+     1.356
+    ],
+    [
+     "shaft_torque",
+     15.1,
+     1.171,
+     0.439,
+     1.282
+    ],
+    [
+     "shaft_torque",
+     16.1,
+     1.12,
+     0.277,
+     1.259
+    ],
+    [
+     "shaft_torque",
+     17.1,
+     1.109,
+     0.25,
+     1.332
+    ],
+    [
+     "shaft_torque",
+     18.1,
+     1.125,
+     0.291,
+     1.471
+    ],
+    [
+     "shaft_torque",
+     20.1,
+     1.109,
+     0.354,
+     1.688
+    ],
+    [
+     "shaft_torque",
+     25.1,
+     1.481,
+     0.838,
+     2.275
+    ],
+    [
+     "root_flap",
+     7,
+     1.455,
+     1.842,
+     1.855
+    ],
+    [
+     "root_flap",
+     10,
+     2.122,
+     2.391,
+     2.567
+    ],
+    [
+     "root_flap",
+     13.1,
+     2.496,
+     2.582,
+     2.911
+    ],
+    [
+     "root_flap",
+     15.1,
+     2.749,
+     2.611,
+     3.048
+    ],
+    [
+     "root_flap",
+     20.1,
+     3.658,
+     3.62,
+     4.141
+    ],
+    [
+     "root_flap",
+     25.1,
+     4.754,
+     5.266,
+     5.734
+    ]
+   ]
+  },
+  "gap_sweep": {
+   "columns": [
+    "way",
+    "wind_m_s",
+    "runs",
+    "min_gap_tip_m",
+    "median_of_run_minima_tip_m",
+    "min_gap_anywhere_m",
+    "runs_broken",
+    "first_break"
+   ],
+   "rows": [
+    [
+     "as_built",
+     11.5,
+     6,
+     15.38,
+     17.58,
+     15.38,
+     0,
+     ""
+    ],
+    [
+     "fine",
+     7,
+     3,
+     21.97,
+     22.27,
+     18.55,
+     0,
+     ""
+    ],
+    [
+     "fine",
+     9,
+     3,
+     17.54,
+     18.61,
+     17.5,
+     0,
+     ""
+    ],
+    [
+     "fine",
+     10,
+     3,
+     15.51,
+     16.95,
+     15.51,
+     0,
+     ""
+    ],
+    [
+     "fine",
+     10.7,
+     3,
+     14.03,
+     15.89,
+     14.03,
+     0,
+     ""
+    ],
+    [
+     "fine",
+     11.5,
+     3,
+     13.4,
+     14.52,
+     13.4,
+     0,
+     ""
+    ],
+    [
+     "fine",
+     12,
+     3,
+     14.13,
+     14.25,
+     14.13,
+     0,
+     ""
+    ],
+    [
+     "fine",
+     13,
+     3,
+     13.77,
+     16.16,
+     13.77,
+     3,
+     "overspeed"
+    ],
+    [
+     "fine",
+     14,
+     3,
+     13.4,
+     15.82,
+     13.4,
+     3,
+     "overspeed"
+    ],
+    [
+     "fine",
+     16,
+     3,
+     15.01,
+     16.67,
+     15.01,
+     3,
+     "overspeed"
+    ],
+    [
+     "fine",
+     18,
+     3,
+     14.68,
+     16.29,
+     14.68,
+     3,
+     "overspeed"
+    ],
+    [
+     "fine",
+     20,
+     3,
+     14.52,
+     16.05,
+     14.52,
+     3,
+     "overspeed"
+    ],
+    [
+     "fine",
+     24,
+     3,
+     14.88,
+     15.6,
+     14.88,
+     3,
+     "overspeed"
+    ],
+    [
+     "on",
+     3,
+     6,
+     26.92,
+     27.38,
+     19.97,
+     0,
+     ""
+    ],
+    [
+     "on",
+     5,
+     6,
+     24.68,
+     25.01,
+     19.3,
+     0,
+     ""
+    ],
+    [
+     "on",
+     7,
+     6,
+     21.18,
+     21.91,
+     18.25,
+     0,
+     ""
+    ],
+    [
+     "on",
+     8,
+     6,
+     19.49,
+     20.09,
+     17.78,
+     0,
+     ""
+    ],
+    [
+     "on",
+     9,
+     6,
+     17.57,
+     18.24,
+     17.25,
+     0,
+     ""
+    ],
+    [
+     "on",
+     10,
+     6,
+     15.48,
+     16.88,
+     15.48,
+     0,
+     ""
+    ],
+    [
+     "on",
+     10.7,
+     6,
+     15.96,
+     16.3,
+     15.96,
+     0,
+     ""
+    ],
+    [
+     "on",
+     11.5,
+     6,
+     15.2,
+     17.58,
+     15.2,
+     0,
+     ""
+    ],
+    [
+     "on",
+     12,
+     6,
+     17.73,
+     18.43,
+     17.17,
+     0,
+     ""
+    ],
+    [
+     "on",
+     13,
+     6,
+     20.51,
+     20.91,
+     17.89,
+     0,
+     ""
+    ],
+    [
+     "on",
+     14,
+     6,
+     21.23,
+     22.11,
+     18.06,
+     0,
+     ""
+    ],
+    [
+     "on",
+     16,
+     6,
+     23.26,
+     23.92,
+     18.59,
+     0,
+     ""
+    ],
+    [
+     "on",
+     18,
+     6,
+     24.7,
+     25.17,
+     18.89,
+     0,
+     ""
+    ],
+    [
+     "on",
+     20,
+     6,
+     25.42,
+     26.39,
+     18.97,
+     0,
+     ""
+    ],
+    [
+     "on",
+     22,
+     6,
+     26.01,
+     27.34,
+     19.01,
+     0,
+     ""
+    ],
+    [
+     "on",
+     24,
+     6,
+     25.43,
+     27.84,
+     18.21,
+     0,
+     ""
+    ],
+    [
+     "on",
+     28,
+     6,
+     25.26,
+     25.34,
+     18.16,
+     0,
+     ""
+    ],
+    [
+     "on",
+     33,
+     6,
+     25.31,
+     25.34,
+     18.17,
+     0,
+     ""
+    ],
+    [
+     "on",
+     40,
+     6,
+     24.96,
+     25.23,
+     18.01,
+     0,
+     ""
+    ],
+    [
+     "on",
+     50,
+     6,
+     25.05,
+     25.09,
+     18.12,
+     0,
+     ""
+    ],
+    [
+     "on_instant",
+     10,
+     6,
+     15.49,
+     16.94,
+     15.49,
+     0,
+     ""
+    ],
+    [
+     "on_instant",
+     10.7,
+     6,
+     16.09,
+     16.57,
+     16.09,
+     0,
+     ""
+    ],
+    [
+     "on_instant",
+     11.5,
+     6,
+     16.46,
+     18.14,
+     16.46,
+     0,
+     ""
+    ],
+    [
+     "on_instant",
+     12,
+     6,
+     18.44,
+     19.04,
+     17.36,
+     0,
+     ""
+    ],
+    [
+     "on_instant",
+     13,
+     6,
+     20.36,
+     20.78,
+     17.85,
+     0,
+     ""
+    ],
+    [
+     "stuck",
+     7,
+     3,
+     21.97,
+     22.27,
+     18.55,
+     0,
+     ""
+    ],
+    [
+     "stuck",
+     9,
+     3,
+     17.54,
+     18.61,
+     17.5,
+     0,
+     ""
+    ],
+    [
+     "stuck",
+     10,
+     3,
+     15.51,
+     16.95,
+     15.51,
+     0,
+     ""
+    ],
+    [
+     "stuck",
+     10.7,
+     3,
+     14.44,
+     16.16,
+     14.44,
+     0,
+     ""
+    ],
+    [
+     "stuck",
+     11.5,
+     3,
+     17.04,
+     18.38,
+     17.04,
+     0,
+     ""
+    ],
+    [
+     "stuck",
+     12,
+     3,
+     18.58,
+     19.76,
+     17.58,
+     0,
+     ""
+    ],
+    [
+     "stuck",
+     13,
+     3,
+     20.21,
+     21.31,
+     18.03,
+     0,
+     ""
+    ],
+    [
+     "stuck",
+     14,
+     3,
+     21.49,
+     22.19,
+     18.34,
+     0,
+     ""
+    ],
+    [
+     "stuck",
+     16,
+     3,
+     23.45,
+     23.48,
+     18.63,
+     0,
+     ""
+    ],
+    [
+     "stuck",
+     18,
+     3,
+     24.55,
+     24.59,
+     18.73,
+     0,
+     ""
+    ],
+    [
+     "stuck",
+     20,
+     3,
+     25.36,
+     25.98,
+     18.94,
+     0,
+     ""
+    ],
+    [
+     "stuck",
+     24,
+     3,
+     26.39,
+     27.84,
+     19,
+     0,
+     ""
+    ]
+   ],
+   "note": "fine: pitch frozen at 0 deg from 10 m/s, wind rising. stuck: pitch frozen at the angle for that mean wind. The _rot rows carry a correction for turning blades in stall; the pair is a band for what a stalled blade does. On NREL Phase VI the uncorrected data missed the torque in stall by up to 77 %."
+  }
+ },
+ "skipped": []
+}

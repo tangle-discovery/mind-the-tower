@@ -1,0 +1,43 @@
+{
+ "id": "grease-fed-the-fire",
+ "verdict": "agrees",
+ "number": 67924.0,
+ "unit": "times more heat from sliding rings than the grease can carry",
+ "says": "Twenty litres of grease a day can carry 25 watts of heat away. If the rollers of our front bearing broke and the rings slid on each other, they would make 1.7 to 5.1 million. So the grease cannot cool it, and cannot hold metal apart that already rubs. What it does is lie in the tray: a month of it burns like 600 litres of heating oil. The same slide would take 11 to 33 percent off the power, so the meter knows before the smoke does.",
+ "why_this_test": "Is twenty litres a day of anything enough to cool a dragging bearing?",
+ "inputs": {
+  "load_on_the_rings_MN": 12.72,
+  "sliding_speed_m_s": 1.335,
+  "grease_l_per_day": 20,
+  "healthy_friction_kW": 63.861
+ },
+ "assumed": [
+  "sliding friction 0.1 to 0.3, steel on steel with black grease between",
+  "grease leaves 60 degrees warmer than it came, 2 kJ per kg and degree",
+  "40 MJ per kg, as oil"
+ ],
+ "would_change_it": "A bearing that only rubs at one small place: then the heat is less and the same grease still does not reach it.",
+ "numbers": {
+  "watts_carried": 25.0,
+  "sliding_heat_MW": [
+   1.6981,
+   5.0943
+  ],
+  "share_of_power_percent": [
+   10.84,
+   32.521
+  ],
+  "fuel_in_a_month_GJ": 21.6,
+  "healthy_bearing_oil_stopped_hours_to_plus_35_K": 3.0342,
+  "sliding_bearing_minutes_to_plus_35_K": 3.4233
+ },
+ "file": "analysis/frontier/touch.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "1b3d4cc3b249"
+}

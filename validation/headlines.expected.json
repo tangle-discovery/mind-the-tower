@@ -1,0 +1,213 @@
+{
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "site": {
+  "name": "Generic US East Coast site of the reference report",
+  "weibull_A_m_s": 9.767,
+  "weibull_k": 2.12,
+  "air_density_kg_m3": 1.225,
+  "turbulence_Iref": 0.14,
+  "shear_exponent": 0.11,
+  "Vref_m_s": 50,
+  "source": "NREL/TP-5000-75698 page 7: Weibull [9.767, 2.12], mean 8.65 m/s, Hs 1.4 m and Tp 7.9 s at the mean wind",
+  "Hs_at_mean_m": 1.4,
+  "Tp_at_mean_s": 7.9
+ },
+ "numbers": {
+  "rated_power_MW": {
+   "value": 15,
+   "tol": 0.01,
+   "unit": "MW"
+  },
+  "tip_speed_m_s": {
+   "value": 95,
+   "tol": 0.01,
+   "unit": "m/s"
+  },
+  "rated_rpm": {
+   "value": 7.4992,
+   "tol": 0.01,
+   "unit": "rpm"
+  },
+  "blade_mass_t": {
+   "value": 68.516,
+   "tol": 0.01,
+   "unit": "t"
+  },
+  "annual_energy_GWh": {
+   "value": 67.865,
+   "tol": 0.01,
+   "unit": "GWh a year"
+  },
+  "blade_flap_Hz": {
+   "value": 0.53547,
+   "tol": 0.01,
+   "unit": "Hz"
+  },
+  "blade_edge_Hz": {
+   "value": 0.71792,
+   "tol": 0.01,
+   "unit": "Hz"
+  },
+  "tower_Hz": {
+   "value": 0.17179,
+   "tol": 0.01,
+   "unit": "Hz"
+  },
+  "tip_deflection_rated_m": {
+   "value": 13.856,
+   "tol": 0.01,
+   "unit": "m"
+  },
+  "tip_gap_rated_m": {
+   "value": 18.001,
+   "tol": 0.01,
+   "unit": "m"
+  },
+  "thrust_rated_MN": {
+   "value": 2.188,
+   "tol": 0.01,
+   "unit": "MN"
+  },
+  "root_flap_moment_rated_MNm": {
+   "value": 57.357,
+   "tol": 0.01,
+   "unit": "MN m"
+  },
+  "tip_twist_rated_deg": {
+   "value": -3.6931,
+   "tol": 0.03,
+   "unit": "deg"
+  },
+  "power_points_within_3pct": {
+   "value": 42,
+   "tol": 0,
+   "unit": "of 50"
+  },
+  "thrust_points_within_3pct": {
+   "value": 45,
+   "tol": 0,
+   "unit": "of 50"
+  },
+  "power_error_at_25_pct": {
+   "value": -5.5971,
+   "tol": 0.02,
+   "unit": "%"
+  },
+  "thrust_error_at_25_pct": {
+   "value": -4.4424,
+   "tol": 0.02,
+   "unit": "%"
+  },
+  "phase6_torque_error_7_pct": {
+   "value": -0.44281,
+   "tol": 0.5,
+   "unit": "%"
+  },
+  "phase6_torque_error_10_pct": {
+   "value": -11.148,
+   "tol": 0.03,
+   "unit": "%"
+  },
+  "phase6_torque_error_13_pct": {
+   "value": -32.966,
+   "tol": 0.03,
+   "unit": "%"
+  },
+  "phase6_torque_error_17_pct": {
+   "value": -77.419,
+   "tol": 0.03,
+   "unit": "%"
+  },
+  "phase6_torque_error_20_pct": {
+   "value": -68.109,
+   "tol": 0.03,
+   "unit": "%"
+  },
+  "phase6_torque_error_25_pct": {
+   "value": -43.412,
+   "tol": 0.03,
+   "unit": "%"
+  },
+  "phase6_flap_error_7_pct": {
+   "value": 26.612,
+   "tol": 0.03,
+   "unit": "%"
+  },
+  "phase6_flap_error_10_pct": {
+   "value": 12.689,
+   "tol": 0.03,
+   "unit": "%"
+  },
+  "phase6_flap_error_15_pct": {
+   "value": -5.0166,
+   "tol": 0.03,
+   "unit": "%"
+  },
+  "phase6_flap_error_25_pct": {
+   "value": 10.773,
+   "tol": 0.03,
+   "unit": "%"
+  },
+  "gap_runs": {
+   "value": 120,
+   "tol": 0,
+   "unit": "runs of ten minutes"
+  },
+  "gap_runs_per_wind": {
+   "value": 6,
+   "tol": 0,
+   "unit": "runs of ten minutes"
+  },
+  "smallest_gap_m": {
+   "value": 15.2,
+   "tol": 0.02,
+   "unit": "m"
+  },
+  "smallest_gap_at_wind_m_s": {
+   "value": 11.5,
+   "tol": 0,
+   "unit": "m/s"
+  },
+  "smallest_gap_any_part_m": {
+   "value": 15.2,
+   "tol": 0.02,
+   "unit": "m"
+  },
+  "smallest_gap_instant_drive_m": {
+   "value": 15.49,
+   "tol": 0.02,
+   "unit": "m"
+  },
+  "gap_gain_instant_drive_most_m": {
+   "value": 1.45,
+   "tol": 0.05,
+   "unit": "m"
+  },
+  "gap_gain_instant_drive_least_m": {
+   "value": -0.36,
+   "tol": 0.2,
+   "unit": "m"
+  },
+  "smallest_gap_frozen_pitch_m": {
+   "value": 13.4,
+   "tol": 0.02,
+   "unit": "m"
+  },
+  "frozen_pitch_breaks_from_m_s": {
+   "value": 13,
+   "tol": 0,
+   "unit": "m/s"
+  },
+  "smallest_gap_rerun_m": {
+   "value": 15.197,
+   "tol": 0.02,
+   "unit": "m"
+  }
+ }
+}

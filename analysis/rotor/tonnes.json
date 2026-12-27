@@ -1,0 +1,171 @@
+[
+ {
+  "change": "as drawn",
+  "settings": {},
+  "one_bearing_t": 32.66,
+  "blade_stud_MPa_per_kN": 0.0817,
+  "hub_stud_peak_MPa": 701.4,
+  "lip_peak_MPa": 342.6,
+  "nose_peak_MPa": 416.0,
+  "roller_end_load_over_mean": 1.21,
+  "static_factor": 1.29,
+  "joints_closed_at_ultimate": [
+   0.9,
+   0.54,
+   1.0,
+   0.93
+  ]
+ },
+ {
+  "change": "nut ring 60 mm shorter",
+  "settings": {
+   "sleeve_l": 240
+  },
+  "one_bearing_t": 31.53,
+  "blade_stud_MPa_per_kN": 0.0936,
+  "hub_stud_peak_MPa": 702.4,
+  "lip_peak_MPa": 343.8,
+  "nose_peak_MPa": 420.3,
+  "roller_end_load_over_mean": 1.17,
+  "static_factor": 1.34,
+  "joints_closed_at_ultimate": [
+   0.85,
+   0.54,
+   1.0,
+   0.87
+  ]
+ },
+ {
+  "change": "nut ring 50 mm narrower",
+  "settings": {
+   "collar_ri": 2490
+  },
+  "one_bearing_t": 30.83,
+  "blade_stud_MPa_per_kN": 0.0916,
+  "hub_stud_peak_MPa": 701.5,
+  "lip_peak_MPa": 343.1,
+  "nose_peak_MPa": 417.5,
+  "roller_end_load_over_mean": 1.19,
+  "static_factor": 1.32,
+  "joints_closed_at_ultimate": [
+   0.9,
+   0.54,
+   1.0,
+   0.87
+  ]
+ },
+ {
+  "change": "no nut ring, loose sleeves",
+  "settings": {
+   "collar_w": 0
+  },
+  "one_bearing_t": 27.01,
+  "blade_stud_MPa_per_kN": 0.1259,
+  "hub_stud_peak_MPa": 702.7,
+  "lip_peak_MPa": 352.8,
+  "nose_peak_MPa": 456.1,
+  "roller_end_load_over_mean": 1.03,
+  "static_factor": 1.52,
+  "joints_closed_at_ultimate": [
+   0.85,
+   0.54,
+   0.82,
+   0.56
+  ]
+ },
+ {
+  "change": "upper lip 25 mm thinner",
+  "settings": {
+   "lip_h": 130
+  },
+  "one_bearing_t": 31.16,
+  "blade_stud_MPa_per_kN": 0.0832,
+  "hub_stud_peak_MPa": 705.2,
+  "lip_peak_MPa": 426.1,
+  "nose_peak_MPa": 415.4,
+  "roller_end_load_over_mean": 1.27,
+  "static_factor": 1.23,
+  "joints_closed_at_ultimate": [
+   0.8,
+   0.51,
+   1.0,
+   0.87
+  ]
+ },
+ {
+  "change": "nose 20 mm thinner",
+  "settings": {
+   "nose_h": 90
+  },
+  "one_bearing_t": 31.57,
+  "blade_stud_MPa_per_kN": 0.0842,
+  "hub_stud_peak_MPa": 703.5,
+  "lip_peak_MPa": 344.3,
+  "nose_peak_MPa": 505.5,
+  "roller_end_load_over_mean": 1.16,
+  "static_factor": 1.35,
+  "joints_closed_at_ultimate": [
+   0.85,
+   0.51,
+   1.0,
+   0.87
+  ]
+ },
+ {
+  "change": "25 mm less steel outside the outer bolts",
+  "settings": {
+   "hub_edge": 55
+  },
+  "one_bearing_t": 31.04,
+  "blade_stud_MPa_per_kN": 0.082,
+  "hub_stud_peak_MPa": 734.9,
+  "lip_peak_MPa": 361.0,
+  "nose_peak_MPa": 422.0,
+  "roller_end_load_over_mean": 1.33,
+  "static_factor": 1.18,
+  "joints_closed_at_ultimate": [
+   0.52,
+   0.42,
+   1.0,
+   0.93
+  ]
+ },
+ {
+  "change": "stiffener plate 45 mm, as first drawn",
+  "settings": {
+   "plate_t": 45
+  },
+  "one_bearing_t": 36.71,
+  "blade_stud_MPa_per_kN": 0.0794,
+  "hub_stud_peak_MPa": 701.3,
+  "lip_peak_MPa": 341.5,
+  "nose_peak_MPa": 423.6,
+  "roller_end_load_over_mean": 1.23,
+  "static_factor": 1.27,
+  "joints_closed_at_ultimate": [
+   0.9,
+   0.54,
+   0.94,
+   1.0
+  ]
+ },
+ {
+  "change": "rollers 60 instead of 70 mm",
+  "settings": {
+   "roller_d": 60
+  },
+  "one_bearing_t": 31.35,
+  "blade_stud_MPa_per_kN": 0.0826,
+  "hub_stud_peak_MPa": 701.4,
+  "lip_peak_MPa": 330.5,
+  "nose_peak_MPa": 392.0,
+  "roller_end_load_over_mean": 1.2,
+  "static_factor": 1.11,
+  "joints_closed_at_ultimate": [
+   0.9,
+   0.56,
+   1.0,
+   0.93
+  ]
+ }
+]

@@ -1,0 +1,84 @@
+{
+ "what": "a tapped hole straight into the skin of the hub",
+ "places_asked": 538,
+ "places_that_live_25_years": 229,
+ "share_percent": 43,
+ "places_that_live_with_a_smooth_rim": 328,
+ "worst_use": 2.05,
+ "median_use": 1.05,
+ "rule": "hole rim: sum of both pulls, less twice their difference (Kirsch, flat plate, hole small against the wall); swings as in hub_post.py, no notch relief counted",
+ "named_places": {
+  "core plug, front (through, 120 mm)": {
+   "x_mm": -3300,
+   "y_mm": 420,
+   "fatigue_use_at_the_rim": 1.0,
+   "fatigue_use_if_the_rim_is_smooth": 0.85,
+   "gust_MPa_at_the_rim": 277,
+   "worst_side": "outside",
+   "verdict": "lives only with a smooth machined rim, no thread"
+  },
+  "core plug, rear (through, 120 mm)": {
+   "x_mm": 1900,
+   "y_mm": 900,
+   "fatigue_use_at_the_rim": 1.17,
+   "fatigue_use_if_the_rim_is_smooth": 1.0,
+   "gust_MPa_at_the_rim": 303,
+   "worst_side": "inside",
+   "verdict": "lives only with a smooth machined rim, no thread"
+  },
+  "drain, middle (through, 60 mm)": {
+   "x_mm": -200,
+   "y_mm": 0,
+   "fatigue_use_at_the_rim": 0.76,
+   "fatigue_use_if_the_rim_is_smooth": 0.64,
+   "gust_MPa_at_the_rim": 196,
+   "worst_side": "outside",
+   "verdict": "lives"
+  },
+  "drain, rear (through, 60 mm)": {
+   "x_mm": 2850,
+   "y_mm": 0,
+   "fatigue_use_at_the_rim": 0.75,
+   "fatigue_use_if_the_rim_is_smooth": 0.64,
+   "gust_MPa_at_the_rim": 186,
+   "worst_side": "outside",
+   "verdict": "lives"
+  },
+  "spinner strut foot, front (tapped M20)": {
+   "x_mm": -2850,
+   "y_mm": 388,
+   "fatigue_use_at_the_rim": 0.96,
+   "fatigue_use_if_the_rim_is_smooth": 0.82,
+   "gust_MPa_at_the_rim": 310,
+   "worst_side": "outside",
+   "verdict": "lives"
+  },
+  "spinner strut foot, rear (tapped M20)": {
+   "x_mm": 2350,
+   "y_mm": 388,
+   "fatigue_use_at_the_rim": 0.9,
+   "fatigue_use_if_the_rim_is_smooth": 0.76,
+   "gust_MPa_at_the_rim": 228,
+   "worst_side": "outside",
+   "verdict": "lives"
+  },
+  "a better place for a core plug": {
+   "x_mm": -1000,
+   "y_mm": 0,
+   "fatigue_use_at_the_rim": 0.73,
+   "fatigue_use_if_the_rim_is_smooth": 0.62,
+   "gust_MPa_at_the_rim": 204,
+   "worst_side": "inside",
+   "verdict": "lives"
+  },
+  "and a second": {
+   "x_mm": -2400,
+   "y_mm": 0,
+   "fatigue_use_at_the_rim": 0.78,
+   "fatigue_use_if_the_rim_is_smooth": 0.66,
+   "gust_MPa_at_the_rim": 307,
+   "worst_side": "outside",
+   "verdict": "lives"
+  }
+ }
+}

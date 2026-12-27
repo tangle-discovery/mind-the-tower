@@ -1,0 +1,132 @@
+{
+ "note": "written by drive_check.py; forces N, lengths mm, stresses MPa",
+ "scale": 1,
+ "solver_check_pipe": 1.0,
+ "a_nose_root": {
+  "case": "OpenFAST gust/ecd_10.66_n_az0",
+  "moment_Nm": 127400000.0,
+  "bending_and_thrust_MPa": 82.29,
+  "front_row_force_N": 25580000.0,
+  "moment_in_front_of_the_shoulder_Nm": 101000000.0,
+  "bending_and_clamp_there_MPa": 121.0,
+  "shoulder_push_N": 65740000.0,
+  "shoulder_pressure_MPa": 108.9,
+  "as_drawn": {
+   "corner_under_cone_2_MPa": 402.0,
+   "foot_of_the_flare_MPa": 85.99,
+   "corner_at_the_flange_MPa": 43.26,
+   "corner_in_the_bore_MPa": 125.9
+  },
+  "bore_and_corner_as_before": {
+   "corner_under_cone_2_MPa": 952.9,
+   "foot_of_the_flare_MPa": 145.0,
+   "corner_at_the_flange_MPa": 53.85,
+   "corner_in_the_bore_MPa": 438.0
+  },
+  "allowed_MPa": "200: EN 1563 gives 220 MPa proof stress at 60 to 200 mm wall, over 1.1, as in analysis/rotor/hub_post.py. A corner peak may pass it once, but then has to be checked for fatigue"
+ },
+ "b_front_ring": {
+  "least": {
+   "tight_mm": 1.0,
+   "pressure_MPa": 0.8931,
+   "ring_hoop_MPa": -33.98,
+   "hold_N": 103800.0
+  },
+  "most": {
+   "tight_mm": 1.4,
+   "pressure_MPa": 1.25,
+   "ring_hoop_MPa": -47.58,
+   "hold_N": 145400.0
+  },
+  "least_shaft_10K_warmer": {
+   "tight_mm": 0.5423,
+   "pressure_MPa": 0.4843,
+   "ring_hoop_MPa": -18.43,
+   "hold_N": 56320.0
+  },
+  "weight_carried_N": 18470.0,
+  "cover_screws_clamp_N": 2266000.0
+ },
+ "c_clamp_ring": {
+  "studs": 72,
+  "pull_each_N": 969200.0,
+  "pitch_mm": 119.3,
+  "pull_all_N": 69780000.0,
+  "on_cone_at_tightening_N": 38420000.0,
+  "on_cone_after_20_percent_loss_N": 30730000.0,
+  "front_row_push_N": {
+   "extreme_turbulence": 24090000.0,
+   "gust": 28490000.0,
+   "gust_and_nose_20K_warmer": 30300000.0
+  },
+  "spare": 1.014,
+  "bending_by_hand_MPa": 212.9,
+  "before_MPa": "783: 95 mm thick, 44 studs, no foot on the nose end; from the drawing N-201",
+  "thread_shear_nose_MPa": 81.15,
+  "foot_on_nose_MPa": 88.93,
+  "fe": {
+   "on_cone_share": 0.5516,
+   "by_hand_share": 0.5505,
+   "middle_of_push_on_cone_r": 1455.0,
+   "middle_of_push_on_nose_r": 1259.0,
+   "radial_bending_at_studs_MPa": 157.8,
+   "peak_mises_away_from_feet_MPa": 142.9,
+   "seal_land_radius_change_mm": [
+    0.03537,
+    0.09251
+   ]
+  }
+ },
+ "d_hub_studs": {
+  "84 studs": {
+   "drawn": false,
+   "circle_mm": 4200,
+   "pitch_mm": 157.1,
+   "pitch_over_d": 2.454,
+   "pull_each_N": 1761000.0,
+   "pull_all_N": 147900000.0,
+   "wall_hole_to_bore_mm": 72.0,
+   "wall_hole_to_seat_circle_mm": 78.0,
+   "hole_end_to_front_ring_mm": 103.1,
+   "hole_end_to_seat_mm": 181.1,
+   "fe_radius_change_mm": {
+    "at_hub_face": 0.07035,
+    "front_ring_start": 0.02375,
+    "seat_front_edge": 0.005951,
+    "seat_middle": -0.01669,
+    "seat_back_edge": -0.01915
+   },
+   "seat_taper_mm": 0.0251,
+   "fit_tight_mm_on_diameter": [
+    1.88,
+    2.319
+   ],
+   "waves_stud_to_stud_left_at_seat": 0.0007144
+  },
+  "108 studs": {
+   "drawn": true,
+   "circle_mm": 4200,
+   "pitch_mm": 122.2,
+   "pitch_over_d": 1.909,
+   "pull_each_N": 1761000.0,
+   "pull_all_N": 190200000.0,
+   "wall_hole_to_bore_mm": 72.0,
+   "wall_hole_to_seat_circle_mm": 78.0,
+   "hole_end_to_front_ring_mm": 103.1,
+   "hole_end_to_seat_mm": 181.1,
+   "fe_radius_change_mm": {
+    "at_hub_face": 0.08989,
+    "front_ring_start": 0.03102,
+    "seat_front_edge": 0.007947,
+    "seat_middle": -0.02139,
+    "seat_back_edge": -0.02465
+   },
+   "seat_taper_mm": 0.03256,
+   "fit_tight_mm_on_diameter": [
+    1.88,
+    2.319
+   ],
+   "waves_stud_to_stud_left_at_seat": 9.018e-05
+  }
+ }
+}

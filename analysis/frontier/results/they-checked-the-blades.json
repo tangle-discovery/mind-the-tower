@@ -1,0 +1,140 @@
+{
+ "id": "they-checked-the-blades",
+ "verdict": "cannot say",
+ "number": 2.6,
+ "unit": "times as far: the sway of the nacelle when the tower's swing has slowed to 0.12 Hz",
+ "says": "Soften our tower as a growing crack does, until its own swing has slowed to the beat of the rotor. The nacelle then sways 2.6 times as far, but it shakes no harder: an alarm that feels shaking, set half as high again as a usual day, stays silent. The seconds of the swing tell the tale, and late: with a fifth of the foot weld cracked right through it is only 2.4 to 2.7 percent slower, and on an ordinary day at 11 m/s she falls with 52 percent gone. Look for the crack at the first wrong second, not at the blades.",
+ "why_this_test": "Soften the tower step by step and see when the nacelle shakes more; beside it, how much softness a real crack gives.",
+ "run": "short version",
+ "inputs": {
+  "wind_m_s": 11,
+  "foot": {
+   "radius_m": 5,
+   "wall_mm": 41.058
+  },
+  "steel_MPa": 355,
+  "foot_moment_that_day_MNm": 278
+ },
+ "assumed": [
+  "a slit through the wall on the pulled side, no stiffening from the flange",
+  "shape factor for thin pipes used beyond its range (radius over wall 20), and doubled as a second guess",
+  "the whole tower softened evenly in the running model",
+  "blades 0.3 degrees apart in pitch"
+ ],
+ "missing": "A crack that opens and shuts: our tower goes soft evenly, and what set their alarm off we cannot see.",
+ "would_change_it": "The alarm records of the tower that fell, with the time between swings read from them.",
+ "numbers": {
+  "whole": {
+   "V": 11,
+   "stopped": false,
+   "f1_Hz": 0.172,
+   "rpm": 7.32,
+   "sway_wind_cm": 27.2,
+   "sway_side_cm": 9.98,
+   "swing_s": 7.14,
+   "felt_rms_g": 0.0162,
+   "felt_peak_g": 0.0471
+  },
+  "softer": [
+   {
+    "V": 11,
+    "stopped": false,
+    "f1_Hz": 0.162,
+    "rpm": 7.3,
+    "sway_wind_cm": 31.2,
+    "sway_side_cm": 9.15,
+    "swing_s": 8,
+    "felt_rms_g": 0.0156,
+    "felt_peak_g": 0.0442
+   },
+   {
+    "V": 11,
+    "stopped": false,
+    "f1_Hz": 0.142,
+    "rpm": 7.34,
+    "sway_wind_cm": 47.9,
+    "sway_side_cm": 11.1,
+    "swing_s": 9.52,
+    "felt_rms_g": 0.0152,
+    "felt_peak_g": 0.0455
+   },
+   {
+    "V": 11,
+    "stopped": false,
+    "f1_Hz": 0.122,
+    "rpm": 7.31,
+    "sway_wind_cm": 71.5,
+    "sway_side_cm": 29.7,
+    "swing_s": 15.4,
+    "felt_rms_g": 0.0161,
+    "felt_peak_g": 0.0455
+   }
+  ],
+  "crack": [
+   {
+    "share_of_the_round": 0.05,
+    "note_kept_percent": [
+     99.9,
+     99.9
+    ],
+    "still_holds_MNm": 1340
+   },
+   {
+    "share_of_the_round": 0.1,
+    "note_kept_percent": [
+     99.6,
+     99.6
+    ],
+    "still_holds_MNm": 1210
+   },
+   {
+    "share_of_the_round": 0.2,
+    "note_kept_percent": [
+     97.6,
+     97.3
+    ],
+    "still_holds_MNm": 958
+   },
+   {
+    "share_of_the_round": 0.3,
+    "note_kept_percent": [
+     92.5,
+     91
+    ],
+    "still_holds_MNm": 709
+   },
+   {
+    "share_of_the_round": 0.4,
+    "note_kept_percent": [
+     82.9,
+     79.1
+    ],
+    "still_holds_MNm": 486
+   },
+   {
+    "share_of_the_round": 0.5,
+    "note_kept_percent": [
+     69.3,
+     63.6
+    ],
+    "still_holds_MNm": 302
+   }
+  ],
+  "falls_at_share": 0.515,
+  "note_kept_when_it_falls_percent": [
+   67.1,
+   61.2
+  ],
+  "alarm_at_felt_g": 0.0243,
+  "shakes_most_at_Hz": 0.122
+ },
+ "file": "analysis/frontier/days.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "5693ff4ccff4"
+}

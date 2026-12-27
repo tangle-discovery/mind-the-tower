@@ -1,0 +1,48 @@
+{
+ "id": "sensor-that-kept-breaking",
+ "verdict": "agrees",
+ "number": 88.935,
+ "unit": "kg of steel gone when the shaft has slid 3 mm",
+ "says": "Our shaft can only slide back by as much as rings and rollers have lost. For a sensor 3 mm away to be rubbed, 2.1 mm of steel must be gone from the front bearing, 89 kg of it. The squeeze that holds the pair tight is used up after 0.12 mm, a 25th of that way. So a sensor rubbed twice is not an early sign, it is a late one, and the first thing to ask is where the 89 kg went.",
+ "why_this_test": "Is the rubbed sensor an early sign or a late one?",
+ "inputs": {
+  "contact_angle_deg": 45.0,
+  "pitch_circle_mm": 3400,
+  "roller_length_mm": 500,
+  "preload_squeeze_mm": 0.12
+ },
+ "assumed": [
+  "a sensor 3 mm from the shaft: we draw none",
+  "wear even round the ring, rings and rollers together"
+ ],
+ "would_change_it": "Wear on one side only: then the shaft tilts before it slides.",
+ "numbers": {
+  "slide_mm": [
+   1.0,
+   2.0,
+   3.0,
+   5.0
+  ],
+  "steel_lost_mm": [
+   0.70711,
+   1.4142,
+   2.1213,
+   3.5355
+  ],
+  "steel_lost_kg": [
+   29.645,
+   59.29,
+   88.935,
+   148.23
+  ]
+ },
+ "file": "analysis/frontier/touch.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "1b3d4cc3b249"
+}

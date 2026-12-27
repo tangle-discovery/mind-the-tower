@@ -1,0 +1,80 @@
+{
+ "id": "wake-has-a-good-side",
+ "verdict": "agrees",
+ "number": 1.97,
+ "unit": "times the life of the front bearing with the wake on the falling side against the rising side",
+ "says": "With a neighbour's wake over half our rotor at 9 m/s, the hub is 100 kN lighter when it covers the side where blades fall. The front bearing then lives 1.97 times and the rear one 1.81 times as long as with the wake on the rising side. The good side is where they said.",
+ "why_this_test": "A wake of 40 percent over one half of the rotor, edge blurred over 16 m, two seeds of 300 s, the same air each time.",
+ "inputs": {
+  "wind_m_s": 9,
+  "falling_side_is_y": "negative, right looking downwind"
+ },
+ "assumed": [
+  "the wake is a flat step with no extra turbulence",
+  "the drawn pair and the report's layout both tried"
+ ],
+ "would_change_it": "A wake that wanders: then both sides get both.",
+ "numbers": {
+  "no_wake": {
+   "lift_on_hub_kN": -2680,
+   "side_push_kN": -12.4,
+   "tilt_MNm": 0.0644,
+   "yaw_MNm": 0.69,
+   "wear_front": 10500000000000000000,
+   "wear_rear": 4520000000000000000,
+   "wear_front_report": 516000000000000000000,
+   "wear_rear_report": 616000000000000000000
+  },
+  "wake_where_blades_fall": {
+   "lift_on_hub_kN": -2630,
+   "side_push_kN": -18.8,
+   "tilt_MNm": 1.63,
+   "yaw_MNm": -12.4,
+   "wear_front": 9380000000000000000,
+   "wear_rear": 4740000000000000000,
+   "wear_front_report": 563000000000000000000,
+   "wear_rear_report": 635000000000000000000
+  },
+  "wake_where_blades_rise": {
+   "lift_on_hub_kN": -2730,
+   "side_push_kN": 2.09,
+   "tilt_MNm": -4.07,
+   "yaw_MNm": 14.1,
+   "wear_front": 18500000000000000000,
+   "wear_rear": 8590000000000000000,
+   "wear_front_report": 1.24e+21,
+   "wear_rear_report": 1.3e+21
+  },
+  "life_against_no_wake": {
+   "front": {
+    "falls": 1.12,
+    "rises": 0.568,
+    "falling_over_rising": 1.97
+   },
+   "rear": {
+    "falls": 0.954,
+    "rises": 0.526,
+    "falling_over_rising": 1.81
+   },
+   "front_report": {
+    "falls": 0.917,
+    "rises": 0.415,
+    "falling_over_rising": 2.21
+   },
+   "rear_report": {
+    "falls": 0.969,
+    "rises": 0.475,
+    "falling_over_rising": 2.04
+   }
+  }
+ },
+ "file": "analysis/frontier/bearings.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "065403a85f07"
+}

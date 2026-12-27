@@ -1,0 +1,1290 @@
+{
+ "about": "The order of taking apart: build.json walked backwards. m.open(t) moves by take, way (metres) and frame; one piece moves by the sum of all steps that take it. Words: say first, then go (which bolts let go), hold (what must hold it meanwhile), reach (what this step hid or shows). Tonnes are from build.json, calculated there.",
+ "steps": [
+  {
+   "id": "blade_3",
+   "phase": "at sea",
+   "name": "Blade 3 comes off first",
+   "tonnes": 135,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "analysis/support/lift.py: 75 t of blade as drawn and 60 t of lifting yoke, the yoke assumed",
+   "take": [
+    {
+     "sub": "blade",
+     "copy": 2
+    }
+   ],
+   "way": [
+    0,
+    0,
+    34
+   ],
+   "frame": "BLADE",
+   "on": {
+    "sub": "blade",
+    "match": "blade_stud_m48",
+    "copy": 2
+   },
+   "say": "{t} tonnes hang on the hook, and only {v:blade_t} of them are blade. The rest is the yoke that holds it.",
+   "go": "{count:blade_nut_m48/3} nuts, in the hub, every second one first. The crane must carry the blade before the last half goes.",
+   "hold": "Eight pins through the brake disc. They keep the rotor from turning until the last nut is off.",
+   "reach": "With the blade on, nobody ever sees the 160 threads in its root again.",
+   "src": "build.json, step blade_3",
+   "size": 230,
+   "from": [
+    -0.8,
+    -0.55,
+    0.1
+   ],
+   "t0": 0.0,
+   "t1": 0.0411,
+   "by": {
+    "blade_stud_m48": "said as nuts"
+   }
+  },
+  {
+   "id": "blade_2",
+   "phase": "at sea",
+   "name": "Blade 2 comes off",
+   "tonnes": 135,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "analysis/support/lift.py: 75 t of blade as drawn and 60 t of lifting yoke, the yoke assumed",
+   "take": [
+    {
+     "sub": "blade",
+     "copy": 1
+    }
+   ],
+   "way": [
+    0,
+    0,
+    34
+   ],
+   "frame": "BLADE",
+   "on": {
+    "sub": "blade",
+    "match": "blade_stud_m48",
+    "copy": 1
+   },
+   "say": "One blade held level pulls the rotor round harder than full power does. The first lock we drew would have sheared.",
+   "go": "{count:blade_nut_m48/3} nuts again. Between two blades the hub is turned 120 degrees, so that each one leaves level.",
+   "hold": "Eight pins in the brake disc, five metres out. We had drawn two at the shaft, where the lever is half as long: 3.4 times too much for their screws.",
+   "reach": "In the root: {count:root_insert/3} steel inserts, each 624 mm deep in the glass. Nobody can take one out by hand.",
+   "src": "build.json, step blade_2",
+   "size": 230,
+   "from": [
+    -0.8,
+    -0.55,
+    0.1
+   ],
+   "t0": 0.0411,
+   "t1": 0.06849,
+   "by": {
+    "blade_stud_m48": "said as nuts"
+   }
+  },
+  {
+   "id": "blade_1",
+   "phase": "at sea",
+   "name": "Blade 1 comes off",
+   "tonnes": 135,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "analysis/support/lift.py: 75 t of blade as drawn and 60 t of lifting yoke, the yoke assumed",
+   "take": [
+    {
+     "sub": "blade",
+     "copy": 0
+    }
+   ],
+   "way": [
+    0,
+    0,
+    34
+   ],
+   "frame": "BLADE",
+   "on": {
+    "sub": "blade",
+    "match": "blade_stud_m48",
+    "copy": 0
+   },
+   "say": "The blade hangs still. It is the hub that sways: in waves of one metre up to 28 cm each way.",
+   "go": "The last {count:blade_nut_m48/3}. The holes give each stud 2 mm of play, no more.",
+   "hold": "The pins, and ropes. One crew at sea used eight ropes to hold a blade in the wind.",
+   "reach": "The holes for the blade bolts, once the blade is on.",
+   "src": "build.json, step blade_1",
+   "size": 230,
+   "from": [
+    -0.8,
+    -0.55,
+    0.1
+   ],
+   "t0": 0.06849,
+   "t1": 0.09589,
+   "by": {
+    "blade_stud_m48": "said as nuts"
+   }
+  },
+  {
+   "id": "nacelle",
+   "phase": "at sea",
+   "name": "The nacelle, in one piece",
+   "tonnes": 1087,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "analysis/support/lift.py",
+   "take": [
+    {
+     "sub": [
+      "hub",
+      "blade",
+      "main_bearing",
+      "gen_rotor",
+      "stator",
+      "bedplate",
+      "electrical",
+      "cooling",
+      "services",
+      "access",
+      "cover"
+     ]
+    },
+    {
+     "sub": "tower",
+     "match": "^(hv_cable|earth_lead|control_cable)$"
+    }
+   ],
+   "way": [
+    0,
+    0,
+    17
+   ],
+   "frame": "WORLD",
+   "on": {
+    "sub": "bedplate",
+    "match": "tower_stud$"
+   },
+   "say": "{t} tonnes in one lift. This one number picks the ship.",
+   "go": "The cables down the tower come loose first. Then {count:tower_stud} nuts, wider than a palm, from below: the fitters stand under the machine, in the tower.",
+   "hold": "The crane takes the full weight before the last nut goes. The ship cannot leave halfway.",
+   "reach": "The nuts sit under the brake disc. From above nobody can reach them.",
+   "src": "build.json, step nacelle, yaw_bolt",
+   "size": 60,
+   "from": [
+    -0.35,
+    -0.92,
+    0.12
+   ],
+   "t0": 0.09589,
+   "t1": 0.15068
+  },
+  {
+   "id": "tower_upper",
+   "phase": "at sea",
+   "name": "The upper half of the tower",
+   "tonnes": 648,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "analysis/support/lift.py",
+   "take": [
+    {
+     "sub": [
+      "hub",
+      "blade",
+      "main_bearing",
+      "gen_rotor",
+      "stator",
+      "bedplate",
+      "electrical",
+      "cooling",
+      "services",
+      "access",
+      "cover"
+     ]
+    },
+    {
+     "sub": "tower",
+     "match": "^(hv_cable|earth_lead|control_cable)$"
+    },
+    {
+     "sub": "tower",
+     "z": [
+      67.02,
+      999
+     ],
+     "not": "^(hv_cable|earth_lead|control_cable)$"
+    }
+   ],
+   "way": [
+    0,
+    0,
+    14
+   ],
+   "frame": "WORLD",
+   "on": {
+    "sub": "tower",
+    "match": "joint_stud",
+    "z": [
+     66,
+     68
+    ]
+   },
+   "say": "Without the nacelle on top a steady wind of 15 m/s can make this tube swing half a metre by itself.",
+   "go": "{v:flange.F3.n} nuts at 67 m, inside.",
+   "hold": "The 35 tonne damper block is tied up first. Loose, it would swing on the hook.",
+   "reach": "The nuts are inside the wall. From outside there is only a seam.",
+   "src": "build.json, step tower_upper, tower_mid_bolt",
+   "size": 120,
+   "from": [
+    -0.35,
+    -0.92,
+    0.1
+   ],
+   "t0": 0.15068,
+   "t1": 0.19178,
+   "by": {
+    "joint_stud": "said as the count of flange F3"
+   }
+  },
+  {
+   "id": "tower_lower",
+   "phase": "at sea",
+   "name": "The lower half of the tower",
+   "tonnes": 690,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "analysis/support/lift.py",
+   "take": [
+    {
+     "sub": [
+      "hub",
+      "blade",
+      "main_bearing",
+      "gen_rotor",
+      "stator",
+      "bedplate",
+      "electrical",
+      "cooling",
+      "services",
+      "access",
+      "cover"
+     ]
+    },
+    {
+     "sub": "tower",
+     "match": "^(hv_cable|earth_lead|control_cable)$"
+    },
+    {
+     "sub": "tower",
+     "z": [
+      67.02,
+      999
+     ],
+     "not": "^(hv_cable|earth_lead|control_cable)$"
+    },
+    {
+     "sub": "tower",
+     "z": [
+      15.02,
+      67.02
+     ]
+    }
+   ],
+   "way": [
+    0,
+    0,
+    14
+   ],
+   "frame": "WORLD",
+   "on": {
+    "sub": "tower",
+    "match": "joint_stud",
+    "z": [
+     14,
+     16
+    ]
+   },
+   "say": "The wind pushes 135 m above this joint. Down here all of that becomes a pull on the bolts of one side.",
+   "go": "{v:flange.F1_tower_base.n} nuts, dry. A tower in Sweden fell because its nuts had been wet.",
+   "hold": "The bolts themselves, and soon. The maker of that tower allowed seven days between the first pull and the last. It stood about three weeks.",
+   "reach": "The gap between the flanges can only be measured before the first pull. After that the bolts hide it.",
+   "src": "build.json, step tower_lower, tower_base_bolt; knowledge row wet-nut-lemnhult",
+   "size": 110,
+   "from": [
+    -0.35,
+    -0.92,
+    0.1
+   ],
+   "t0": 0.19178,
+   "t1": 0.22603,
+   "by": {
+    "joint_stud": "said as the count of flange F1"
+   }
+  },
+  {
+   "id": "tp",
+   "phase": "at sea",
+   "name": "The yellow piece",
+   "tonnes": 290,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "analysis/support/lift.py",
+   "take": [
+    {
+     "sub": [
+      "hub",
+      "blade",
+      "main_bearing",
+      "gen_rotor",
+      "stator",
+      "bedplate",
+      "electrical",
+      "cooling",
+      "services",
+      "access",
+      "cover"
+     ]
+    },
+    {
+     "sub": "tower",
+     "match": "^(hv_cable|earth_lead|control_cable)$"
+    },
+    {
+     "sub": "tower",
+     "z": [
+      67.02,
+      999
+     ],
+     "not": "^(hv_cable|earth_lead|control_cable)$"
+    },
+    {
+     "sub": "tower",
+     "z": [
+      15.02,
+      67.02
+     ]
+    },
+    {
+     "sub": "foundation",
+     "not": "^(pile_|driving_shoe|penetration_|soil_scratch|lifting_trunnion|f0_|marine_growth_pile|marine_growth_soft|sea_bed|soil_plug|scour_|cable_mattress|array_cable|cable_outer_serving|cable_bend)"
+    }
+   ],
+   "way": [
+    0,
+    0,
+    13
+   ],
+   "frame": "WORLD",
+   "on": {
+    "sub": "foundation",
+    "match": "f0_stud_m80"
+   },
+   "say": "The joint sits 5 m above the sea, and a steel skirt hides it from everybody outside.",
+   "go": "The two sea cables hang in it and must be let go first. Then {count:f0_nut/2} nuts, the thickest on the machine. The platform for that work hangs from the piece itself.",
+   "hold": "The skirt guides it for the last 8 metres. Nothing else does.",
+   "reach": "The air in there is tested for gas before a man goes down.",
+   "src": "build.json, step tp_set, tp_bolt",
+   "size": 70,
+   "from": [
+    -0.35,
+    -0.92,
+    0.12
+   ],
+   "t0": 0.22603,
+   "t1": 0.26027,
+   "by": {
+    "f0_stud_m80": "said as nuts"
+   }
+  },
+  {
+   "id": "sand",
+   "phase": "at sea",
+   "name": "The sea bed is taken away",
+   "tonnes": null,
+   "tonnes_kind": "",
+   "tonnes_from": "",
+   "take": [
+    {
+     "sub": "foundation",
+     "match": "^(sea_bed|soil_plug|scour_|cable_mattress)"
+    }
+   ],
+   "way": [
+    0,
+    0,
+    -47
+   ],
+   "frame": "WORLD",
+   "on": {
+    "sub": "foundation",
+    "match": "driving_shoe"
+   },
+   "say": "More of the pile stands in the sand than in the water: 45 m against 30.",
+   "go": "No bolt at all. Sand on both sides of the wall, that is the whole joint.",
+   "hold": "Friction, and sand that will not move aside.",
+   "reach": "Nobody has seen this foot since the day it went in.",
+   "src": "machine.json, analysis/support",
+   "size": 120,
+   "from": [
+    -0.35,
+    -0.92,
+    0.06
+   ],
+   "t0": 0.26027,
+   "t1": 0.28767
+  },
+  {
+   "id": "pile",
+   "phase": "at sea",
+   "name": "The pile",
+   "tonnes": 1621,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "analysis/support/lift.py",
+   "take": [],
+   "way": [
+    0,
+    0,
+    0
+   ],
+   "frame": "WORLD",
+   "on": {
+    "sub": "foundation",
+    "match": "driving_shoe"
+   },
+   "say": "{t} tonnes, the heaviest lift of all. It went in first and stays when everything else has gone.",
+   "go": "Nothing lets go here.",
+   "hold": "The sand.",
+   "reach": "How it comes out one day is not on file here.",
+   "src": "build.json, step pile_upend, pile_drive",
+   "size": 120,
+   "from": [
+    -0.35,
+    -0.92,
+    0.06
+   ],
+   "t0": 0.28767,
+   "t1": 0.30479
+  },
+  {
+   "id": "spinner",
+   "phase": "on the quay",
+   "name": "The nose cone",
+   "tonnes": null,
+   "tonnes_kind": "",
+   "tonnes_from": "",
+   "take": [
+    {
+     "sub": "hub",
+     "match": "^spinner"
+    }
+   ],
+   "way": [
+    -7,
+    0,
+    0
+   ],
+   "frame": "SHAFT",
+   "on": {
+    "sub": "hub",
+    "match": "^spinner"
+   },
+   "say": "It carries nothing. It keeps rain and salt out of the hub.",
+   "go": "{count:spinner_strut_bolt} bolts, on {count:spinner_strut} struts that stand on the iron.",
+   "hold": "",
+   "reach": "The {count:pitch_bearing_stud} nuts of the pitch bearings, outside on the hub. The shell leaves less room over most of them than the tool is high, so they get their last pull before it goes on.",
+   "src": "build.json, step q_spinner",
+   "size": 34,
+   "from": [
+    -0.6,
+    -0.78,
+    0.15
+   ],
+   "t0": 0.30479,
+   "t1": 0.32877
+  },
+  {
+   "id": "hub",
+   "phase": "on the quay",
+   "name": "The hub",
+   "tonnes": 291,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "build.json, step q_hub_on",
+   "take": [
+    {
+     "sub": "hub"
+    },
+    {
+     "sub": "blade"
+    }
+   ],
+   "way": [
+    -9,
+    0,
+    0
+   ],
+   "frame": "SHAFT",
+   "on": {
+    "sub": "hub",
+    "match": "^hub_shaft_stud$"
+   },
+   "say": "One casting for three blades, with room to stand up inside.",
+   "go": "{count:hub_shaft_stud} nuts, reached from inside the hub, and {count:hub_power_tube_flange_bolt} small screws on the tube that feeds it. We had drawn 108 nuts at first, and no tool fitted between them.",
+   "hold": "The crane. The weight sits 4 m in front of the joint and wants to tip.",
+   "reach": "The front seal of the main bearing. Behind the hub nobody sees it.",
+   "src": "build.json, step q_hub_on; faults.md F24; machine/layout.py",
+   "size": 42,
+   "from": [
+    -0.45,
+    -0.88,
+    0.15
+   ],
+   "t0": 0.32877,
+   "t1": 0.36986
+  },
+  {
+   "id": "cover",
+   "phase": "in the nacelle hall",
+   "name": "The roof lifts off",
+   "tonnes": 17,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "cad/nacelle/parts.csv, the whole cover with ribs and deck",
+   "take": [
+    {
+     "sub": "cover",
+     "group": "cover_top"
+    },
+    {
+     "sub": "cooling",
+     "in": "NAC",
+     "z": [
+      10.1,
+      30
+     ]
+    }
+   ],
+   "way": [
+    0,
+    0,
+    13
+   ],
+   "frame": "NAC",
+   "on": {
+    "sub": "cover",
+    "match": "split_joint_bolt$"
+   },
+   "say": "It cannot come off before the water is out. The cooler up here is part of the loop.",
+   "go": "After the water, {count:split_joint_bolt} bolts along the seam, and {count:deck_leg_bolt} under the legs of the landing deck, which stand on the frame inside.",
+   "hold": "The lightning rods. Their cables to the yaw ring come off first, or they tear.",
+   "reach": "The skin is 9 millimetres thick, on a house fourteen metres long. With the roof on, the crane inside is the only one that reaches the machine.",
+   "src": "build.json, step n_cover; machine/parts/cover.py",
+   "size": 44,
+   "from": [
+    -0.25,
+    -0.9,
+    0.3
+   ],
+   "t0": 0.36986,
+   "t1": 0.41096
+  },
+  {
+   "id": "cover_low",
+   "phase": "in the nacelle hall",
+   "name": "The lower half of the house",
+   "tonnes": null,
+   "tonnes_kind": "",
+   "tonnes_from": "",
+   "take": [
+    {
+     "sub": "cover",
+     "not": "^$",
+     "group": "cover"
+    }
+   ],
+   "way": [
+    0,
+    0,
+    -11
+   ],
+   "frame": "NAC",
+   "on": {
+    "sub": "cover",
+    "match": "^cover_bracket_bolt"
+   },
+   "say": "It touches the machine through rubber only. That keeps the hum of the generator out of the skin.",
+   "go": "{count:cover_bracket_arm} brackets, each with a rubber block, and {count:sill_bracket} feet on the floor frame.",
+   "hold": "The floor beams, which stay.",
+   "reach": "",
+   "src": "machine/parts/cover.py",
+   "size": 44,
+   "from": [
+    -0.25,
+    -0.93,
+    -0.1
+   ],
+   "t0": 0.41096,
+   "t1": 0.43836
+  },
+  {
+   "id": "electrical",
+   "phase": "in the nacelle hall",
+   "name": "Converter and transformer",
+   "tonnes": null,
+   "tonnes_kind": "",
+   "tonnes_from": "",
+   "take": [
+    {
+     "sub": "electrical"
+    }
+   ],
+   "way": [
+    4,
+    -10,
+    2
+   ],
+   "frame": "NAC",
+   "on": {
+    "sub": "electrical",
+    "match": "^tank_cover$"
+   },
+   "say": "It sits up here so that only thin cables have to go down: 66 000 volts instead of 3300.",
+   "go": "The six big cables from the generator, and the water pipes. Then {count:vibration_mount} rubber feet, and {count:seismic_stay_foot} stays that hold the transformer when the tower shakes.",
+   "hold": "The rear frame. It hangs on the casting with {count:bedplate_bolt_m36} bolts.",
+   "reach": "The transformer is the last heavy piece behind the tower. It balances the rotor.",
+   "src": "build.json, step n_rear_frame",
+   "size": 40,
+   "from": [
+    -0.1,
+    -0.93,
+    0.3
+   ],
+   "t0": 0.43836,
+   "t1": 0.4726,
+   "by": {
+    "flange_bolt_m16": "said as the water pipes"
+   }
+  },
+  {
+   "id": "cooling",
+   "phase": "in the nacelle hall",
+   "name": "Pumps, pipes and the fans",
+   "tonnes": null,
+   "tonnes_kind": "",
+   "tonnes_from": "",
+   "take": [
+    {
+     "sub": "cooling",
+     "in": "NAC",
+     "z": [
+      -9,
+      10.1
+     ]
+    }
+   ],
+   "way": [
+    4,
+    11,
+    3
+   ],
+   "frame": "NAC",
+   "on": {
+    "sub": "cooling",
+    "match": "^pump_volute$"
+   },
+   "say": "1160 kilowatts of heat leave through these pipes at full power. That is 500 kettles on the boil.",
+   "go": "{count:flange_dn150} wide flanges at the generator and along the floor. The water went out before the roof came off, 1900 litres a minute until then.",
+   "hold": "Rubber clamps. A pipe on this machine is never held hard.",
+   "reach": "Air left in the highest bend stops the flow. That is why there is a vent there.",
+   "src": "analysis/nacelle/cooling.json, calculated",
+   "size": 40,
+   "from": [
+    0.1,
+    0.93,
+    0.3
+   ],
+   "t0": 0.4726,
+   "t1": 0.50342,
+   "by": {
+    "flange_bolt_m20": "said as wide flanges",
+    "flange_bolt_m16": "said as wide flanges"
+   }
+  },
+  {
+   "id": "services",
+   "phase": "in the nacelle hall",
+   "name": "Oil, grease and the fire bottles",
+   "tonnes": null,
+   "tonnes_kind": "",
+   "tonnes_from": "",
+   "take": [
+    {
+     "sub": "services"
+    }
+   ],
+   "way": [
+    -2,
+    11,
+    -2
+   ],
+   "frame": "NAC",
+   "on": {
+    "sub": "services",
+    "match": "^hydraulic_tank$"
+   },
+   "say": "Brakes, rotor lock and grease all start from this wall.",
+   "go": "Take the pressure off first. The accumulators still hold it when the pump has stopped. Then {count:strut_foot_bolt} bolts in the feet of the rails.",
+   "hold": "The wall rails.",
+   "reach": "",
+   "src": "machine/parts/services.py",
+   "size": 40,
+   "from": [
+    -0.1,
+    0.93,
+    0.25
+   ],
+   "t0": 0.50342,
+   "t1": 0.53082
+  },
+  {
+   "id": "access",
+   "phase": "in the nacelle hall",
+   "name": "The floor and its frame",
+   "tonnes": null,
+   "tonnes_kind": "",
+   "tonnes_from": "",
+   "take": [
+    {
+     "sub": "access"
+    }
+   ],
+   "way": [
+    13,
+    0,
+    -3
+   ],
+   "frame": "NAC",
+   "on": {
+    "sub": "access",
+    "match": "^bedplate_bolt_m36$"
+   },
+   "say": "The whole back of the house hangs on {count:bedplate_bolt_m36} bolts.",
+   "go": "{count:bedplate_bolt_m36} bolts, in four groups, into the side of the casting.",
+   "hold": "Until the transformer stands on it, the machine leans forward and the yaw bolts hold it.",
+   "reach": "From now on there is nothing left to stand on.",
+   "src": "build.json, step n_rear_frame; machine/layout.py",
+   "size": 44,
+   "from": [
+    0.2,
+    -0.9,
+    0.2
+   ],
+   "t0": 0.53082,
+   "t1": 0.56164
+  },
+  {
+   "id": "yaw_drives",
+   "phase": "in the nacelle hall",
+   "name": "Ten yaw drives",
+   "tonnes": 1.6,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "cad/nacelle/parts.csv, one drive",
+   "take": [
+    {
+     "sub": "bedplate",
+     "match": "^(yaw_pinion|tooth_grease|drive_(?!tray|supply|cable)|oil_|terminal_box_screw)"
+    }
+   ],
+   "way": [
+    0,
+    0,
+    4.2
+   ],
+   "frame": "NAC",
+   "on": {
+    "sub": "bedplate",
+    "match": "^drive_flange$"
+   },
+   "say": "Ten small motors turn 1300 tonnes, one degree every four seconds.",
+   "go": "{count:drive_flange_screw/10} screws each.",
+   "hold": "24 brakes on the disc below. Without them the wind would turn the house.",
+   "reach": "Set the play on the wrong tooth and one drive carries the load of ten.",
+   "src": "build.json, step n_yaw_drives; analysis/nacelle/joints.json",
+   "size": 20,
+   "from": [
+    0.3,
+    -0.88,
+    0.35
+   ],
+   "t0": 0.56164,
+   "t1": 0.58904
+  },
+  {
+   "id": "yaw_ring",
+   "phase": "in the nacelle hall",
+   "name": "The ring it turns on",
+   "tonnes": 33.7,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "cad/nacelle/parts.csv, ring, disc and brakes",
+   "take": [
+    {
+     "sub": "bedplate",
+     "match": "^(yaw_(outer|inner)_ring|yaw_ball|ball_spacer|yaw_seal|race_grease|yaw_brake_disc|disc_weld|tower_stud|caliper_|brake_|ring_main|hose_ferrule|dust_tray|spent_grease|grease_distributor|distributor_|yaw_grease|grease_line|lubricat|bracket_screw|twist_|yaw_ring_stud|stud_sleeve)"
+    }
+   ],
+   "way": [
+    0,
+    0,
+    -5
+   ],
+   "frame": "NAC",
+   "on": {
+    "sub": "bedplate",
+    "match": "^yaw_ball$"
+   },
+   "say": "{count:yaw_ball} steel balls, each as big as a grapefruit, carry everything above.",
+   "go": "{count:yaw_ring_stud} studs up into the casting, and {count:caliper_screw} screws of the brakes that grip the disc below.",
+   "hold": "A stand that does not give. On a soft one the ring takes a wave and the balls remember it.",
+   "reach": "The balls. Nobody sees them again without lifting the whole nacelle.",
+   "src": "build.json, step n_yaw_ring; analysis/nacelle/joints.json",
+   "size": 22,
+   "from": [
+    0.3,
+    -0.93,
+    -0.1
+   ],
+   "t0": 0.58904,
+   "t1": 0.62329
+  },
+  {
+   "id": "brake",
+   "phase": "in the nacelle hall",
+   "name": "The brake end is opened",
+   "tonnes": 8.1,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "cad/nacelle/parts.csv",
+   "take": [
+    {
+     "sub": "gen_rotor",
+     "match": "^(brake_disc|disc_|lock_bush|carrier_|labyrinth_|speed_tooth|tooth_band)"
+    },
+    {
+     "sub": "stator",
+     "match": "^(brake_|barring_|rotor_lock|lock_|valve_stem|valve_coil|accumulator_clamp|oil_filter|valve_block|manometer|panel_oil|hydraulic_)"
+    }
+   ],
+   "way": [
+    1.6,
+    0,
+    0
+   ],
+   "frame": "SHAFT",
+   "on": {
+    "sub": "gen_rotor",
+    "match": "^brake_disc_segment$"
+   },
+   "say": "From here on any turning makes voltage. Nobody can switch a magnet off.",
+   "go": "The {count:brake_disc_segment} pieces of the disc hang on {count:carrier_bolt} bolts, the six brakes on {count:brake_foot_bolt}. The eight lock pins are drawn last.",
+   "hold": "After the pins nothing keeps the drum from turning. So the three phases are shorted before a hand goes near them.",
+   "reach": "Now you can look through the air gap from end to end.",
+   "src": "build.json, step n_brake; machine/parts/gen_rotor.py",
+   "size": 22,
+   "from": [
+    0.55,
+    -0.8,
+    0.2
+   ],
+   "t0": 0.62329,
+   "t1": 0.65068
+  },
+  {
+   "id": "magnets",
+   "phase": "in the nacelle hall",
+   "name": "200 rows of magnets",
+   "tonnes": 0.1,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "cad/nacelle/parts.csv, one row",
+   "take": [
+    {
+     "sub": "gen_rotor",
+     "match": "^(magnet_block|magnet_cover|pole_carrier|pole_wedge|wedge_screw|pole_stop_aft|pole_stop_screw)$"
+    }
+   ],
+   "way": [
+    0,
+    0,
+    3.6
+   ],
+   "frame": "RADIAL",
+   "on": {
+    "sub": "gen_rotor",
+    "match": "^magnet_block$"
+   },
+   "say": "The magnets must leave before the stator can. One row weighs 100 kilos and is held with the force of 7 tonnes.",
+   "go": "A stop at the end of each row. Then the row is drawn out in a frame, along the slot.",
+   "hold": "Always two opposite rows, or the drum is pulled out of round.",
+   "reach": "With the magnets in, the drum grips the stator with 407 kN and pulls it sideways with 290 kN for every millimetre off centre.",
+   "src": "build.json, step n_magnets, n_stator_in",
+   "fan": true,
+   "size": 22,
+   "from": [
+    0.6,
+    -0.75,
+    0.25
+   ],
+   "t0": 0.65068,
+   "t1": 0.71233
+  },
+  {
+   "id": "bedplate",
+   "phase": "in the nacelle hall",
+   "name": "The great casting",
+   "tonnes": 166,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "cad/nacelle/parts.csv",
+   "take": [
+    {
+     "sub": [
+      "main_bearing",
+      "gen_rotor",
+      "stator",
+      "hub",
+      "blade"
+     ]
+    }
+   ],
+   "way": [
+    -6,
+    0,
+    0
+   ],
+   "frame": "SHAFT",
+   "on": {
+    "sub": "main_bearing",
+    "match": "^nose_stud_outer$"
+   },
+   "say": "One iron elbow, hollow, high enough to walk through. Every newton of the wind goes round this bend.",
+   "go": "Two joints, not one. {count:nose_stud_inner} and {count:nose_stud_outer} studs hold the nose, and {count:frame_stud} more hold the stator. Forget those, and the crane lifts both.",
+   "hold": "Twelve steel dogs on the rim of the nose. All 166 tonnes of the stator sit down on them when the casting goes.",
+   "reach": "The nuts of the inner circle are reached from inside the casting only.",
+   "src": "build.json, step n_bed_on, n_tilt; machine/layout.py",
+   "size": 26,
+   "from": [
+    -0.2,
+    -0.95,
+    0.2
+   ],
+   "t0": 0.71233,
+   "t1": 0.75342
+  },
+  {
+   "id": "stator",
+   "phase": "in the nacelle hall",
+   "name": "The stator comes out of the drum",
+   "tonnes": 166,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "cad/nacelle/parts.csv",
+   "take": [
+    {
+     "sub": [
+      "main_bearing",
+      "gen_rotor",
+      "hub",
+      "blade"
+     ]
+    }
+   ],
+   "way": [
+    -5,
+    0,
+    0
+   ],
+   "frame": "SHAFT",
+   "on": {
+    "sub": "stator",
+    "match": "^frame_stud$"
+   },
+   "say": "Look for the bolts. There are none left. It stands on twelve steel dogs, with ten millimetres of air all round.",
+   "go": "Its {count:frame_stud} studs went with the casting. Now the hook takes it, ten centimetres a minute.",
+   "hold": "Strips in the gap, all the way round. They are counted out afterwards.",
+   "reach": "The coils. With the drum on, a coil is out of reach.",
+   "src": "build.json, step n_stator_in; machine/layout.py",
+   "size": 28,
+   "from": [
+    -0.2,
+    -0.95,
+    0.2
+   ],
+   "t0": 0.75342,
+   "t1": 0.80137
+  },
+  {
+   "id": "drum",
+   "phase": "in the nacelle hall",
+   "name": "The empty drum",
+   "tonnes": 111.7,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "cad/nacelle/parts.csv",
+   "take": [
+    {
+     "sub": [
+      "main_bearing",
+      "hub",
+      "blade"
+     ]
+    }
+   ],
+   "way": [
+    -5,
+    0,
+    0
+   ],
+   "frame": "SHAFT",
+   "on": {
+    "sub": "gen_rotor",
+    "match": "^joint_stud$"
+   },
+   "say": "The part that turns is outside. The part that makes the current stands still inside it.",
+   "go": "{count:gen_rotor.joint_stud} bolts to the shaft.",
+   "hold": "Three people on ropes. Nobody under it.",
+   "reach": "The nuts behind the shaft flange. With the stator in, nobody gets there.",
+   "src": "build.json, step n_rotor_on; machine/layout.py",
+   "size": 28,
+   "from": [
+    -0.2,
+    -0.95,
+    0.2
+   ],
+   "t0": 0.80137,
+   "t1": 0.84247
+  },
+  {
+   "id": "clamp",
+   "phase": "in the nacelle hall",
+   "name": "Seal and clamp ring",
+   "tonnes": 3.2,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "cad/nacelle/parts.csv",
+   "take": [
+    {
+     "sub": "main_bearing",
+     "match": "^(front_(?!retainer_ring)|clamp_ring|hub_power_tube_flange)"
+    },
+    {
+     "sub": "hub"
+    },
+    {
+     "sub": "blade"
+    }
+   ],
+   "way": [
+    -1.6,
+    0,
+    0
+   ],
+   "frame": "SHAFT",
+   "on": {
+    "sub": "main_bearing",
+    "match": "^clamp_ring_stud$"
+   },
+   "say": "First {count:front_cover_screw} screws of a cover. Only then do you see the ring that squeezes the two bearings together with 300 tonnes, for 25 years.",
+   "go": "{count:clamp_ring_stud} studs, a little each, round and round.",
+   "hold": "The shaft is turned all the while, or the rollers do not seat.",
+   "reach": "This was the last time anybody could feel the bearing alone with a hand.",
+   "src": "build.json, step n_clamp; analysis/nacelle/bearings/design.json, preload 3 MN",
+   "size": 18,
+   "from": [
+    -0.35,
+    -0.9,
+    0.2
+   ],
+   "t0": 0.84247,
+   "t1": 0.86986
+  },
+  {
+   "id": "row1",
+   "phase": "in the nacelle hall",
+   "name": "The front bearing",
+   "tonnes": 12.5,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "cad/nacelle/parts.csv",
+   "take": [
+    {
+     "sub": "main_bearing",
+     "match": "^(front_(?!retainer_ring)|clamp_ring|hub_power_tube_flange)"
+    },
+    {
+     "sub": "main_bearing",
+     "match": "^(inner_ring_row1|tapered_roller_row1|cage_.*_row1|grease_on_cage_row1|grease_rim_(big_end|rib)_row1|inner_spacer|preload_ring|inspection_tube|grease_scraper|grease_suction|grease_in_trough|waste_grease|grease_heap_row1)"
+    },
+    {
+     "sub": "hub"
+    },
+    {
+     "sub": "blade"
+    }
+   ],
+   "way": [
+    -1.5,
+    0,
+    0
+   ],
+   "frame": "SHAFT",
+   "on": {
+    "sub": "main_bearing",
+    "match": "^tapered_roller_row1$"
+   },
+   "say": "{count:tapered_roller_row1} rollers, each as heavy as a man.",
+   "go": "No bolt. The inner ring sits tight on the nose, so it is warmed and pulled.",
+   "hold": "The spacer behind it was ground to fit this one machine. 0.05 mm too long and the rows run loose in a gust.",
+   "reach": "Once it is closed the rollers can only be seen through {count:front_inspection_port} glass ports, each as wide as a hand.",
+   "src": "build.json, step n_bearing_front, n_bearing_rear",
+   "size": 15,
+   "from": [
+    -0.35,
+    -0.9,
+    0.2
+   ],
+   "t0": 0.86986,
+   "t1": 0.89726
+  },
+  {
+   "id": "shaft",
+   "phase": "in the nacelle hall",
+   "name": "The shaft",
+   "tonnes": 56,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "cad/nacelle/parts.csv, with its outer rings",
+   "take": [
+    {
+     "sub": "main_bearing",
+     "match": "^(front_(?!retainer_ring)|clamp_ring|hub_power_tube_flange)"
+    },
+    {
+     "sub": "main_bearing",
+     "match": "^(inner_ring_row1|tapered_roller_row1|cage_.*_row1|grease_on_cage_row1|grease_rim_(big_end|rib)_row1|inner_spacer|preload_ring|inspection_tube|grease_scraper|grease_suction|grease_in_trough|waste_grease|grease_heap_row1)"
+    },
+    {
+     "sub": "main_bearing",
+     "match": "^(main_shaft|shaft_|locking_disc|outer_ring_|grease_dam_|grease_rim_outer|grease_heap|tone_ring|earth_contact_track|ring_thermometer|front_retainer_ring)"
+    },
+    {
+     "sub": "hub"
+    },
+    {
+     "sub": "blade"
+    }
+   ],
+   "way": [
+    -3.2,
+    0,
+    0
+   ],
+   "frame": "SHAFT",
+   "on": {
+    "sub": "main_bearing",
+    "match": "^main_shaft$"
+   },
+   "say": "It is a tube, four metres across and two and a half long. It turns, and what it turns on stands still inside it.",
+   "go": "{count:rear_cover_screw} screws at the far end, from behind. The rear seal stays on the nose, and the shaft slides off it.",
+   "hold": "The crane, and a hand that feels for the touch.",
+   "reach": "The rear rollers. They meet the outer ring blind.",
+   "src": "build.json, step n_shaft_over",
+   "size": 18,
+   "from": [
+    -0.35,
+    -0.9,
+    0.2
+   ],
+   "t0": 0.89726,
+   "t1": 0.93151
+  },
+  {
+   "id": "row2",
+   "phase": "in the nacelle hall",
+   "name": "The rear bearing",
+   "tonnes": 12.5,
+   "tonnes_kind": "calculated",
+   "tonnes_from": "cad/nacelle/parts.csv",
+   "take": [
+    {
+     "sub": "main_bearing",
+     "match": "^(front_(?!retainer_ring)|clamp_ring|hub_power_tube_flange)"
+    },
+    {
+     "sub": "main_bearing",
+     "match": "^(inner_ring_row1|tapered_roller_row1|cage_.*_row1|grease_on_cage_row1|grease_rim_(big_end|rib)_row1|inner_spacer|preload_ring|inspection_tube|grease_scraper|grease_suction|grease_in_trough|waste_grease|grease_heap_row1)"
+    },
+    {
+     "sub": "main_bearing",
+     "match": "^(main_shaft|shaft_|locking_disc|outer_ring_|grease_dam_|grease_rim_outer|grease_heap|tone_ring|earth_contact_track|ring_thermometer|front_retainer_ring)"
+    },
+    {
+     "sub": "main_bearing",
+     "match": "^(inner_ring_row2|tapered_roller_row2|cage_.*_row2|grease_on_cage_row2|grease_rim_(big_end|rib)_row2)"
+    },
+    {
+     "sub": "hub"
+    },
+    {
+     "sub": "blade"
+    }
+   ],
+   "way": [
+    -1.4,
+    0,
+    0
+   ],
+   "frame": "SHAFT",
+   "on": {
+    "sub": "main_bearing",
+    "match": "^tapered_roller_row2$"
+   },
+   "say": "What is left is the nose. It has never turned, and it carries the whole rotor.",
+   "go": "No bolt here either: warm, and pull. The rear seal comes last. It went on first. Forget it then, and all of this comes off again.",
+   "hold": "The rib on the inner ring. Each roller's big end must touch it.",
+   "reach": "The seats. A chip under a four tonne ring is found again as a noise at sea.",
+   "src": "build.json, step n_bearing_rear, n_rear_seal, n_nose",
+   "size": 15,
+   "from": [
+    -0.35,
+    -0.9,
+    0.2
+   ],
+   "t0": 0.93151,
+   "t1": 0.9589
+  },
+  {
+   "id": "blade_open",
+   "phase": "in the blade works",
+   "name": "A blade is opened",
+   "tonnes": null,
+   "tonnes_kind": "",
+   "tonnes_from": "",
+   "take": [
+    {
+     "sub": "blade",
+     "copy": 0,
+     "match": "suction"
+    }
+   ],
+   "way": [
+    7,
+    0,
+    0
+   ],
+   "frame": "BLADE",
+   "on": {
+    "sub": "blade",
+    "match": "^main_web_laminate$",
+    "copy": 0
+   },
+   "say": "This one cannot be undone. A blade is glued shut once, and whoever wants to look inside needs a saw.",
+   "go": "Glue. Not one bolt holds the two halves.",
+   "hold": "Three webs hold the two halves apart.",
+   "reach": "A glue line that was never filled. Ultrasound finds it, or the first storm.",
+   "src": "build.json, step b_close; machine/parts/blade.py",
+   "size": 150,
+   "from": [
+    -0.2,
+    -0.95,
+    0.15
+   ],
+   "t0": 0.9589,
+   "t1": 1
+  }
+ ]
+}

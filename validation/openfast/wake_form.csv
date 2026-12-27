@@ -1,0 +1,17 @@
+wind_m_s,blade,pitch_deg,quantity,older_form_WakeMod_1,newer_form_WakeMod_11,change_pct
+10,cannot twist (ElastoDyn),0.000,aero_power_MW,13.39,13.51,0.9
+10,cannot twist (ElastoDyn),0.000,aero_thrust_MN,2.227,2.239,0.5
+25,cannot twist (ElastoDyn),22.696,aero_power_MW,15.51,16.36,5.5
+25,cannot twist (ElastoDyn),22.696,aero_thrust_MN,0.7789,0.8112,4.1
+10,can twist (BeamDyn),0.000,aero_power_MW,12.92,13.04,0.9
+10,can twist (BeamDyn),0.000,aero_thrust_MN,1.968,1.984,0.8
+10,can twist (BeamDyn),0.000,tip_twist_deg,-3.535,-3.527,-0.2
+12,can twist (BeamDyn),4.600,aero_power_MW,15.34,15.43,0.6
+12,can twist (BeamDyn),4.600,aero_thrust_MN,1.643,1.653,0.6
+12,can twist (BeamDyn),4.600,tip_twist_deg,-4.309,-4.302,-0.2
+18,can twist (BeamDyn),15.549,aero_power_MW,5.336,6.065,13.7
+18,can twist (BeamDyn),15.549,aero_thrust_MN,0.4563,0.4919,7.8
+18,can twist (BeamDyn),15.549,tip_twist_deg,-4.399,-4.453,1.2
+25,can twist (BeamDyn),22.696,aero_power_MW,1.11,3.892,250.6
+25,can twist (BeamDyn),22.696,aero_thrust_MN,0.2394,0.3341,39.6
+25,can twist (BeamDyn),22.696,tip_twist_deg,-3.341,-3.725,11.5

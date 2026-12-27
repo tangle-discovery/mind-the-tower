@@ -1,0 +1,247 @@
+{
+ "id": "pitch-four-degrees",
+ "verdict": "cannot say",
+ "number": 9,
+ "unit": "small rocks in a row",
+ "says": "We cannot compute wear. What we can say is that this machine breaks its own rhythm above rated wind: never more than 9 small rocks in a row (at 14 m/s) before a sweep of 2.6 degrees or more, where the tests allow about 50.",
+ "inputs": {
+  "bearing": "cad/rotor/params.py: raceway 5333 mm, 228 rollers of 65 mm",
+  "contact_width_mm": 2.08,
+  "sweep_for_29_widths_deg": 2.59,
+  "sweep_to_the_next_roller_deg": 3.13,
+  "one_width_deg": 0.0892,
+  "wind": "site turbulence IEC normal, 370 s counted per speed, seed 1"
+ },
+ "assumed": [
+  "contact width from Hertz at a 35 MNm working moment",
+  "three row roller treated by the travel rule of the ball tests",
+  "working range 12 to 24 m/s; below rated the published controller hardly pitches at all"
+ ],
+ "would_change_it": "a wear test of a three row roller pitch bearing",
+ "numbers": {
+  "test_bearing_ball_travel_mm": {
+   "protecting": 80.6,
+   "useless": 16.1
+  },
+  "share_of_rocks_below_one_roller_pitch": 0.905,
+  "rocks_per_hour_above_rated": 240,
+  "per_wind": [
+   {
+    "V": 8,
+    "duty": 0.000223,
+    "median_x2b": 0,
+    "below_2": null,
+    "wear_window_2_to_15": null,
+    "between": null,
+    "protecting_over_29": null,
+    "below_one_roller_pitch": null,
+    "next": {
+     "longest": 0,
+     "rocks": 0,
+     "sweeps": 0,
+     "per_hour": 0
+    },
+    "s29": {
+     "longest": 0,
+     "rocks": 0,
+     "sweeps": 0,
+     "per_hour": 0
+    },
+    "T": 370
+   },
+   {
+    "V": 10,
+    "duty": 0.0118,
+    "median_x2b": 14.2,
+    "below_2": 0.25,
+    "wear_window_2_to_15": 0.25,
+    "between": 0.5,
+    "protecting_over_29": 0,
+    "below_one_roller_pitch": 1,
+    "next": {
+     "longest": 4,
+     "rocks": 4,
+     "sweeps": 0,
+     "per_hour": 38.919
+    },
+    "s29": {
+     "longest": 4,
+     "rocks": 4,
+     "sweeps": 0,
+     "per_hour": 38.919
+    },
+    "T": 370
+   },
+   {
+    "V": 12,
+    "duty": 0.13,
+    "median_x2b": 13.3,
+    "below_2": 0.0339,
+    "wear_window_2_to_15": 0.525,
+    "between": 0.305,
+    "protecting_over_29": 0.136,
+    "below_one_roller_pitch": 0.864,
+    "next": {
+     "longest": 8.5,
+     "rocks": 29.5,
+     "sweeps": 9,
+     "per_hour": 287.03
+    },
+    "s29": {
+     "longest": 6,
+     "rocks": 29.5,
+     "sweeps": 10,
+     "per_hour": 287.03
+    },
+    "T": 370
+   },
+   {
+    "V": 14,
+    "duty": 0.0663,
+    "median_x2b": 7.5,
+    "below_2": 0.0204,
+    "wear_window_2_to_15": 0.776,
+    "between": 0.143,
+    "protecting_over_29": 0.0612,
+    "below_one_roller_pitch": 0.939,
+    "next": {
+     "longest": 8,
+     "rocks": 24.5,
+     "sweeps": 4,
+     "per_hour": 238.38
+    },
+    "s29": {
+     "longest": 9,
+     "rocks": 24.5,
+     "sweeps": 5,
+     "per_hour": 238.38
+    },
+    "T": 370
+   },
+   {
+    "V": 16,
+    "duty": 0.0473,
+    "median_x2b": 2.93,
+    "below_2": 0.404,
+    "wear_window_2_to_15": 0.426,
+    "between": 0.106,
+    "protecting_over_29": 0.0638,
+    "below_one_roller_pitch": 0.936,
+    "next": {
+     "longest": 9.5,
+     "rocks": 23.5,
+     "sweeps": 3,
+     "per_hour": 228.65
+    },
+    "s29": {
+     "longest": 5.5,
+     "rocks": 23.5,
+     "sweeps": 4,
+     "per_hour": 228.65
+    },
+    "T": 370
+   },
+   {
+    "V": 18,
+    "duty": 0.0383,
+    "median_x2b": 3.56,
+    "below_2": 0.148,
+    "wear_window_2_to_15": 0.519,
+    "between": 0.222,
+    "protecting_over_29": 0.111,
+    "below_one_roller_pitch": 1,
+    "next": {
+     "longest": 13.5,
+     "rocks": 13.5,
+     "sweeps": 0,
+     "per_hour": 131.35
+    },
+    "s29": {
+     "longest": 4.5,
+     "rocks": 13.5,
+     "sweeps": 3,
+     "per_hour": 131.35
+    },
+    "T": 370
+   },
+   {
+    "V": 20,
+    "duty": 0.0318,
+    "median_x2b": 14.6,
+    "below_2": 0.158,
+    "wear_window_2_to_15": 0.421,
+    "between": 0.263,
+    "protecting_over_29": 0.158,
+    "below_one_roller_pitch": 1,
+    "next": {
+     "longest": 9.5,
+     "rocks": 9.5,
+     "sweeps": 0,
+     "per_hour": 92.432
+    },
+    "s29": {
+     "longest": 3.5,
+     "rocks": 9.5,
+     "sweeps": 3,
+     "per_hour": 92.432
+    },
+    "T": 370
+   },
+   {
+    "V": 22,
+    "duty": 0.0285,
+    "median_x2b": 10.8,
+    "below_2": 0,
+    "wear_window_2_to_15": 0.625,
+    "between": 0.375,
+    "protecting_over_29": 0,
+    "below_one_roller_pitch": 1,
+    "next": {
+     "longest": 8,
+     "rocks": 8,
+     "sweeps": 0,
+     "per_hour": 77.838
+    },
+    "s29": {
+     "longest": 8,
+     "rocks": 8,
+     "sweeps": 0,
+     "per_hour": 77.838
+    },
+    "T": 370
+   },
+   {
+    "V": 24,
+    "duty": 0.0274,
+    "median_x2b": 13.3,
+    "below_2": 0,
+    "wear_window_2_to_15": 0.706,
+    "between": 0.294,
+    "protecting_over_29": 0,
+    "below_one_roller_pitch": 1,
+    "next": {
+     "longest": 8.5,
+     "rocks": 8.5,
+     "sweeps": 0,
+     "per_hour": 82.703
+    },
+    "s29": {
+     "longest": 8.5,
+     "rocks": 8.5,
+     "sweeps": 0,
+     "per_hour": 82.703
+    },
+    "T": 370
+   }
+  ]
+ },
+ "file": "analysis/frontier/pitch-rocks.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "18b492d0774c"
+}

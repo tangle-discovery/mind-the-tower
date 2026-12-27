@@ -1,0 +1,17 @@
+export const DOWN = /* glsl */`varying vec2 vUv; uniform sampler2D tH; uniform vec4 uP; void main(){ vec3 c=vec3(0.); for(int i=0;i<4;i++){ vec3 q=texture2D(tH,vUv+vec2(float(i&1)*2.-1.,float(i>>1)*2.-1.)*uP.xy).rgb; q=min(max(q,0.),vec3(60.)); c+=q; } c*=.25; gl_FragColor=vec4(c,1.); }`;
+// corners are dark because little light gets in: eight looks round each point, sized to the place
+export const AO = /* glsl */`precision highp float; varying vec2 vUv; uniform sampler2D tD; uniform vec4 uP,uR;
+float lin(float d){ float z=d*2.-1.; return 2.*uP.x*uP.y/(uP.y+uP.x-z*(uP.y-uP.x)); }
+vec3 at(vec2 u){ float z=lin(texture2D(tD,u).r); return vec3((u*2.-1.)*uP.zw*z,-z); }
+float h(vec2 p){ return fract(52.9829189*fract(dot(p,vec2(.06711056,.00583715)))); }
+void main(){ vec3 p=at(vUv); if(-p.z>uP.y*.9){ gl_FragColor=vec4(1.); return; } vec2 e=1.5/uR.xy; vec3 dx=at(vUv+vec2(e.x,0.))-p, dx2=p-at(vUv-vec2(e.x,0.)), dy=at(vUv+vec2(0.,e.y))-p, dy2=p-at(vUv-vec2(0.,e.y)); if(abs(dx2.z)<abs(dx.z)) dx=dx2; if(abs(dy2.z)<abs(dy.z)) dy=dy2; vec3 n=normalize(cross(dx,dy));
+  float r=clamp(.16*-p.z,uR.z*.004,uR.z*.35), o=0.; float a0=h(gl_FragCoord.xy)*6.283; for(int i=0;i<10;i++){ float f=(float(i)+.6)/10., a=a0+float(i)*2.4; vec2 s=vec2(cos(a),sin(a))*f*r/(-p.z)/uP.zw*.5; vec3 q=at(vUv+s)-p; float l=length(q); o+=max(dot(q,n)/max(l,1e-6)-.12,0.)*smoothstep(r*1.6,r*.3,l); } gl_FragColor=vec4(vec3(clamp(1.-o*.26,0.,1.)),1.); }`;
+export const POST = /* glsl */`precision highp float; varying vec2 vUv; uniform sampler2D tH,tB,tB2,tA,tD; uniform float uT; uniform vec4 uR,uK,uDoor,uFocus,uNF,uGrade;
+float h(vec2 p){ p=fract(p*vec2(123.34,456.21)); p+=dot(p,p+45.32); return fract(p.x*p.y); }
+float lin(float d){ float z=d*2.-1.; return 2.*uNF.x*uNF.y/(uNF.y+uNF.x-z*(uNF.y-uNF.x)); }
+void main(){ vec2 q=vUv*2.-1.; vec3 c=texture2D(tH,vUv).rgb; float dz=lin(texture2D(tD,vUv).r);
+  if(uFocus.y>0.){ float coc=clamp(abs(1.-uFocus.x/dz)*uFocus.y,0.,uFocus.z); if(coc>.0012){ vec3 s=c; float w=1.; float a0=h(gl_FragCoord.xy+uT)*6.283; for(int i=0;i<14;i++){ float f=sqrt((float(i)+.5)/14.),a=a0+float(i)*2.39996; vec2 u=vUv+vec2(cos(a)/uR.z,sin(a))*f*coc; float z2=lin(texture2D(tD,u).r), c2=clamp(abs(1.-uFocus.x/z2)*uFocus.y,0.,uFocus.z); float k=(z2>=dz*.98||c2>=f*coc)?1.:.06; s+=min(texture2D(tH,u).rgb,vec3(24.))*k; w+=k; } c=s/w; } }
+  if(uK.z>.5){ float a=0.; vec2 e=1./uR.xy; for(int i=0;i<4;i++) a+=texture2D(tA,vUv+(vec2(float(i&1),float(i>>1))-.5)*2.2*e).r; a*=.25; float l=dot(c,vec3(.3,.6,.1)); c*=mix(a,1.,clamp(l*.5,0.,.55)); }
+  { vec3 b1=vec3(0.),b2=vec3(0.); for(int i=0;i<8;i++){ float a=float(i)*.785+.39; vec2 o=vec2(cos(a),sin(a))/uR.xy; b1+=texture2D(tB,vUv+o*5.).rgb; b2+=texture2D(tB2,vUv+o*18.).rgb; } c+=(b1*.45+b2*.55)*.125*uK.y; } c*=uK.x*uGrade.rgb; float vg=1.-.42*pow(length(q*vec2(.78,.74)),2.5); c*=clamp(vg,0.,1.);
+  if(uDoor.x>.5&&uDoor.w<1.){ float l=dot(c,vec3(.3,.5,.2)); float ray=1.-exp(-(.05+l*1.3)); float r=length((vUv-uDoor.yz)*vec2(uR.z,1.)); float k=smoothstep(0.,.35,uDoor.w*1.9-r*.9); vec3 x=mix(vec3(.018,.015,.012),vec3(.95,.86,.70),ray*.8); c=mix(x,c,k)+vec3(1.,.8,.5)*.25*smoothstep(.12,0.,abs(uDoor.w*1.9-r*.9-.17))*(1.-uDoor.w); }
+  c=max(c,0.); c=c*(c*2.51+.03)/(c*(c*2.43+.59)+.14); c=pow(clamp(c,0.,1.),vec3(1./2.2)); float l=dot(c,vec3(.3,.6,.1)); c+=vec3(-.004,.001,.010)*(1.-l); c+=(h(gl_FragCoord.xy+fract(uT)*91.)-.5)*.026*(1.-.6*l); gl_FragColor=vec4(c,1.); }`;

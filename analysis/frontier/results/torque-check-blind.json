@@ -1,0 +1,293 @@
+{
+ "id": "torque-check-blind",
+ "verdict": "agrees",
+ "number": 26.0,
+ "unit": "missing neighbours of 172, worst case",
+ "says": "On our tower top 26 to 48 missing neighbours out of 172 bring the weld under half a year, the usual time between checks: the stress is 1.8 times higher with 10 gone and 2.4 with 20. Cracks the wrench cannot feel have room to do that between two visits.",
+ "inputs": {
+  "method": "wall as an elastic half sheet on a ring of springs that open at preload; bending of the wall by the offset of the bolts not included",
+  "kyoto": "60 bolts, 17 neighbours gone on the pulled side, 26.2 MPa before",
+  "ours": "172 M48, wall 24 mm, ring 120 mm, moment 35 MNm and 920 t on top"
+ },
+ "assumed": [
+  "Kyoto ring size swept: radius 0.9 to 1.3 m, wall 12 to 25 mm, ring 60 to 100 mm, M24 bolts",
+  "life goes with stress to the fourth power, as the inquiry took it",
+  "our weld would last 25 to 100 years with all bolts in",
+  "35 MNm as the usual working moment at the tower top"
+ ],
+ "numbers": {
+  "kyoto": [
+   {
+    "R": 0.9,
+    "wall_mm": 12.0,
+    "ring_mm": 60.0,
+    "moment_MNm": 0.99008,
+    "after_MPa": 75.452,
+    "ratio": 2.8799,
+    "worst_bolt_over_preload": 0.58283
+   },
+   {
+    "R": 0.9,
+    "wall_mm": 12.0,
+    "ring_mm": 100.0,
+    "moment_MNm": 0.99411,
+    "after_MPa": 56.35,
+    "ratio": 2.1508,
+    "worst_bolt_over_preload": 0.55805
+   },
+   {
+    "R": 0.9,
+    "wall_mm": 18.0,
+    "ring_mm": 60.0,
+    "moment_MNm": 1.3799,
+    "after_MPa": 78.178,
+    "ratio": 2.9839,
+    "worst_bolt_over_preload": 0.7953
+   },
+   {
+    "R": 0.9,
+    "wall_mm": 18.0,
+    "ring_mm": 100.0,
+    "moment_MNm": 1.3886,
+    "after_MPa": 59.216,
+    "ratio": 2.2601,
+    "worst_bolt_over_preload": 0.75587
+   },
+   {
+    "R": 0.9,
+    "wall_mm": 25.0,
+    "ring_mm": 60.0,
+    "moment_MNm": 1.8302,
+    "after_MPa": 78.438,
+    "ratio": 2.9938,
+    "worst_bolt_over_preload": 1.0054
+   },
+   {
+    "R": 0.9,
+    "wall_mm": 25.0,
+    "ring_mm": 100.0,
+    "moment_MNm": 1.8463,
+    "after_MPa": 60.74,
+    "ratio": 2.3183,
+    "worst_bolt_over_preload": 0.96628
+   },
+   {
+    "R": 1.1,
+    "wall_mm": 12.0,
+    "ring_mm": 60.0,
+    "moment_MNm": 1.4197,
+    "after_MPa": 83.359,
+    "ratio": 3.1816,
+    "worst_bolt_over_preload": 0.69387
+   },
+   {
+    "R": 1.1,
+    "wall_mm": 12.0,
+    "ring_mm": 100.0,
+    "moment_MNm": 1.4287,
+    "after_MPa": 62.914,
+    "ratio": 2.4013,
+    "worst_bolt_over_preload": 0.67596
+   },
+   {
+    "R": 1.1,
+    "wall_mm": 18.0,
+    "ring_mm": 60.0,
+    "moment_MNm": 1.996,
+    "after_MPa": 85.365,
+    "ratio": 3.2582,
+    "worst_bolt_over_preload": 0.94905
+   },
+   {
+    "R": 1.1,
+    "wall_mm": 18.0,
+    "ring_mm": 100.0,
+    "moment_MNm": 2.0153,
+    "after_MPa": 65.232,
+    "ratio": 2.4898,
+    "worst_bolt_over_preload": 0.91458
+   },
+   {
+    "R": 1.1,
+    "wall_mm": 25.0,
+    "ring_mm": 60.0,
+    "moment_MNm": 2.6595,
+    "after_MPa": 77.144,
+    "ratio": 2.9444,
+    "worst_bolt_over_preload": 1.0585
+   },
+   {
+    "R": 1.1,
+    "wall_mm": 25.0,
+    "ring_mm": 100.0,
+    "moment_MNm": 2.6945,
+    "after_MPa": 63.498,
+    "ratio": 2.4236,
+    "worst_bolt_over_preload": 1.0367
+   },
+   {
+    "R": 1.3,
+    "wall_mm": 12.0,
+    "ring_mm": 60.0,
+    "moment_MNm": 1.922,
+    "after_MPa": 89.956,
+    "ratio": 3.4334,
+    "worst_bolt_over_preload": 0.79972
+   },
+   {
+    "R": 1.3,
+    "wall_mm": 12.0,
+    "ring_mm": 100.0,
+    "moment_MNm": 1.9398,
+    "after_MPa": 68.518,
+    "ratio": 2.6152,
+    "worst_bolt_over_preload": 0.78923
+   },
+   {
+    "R": 1.3,
+    "wall_mm": 18.0,
+    "ring_mm": 60.0,
+    "moment_MNm": 2.7174,
+    "after_MPa": 86.898,
+    "ratio": 3.3167,
+    "worst_bolt_over_preload": 1.0288
+   },
+   {
+    "R": 1.3,
+    "wall_mm": 18.0,
+    "ring_mm": 100.0,
+    "moment_MNm": 2.7549,
+    "after_MPa": 68.387,
+    "ratio": 2.6102,
+    "worst_bolt_over_preload": 1.0161
+   },
+   {
+    "R": 1.3,
+    "wall_mm": 25.0,
+    "ring_mm": 60.0,
+    "moment_MNm": 3.6299,
+    "after_MPa": 75.134,
+    "ratio": 2.8677,
+    "worst_bolt_over_preload": 1.1122
+   },
+   {
+    "R": 1.3,
+    "wall_mm": 25.0,
+    "ring_mm": 100.0,
+    "moment_MNm": 3.6971,
+    "after_MPa": 67.236,
+    "ratio": 2.5662,
+    "worst_bolt_over_preload": 1.0813
+   }
+  ],
+  "ratio_published": 3.229,
+  "ours_ratio_by_missing": {
+   "0": 1.0,
+   "2": 1.0966,
+   "4": 1.2561,
+   "6": 1.4279,
+   "8": 1.6042,
+   "10": 1.7591,
+   "12": 1.9003,
+   "14": 2.0323,
+   "16": 2.1574,
+   "18": 2.277,
+   "20": 2.3921,
+   "22": 2.5038,
+   "24": 2.6126,
+   "26": 2.7192,
+   "28": 2.824,
+   "30": 2.9275,
+   "32": 3.0301,
+   "34": 3.1322,
+   "36": 3.234,
+   "38": 3.3358,
+   "40": 3.4381,
+   "42": 3.541,
+   "44": 3.6449,
+   "46": 3.75,
+   "48": 3.8566,
+   "50": 3.9651,
+   "52": 4.0756,
+   "54": 4.1886,
+   "56": 4.3043,
+   "58": 4.4231,
+   "60": 4.5454
+  },
+  "ours_worst_bolt_over_preload": {
+   "0": 0.082698,
+   "2": 0.14154,
+   "4": 0.19143,
+   "6": 0.22934,
+   "8": 0.2604,
+   "10": 0.28791,
+   "12": 0.3132,
+   "14": 0.33686,
+   "16": 0.35927,
+   "18": 0.38067,
+   "20": 0.40128,
+   "22": 0.42125,
+   "24": 0.44072,
+   "26": 0.4598,
+   "28": 0.47857,
+   "30": 0.49712,
+   "32": 0.51552,
+   "34": 0.53383,
+   "36": 0.55212,
+   "38": 0.57045,
+   "40": 0.58886,
+   "42": 0.60741,
+   "44": 0.62615,
+   "46": 0.64513,
+   "48": 0.66441,
+   "50": 0.68404,
+   "52": 0.70407,
+   "54": 0.72456,
+   "56": 0.74557,
+   "58": 0.76716,
+   "60": 0.78941
+  },
+  "missing_until_half_a_year_or_one": [
+   [
+    25,
+    0.5,
+    26
+   ],
+   [
+    25,
+    1.0,
+    18
+   ],
+   [
+    50,
+    0.5,
+    36
+   ],
+   [
+    50,
+    1.0,
+    26
+   ],
+   [
+    100,
+    0.5,
+    48
+   ],
+   [
+    100,
+    1.0,
+    36
+   ]
+  ],
+  "odds_six_random_miss_seventeen": 0.12177
+ },
+ "file": "analysis/frontier/missing.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15.0,
+  "tip_speed_m_s": 95.0,
+  "hub_height_m": 150.0,
+  "water_depth_m": 30.0
+ },
+ "script_sha": "4f4afcf052ff"
+}

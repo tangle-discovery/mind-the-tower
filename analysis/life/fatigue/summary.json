@@ -1,0 +1,1190 @@
+{
+ "published": {
+  "machine": "published weights",
+  "tower_top_t": 947.8,
+  "hub_t": 69.13,
+  "tower_Hz": 0.1718,
+  "seeds": 3,
+  "seconds_per_wind_speed": 150,
+  "life_del_MNm_1Hz": {
+   "blade_root_flap_moment_m4": 14.49,
+   "blade_root_flap_moment_m10": 27.7,
+   "blade_root_edge_moment_m4": 21.94,
+   "blade_root_edge_moment_m10": 31.71,
+   "tower_base_fore_aft_moment_m3": 30.64,
+   "tower_base_fore_aft_moment_m4": 41.08,
+   "mudline_fore_aft_moment_m3": 60.35,
+   "mudline_fore_aft_moment_m4": 75.63
+  },
+  "main_bearing": [
+   {
+    "P_MN": [
+     8.516,
+     5.763
+    ],
+    "L10_years": [
+     15.19,
+     55.84
+    ],
+    "both_rows_years": 12.63,
+    "C_MN": 26.75
+   },
+   {
+    "P_MN": [
+     8.5,
+     5.794
+    ],
+    "L10_years": [
+     15.19,
+     54.49
+    ],
+    "both_rows_years": 12.57,
+    "C_MN": 26.75
+   },
+   {
+    "P_MN": [
+     8.522,
+     5.77
+    ],
+    "L10_years": [
+     15.26,
+     55.95
+    ],
+    "both_rows_years": 12.68,
+    "C_MN": 26.75
+   }
+  ],
+  "main_bearing_as_published": [
+   {
+    "P_MN": [
+     26.23,
+     17.84
+    ],
+    "L10_years": [
+     0.4158,
+     1.504
+    ],
+    "both_rows_years": 0.3446,
+    "C_MN": 28
+   },
+   {
+    "P_MN": [
+     26.32,
+     17.99
+    ],
+    "L10_years": [
+     0.4085,
+     1.452
+    ],
+    "both_rows_years": 0.3374,
+    "C_MN": 28
+   },
+   {
+    "P_MN": [
+     26.18,
+     18.08
+    ],
+    "L10_years": [
+     0.4216,
+     1.446
+    ],
+    "both_rows_years": 0.3458,
+    "C_MN": 28
+   }
+  ],
+  "pitch_bearing": [
+   {
+    "roller_pitch_deg": 1.452,
+    "cycles": 37880000,
+    "travel_deg_per_year": 1785000,
+    "share_of_cycles_below_one_roller_pitch": 0.851,
+    "share_of_travel_below_one_roller_pitch": 0.4084,
+    "sweep_that_renews_grease_deg": 3.702,
+    "small_sweeps_per_renewing_sweep": 37.46,
+    "same_by_counting": 23.97,
+    "histogram_edges_deg": [
+     0.1,
+     0.25,
+     0.5,
+     1,
+     2,
+     4,
+     8,
+     90
+    ],
+    "histogram": [
+     0.4643,
+     0.09244,
+     0.09643,
+     0.1321,
+     0.1686,
+     0.02459,
+     0.02146,
+     0
+    ]
+   },
+   {
+    "roller_pitch_deg": 1.452,
+    "cycles": 25860000,
+    "travel_deg_per_year": 2086000,
+    "share_of_cycles_below_one_roller_pitch": 0.7037,
+    "share_of_travel_below_one_roller_pitch": 0.2492,
+    "sweep_that_renews_grease_deg": 3.702,
+    "small_sweeps_per_renewing_sweep": 13.26,
+    "same_by_counting": 17.23,
+    "histogram_edges_deg": [
+     0.1,
+     0.25,
+     0.5,
+     1,
+     2,
+     4,
+     8,
+     90
+    ],
+    "histogram": [
+     0.2947,
+     0.1026,
+     0.06115,
+     0.2043,
+     0.09608,
+     0.2057,
+     0.03549,
+     0
+    ]
+   },
+   {
+    "roller_pitch_deg": 1.452,
+    "cycles": 22230000,
+    "travel_deg_per_year": 1538000,
+    "share_of_cycles_below_one_roller_pitch": 0.8223,
+    "share_of_travel_below_one_roller_pitch": 0.4615,
+    "sweep_that_renews_grease_deg": 3.702,
+    "small_sweeps_per_renewing_sweep": 30.07,
+    "same_by_counting": 25.38,
+    "histogram_edges_deg": [
+     0.1,
+     0.25,
+     0.5,
+     1,
+     2,
+     4,
+     8,
+     90
+    ],
+    "histogram": [
+     0.2276,
+     0.1297,
+     0.1501,
+     0.1639,
+     0.2312,
+     0.06942,
+     0.02803,
+     0
+    ]
+   }
+  ],
+  "trailing_edge_by_station": [
+   {
+    "eta": 0.151,
+    "U": 0.6732,
+    "D": 0.01598,
+    "max": 894
+   },
+   {
+    "eta": 0.196,
+    "U": 0.8443,
+    "D": 0.1736,
+    "max": 1150
+   },
+   {
+    "eta": 0.2452,
+    "U": 0.9217,
+    "D": 0.4344,
+    "max": 1282
+   },
+   {
+    "eta": 0.298,
+    "U": 0.8589,
+    "D": 0.2153,
+    "max": 1220
+   },
+   {
+    "eta": 0.4114,
+    "U": 0.6247,
+    "D": 0.009388,
+    "max": 973.3
+   }
+  ],
+  "lives": {
+   "main_bearing_two_tapered_rows": {
+    "part": "Main bearings, two tapered rows",
+    "damage_25_years": 1.98,
+    "life_years": 12.6,
+    "by_seed": [
+     12.6,
+     12.6,
+     12.7
+    ],
+    "low": 7.85,
+    "low_by": "rating 23.2 MN",
+    "high": 20.9,
+    "high_by": "rating 31.1 MN, lamina model",
+    "verdict": "does not last 25 years",
+    "utilisation": 1.23
+   },
+   "main_bearing_two_tapered_rows_light_hub": {
+    "part": "Main bearings, two tapered rows, lighter hub",
+    "damage_25_years": 1.06,
+    "life_years": 23.6,
+    "by_seed": [
+     23.7,
+     23.5,
+     23.7
+    ],
+    "low": 14.7,
+    "low_by": "rating 23.2 MN",
+    "high": 39.1,
+    "high_by": "rating 31.1 MN, lamina model",
+    "verdict": "cannot say pass or fail",
+    "utilisation": 1.02
+   },
+   "main_bearing_as_published": {
+    "part": "Main bearings as published",
+    "damage_25_years": 73,
+    "life_years": 0.343,
+    "by_seed": [
+     0.345,
+     0.337,
+     0.346
+    ],
+    "low": 0.112,
+    "low_by": "rating 20 MN",
+    "high": 1.67,
+    "high_by": "rating 45 MN",
+    "verdict": "does not last 25 years",
+    "utilisation": 3.62
+   },
+   "root_studs_same_bolt": {
+    "part": "Blade root studs, worst place round the circle",
+    "damage_25_years": 0.0353,
+    "life_years": 709,
+    "by_seed": [
+     739,
+     673,
+     718
+    ],
+    "low": 231,
+    "low_by": "stud stress 25 percent higher",
+    "high": 4090,
+    "high_by": "steel class 71, if tested",
+    "verdict": "lasts 25 years",
+    "utilisation": 0.512
+   },
+   "pile_weld_mudline": {
+    "part": "Pile weld at the seabed, wind and waves in line",
+    "damage_25_years": 1.65,
+    "life_years": 5.06,
+    "by_seed": [
+     5.17,
+     4.37,
+     5.86
+    ],
+    "low": 3.15,
+    "low_by": "loads 10 % higher",
+    "high": 15.2,
+    "high_by": "whole damage allowed",
+    "verdict": "does not last 25 years",
+    "utilisation": 1.38
+   },
+   "pile_weld_side_waves": {
+    "part": "Pile weld at the seabed, waves from the side",
+    "damage_25_years": 2.85,
+    "life_years": 2.93,
+    "by_seed": [
+     2.93,
+     2.93,
+     2.93
+    ],
+    "low": 0.688,
+    "low_by": "clamped 2.5 diameters down",
+    "high": 9.86,
+    "high_by": "damping 1.5 percent",
+    "verdict": "does not last 25 years",
+    "utilisation": 1.63
+   },
+   "tower_base_weld": {
+    "part": "Tower base weld",
+    "damage_25_years": 0.606,
+    "life_years": 41.3,
+    "by_seed": [
+     53.2,
+     28.9,
+     51.9
+    ],
+    "low": 28.5,
+    "low_by": "loads 10 % higher",
+    "high": 74.1,
+    "high_by": "steel factor 1.0",
+    "verdict": "lasts 25 years",
+    "utilisation": 0.873
+   },
+   "edge_fatigue_trailing_edge": {
+    "part": "Trailing edge at the widest chord",
+    "damage_25_years": 0.466,
+    "life_years": 53.6,
+    "by_seed": [
+     57.6,
+     49.8,
+     54.1
+    ],
+    "low": 8.43,
+    "low_by": "glass slope 9",
+    "high": 2100,
+    "high_by": "glass slope 12",
+    "verdict": "cannot say pass or fail",
+    "utilisation": 0.928
+   },
+   "spar_cap_fatigue": {
+    "part": "Spar cap, worst station",
+    "damage_25_years": 0.00000299,
+    "life_years": 8370000,
+    "by_seed": [
+     30700000,
+     4480000,
+     9750000
+    ],
+    "low": 2060000,
+    "low_by": "loads 10 % higher",
+    "high": 36800000,
+    "high_by": "loads 10 % lower",
+    "verdict": "lasts 25 years",
+    "utilisation": 0.511
+   },
+   "edge_fatigue_root_laminate": {
+    "part": "Blade root laminate, own weight direction",
+    "damage_25_years": 0.00000188,
+    "life_years": 13300000,
+    "by_seed": [
+     14900000,
+     11200000,
+     14400000
+    ],
+    "low": 608000,
+    "low_by": "glass slope 9",
+    "high": 6040000000,
+    "high_by": "glass slope 12",
+    "verdict": "lasts 25 years",
+    "utilisation": 0.259
+   },
+   "fatigue_root_laminate_worst": {
+    "part": "Blade root laminate, worst direction",
+    "damage_25_years": 0.0000078,
+    "life_years": 3200000,
+    "by_seed": [
+     3710000,
+     2510000,
+     3720000
+    ],
+    "low": 191000,
+    "low_by": "glass slope 9",
+    "high": 783000000,
+    "high_by": "glass slope 12",
+    "verdict": "lasts 25 years",
+    "utilisation": 0.373
+   }
+  }
+ },
+ "drawn": {
+  "machine": "drawn weights on the published tower",
+  "tower_top_t": 1282,
+  "hub_t": 303.6,
+  "tower_Hz": 0.1514,
+  "seeds": 3,
+  "seconds_per_wind_speed": 300,
+  "life_del_MNm_1Hz": {
+   "blade_root_flap_moment_m4": 14.7,
+   "blade_root_flap_moment_m10": 27.92,
+   "blade_root_edge_moment_m4": 23.01,
+   "blade_root_edge_moment_m10": 33.23,
+   "tower_base_fore_aft_moment_m3": 30.62,
+   "tower_base_fore_aft_moment_m4": 41.53,
+   "mudline_fore_aft_moment_m3": 61.71,
+   "mudline_fore_aft_moment_m4": 77.61
+  },
+  "main_bearing": [
+   {
+    "P_MN": [
+     9.138,
+     6.277
+    ],
+    "L10_years": [
+     11.98,
+     41.89
+    ],
+    "both_rows_years": 9.866,
+    "C_MN": 26.75
+   },
+   {
+    "P_MN": [
+     9.174,
+     6.354
+    ],
+    "L10_years": [
+     11.78,
+     40.07
+    ],
+    "both_rows_years": 9.645,
+    "C_MN": 26.75
+   },
+   {
+    "P_MN": [
+     9.108,
+     6.247
+    ],
+    "L10_years": [
+     12.09,
+     42.47
+    ],
+    "both_rows_years": 9.961,
+    "C_MN": 26.75
+   }
+  ],
+  "main_bearing_as_published": [
+   {
+    "P_MN": [
+     28.23,
+     18.58
+    ],
+    "L10_years": [
+     0.325,
+     1.31
+    ],
+    "both_rows_years": 0.2747,
+    "C_MN": 28
+   },
+   {
+    "P_MN": [
+     28.56,
+     18.93
+    ],
+    "L10_years": [
+     0.3113,
+     1.225
+    ],
+    "both_rows_years": 0.262,
+    "C_MN": 28
+   },
+   {
+    "P_MN": [
+     28.06,
+     18.4
+    ],
+    "L10_years": [
+     0.3306,
+     1.35
+    ],
+    "both_rows_years": 0.28,
+    "C_MN": 28
+   }
+  ],
+  "pitch_bearing": [
+   {
+    "roller_pitch_deg": 1.452,
+    "cycles": 29850000,
+    "travel_deg_per_year": 1539000,
+    "share_of_cycles_below_one_roller_pitch": 0.8427,
+    "share_of_travel_below_one_roller_pitch": 0.3928,
+    "sweep_that_renews_grease_deg": 3.702,
+    "small_sweeps_per_renewing_sweep": 24.46,
+    "same_by_counting": 17.66,
+    "histogram_edges_deg": [
+     0.1,
+     0.25,
+     0.5,
+     1,
+     2,
+     4,
+     8,
+     90
+    ],
+    "histogram": [
+     0.4428,
+     0.1103,
+     0.08173,
+     0.1098,
+     0.1704,
+     0.06808,
+     0.01698,
+     0
+    ]
+   },
+   {
+    "roller_pitch_deg": 1.452,
+    "cycles": 23260000,
+    "travel_deg_per_year": 1732000,
+    "share_of_cycles_below_one_roller_pitch": 0.7615,
+    "share_of_travel_below_one_roller_pitch": 0.3797,
+    "sweep_that_renews_grease_deg": 3.702,
+    "small_sweeps_per_renewing_sweep": 28.9,
+    "same_by_counting": 55.79,
+    "histogram_edges_deg": [
+     0.1,
+     0.25,
+     0.5,
+     1,
+     2,
+     4,
+     8,
+     90
+    ],
+    "histogram": [
+     0.2259,
+     0.1518,
+     0.06469,
+     0.2,
+     0.2167,
+     0.1277,
+     0.01315,
+     0
+    ]
+   },
+   {
+    "roller_pitch_deg": 1.452,
+    "cycles": 25290000,
+    "travel_deg_per_year": 1618000,
+    "share_of_cycles_below_one_roller_pitch": 0.8283,
+    "share_of_travel_below_one_roller_pitch": 0.3967,
+    "sweep_that_renews_grease_deg": 3.702,
+    "small_sweeps_per_renewing_sweep": 20.74,
+    "same_by_counting": 20.36,
+    "histogram_edges_deg": [
+     0.1,
+     0.25,
+     0.5,
+     1,
+     2,
+     4,
+     8,
+     90
+    ],
+    "histogram": [
+     0.3333,
+     0.1114,
+     0.1178,
+     0.1422,
+     0.1757,
+     0.08895,
+     0.03069,
+     0
+    ]
+   }
+  ],
+  "trailing_edge_by_station": [
+   {
+    "eta": 0.151,
+    "U": 0.7037,
+    "D": 0.0253,
+    "max": 953
+   },
+   {
+    "eta": 0.196,
+    "U": 0.8848,
+    "D": 0.2815,
+    "max": 1234
+   },
+   {
+    "eta": 0.2452,
+    "U": 0.9674,
+    "D": 0.7124,
+    "max": 1391
+   },
+   {
+    "eta": 0.298,
+    "U": 0.9021,
+    "D": 0.3527,
+    "max": 1344
+   },
+   {
+    "eta": 0.4114,
+    "U": 0.6542,
+    "D": 0.01476,
+    "max": 1083
+   }
+  ],
+  "lives": {
+   "main_bearing_two_tapered_rows": {
+    "part": "Main bearings, two tapered rows",
+    "damage_25_years": 2.55,
+    "life_years": 9.82,
+    "by_seed": [
+     9.87,
+     9.64,
+     9.96
+    ],
+    "low": 6.11,
+    "low_by": "rating 23.2 MN",
+    "high": 16.2,
+    "high_by": "rating 31.1 MN, lamina model",
+    "verdict": "does not last 25 years",
+    "utilisation": 1.32
+   },
+   "main_bearing_two_tapered_rows_light_hub": {
+    "part": "Main bearings, two tapered rows, lighter hub",
+    "damage_25_years": 1.35,
+    "life_years": 18.5,
+    "by_seed": [
+     18.6,
+     18,
+     18.8
+    ],
+    "low": 11.5,
+    "low_by": "rating 23.2 MN",
+    "high": 30.5,
+    "high_by": "rating 31.1 MN, lamina model",
+    "verdict": "cannot say pass or fail",
+    "utilisation": 1.1
+   },
+   "main_bearing_as_published": {
+    "part": "Main bearings as published",
+    "damage_25_years": 91.9,
+    "life_years": 0.272,
+    "by_seed": [
+     0.275,
+     0.262,
+     0.28
+    ],
+    "low": 0.0886,
+    "low_by": "rating 20 MN",
+    "high": 1.32,
+    "high_by": "rating 45 MN",
+    "verdict": "does not last 25 years",
+    "utilisation": 3.88
+   },
+   "root_studs_same_bolt": {
+    "part": "Blade root studs, worst place round the circle",
+    "damage_25_years": 0.047,
+    "life_years": 532,
+    "by_seed": [
+     541,
+     490,
+     570
+    ],
+    "low": 173,
+    "low_by": "stud stress 25 percent higher",
+    "high": 3070,
+    "high_by": "steel class 71, if tested",
+    "verdict": "lasts 25 years",
+    "utilisation": 0.542
+   },
+   "pile_weld_mudline": {
+    "part": "Pile weld at the seabed, wind and waves in line",
+    "damage_25_years": 1.93,
+    "life_years": 4.32,
+    "by_seed": [
+     3.96,
+     4.99,
+     4.14
+    ],
+    "low": 2.74,
+    "low_by": "loads 10 % higher",
+    "high": 13,
+    "high_by": "whole damage allowed",
+    "verdict": "does not last 25 years",
+    "utilisation": 1.42
+   },
+   "pile_weld_side_waves": {
+    "part": "Pile weld at the seabed, waves from the side",
+    "damage_25_years": 3.08,
+    "life_years": 2.71,
+    "by_seed": [
+     2.71,
+     2.71,
+     2.71
+    ],
+    "low": 0.857,
+    "low_by": "clamped 2.5 diameters down",
+    "high": 9.77,
+    "high_by": "damping 1.5 percent",
+    "verdict": "does not last 25 years",
+    "utilisation": 1.7
+   },
+   "tower_base_weld": {
+    "part": "Tower base weld",
+    "damage_25_years": 0.621,
+    "life_years": 40.3,
+    "by_seed": [
+     47.5,
+     37.1,
+     37.7
+    ],
+    "low": 28.1,
+    "low_by": "loads 10 % higher",
+    "high": 71,
+    "high_by": "steel factor 1.0",
+    "verdict": "lasts 25 years",
+    "utilisation": 0.88
+   },
+   "edge_fatigue_trailing_edge": {
+    "part": "Trailing edge at the widest chord",
+    "damage_25_years": 0.704,
+    "life_years": 35.5,
+    "by_seed": [
+     35.1,
+     34.4,
+     37
+    ],
+    "low": 5.81,
+    "low_by": "glass slope 9",
+    "high": 1280,
+    "high_by": "glass slope 12",
+    "verdict": "cannot say pass or fail",
+    "utilisation": 0.966
+   },
+   "spar_cap_fatigue": {
+    "part": "Spar cap, worst station",
+    "damage_25_years": 0.00000336,
+    "life_years": 7430000,
+    "by_seed": [
+     27100000,
+     3920000,
+     8970000
+    ],
+    "low": 1850000,
+    "low_by": "loads 10 % higher",
+    "high": 32300000,
+    "high_by": "loads 10 % lower",
+    "verdict": "lasts 25 years",
+    "utilisation": 0.511
+   },
+   "edge_fatigue_root_laminate": {
+    "part": "Blade root laminate, own weight direction",
+    "damage_25_years": 0.00000298,
+    "life_years": 8390000,
+    "by_seed": [
+     8480000,
+     7450000,
+     9500000
+    ],
+    "low": 401000,
+    "low_by": "glass slope 9",
+    "high": 3520000000,
+    "high_by": "glass slope 12",
+    "verdict": "lasts 25 years",
+    "utilisation": 0.271
+   },
+   "fatigue_root_laminate_worst": {
+    "part": "Blade root laminate, worst direction",
+    "damage_25_years": 0.0000142,
+    "life_years": 1760000,
+    "by_seed": [
+     1950000,
+     1330000,
+     2290000
+    ],
+    "low": 109000,
+    "low_by": "glass slope 9",
+    "high": 425000000,
+    "high_by": "glass slope 12",
+    "verdict": "lasts 25 years",
+    "utilisation": 0.386
+   }
+  }
+ },
+ "corrected": {
+  "machine": "drawn weights on the corrected tower",
+  "tower_top_t": 1282,
+  "hub_t": 303.6,
+  "tower_Hz": 0.1627,
+  "seeds": 3,
+  "seconds_per_wind_speed": 300,
+  "life_del_MNm_1Hz": {
+   "blade_root_flap_moment_m4": 14.68,
+   "blade_root_flap_moment_m10": 27.74,
+   "blade_root_edge_moment_m4": 23,
+   "blade_root_edge_moment_m10": 33.23,
+   "tower_base_fore_aft_moment_m3": 27.96,
+   "tower_base_fore_aft_moment_m4": 37.96,
+   "mudline_fore_aft_moment_m3": 57.87,
+   "mudline_fore_aft_moment_m4": 72.66
+  },
+  "main_bearing": [
+   {
+    "P_MN": [
+     9.139,
+     6.284
+    ],
+    "L10_years": [
+     11.98,
+     41.74
+    ],
+    "both_rows_years": 9.856,
+    "C_MN": 26.75
+   },
+   {
+    "P_MN": [
+     9.174,
+     6.36
+    ],
+    "L10_years": [
+     11.78,
+     39.95
+    ],
+    "both_rows_years": 9.638,
+    "C_MN": 26.75
+   },
+   {
+    "P_MN": [
+     9.109,
+     6.255
+    ],
+    "L10_years": [
+     12.08,
+     42.31
+    ],
+    "both_rows_years": 9.949,
+    "C_MN": 26.75
+   }
+  ],
+  "main_bearing_as_published": [
+   {
+    "P_MN": [
+     28.26,
+     18.61
+    ],
+    "L10_years": [
+     0.3236,
+     1.304
+    ],
+    "both_rows_years": 0.2735,
+    "C_MN": 28
+   },
+   {
+    "P_MN": [
+     28.59,
+     18.95
+    ],
+    "L10_years": [
+     0.3102,
+     1.222
+    ],
+    "both_rows_years": 0.2611,
+    "C_MN": 28
+   },
+   {
+    "P_MN": [
+     28.1,
+     18.43
+    ],
+    "L10_years": [
+     0.3291,
+     1.344
+    ],
+    "both_rows_years": 0.2788,
+    "C_MN": 28
+   }
+  ],
+  "pitch_bearing": [
+   {
+    "roller_pitch_deg": 1.452,
+    "cycles": 28850000,
+    "travel_deg_per_year": 1477000,
+    "share_of_cycles_below_one_roller_pitch": 0.8514,
+    "share_of_travel_below_one_roller_pitch": 0.4261,
+    "sweep_that_renews_grease_deg": 3.702,
+    "small_sweeps_per_renewing_sweep": 32.8,
+    "same_by_counting": 30.08,
+    "histogram_edges_deg": [
+     0.1,
+     0.25,
+     0.5,
+     1,
+     2,
+     4,
+     8,
+     90
+    ],
+    "histogram": [
+     0.4329,
+     0.09617,
+     0.1001,
+     0.1344,
+     0.1485,
+     0.07392,
+     0.01409,
+     0
+    ]
+   },
+   {
+    "roller_pitch_deg": 1.452,
+    "cycles": 23980000,
+    "travel_deg_per_year": 1513000,
+    "share_of_cycles_below_one_roller_pitch": 0.7814,
+    "share_of_travel_below_one_roller_pitch": 0.3911,
+    "sweep_that_renews_grease_deg": 3.702,
+    "small_sweeps_per_renewing_sweep": 46.61,
+    "same_by_counting": 52.63,
+    "histogram_edges_deg": [
+     0.1,
+     0.25,
+     0.5,
+     1,
+     2,
+     4,
+     8,
+     90
+    ],
+    "histogram": [
+     0.2797,
+     0.1604,
+     0.06642,
+     0.1933,
+     0.1932,
+     0.107,
+     0,
+     0
+    ]
+   },
+   {
+    "roller_pitch_deg": 1.452,
+    "cycles": 23870000,
+    "travel_deg_per_year": 1543000,
+    "share_of_cycles_below_one_roller_pitch": 0.8309,
+    "share_of_travel_below_one_roller_pitch": 0.4077,
+    "sweep_that_renews_grease_deg": 3.702,
+    "small_sweeps_per_renewing_sweep": 22.01,
+    "same_by_counting": 19.77,
+    "histogram_edges_deg": [
+     0.1,
+     0.25,
+     0.5,
+     1,
+     2,
+     4,
+     8,
+     90
+    ],
+    "histogram": [
+     0.3036,
+     0.1385,
+     0.1071,
+     0.1763,
+     0.1477,
+     0.09424,
+     0.03251,
+     0
+    ]
+   }
+  ],
+  "trailing_edge_by_station": [
+   {
+    "eta": 0.151,
+    "U": 0.702,
+    "D": 0.0246,
+    "max": 979.4
+   },
+   {
+    "eta": 0.196,
+    "U": 0.8827,
+    "D": 0.2743,
+    "max": 1259
+   },
+   {
+    "eta": 0.2452,
+    "U": 0.9651,
+    "D": 0.6952,
+    "max": 1412
+   },
+   {
+    "eta": 0.298,
+    "U": 0.9002,
+    "D": 0.3448,
+    "max": 1364
+   },
+   {
+    "eta": 0.4114,
+    "U": 0.6531,
+    "D": 0.01448,
+    "max": 1104
+   }
+  ],
+  "lives": {
+   "main_bearing_two_tapered_rows": {
+    "part": "Main bearings, two tapered rows",
+    "damage_25_years": 2.55,
+    "life_years": 9.81,
+    "by_seed": [
+     9.86,
+     9.64,
+     9.95
+    ],
+    "low": 6.1,
+    "low_by": "rating 23.2 MN",
+    "high": 16.2,
+    "high_by": "rating 31.1 MN, lamina model",
+    "verdict": "does not last 25 years",
+    "utilisation": 1.32
+   },
+   "main_bearing_two_tapered_rows_light_hub": {
+    "part": "Main bearings, two tapered rows, lighter hub",
+    "damage_25_years": 1.36,
+    "life_years": 18.4,
+    "by_seed": [
+     18.6,
+     18,
+     18.8
+    ],
+    "low": 11.5,
+    "low_by": "rating 23.2 MN",
+    "high": 30.5,
+    "high_by": "rating 31.1 MN, lamina model",
+    "verdict": "cannot say pass or fail",
+    "utilisation": 1.1
+   },
+   "main_bearing_as_published": {
+    "part": "Main bearings as published",
+    "damage_25_years": 92.3,
+    "life_years": 0.271,
+    "by_seed": [
+     0.273,
+     0.261,
+     0.279
+    ],
+    "low": 0.0883,
+    "low_by": "rating 20 MN",
+    "high": 1.32,
+    "high_by": "rating 45 MN",
+    "verdict": "does not last 25 years",
+    "utilisation": 3.89
+   },
+   "root_studs_same_bolt": {
+    "part": "Blade root studs, worst place round the circle",
+    "damage_25_years": 0.047,
+    "life_years": 532,
+    "by_seed": [
+     541,
+     491,
+     571
+    ],
+    "low": 174,
+    "low_by": "stud stress 25 percent higher",
+    "high": 3070,
+    "high_by": "steel class 71, if tested",
+    "verdict": "lasts 25 years",
+    "utilisation": 0.542
+   },
+   "pile_weld_mudline": {
+    "part": "Pile weld at the seabed, wind and waves in line",
+    "damage_25_years": 0.278,
+    "life_years": 30,
+    "by_seed": [
+     28.5,
+     34.9,
+     27.6
+    ],
+    "low": 18.6,
+    "low_by": "loads 10 % higher",
+    "high": 90.1,
+    "high_by": "whole damage allowed",
+    "verdict": "cannot say pass or fail",
+    "utilisation": 0.963
+   },
+   "pile_weld_side_waves": {
+    "part": "Pile weld at the seabed, waves from the side",
+    "damage_25_years": 0.0139,
+    "life_years": 599,
+    "by_seed": [
+     599,
+     599,
+     599
+    ],
+    "low": 133,
+    "low_by": "clamped 2.5 diameters down",
+    "high": 1590,
+    "high_by": "clamped 1.0 diameters down",
+    "verdict": "lasts 25 years",
+    "utilisation": 0.522
+   },
+   "tower_base_weld": {
+    "part": "Tower base weld",
+    "damage_25_years": 0.31,
+    "life_years": 80.5,
+    "by_seed": [
+     97.4,
+     88.3,
+     63.8
+    ],
+    "low": 54.3,
+    "low_by": "loads 10 % higher",
+    "high": 148,
+    "high_by": "steel factor 1.0",
+    "verdict": "lasts 25 years",
+    "utilisation": 0.744
+   },
+   "edge_fatigue_trailing_edge": {
+    "part": "Trailing edge at the widest chord",
+    "damage_25_years": 0.696,
+    "life_years": 35.9,
+    "by_seed": [
+     36,
+     34.2,
+     37.8
+    ],
+    "low": 5.88,
+    "low_by": "glass slope 9",
+    "high": 1290,
+    "high_by": "glass slope 12",
+    "verdict": "cannot say pass or fail",
+    "utilisation": 0.965
+   },
+   "spar_cap_fatigue": {
+    "part": "Spar cap, worst station",
+    "damage_25_years": 0.00000306,
+    "life_years": 8180000,
+    "by_seed": [
+     30100000,
+     4300000,
+     9890000
+    ],
+    "low": 2110000,
+    "low_by": "loads 10 % higher",
+    "high": 34500000,
+    "high_by": "loads 10 % lower",
+    "verdict": "lasts 25 years",
+    "utilisation": 0.505
+   },
+   "edge_fatigue_root_laminate": {
+    "part": "Blade root laminate, own weight direction",
+    "damage_25_years": 0.00000298,
+    "life_years": 8390000,
+    "by_seed": [
+     8480000,
+     7410000,
+     9550000
+    ],
+    "low": 401000,
+    "low_by": "glass slope 9",
+    "high": 3520000000,
+    "high_by": "glass slope 12",
+    "verdict": "lasts 25 years",
+    "utilisation": 0.271
+   },
+   "fatigue_root_laminate_worst": {
+    "part": "Blade root laminate, worst direction",
+    "damage_25_years": 0.0000142,
+    "life_years": 1760000,
+    "by_seed": [
+     1920000,
+     1330000,
+     2310000
+    ],
+    "low": 109000,
+    "low_by": "glass slope 9",
+    "high": 423000000,
+    "high_by": "glass slope 12",
+    "verdict": "lasts 25 years",
+    "utilisation": 0.385
+   }
+  }
+ }
+}

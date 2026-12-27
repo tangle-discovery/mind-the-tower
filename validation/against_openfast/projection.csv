@@ -1,0 +1,13 @@
+wind_m_s,pitch_deg,quantity,beamdyn_with_aerodyn,ours,ours_with_aerodyn_projection
+18,15.549,aero_power_MW,5.336,6.041,5.575
+18,15.549,aero_thrust_MN,0.4563,0.498,0.474
+18,15.549,angle_of_attack_deg_at_49_pct,1.139,1.245,1.249
+18,15.549,angle_of_attack_deg_at_65_pct,-2.067,-1.777,-1.805
+18,15.549,angle_of_attack_deg_at_82_pct,-4.058,-3.930,-4.066
+18,15.549,angle_of_attack_deg_at_90_pct,-5.845,-5.564,-5.808
+25,22.696,aero_power_MW,1.11,3.936,2.165
+25,22.696,aero_thrust_MN,0.2394,0.337,0.275
+25,22.696,angle_of_attack_deg_at_49_pct,1.161,1.308,1.353
+25,22.696,angle_of_attack_deg_at_65_pct,-3.367,-2.842,-2.885
+25,22.696,angle_of_attack_deg_at_82_pct,-6.417,-5.897,-6.298
+25,22.696,angle_of_attack_deg_at_90_pct,-8.859,-7.885,-8.648

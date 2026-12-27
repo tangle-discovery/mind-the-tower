@@ -1,0 +1,4 @@
+// The back alone: a still of the front stands in for the live plate.
+import createBack from './back.js'; import record from '#record';
+const c = document.getElementById('p'), im = new Image(), fit = () => { const w = c.width = innerWidth * devicePixelRatio, h = c.height = innerHeight * devicePixelRatio, k = Math.max(w / im.width, h / im.height); c.getContext('2d').drawImage(im, (w - im.width * k) / 2, (h - im.height * k) / 2, im.width * k, im.height * k); };
+im.onload = async () => { fit(); addEventListener('resize', fit); await document.fonts.load('italic 20px Plate'); await document.fonts.load('20px Plate'); const b = window.__back = createBack(document.getElementById('b'), record, { plate: c, live: () => ({ V: 12.2, gap: 22.3 }) }); if (location.hash) b.open(true); window.__ready = 1; }; im.src = innerWidth > innerHeight ? window.WIDE : window.TALL;

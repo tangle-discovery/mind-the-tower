@@ -1,0 +1,111 @@
+{
+ "what": "share of ONE processor core that the sound needs, 48 kHz stereo; 1 = all of it",
+ "box": "a server processor of 2016 at 3.0 GHz",
+ "node": "v22.24.0",
+ "how": "15 runs, quickest time of every 20 ms, two seconds of sound; brain = median of 100",
+ "slower": "a machine 4 times slower than this one, by arithmetic only. No phone was measured.",
+ "places": {
+  "tip": {
+   "worklet_share": 0.0268,
+   "worst_fiftieth": 0.0477,
+   "brain_ms_per_picture": 0.698,
+   "slower_worklet_share": 0.107
+  },
+  "plate": {
+   "worklet_share": 0.0268,
+   "worst_fiftieth": 0.0385,
+   "brain_ms_per_picture": 0.299,
+   "slower_worklet_share": 0.107
+  },
+  "blade": {
+   "worklet_share": 0.0298,
+   "worst_fiftieth": 0.0443,
+   "brain_ms_per_picture": 0.424,
+   "slower_worklet_share": 0.119
+  },
+  "root": {
+   "worklet_share": 0.0275,
+   "worst_fiftieth": 0.0387,
+   "brain_ms_per_picture": 0.255,
+   "slower_worklet_share": 0.11
+  },
+  "pitch": {
+   "worklet_share": 0.0225,
+   "worst_fiftieth": 0.0384,
+   "brain_ms_per_picture": 0.181,
+   "slower_worklet_share": 0.09
+  },
+  "hub": {
+   "worklet_share": 0.022,
+   "worst_fiftieth": 0.0355,
+   "brain_ms_per_picture": 0.188,
+   "slower_worklet_share": 0.088
+  },
+  "mainbearing": {
+   "worklet_share": 0.0167,
+   "worst_fiftieth": 0.0301,
+   "brain_ms_per_picture": 0.119,
+   "slower_worklet_share": 0.067
+  },
+  "airgap": {
+   "worklet_share": 0.0289,
+   "worst_fiftieth": 0.0466,
+   "brain_ms_per_picture": 0.051,
+   "slower_worklet_share": 0.116
+  },
+  "bedplate": {
+   "worklet_share": 0.0307,
+   "worst_fiftieth": 0.0482,
+   "brain_ms_per_picture": 0.096,
+   "slower_worklet_share": 0.123
+  },
+  "yaw": {
+   "worklet_share": 0.0195,
+   "worst_fiftieth": 0.0321,
+   "brain_ms_per_picture": 0.033,
+   "slower_worklet_share": 0.078
+  },
+  "tower": {
+   "worklet_share": 0.022,
+   "worst_fiftieth": 0.0334,
+   "brain_ms_per_picture": 0.03,
+   "slower_worklet_share": 0.088
+  },
+  "flange": {
+   "worklet_share": 0.0191,
+   "worst_fiftieth": 0.0292,
+   "brain_ms_per_picture": 0.032,
+   "slower_worklet_share": 0.076
+  },
+  "waterline": {
+   "worklet_share": 0.0299,
+   "worst_fiftieth": 0.0521,
+   "brain_ms_per_picture": 0.064,
+   "slower_worklet_share": 0.12
+  },
+  "seabed": {
+   "worklet_share": 0.0266,
+   "worst_fiftieth": 0.0393,
+   "brain_ms_per_picture": 0.041,
+   "slower_worklet_share": 0.106
+  },
+  "tip, time slowed to 0.05": {
+   "worklet_share": 0.0252,
+   "worst_fiftieth": 0.0441,
+   "brain_ms_per_picture": 0.355,
+   "slower_worklet_share": 0.101
+  },
+  "mainbearing, pit": {
+   "worklet_share": 0.0171,
+   "worst_fiftieth": 0.0325,
+   "brain_ms_per_picture": 0.078,
+   "slower_worklet_share": 0.068
+  },
+  "blade, crumbs": {
+   "worklet_share": 0.0211,
+   "worst_fiftieth": 0.0442,
+   "brain_ms_per_picture": 0.254,
+   "slower_worklet_share": 0.084
+  }
+ }
+}

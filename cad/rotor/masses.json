@@ -1,0 +1,13 @@
+{
+ "hub_casting": 111276,
+ "reference_hub_casting": 21440,
+ "pitch_system": 141506,
+ "reference_pitch_and_spinner": 47566,
+ "spinner": 6663,
+ "root_steel_per_blade": 3457,
+ "blade_laminate": 70514,
+ "reference_blade": 68516,
+ "hub_joint_cables_and_rungs": 2753,
+ "hub_system": 262198,
+ "reference_hub_system": 69006
+}

@@ -1,0 +1,7 @@
+quantity,unit,ours,beamdyn,ours_with_the_6x6_stiffness
+tip towards the tower,m,12.544,13.7,13.447
+tip in plane,m,-0.904,-1.232,-0.984
+tip along the blade,m,-0.330,-0.439,-0.426
+tip twist,deg,-3.317,-3.411,-3.366
+tip twist without the section moments,deg,,-2.243,
+raw BeamDyn rotation parameters x y z,-,,0.01483 0.2762 -0.05954,

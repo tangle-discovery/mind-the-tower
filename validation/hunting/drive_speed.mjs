@@ -1,0 +1,17 @@
+// How fast must the pitch drive be before the published gains stop hunting, for a blade that cannot twist and for one that can?
+// Steady 12 m/s, no shear, no turbulence. The running machine is knocked 0.5 % off its speed and compared with a twin that was not; the difference in rotor speed is fitted with one damped wave,
+// A exp(-z w t) cos(w sqrt(1 - z z) t + p) + c, from 3 to 60 s after the knock. Damping below zero: the swing grows by itself.
+// The drive is a second order system with damping 0.707, as in the published controller file, where 3.14 rad/s is written down and switched off (PA_Mode 0). 'instant' is that published setting.
+// Usage: node drive_speed.mjs   writes drive_speed.csv
+import { readFileSync, writeFileSync } from 'node:fs'; import { createSim } from '../../model/sim.js';
+const d0 = JSON.parse(readFileSync(new URL('../../build/derived.json', import.meta.url))), stiff = structuredClone(d0); stiff.blade.GJ = stiff.blade.GJ.map(x => x * 100);
+function fit(t, y) { // best (z, w) on a grid that closes in, the rest by linear least squares
+  let best = [1e30, 0, 0]; const cost = (z, w) => { const S = new Float64Array(9), b = [0, 0, 0]; let yy = 0; const wd = w * Math.sqrt(1 - z * z); for (let i = 0; i < t.length; i++) { const e = Math.exp(-z * w * t[i]), f = [e * Math.cos(wd * t[i]), e * Math.sin(wd * t[i]), 1]; for (let a = 0; a < 3; a++) { b[a] += f[a] * y[i]; for (let c = 0; c < 3; c++) S[3 * a + c] += f[a] * f[c]; } yy += y[i] * y[i]; }
+    const D = (a, b2, c) => a[0] * (b2[1] * c[2] - b2[2] * c[1]) - b2[0] * (a[1] * c[2] - a[2] * c[1]) + c[0] * (a[1] * b2[2] - a[2] * b2[1]), c0 = [S[0], S[3], S[6]], c1 = [S[1], S[4], S[7]], c2 = [S[2], S[5], S[8]], det = D(c0, c1, c2), x = [D(b, c1, c2) / det, D(c0, b, c2) / det, D(c0, c1, b) / det]; return yy - x[0] * b[0] - x[1] * b[1] - x[2] * b[2]; };
+  let zc = 0.1, wc = 0.55, dz = 0.4, dw = 0.3; for (let k = 0; k < 7; k++) { for (let i = -10; i <= 10; i++) for (let j = -10; j <= 10; j++) { const z = zc + dz * i / 10, w = wc + dw * j / 10; if (Math.abs(z) > 0.95 || w < 0.1) continue; const q = cost(z, w); if (q < best[0]) best = [q, z, w]; } zc = best[1]; wc = best[2]; dz /= 4; dw /= 4; }
+  const m = y.reduce((a, v) => a + v, 0) / y.length; return { z: best[1], T: 2 * Math.PI / best[2], left: Math.sqrt(best[0] / y.reduce((a, v) => a + (v - m) ** 2, 0)) }; }
+const out = ['drive_rad_s,blade,damping_ratio,period_s,share_not_fitted'], root = {};
+for (const [name, d] of [['cannot twist', stiff], ['can twist', d0]]) { let last = null; for (const drive of [1.6, 2, 2.5, 3.14, 4, 5, 6.28, 8, 12, 20, 'instant']) {
+  const twin = [1.005, 1].map(kick => { const sim = createSim(d, { site: { V: 12, TI: 0, shear: 0, Hs: 0.01, Tp: 8 }, turbulence: false, trim: false, settle: 40, pitch_drive: drive }), s = sim.s; sim.internals.xd[0] *= kick; const y = []; let k = 0; while (s.t < 60) { sim.step(); if (s.t > 3 && k++ % 10 === 0) y.push(s.rpm); } return { y, dt: 10 * sim.dt }; }), y = twin[0].y.map((v, i) => v - twin[1].y[i]), t = y.map((_, i) => i * twin[0].dt);
+  const f = fit(t, y); out.push([drive, name, f.z.toFixed(4), f.T.toFixed(1), f.left.toFixed(3)].join(',')); console.log(out.at(-1)); if (last && last[1] < 0 && f.z >= 0 && typeof drive === 'number') root[name] = last[0] + (drive - last[0]) * (-last[1]) / (f.z - last[1]); last = [drive, f.z]; } }
+writeFileSync(new URL('drive_speed.csv', import.meta.url), out.join('\n') + '\n'); console.log('damping passes zero at (rad/s):', root);

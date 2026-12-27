@@ -1,0 +1,73 @@
+{
+ "tag": "coarse",
+ "nodes": 22591,
+ "size_mm": 11.0,
+ "table": [
+  {
+   "pull_share": 0.0,
+   "pull_kN": 0.0,
+   "stud_kN": 1151.919,
+   "bending_Nm": -149.246,
+   "bending_MPa": -20.875,
+   "axial_MPa": 841.029
+  },
+  {
+   "pull_share": 0.15,
+   "pull_kN": 100.229,
+   "stud_kN": 1161.462,
+   "bending_Nm": 158.625,
+   "bending_MPa": 22.187,
+   "axial_MPa": 847.996
+  },
+  {
+   "pull_share": 0.3,
+   "pull_kN": 200.457,
+   "stud_kN": 1171.133,
+   "bending_Nm": 290.506,
+   "bending_MPa": 40.632,
+   "axial_MPa": 855.058
+  },
+  {
+   "pull_share": 0.45,
+   "pull_kN": 300.686,
+   "stud_kN": 1180.935,
+   "bending_Nm": 426.135,
+   "bending_MPa": 59.603,
+   "axial_MPa": 862.214
+  },
+  {
+   "pull_share": 0.7,
+   "pull_kN": 467.734,
+   "stud_kN": 1197.599,
+   "bending_Nm": 658.941,
+   "bending_MPa": 92.165,
+   "axial_MPa": 874.38
+  },
+  {
+   "pull_share": 1.0,
+   "pull_kN": 668.191,
+   "stud_kN": 1218.163,
+   "bending_Nm": 949.385,
+   "bending_MPa": 132.789,
+   "axial_MPa": 889.395
+  }
+ ],
+ "load_factor": 0.0965,
+ "bending_MPa_per_kN": 0.25928,
+ "axial_MPa_per_kN": 0.07045,
+ "insert_shear_peak_MPa": {
+  "0": [
+   9.73644430351216,
+   121.82608695652175
+  ],
+  "90": [
+   16.300928074600698,
+   121.82608695652175
+  ],
+  "180": [
+   11.204492774526027,
+   121.82608695652175
+  ]
+ },
+ "insert_shear_mean_MPa": 3.465158432131786
+}

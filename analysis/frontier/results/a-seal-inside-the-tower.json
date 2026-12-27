@@ -1,0 +1,53 @@
+{
+ "id": "a-seal-inside-the-tower",
+ "verdict": "agrees",
+ "number": 0.3993,
+ "unit": "m/s through the hole at the strongest tide",
+ "says": "Cut two holes of half a square metre into our pile and let a tide of 2 m run. The water inside lags 1 cm at most and flows through the hole at 0.4 m/s at its strongest: a seal gets in at any hour of the tide. What moves more water is the swell. In the usual sea it pushes in and out at up to 2.7 m/s, ten metres down, every 8 s. So the door swings, and the seal has to choose its moment only when it is rough.",
+ "why_this_test": "Could a seal use this door at any hour, or only at slack water?",
+ "inputs": {
+  "hole_area_m2": 1.0,
+  "tide_m": 2,
+  "pile_width_m": 10.0,
+  "usual_sea": {
+   "Hs_m": 1.4,
+   "Tp_s": 7.9
+  },
+  "hole_depth_m": 10
+ },
+ "assumed": [
+  "our drawn pile has no holes: these are added",
+  "a seal swims against 1.5 m/s for a moment without trouble: the figure is the row's"
+ ],
+ "would_change_it": "A grid over the hole.",
+ "numbers": {
+  "by_hole_area_m2": {
+   "0.25": {
+    "strongest_m_s": 0.11535,
+    "inside_lags_cm": 0.067835
+   },
+   "0.5": {
+    "strongest_m_s": 0.22005,
+    "inside_lags_cm": 0.24689
+   },
+   "1.0": {
+    "strongest_m_s": 0.3993,
+    "inside_lags_cm": 0.81291
+   },
+   "2.0": {
+    "strongest_m_s": 0.77315,
+    "inside_lags_cm": 3.0477
+   }
+  },
+  "swell_through_the_hole_m_s": 2.7175
+ },
+ "file": "analysis/frontier/foot.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "599574ac8792"
+}

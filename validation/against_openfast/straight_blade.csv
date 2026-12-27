@@ -1,0 +1,7 @@
+blade,tip_out_of_plane_m,root_flap_moment_MNm,thrust_MN,pitch_deg,smallest_gap_m
+OpenFAST ElastoDyn,14.209,58.849,2.2065,1.9186,17.673
+ours,14.811,58.387,2.185,2.015,16.82
+ours with 3 shapes as in ElastoDyn,14.477,58.332,2.183,2.027,17.16
+ours with a straight blade,14.598,58.680,2.217,1.689,12.92
+ours straight and 3 shapes,14.237,58.556,2.212,1.729,13.33
+ours without structural twist,14.848,58.427,2.186,2.001,16.83

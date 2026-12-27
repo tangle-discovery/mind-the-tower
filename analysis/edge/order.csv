@@ -1,0 +1,241 @@
+machine,rotor m,place,limit,utilisation,over in % of draws,worst of all in % of draws,"place, 5 to 95 % of draws"
+"same machine, published weights",180,1,"Pile weld, waves from the side",2.04,100,76,1 to 2
+"same machine, published weights",180,2,"Pile weld, waves from ahead",1.87,100,24,1 to 2
+"same machine, published weights",180,3,Leading edge rain erosion,1.26,100,0,3 to 5
+"same machine, published weights",180,4,Tower base weld,1.17,99,0,3 to 5
+"same machine, published weights",180,5,"Tower shell, gust that turns",1,23,0,5 to 12
+"same machine, published weights",180,6,"Tower beat, once a turn",0.93,22,0,5 to 7
+"same machine, published weights",180,7,"Spar cap strain, worst gust",0.88,0,0,6 to 11
+"same machine, published weights",180,8,Blade root on a road,0.88,0,0,6 to 10
+"same machine, published weights",180,9,Flutter,0.83,35,0,3 to 15
+"same machine, published weights",180,10,Trailing edge at widest chord,0.75,0,0,7 to 15
+"same machine, published weights",180,11,Blade tip to tower gap,0.75,0,0,7 to 11
+"same machine, published weights",180,12,"Tower beat, passing blades",0.66,0,0,11 to 15
+"same machine, published weights",180,13,Crane hook height,0.65,0,0,11 to 15
+"same machine, published weights",180,14,"Pitch bearing, worst gust",0.65,0,0,6 to 15
+"same machine, published weights",180,15,"Main bearings, the rows we drew",0.62,0,0,11 to 15
+"same machine, published weights",180,16,"Blade root studs, fatigue",0.35,0,0,16 to 17
+"same machine, published weights",180,17,"Blade root strength, worst gust",0.32,0,0,16 to 17
+"same machine, published weights",180,18,"Root laminate, own weight",0.21,0,0,18 to 19
+"same machine, published weights",180,19,Crane lift of the nacelle,0.17,0,0,18 to 20
+"same machine, published weights",180,20,"Pitch bearing wear, small moves",0.1,0,0,19 to 20
+"same machine, published weights",242,1,"Tower shell, gust that turns",2.01,100,51,1 to 3
+"same machine, published weights",242,2,"Pile weld, waves from the side",1.63,100,47,1 to 4
+"same machine, published weights",242,3,"Pile weld, waves from ahead",1.39,100,2,2 to 5
+"same machine, published weights",242,4,Leading edge rain erosion,1.26,100,0,3 to 5
+"same machine, published weights",242,5,Blade root on a road,1.18,100,0,4 to 6
+"same machine, published weights",242,6,Trailing edge at widest chord,0.93,24,0,6 to 14
+"same machine, published weights",242,7,"Spar cap strain, worst gust",0.9,0,0,7 to 14
+"same machine, published weights",242,8,Tower base weld,0.88,47,0,5 to 11
+"same machine, published weights",242,9,Crane hook height,0.86,0,0,7 to 12
+"same machine, published weights",242,10,Flutter,0.83,35,0,3 to 15
+"same machine, published weights",242,11,Blade tip to tower gap,0.81,0,0,7 to 13
+"same machine, published weights",242,12,"Tower beat, once a turn",0.8,0,0,8 to 13
+"same machine, published weights",242,13,"Main bearings, the rows we drew",0.77,0,0,8 to 15
+"same machine, published weights",242,14,"Tower beat, passing blades",0.76,0,0,11 to 15
+"same machine, published weights",242,15,"Pitch bearing, worst gust",0.65,0,0,7 to 16
+"same machine, published weights",242,16,"Blade root studs, fatigue",0.53,0,0,15 to 17
+"same machine, published weights",242,17,Crane lift of the nacelle,0.41,0,0,16 to 18
+"same machine, published weights",242,18,"Blade root strength, worst gust",0.32,0,0,18 to 20
+"same machine, published weights",242,19,"Root laminate, own weight",0.26,0,0,18 to 20
+"same machine, published weights",242,20,"Pitch bearing wear, small moves",0.22,0,0,17 to 20
+"same machine, published weights",300,1,"Tower shell, gust that turns",2.27,100,87,1 to 2
+"same machine, published weights",300,2,Blade root on a road,1.47,100,1,2 to 3
+"same machine, published weights",300,3,"Pile weld, waves from the side",1.37,100,12,1 to 7
+"same machine, published weights",300,4,Leading edge rain erosion,1.26,100,0,3 to 5
+"same machine, published weights",300,5,"Pile weld, waves from ahead",1.23,96,0,3 to 7
+"same machine, published weights",300,6,Trailing edge at widest chord,1.09,60,0,4 to 12
+"same machine, published weights",300,7,Crane hook height,1.05,86,0,5 to 9
+"same machine, published weights",300,8,"Main bearings, the rows we drew",0.9,19,0,7 to 13
+"same machine, published weights",300,9,"Spar cap strain, worst gust",0.88,0,0,9 to 17
+"same machine, published weights",300,10,Tower base weld,0.84,35,0,6 to 15
+"same machine, published weights",300,11,Blade tip to tower gap,0.84,0,0,8 to 14
+"same machine, published weights",300,12,Flutter,0.83,35,0,4 to 18
+"same machine, published weights",300,13,"Tower beat, passing blades",0.82,0,0,11 to 16
+"same machine, published weights",300,14,Crane lift of the nacelle,0.78,0,0,9 to 17
+"same machine, published weights",300,15,"Blade root studs, fatigue",0.76,0,0,10 to 18
+"same machine, published weights",300,16,"Tower beat, once a turn",0.74,0,0,12 to 17
+"same machine, published weights",300,17,"Pitch bearing, worst gust",0.65,0,0,9 to 18
+"same machine, published weights",300,18,"Pitch bearing wear, small moves",0.49,0,0,9 to 18
+"same machine, published weights",300,19,"Blade root strength, worst gust",0.32,0,0,19 to 20
+"same machine, published weights",300,20,"Root laminate, own weight",0.31,0,0,19 to 20
+"same machine, published weights",340,1,"Tower shell, gust that turns",2.46,100,94,1 to 2
+"same machine, published weights",340,2,Blade root on a road,1.66,100,5,1 to 3
+"same machine, published weights",340,3,Leading edge rain erosion,1.26,100,0,3 to 6
+"same machine, published weights",340,4,"Pile weld, waves from ahead",1.21,94,0,3 to 10
+"same machine, published weights",340,5,"Pile weld, waves from the side",1.21,86,1,2 to 12
+"same machine, published weights",340,6,Trailing edge at widest chord,1.21,81,0,3 to 12
+"same machine, published weights",340,7,Crane hook height,1.19,100,0,4 to 9
+"same machine, published weights",340,8,Crane lift of the nacelle,1.14,80,0,3 to 12
+"same machine, published weights",340,9,"Main bearings, the rows we drew",1,61,0,7 to 13
+"same machine, published weights",340,10,"Blade root studs, fatigue",0.94,29,0,7 to 18
+"same machine, published weights",340,11,"Spar cap strain, worst gust",0.93,9,0,10 to 17
+"same machine, published weights",340,12,Tower base weld,0.9,53,0,5 to 15
+"same machine, published weights",340,13,Blade tip to tower gap,0.89,10,0,9 to 15
+"same machine, published weights",340,14,"Tower beat, passing blades",0.86,0,0,13 to 17
+"same machine, published weights",340,15,Flutter,0.83,35,0,4 to 18
+"same machine, published weights",340,16,"Tower beat, once a turn",0.71,0,0,15 to 18
+"same machine, published weights",340,17,"Pitch bearing, worst gust",0.71,10,0,10 to 18
+"same machine, published weights",340,18,"Pitch bearing wear, small moves",0.63,32,0,6 to 18
+"same machine, published weights",340,19,"Blade root strength, worst gust",0.35,0,0,19 to 20
+"same machine, published weights",340,20,"Root laminate, own weight",0.35,0,0,19 to 20
+"same machine, weights as drawn",180,1,"Pile weld, waves from ahead",2.41,100,72,1 to 2
+"same machine, weights as drawn",180,2,"Pile weld, waves from the side",2.09,100,28,1 to 3
+"same machine, weights as drawn",180,3,"Tower shell, gust that turns",1.6,99,0,3 to 7
+"same machine, weights as drawn",180,4,Tower base weld,1.6,100,0,2 to 4
+"same machine, weights as drawn",180,5,Leading edge rain erosion,1.26,100,0,4 to 6
+"same machine, weights as drawn",180,6,"Tower beat, once a turn",1.18,100,0,4 to 7
+"same machine, weights as drawn",180,7,"Spar cap strain, worst gust",0.89,0,0,7 to 12
+"same machine, weights as drawn",180,8,Blade root on a road,0.88,0,0,7 to 11
+"same machine, weights as drawn",180,9,Flutter,0.83,34,0,5 to 14
+"same machine, weights as drawn",180,10,Trailing edge at widest chord,0.81,0,0,7 to 14
+"same machine, weights as drawn",180,11,"Main bearings, the rows we drew",0.77,0,0,8 to 13
+"same machine, weights as drawn",180,12,Blade tip to tower gap,0.75,0,0,8 to 12
+"same machine, weights as drawn",180,13,Crane hook height,0.65,0,0,12 to 14
+"same machine, weights as drawn",180,14,"Pitch bearing, worst gust",0.64,0,0,7 to 14
+"same machine, weights as drawn",180,15,"Tower beat, passing blades",0.52,0,0,15 to 15
+"same machine, weights as drawn",180,16,"Blade root studs, fatigue",0.36,0,0,16 to 18
+"same machine, weights as drawn",180,17,"Blade root strength, worst gust",0.32,0,0,16 to 18
+"same machine, weights as drawn",180,18,Crane lift of the nacelle,0.26,0,0,16 to 19
+"same machine, weights as drawn",180,19,"Root laminate, own weight",0.22,0,0,18 to 19
+"same machine, weights as drawn",180,20,"Pitch bearing wear, small moves",0.06,0,0,20 to 20
+"same machine, weights as drawn",242,1,"Tower shell, gust that turns",2.53,100,89,1 to 2
+"same machine, weights as drawn",242,2,"Pile weld, waves from the side",1.6,100,10,1 to 5
+"same machine, weights as drawn",242,3,"Pile weld, waves from ahead",1.46,100,0,2 to 4
+"same machine, weights as drawn",242,4,Leading edge rain erosion,1.26,100,0,3 to 5
+"same machine, weights as drawn",242,5,Blade root on a road,1.18,100,0,5 to 7
+"same machine, weights as drawn",242,6,"Tower beat, once a turn",1.03,84,0,6 to 9
+"same machine, weights as drawn",242,7,Tower base weld,0.98,74,0,4 to 10
+"same machine, weights as drawn",242,8,"Main bearings, the rows we drew",0.97,47,0,6 to 10
+"same machine, weights as drawn",242,9,Trailing edge at widest chord,0.97,33,0,6 to 13
+"same machine, weights as drawn",242,10,"Spar cap strain, worst gust",0.88,0,0,9 to 14
+"same machine, weights as drawn",242,11,Crane hook height,0.86,0,0,9 to 13
+"same machine, weights as drawn",242,12,Flutter,0.83,34,0,4 to 16
+"same machine, weights as drawn",242,13,Blade tip to tower gap,0.81,0,0,9 to 13
+"same machine, weights as drawn",242,14,"Pitch bearing, worst gust",0.64,0,0,10 to 17
+"same machine, weights as drawn",242,15,Crane lift of the nacelle,0.62,0,0,13 to 17
+"same machine, weights as drawn",242,16,"Tower beat, passing blades",0.6,0,0,14 to 17
+"same machine, weights as drawn",242,17,"Blade root studs, fatigue",0.55,0,0,14 to 17
+"same machine, weights as drawn",242,18,"Blade root strength, worst gust",0.32,0,0,18 to 20
+"same machine, weights as drawn",242,19,"Root laminate, own weight",0.27,0,0,18 to 20
+"same machine, weights as drawn",242,20,"Pitch bearing wear, small moves",0.18,0,0,18 to 20
+"same machine, weights as drawn",300,1,"Tower shell, gust that turns",2.99,100,100,1 to 1
+"same machine, weights as drawn",300,2,Blade root on a road,1.47,100,0,2 to 3
+"same machine, weights as drawn",300,3,Leading edge rain erosion,1.26,100,0,3 to 6
+"same machine, weights as drawn",300,4,"Pile weld, waves from the side",1.18,74,0,2 to 12
+"same machine, weights as drawn",300,5,Crane lift of the nacelle,1.18,88,0,2 to 10
+"same machine, weights as drawn",300,6,"Pile weld, waves from ahead",1.17,88,0,4 to 10
+"same machine, weights as drawn",300,7,"Main bearings, the rows we drew",1.15,100,0,3 to 8
+"same machine, weights as drawn",300,8,Trailing edge at widest chord,1.13,67,0,3 to 12
+"same machine, weights as drawn",300,9,Crane hook height,1.05,86,0,6 to 10
+"same machine, weights as drawn",300,10,"Tower beat, once a turn",0.95,40,0,8 to 12
+"same machine, weights as drawn",300,11,"Spar cap strain, worst gust",0.87,0,0,11 to 16
+"same machine, weights as drawn",300,12,Blade tip to tower gap,0.84,0,0,10 to 15
+"same machine, weights as drawn",300,13,Flutter,0.83,34,0,3 to 18
+"same machine, weights as drawn",300,14,Tower base weld,0.81,24,0,7 to 15
+"same machine, weights as drawn",300,15,"Blade root studs, fatigue",0.78,0,0,11 to 18
+"same machine, weights as drawn",300,16,"Tower beat, passing blades",0.64,0,0,15 to 18
+"same machine, weights as drawn",300,17,"Pitch bearing, worst gust",0.64,0,0,11 to 18
+"same machine, weights as drawn",300,18,"Pitch bearing wear, small moves",0.44,0,0,13 to 18
+"same machine, weights as drawn",300,19,"Blade root strength, worst gust",0.32,0,0,19 to 20
+"same machine, weights as drawn",300,20,"Root laminate, own weight",0.32,0,0,19 to 20
+"same machine, weights as drawn",340,1,"Tower shell, gust that turns",3.27,100,99,1 to 1
+"same machine, weights as drawn",340,2,Crane lift of the nacelle,1.72,100,1,2 to 3
+"same machine, weights as drawn",340,3,Blade root on a road,1.66,100,0,2 to 3
+"same machine, weights as drawn",340,4,"Main bearings, the rows we drew",1.28,100,0,4 to 7
+"same machine, weights as drawn",340,5,Leading edge rain erosion,1.26,100,0,4 to 7
+"same machine, weights as drawn",340,6,Trailing edge at widest chord,1.25,88,0,4 to 10
+"same machine, weights as drawn",340,7,Crane hook height,1.19,100,0,5 to 8
+"same machine, weights as drawn",340,8,"Pile weld, waves from ahead",1.12,75,0,6 to 12
+"same machine, weights as drawn",340,9,"Blade root studs, fatigue",0.97,34,0,7 to 16
+"same machine, weights as drawn",340,10,"Spar cap strain, worst gust",0.92,5,0,9 to 16
+"same machine, weights as drawn",340,11,"Tower beat, once a turn",0.92,18,0,9 to 14
+"same machine, weights as drawn",340,12,Blade tip to tower gap,0.89,14,0,9 to 14
+"same machine, weights as drawn",340,13,Flutter,0.83,34,0,5 to 18
+"same machine, weights as drawn",340,14,"Pile weld, waves from the side",0.82,9,0,9 to 18
+"same machine, weights as drawn",340,15,Tower base weld,0.8,22,0,8 to 16
+"same machine, weights as drawn",340,16,"Pitch bearing, worst gust",0.7,7,0,9 to 18
+"same machine, weights as drawn",340,17,"Tower beat, passing blades",0.66,0,0,16 to 18
+"same machine, weights as drawn",340,18,"Pitch bearing wear, small moves",0.5,1,0,10 to 18
+"same machine, weights as drawn",340,19,"Root laminate, own weight",0.36,0,0,19 to 20
+"same machine, weights as drawn",340,20,"Blade root strength, worst gust",0.35,0,0,19 to 20
+"drawn weights, one design change per limit",180,1,Leading edge rain erosion,1.26,100,100,1 to 1
+"drawn weights, one design change per limit",180,2,Blade root on a road,1.01,39,0,2 to 3
+"drawn weights, one design change per limit",180,3,"Pile weld, waves from ahead",0.94,50,0,2 to 3
+"drawn weights, one design change per limit",180,4,"Tower beat, once a turn",0.84,0,0,4 to 6
+"drawn weights, one design change per limit",180,5,Flutter,0.83,0,0,4 to 5
+"drawn weights, one design change per limit",180,6,"Main bearings, the rows we drew",0.82,0,0,5 to 6
+"drawn weights, one design change per limit",180,7,"Spar cap strain, worst gust",0.79,0,0,7 to 7
+"drawn weights, one design change per limit",180,8,"Tower beat, passing blades",0.73,0,0,8 to 11
+"drawn weights, one design change per limit",180,9,Trailing edge at widest chord,0.69,0,0,8 to 11
+"drawn weights, one design change per limit",180,10,Crane hook height,0.65,0,0,9 to 12
+"drawn weights, one design change per limit",180,11,Blade tip to tower gap,0.65,0,0,8 to 12
+"drawn weights, one design change per limit",180,12,"Tower shell, gust that turns",0.6,0,0,12 to 13
+"drawn weights, one design change per limit",180,13,"Pile weld, waves from the side",0.59,0,0,13 to 14
+"drawn weights, one design change per limit",180,14,Tower base weld,0.56,0,0,8 to 14
+"drawn weights, one design change per limit",180,15,"Pitch bearing, worst gust",0.53,0,0,15 to 15
+"drawn weights, one design change per limit",180,16,"Blade root studs, fatigue",0.38,0,0,16 to 16
+"drawn weights, one design change per limit",180,17,Crane lift of the nacelle,0.26,0,0,17 to 18
+"drawn weights, one design change per limit",180,18,"Blade root strength, worst gust",0.26,0,0,17 to 18
+"drawn weights, one design change per limit",180,19,"Root laminate, own weight",0.19,0,0,19 to 19
+"drawn weights, one design change per limit",180,20,"Pitch bearing wear, small moves",0.16,0,0,20 to 20
+"drawn weights, one design change per limit",242,1,Blade root on a road,1.36,100,81,1 to 2
+"drawn weights, one design change per limit",242,2,Leading edge rain erosion,1.26,100,19,1 to 2
+"drawn weights, one design change per limit",242,3,"Main bearings, the rows we drew",1.03,100,0,3 to 4
+"drawn weights, one design change per limit",242,4,"Pile weld, waves from ahead",0.99,73,0,3 to 4
+"drawn weights, one design change per limit",242,5,"Tower shell, gust that turns",0.91,0,0,5 to 6
+"drawn weights, one design change per limit",242,6,Crane hook height,0.86,0,0,5 to 9
+"drawn weights, one design change per limit",242,7,Trailing edge at widest chord,0.85,0,0,6 to 8
+"drawn weights, one design change per limit",242,8,"Tower beat, once a turn",0.85,0,0,5 to 9
+"drawn weights, one design change per limit",242,9,Flutter,0.83,0,0,8 to 9
+"drawn weights, one design change per limit",242,10,"Spar cap strain, worst gust",0.75,0,0,10 to 12
+"drawn weights, one design change per limit",242,11,"Tower beat, passing blades",0.72,0,0,11 to 14
+"drawn weights, one design change per limit",242,12,Blade tip to tower gap,0.67,0,0,10 to 14
+"drawn weights, one design change per limit",242,13,Crane lift of the nacelle,0.62,0,0,10 to 15
+"drawn weights, one design change per limit",242,14,"Pile weld, waves from the side",0.61,0,0,13 to 15
+"drawn weights, one design change per limit",242,15,Tower base weld,0.6,0,0,10 to 15
+"drawn weights, one design change per limit",242,16,"Pitch bearing, worst gust",0.51,0,0,16 to 16
+"drawn weights, one design change per limit",242,17,"Blade root studs, fatigue",0.48,0,0,17 to 17
+"drawn weights, one design change per limit",242,18,"Blade root strength, worst gust",0.25,0,0,18 to 18
+"drawn weights, one design change per limit",242,19,"Root laminate, own weight",0.24,0,0,19 to 19
+"drawn weights, one design change per limit",242,20,"Pitch bearing wear, small moves",0.23,0,0,20 to 20
+"drawn weights, one design change per limit",300,1,Blade root on a road,1.69,100,100,1 to 1
+"drawn weights, one design change per limit",300,2,Leading edge rain erosion,1.26,100,0,2 to 3
+"drawn weights, one design change per limit",300,3,"Main bearings, the rows we drew",1.23,100,0,3 to 4
+"drawn weights, one design change per limit",300,4,Crane lift of the nacelle,1.18,88,0,2 to 8
+"drawn weights, one design change per limit",300,5,Crane hook height,1.05,86,0,4 to 8
+"drawn weights, one design change per limit",300,6,"Tower shell, gust that turns",1.04,100,0,4 to 7
+"drawn weights, one design change per limit",300,7,Trailing edge at widest chord,1.01,100,0,6 to 8
+"drawn weights, one design change per limit",300,8,"Pile weld, waves from ahead",0.92,43,0,5 to 8
+"drawn weights, one design change per limit",300,9,Flutter,0.83,0,0,9 to 10
+"drawn weights, one design change per limit",300,10,"Tower beat, once a turn",0.79,0,0,9 to 12
+"drawn weights, one design change per limit",300,11,"Tower beat, passing blades",0.77,0,0,10 to 14
+"drawn weights, one design change per limit",300,12,"Spar cap strain, worst gust",0.74,0,0,11 to 14
+"drawn weights, one design change per limit",300,13,Blade tip to tower gap,0.7,0,0,11 to 14
+"drawn weights, one design change per limit",300,14,Tower base weld,0.62,0,0,9 to 14
+"drawn weights, one design change per limit",300,15,"Blade root studs, fatigue",0.59,0,0,15 to 15
+"drawn weights, one design change per limit",300,16,"Pitch bearing, worst gust",0.51,0,0,16 to 16
+"drawn weights, one design change per limit",300,17,"Pile weld, waves from the side",0.5,0,0,17 to 17
+"drawn weights, one design change per limit",300,18,"Pitch bearing wear, small moves",0.31,0,0,18 to 18
+"drawn weights, one design change per limit",300,19,"Root laminate, own weight",0.29,0,0,19 to 19
+"drawn weights, one design change per limit",300,20,"Blade root strength, worst gust",0.25,0,0,20 to 20
+"drawn weights, one design change per limit",340,1,Blade root on a road,1.91,100,67,1 to 2
+"drawn weights, one design change per limit",340,2,Crane lift of the nacelle,1.72,100,33,1 to 2
+"drawn weights, one design change per limit",340,3,"Main bearings, the rows we drew",1.37,100,0,3 to 3
+"drawn weights, one design change per limit",340,4,Leading edge rain erosion,1.26,100,0,4 to 5
+"drawn weights, one design change per limit",340,5,"Tower shell, gust that turns",1.19,100,0,5 to 6
+"drawn weights, one design change per limit",340,6,Crane hook height,1.19,100,0,4 to 7
+"drawn weights, one design change per limit",340,7,Trailing edge at widest chord,1.12,100,0,6 to 7
+"drawn weights, one design change per limit",340,8,"Pile weld, waves from ahead",0.86,13,0,8 to 9
+"drawn weights, one design change per limit",340,9,Flutter,0.83,0,0,9 to 11
+"drawn weights, one design change per limit",340,10,"Tower beat, passing blades",0.8,0,0,9 to 14
+"drawn weights, one design change per limit",340,11,"Spar cap strain, worst gust",0.78,0,0,10 to 13
+"drawn weights, one design change per limit",340,12,Blade tip to tower gap,0.76,0,0,8 to 14
+"drawn weights, one design change per limit",340,13,"Tower beat, once a turn",0.76,0,0,9 to 14
+"drawn weights, one design change per limit",340,14,"Blade root studs, fatigue",0.67,0,0,14 to 15
+"drawn weights, one design change per limit",340,15,Tower base weld,0.63,0,0,9 to 15
+"drawn weights, one design change per limit",340,16,"Pitch bearing, worst gust",0.56,0,0,16 to 16
+"drawn weights, one design change per limit",340,17,"Pile weld, waves from the side",0.43,0,0,17 to 17
+"drawn weights, one design change per limit",340,18,"Pitch bearing wear, small moves",0.34,0,0,18 to 18
+"drawn weights, one design change per limit",340,19,"Root laminate, own weight",0.32,0,0,19 to 19
+"drawn weights, one design change per limit",340,20,"Blade root strength, worst gust",0.28,0,0,20 to 20

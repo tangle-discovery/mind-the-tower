@@ -1,0 +1,90 @@
+{
+ "id": "grease-turn-by-count",
+ "verdict": "agrees",
+ "number": 8000,
+ "unit": "small rocks between two daily turns",
+ "says": "In a steady 8 m/s with strong shear and each blade pitched on its own, our blades rock 330 times an hour, 2.9 degrees each time, and in 9.5 minutes not one sweep passed 4 degrees. A turn once a day would come after some 8000 of them; the count of fifty would ask for one every 9 minutes. One escape: that rock is already 32 contact widths long on our big narrow rollers, and with milder shear it is only 21.",
+ "inputs": {
+  "bearing": "cad/rotor/params.py: raceway 5333 mm, 228 rollers of 65 mm",
+  "contact_width_mm": 2.08,
+  "sweep_for_29_widths_deg": 2.59,
+  "sweep_to_the_next_roller_deg": 3.13,
+  "one_width_deg": 0.0892,
+  "wind": "8, 9 and 10 m/s, turbulence 4 percent, shear 0.11 to 0.3, individual pitch at crossover 0.2 rad/s, 570 s each"
+ },
+ "assumed": [
+  "the weather stays like this, as it did for 13.7 hours in the record the testers used"
+ ],
+ "would_change_it": "a protecting length for rollers instead of balls: by contact widths these rocks nearly protect themselves, by the distance to the next roller they do not",
+ "numbers": [
+  {
+   "V": 8,
+   "shear": 0.3,
+   "duty": 0.265,
+   "median_x2b": 32.4,
+   "rocks": 52.667,
+   "sweeps_over_29_widths": 94.667,
+   "sweeps_over_4deg": 0,
+   "longest": 2.5,
+   "longest_4deg": 53,
+   "median_deg": 2.89,
+   "T": 570,
+   "per_hour": 333,
+   "power": 5944500
+  },
+  {
+   "V": 10,
+   "shear": 0.3,
+   "duty": 0.333,
+   "median_x2b": 33.4,
+   "rocks": 65,
+   "sweeps_over_29_widths": 117.67,
+   "sweeps_over_4deg": 0,
+   "longest": 2.5,
+   "longest_4deg": 65,
+   "median_deg": 2.98,
+   "T": 570,
+   "per_hour": 411,
+   "power": 11262000
+  },
+  {
+   "V": 9,
+   "shear": 0.2,
+   "duty": 0.19,
+   "median_x2b": 20.6,
+   "rocks": 59.5,
+   "sweeps_over_29_widths": 0,
+   "sweeps_over_4deg": 0,
+   "longest": 59.5,
+   "longest_4deg": 59.5,
+   "median_deg": 1.84,
+   "T": 570,
+   "per_hour": 376,
+   "power": 8638900
+  },
+  {
+   "V": 9,
+   "shear": 0.11,
+   "duty": 0.0902,
+   "median_x2b": 9.59,
+   "rocks": 60,
+   "sweeps_over_29_widths": 0,
+   "sweeps_over_4deg": 0,
+   "longest": 60,
+   "longest_4deg": 60,
+   "median_deg": 0.856,
+   "T": 570,
+   "per_hour": 379,
+   "power": 8924900
+  }
+ ],
+ "file": "analysis/frontier/pitch-rocks.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "18b492d0774c"
+}

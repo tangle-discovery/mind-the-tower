@@ -1,0 +1,101 @@
+{
+ "note": "For the page. Written by cad/support/story.py from the files named; computed by hand sums, not measured.",
+ "scale": 1,
+ "first_swing": {
+  "unit": "Hz",
+  "rotor_turns": 0.125,
+  "rotor_turns_source": "build/derived.json rating",
+  "published": 0.17,
+  "published_source": "IEA 15 MW report, NREL/TP-5000-75698",
+  "steps": [
+   {
+    "what": "Published walls, foot held still, published tower top",
+    "Hz": 0.1716,
+    "seconds": 5.83,
+    "file": "analysis/support/results_reference.json",
+    "kind": "computed"
+   },
+   {
+    "what": "Standing in real sand",
+    "Hz": 0.1563,
+    "seconds": 6.4,
+    "file": "analysis/support/results_reference.json",
+    "kind": "computed"
+   },
+   {
+    "what": "With the tower top as heavy as we had to draw it",
+    "Hz": 0.1341,
+    "seconds": 7.46,
+    "file": "analysis/support/results_reference_drawn.json",
+    "kind": "computed"
+   },
+   {
+    "what": "With a scour hole of two pile widths",
+    "Hz": 0.1182,
+    "seconds": 8.46,
+    "file": "analysis/support/results_reference_drawn.json",
+    "kind": "computed"
+   },
+   {
+    "what": "Our walls, same tower top, same sand",
+    "Hz": 0.1626,
+    "seconds": 6.15,
+    "file": "analysis/support/results.json",
+    "kind": "computed"
+   },
+   {
+    "what": "Our walls with the same scour hole",
+    "Hz": 0.1418,
+    "seconds": 7.05,
+    "file": "analysis/support/results.json",
+    "kind": "computed"
+   }
+  ]
+ },
+ "weight": {
+  "unit": "t",
+  "tower_top": [
+   {
+    "what": "hub",
+    "published": 69,
+    "ours": 291
+   },
+   {
+    "what": "main shaft",
+    "published": 16,
+    "ours": 70
+   },
+   {
+    "what": "generator rotor",
+    "published": 130,
+    "ours": 158
+   },
+   {
+    "what": "three blades",
+    "published": 206,
+    "ours": 224
+   },
+   {
+    "what": "everything on the tower",
+    "published": 948,
+    "ours": 1311
+   }
+  ],
+  "steel_below": {
+   "published": 1923.1,
+   "ours": 2941.5,
+   "what": "plate of tower, transition piece and pile"
+  },
+  "file": [
+   "build/masses.json",
+   "cad/support/structure.json"
+  ]
+ },
+ "damper_note": "the sway damper's own 35.3 t brings our first swing to 0.161 Hz",
+ "checks_over_their_limit": {
+  "corrected": 0,
+  "published": 24,
+  "published walls, tower top as drawn": 24
+ },
+ "checks_file": "analysis/support/compare.csv"
+}

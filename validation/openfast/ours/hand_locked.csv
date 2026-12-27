@@ -1,0 +1,23 @@
+case,quantity,value,lowest,highest,runs
+bite_u11,pitch_when_it_starts_deg,3.7370,3.7242,3.7519,3
+bite_u11,seconds_to_speed_above_9.07_rpm,14.400,14.360,14.460,3
+bite_u11,seconds_to_tip_meets_tower,never,,,0 of 3
+bite_u11,smallest_gap_m,3.0339,2.9942,3.0373,3
+bite_u11,seconds_to_smallest_gap,14.860,14.100,15.580,3
+bite_u11,seconds_to_first_break_none,never,,,0 of 3
+bite_u11,max_rotor_speed_rpm,9.1031,9.1025,9.1032,3
+held_own_to20,pitch_when_it_starts_deg,2.0496,2.0453,2.0541,3
+held_own_to20,seconds_to_speed_above_9.07_rpm,7.5000,7.5000,7.5000,3
+held_own_to20,seconds_to_tip_meets_tower,never,,,0 of 3
+held_own_to20,smallest_gap_m,2.7394,1.8031,3.8781,3
+held_own_to20,seconds_to_smallest_gap,11.660,11.060,12.220,3
+held_own_to20,seconds_to_first_break_overspeed,12.400,12.400,12.420,3
+held_own_to20,max_rotor_speed_rpm,12.004,12.002,12.006,3
+held_zero_to20,pitch_when_it_starts_deg,0.018820,0.018820,0.018820,3
+held_zero_to20,seconds_to_speed_above_9.07_rpm,6.7800,6.7800,6.7800,3
+held_zero_to20,seconds_to_tip_meets_tower,11.460,11.180,11.740,2 of 3
+held_zero_to20,smallest_gap_m,-0.030505,-1.0122,0.096976,3
+held_zero_to20,seconds_to_smallest_gap,11.180,10.640,11.740,3
+held_zero_to20,seconds_to_first_break_overspeed,11.820,11.820,11.820,1
+held_zero_to20,max_rotor_speed_rpm,11.941,11.541,12.003,3
+held_zero_to20,seconds_to_first_break_tower_strike,11.460,11.180,11.740,2

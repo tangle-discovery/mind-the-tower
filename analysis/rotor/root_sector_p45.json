@@ -1,0 +1,57 @@
+{
+ "tag": "p45",
+ "nodes": 22730,
+ "size_mm": 11.0,
+ "table": [
+  {
+   "pull_share": 0.0,
+   "pull_kN": 0.0,
+   "stud_kN": 972.788,
+   "bending_Nm": -125.82,
+   "bending_MPa": -17.598,
+   "axial_MPa": 710.244
+  },
+  {
+   "pull_share": 0.25,
+   "pull_kN": 167.048,
+   "stud_kN": 988.874,
+   "bending_Nm": 247.669,
+   "bending_MPa": 34.641,
+   "axial_MPa": 721.988
+  },
+  {
+   "pull_share": 0.5,
+   "pull_kN": 334.096,
+   "stud_kN": 1005.324,
+   "bending_Nm": 478.661,
+   "bending_MPa": 66.949,
+   "axial_MPa": 733.998
+  },
+  {
+   "pull_share": 1.0,
+   "pull_kN": 668.191,
+   "stud_kN": 1040.259,
+   "bending_Nm": 961.65,
+   "bending_MPa": 134.504,
+   "axial_MPa": 759.505
+  }
+ ],
+ "load_factor": 0.0974,
+ "bending_MPa_per_kN": 0.25306,
+ "axial_MPa_per_kN": 0.0711,
+ "insert_shear_peak_MPa": {
+  "0": [
+   8.956107226652673,
+   450.0
+  ],
+  "90": [
+   16.17184660352416,
+   121.82608695652175
+  ],
+  "180": [
+   9.673254170370681,
+   121.82608695652175
+  ]
+ },
+ "insert_shear_mean_MPa": 2.9817221736250406
+}

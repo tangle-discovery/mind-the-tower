@@ -1,0 +1,214 @@
+{
+ "id": "ping-a-bolt",
+ "verdict": "agrees",
+ "number": 18.649,
+ "unit": "cents between full and half pull",
+ "says": "The ring finds a loose bolt and misses a weak one. Going from full pull to half pull lowers the note of the Swedish M64 by 19 hundredths of a semitone and of our M80 by 22; with next to no pull left it drops by 13 semitones. The bolts at Lemnhult held well under half and would still have sung.",
+ "inputs": {
+  "bolt": "M64, 270 mm between the nuts, 58 mm across; ours M80",
+  "ends": "nut face stiffness grows in step with the pull, limited by the steel under it"
+ },
+ "assumed": [
+  "microscopic give of the nut face 1, 3 and 10 micrometres: all three run",
+  "the ear hears about 10 cents side by side and far less from memory"
+ ],
+ "would_change_it": "recording the tap at known pull on one real bolt",
+ "numbers": {
+  "first_and_second_note_Hz": {
+   "M80_tower_base": {
+    "1e-06": {
+     "0.001": [
+      930.66,
+      2335.5
+     ],
+     "0.01": [
+      1254.8,
+      3028.8
+     ],
+     "0.05": [
+      1316.4,
+      3166.2
+     ],
+     "0.25": [
+      1335.9,
+      3205.7
+     ],
+     "0.5": [
+      1345.1,
+      3220.5
+     ],
+     "1.0": [
+      1360.8,
+      3244.0
+     ]
+    },
+    "3e-06": {
+     "0.001": [
+      727.91,
+      1818.5
+     ],
+     "0.01": [
+      1140.5,
+      2782.1
+     ],
+     "0.05": [
+      1284.8,
+      3094.8
+     ],
+     "0.25": [
+      1329.1,
+      3190.1
+     ],
+     "0.5": [
+      1341.7,
+      3212.6
+     ],
+     "1.0": [
+      1359.1,
+      3240.0
+     ]
+    },
+    "1e-05": {
+     "0.001": [
+      539.55,
+      1200.0
+     ],
+     "0.01": [
+      930.93,
+      2335.8
+     ],
+     "0.05": [
+      1193.4,
+      2894.0
+     ],
+     "0.25": [
+      1306.3,
+      3138.1
+     ],
+     "0.5": [
+      1329.9,
+      3185.6
+     ],
+     "1.0": [
+      1353.1,
+      3226.1
+     ]
+    }
+   },
+   "M64_lemnhult": {
+    "1e-06": {
+     "0.001": [
+      1874.6,
+      4241.4
+     ],
+     "0.01": [
+      2681.0,
+      6044.1
+     ],
+     "0.05": [
+      2845.4,
+      6414.3
+     ],
+     "0.25": [
+      2892.1,
+      6513.1
+     ],
+     "0.5": [
+      2909.1,
+      6542.3
+     ],
+     "1.0": [
+      2935.9,
+      6584.3
+     ]
+    },
+    "3e-06": {
+     "0.001": [
+      1390.9,
+      3021.9
+     ],
+     "0.01": [
+      2386.0,
+      5389.9
+     ],
+     "0.05": [
+      2760.0,
+      6220.3
+     ],
+     "0.25": [
+      2873.5,
+      6470.4
+     ],
+     "0.5": [
+      2899.7,
+      6520.6
+     ],
+     "1.0": [
+      2931.1,
+      6573.3
+     ]
+    },
+    "1e-05": {
+     "0.001": [
+      934.19,
+      1844.7
+     ],
+     "0.01": [
+      1874.9,
+      4241.9
+     ],
+     "0.05": [
+      2519.6,
+      5683.0
+     ],
+     "0.25": [
+      2811.3,
+      6328.7
+     ],
+     "0.5": [
+      2867.4,
+      6446.8
+     ],
+     "1.0": [
+      2914.5,
+      6535.4
+     ]
+    }
+   }
+  },
+  "largest_change_full_to_half_cents": 29.902,
+  "full_to_quarter_cents": [
+   31.937,
+   38.579,
+   60.939,
+   25.975,
+   34.363,
+   62.46
+  ],
+  "full_to_one_percent_cents": [
+   140.47,
+   303.5,
+   647.37,
+   157.19,
+   356.24,
+   763.73
+  ],
+  "full_to_a_thousandth_cents": [
+   657.76,
+   1080.9,
+   1591.7,
+   776.68,
+   1290.5,
+   1969.8
+  ]
+ },
+ "file": "analysis/frontier/bolts.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15.0,
+  "tip_speed_m_s": 95.0,
+  "hub_height_m": 150.0,
+  "water_depth_m": 30.0
+ },
+ "script_sha": "881dd2243e74"
+}

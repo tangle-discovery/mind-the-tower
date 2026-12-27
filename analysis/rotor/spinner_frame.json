@@ -1,0 +1,115 @@
+{
+ "wall": {
+  "gust_pressure_kPa": 3.0,
+  "design_suction_kPa": 5.06,
+  "skin_stress_MPa": 3.2,
+  "skin_bears_MPa": 34.7,
+  "buckles_at_times_the_wind_pressure": 8.4,
+  "seam_screw_M12_kN": 16.2,
+  "seam_screw_bears_kN": 48.6,
+  "seam_flange_bending_MPa": 96.8,
+  "seam_flange_bears_MPa": 180.0,
+  "note": "skin as a ball under even suction, both skins share; buckling with a tenth of the perfect ball value; flange bends about its root, fibres of the triax laid across the seam"
+ },
+ "frame": {
+  "storm head on, parked": {
+   "force_on_shell_kN": [
+    327,
+    0,
+    -58
+   ],
+   "strut_push_or_pull_kN": 43.6,
+   "hoop_and_rib_stress_MPa": 114,
+   "strut_stress_MPa": 32,
+   "mount_pull_kN": 17.0,
+   "mount_shear_kN": 7.02,
+   "foot_screw_kN": 20.6,
+   "friction_a_foot_needs": 0.151,
+   "shell_moves_mm": 6.8
+  },
+  "storm from the side, parked": {
+   "force_on_shell_kN": [
+    0,
+    298,
+    -58
+   ],
+   "strut_push_or_pull_kN": 60.7,
+   "hoop_and_rib_stress_MPa": 66,
+   "strut_stress_MPa": 44,
+   "mount_pull_kN": 17.78,
+   "mount_shear_kN": 5.91,
+   "foot_screw_kN": 18.5,
+   "friction_a_foot_needs": 0.136,
+   "shell_moves_mm": 6.2
+  },
+  "weight alone": {
+   "force_on_shell_kN": [
+    0,
+    0,
+    -43
+   ],
+   "strut_push_or_pull_kN": 9.1,
+   "hoop_and_rib_stress_MPa": 9,
+   "strut_stress_MPa": 7,
+   "mount_pull_kN": 2.33,
+   "mount_shear_kN": 0.75,
+   "foot_screw_kN": 2.9,
+   "friction_a_foot_needs": 0.02,
+   "shell_moves_mm": 0.7
+  }
+ },
+ "weight_going_round": {
+  "turns_in_25_years": 83800000.0,
+  "tube_swing_MPa": 20.2,
+  "tube_bears_MPa": 22.0,
+  "strut_swing_MPa": 13.2,
+  "strut_bears_MPa": 15.5,
+  "how": "EN 1993-1-9, slope 3 then 5, factor 1.35. Hoops and ribs carry no weld, only bolted clamps: class 71, assumed, for rubbing under a clamp. Struts are butt welded to their eyes: class 50"
+ },
+ "mounts": {
+  "stiffness_through_the_pad_kN_mm": 12.0,
+  "stiffness_sideways_kN_mm": 0.82,
+  "first_shake_Hz": 16.8,
+  "blades_pass_Hz": 0.37
+ },
+ "reserves": {
+  "steel_S355": 2.83,
+  "strut_buckling": 4.2,
+  "mount_screw_M12_8_8": 2.7,
+  "foot_screw_M20_8_8": 6.85,
+  "seam_screw": 3.0,
+  "seam_flange": 1.86,
+  "weight_going_round": 1.09,
+  "gap_to_the_blade": 13.2
+ },
+ "solver_checks": {
+  "force_from_moving_it_as_a_whole": 4.8e-20,
+  "tip_of_one_beam_over_textbook": 1.0,
+  "force_left_over_of_100_kN_N": 0.0
+ },
+ "masses_kg": {
+  "shell": 4358,
+  "frame": 2304
+ },
+ "assumed": {
+  "drag_on_the_shell": {
+   "value": 1.0,
+   "unit": "-",
+   "kind": "assumed",
+   "settled_by": "wind tunnel or flow run of hub and nacelle; a smooth ball has less than half, a flat drum about this"
+  },
+  "suction_at_the_side": {
+   "value": 1.25,
+   "unit": "-",
+   "kind": "assumed",
+   "settled_by": "the same run; a ball without friction gives 1.25 at its widest circle"
+  },
+  "rubber_shear_stiffness": {
+   "value": 1.0,
+   "unit": "MPa",
+   "kind": "assumed",
+   "settled_by": "the maker of the mounts; 60 Shore"
+  }
+ },
+ "not_covered": "ice falling from a blade onto the shell, a person standing on it, the shell's own bending between the mounts, lightning"
+}

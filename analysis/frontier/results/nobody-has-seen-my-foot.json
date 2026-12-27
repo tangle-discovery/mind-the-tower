@@ -1,0 +1,89 @@
+{
+ "id": "nobody-has-seen-my-foot",
+ "verdict": "agrees",
+ "number": 18.674,
+ "unit": "MPa of sand in which an allowed dent of the published foot begins to grow",
+ "says": "It could happen to ours. The published pile ends in a wall of 56 mm on a width of 10 m. A dent of 25 mm, which the tolerance allows, begins to grow with every blow in sand of 19 MPa, and the sand that folded the Rotterdam piles had 40. With 83.5 mm the foot is 3.4 times as stiff and stands to 45: enough for Rotterdam, not for the 80 of Valhall. So our drawing now has a foot of 130 mm, good to 115. Nobody would hear it: what a foot bends in is little beside what the hammer gives.",
+ "why_this_test": "Would the published pile have survived the sand that crumpled the others?",
+ "inputs": {
+  "from_": "analysis/support/pile_foot.py, results.json pile_foot",
+  "wall_mm": [
+   55.5,
+   83.5,
+   130.0
+  ]
+ },
+ "assumed": [
+  "screening rule of Abadias and others, 2025, not a soil model",
+  "a dent as deep as the round tolerance allows"
+ ],
+ "would_change_it": "One look down the pile with a sonar after driving.",
+ "numbers": {
+  "cases": {
+   "our_wall": {
+    "D_over_t": 119.76,
+    "boulder_dent_1pct_grows_in_MPa": 25.475,
+    "boulder_dent_height_m": 2.6995,
+    "collapse_pressure_kPa": 238.69,
+    "dent_allowed_by_tolerance_mm": 25.0,
+    "dent_height_m": 1.708,
+    "dent_that_grows_mm": {
+     "medium to dense sand, Rotterdam piles found crumpled": 52,
+     "very dense sand, Valhall piles stopped short": 7
+    },
+    "grows_in_sand_of_MPa": 44.866,
+    "pressed_to_mm": 140.08,
+    "soil_at_rest_at_the_foot_kPa": 181.62,
+    "stiffness_MPa": 1.1935,
+    "wall_mm": 83.5
+   },
+   "our_wall_with_shoe": {
+    "D_over_t": 76.923,
+    "boulder_dent_1pct_grows_in_MPa": 60.822,
+    "boulder_dent_height_m": 2.6979,
+    "collapse_pressure_kPa": 900.77,
+    "dent_allowed_by_tolerance_mm": 25.0,
+    "dent_height_m": 1.6802,
+    "dent_that_grows_mm": {
+     "medium to dense sand, Rotterdam piles found crumpled": null,
+     "very dense sand, Valhall piles stopped short": 97
+    },
+    "grows_in_sand_of_MPa": 115.47,
+    "pressed_to_mm": 122.08,
+    "soil_at_rest_at_the_foot_kPa": 181.62,
+    "stiffness_MPa": 4.5039,
+    "wall_mm": 130.0
+   },
+   "published_wall": {
+    "D_over_t": 180.18,
+    "boulder_dent_1pct_grows_in_MPa": 11.204,
+    "boulder_dent_height_m": 2.6999,
+    "collapse_pressure_kPa": 70.091,
+    "dent_allowed_by_tolerance_mm": 25.0,
+    "dent_height_m": 1.7204,
+    "dent_that_grows_mm": {
+     "medium to dense sand, Rotterdam piles found crumpled": 0,
+     "very dense sand, Valhall piles stopped short": 0
+    },
+    "grows_in_sand_of_MPa": 18.674,
+    "pressed_to_mm": 151.88,
+    "soil_at_rest_at_the_foot_kPa": 181.62,
+    "stiffness_MPa": 0.35046,
+    "wall_mm": 55.5
+   }
+  },
+  "sand": {
+   "medium to dense sand, Rotterdam piles found crumpled": 40.0,
+   "very dense sand, Valhall piles stopped short": 80.0
+  }
+ },
+ "file": "analysis/frontier/foot.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "599574ac8792"
+}

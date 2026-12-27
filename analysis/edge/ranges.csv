@@ -1,0 +1,71 @@
+limit,weights,input moved,120 m,180 m,242 m,300 m,340 m
+Main bearings as published,published,rating 20 MN,3.95,4.39,5.16,5.95,6.52
+Main bearings as published,published,rating 45 MN,1.76,1.95,2.29,2.64,2.9
+"Main bearings, the rows we drew",published,rating 14 percent lower,0.601,0.721,0.886,1.05,1.16
+"Main bearings, the rows we drew",published,"rating of the lamina model, 10 percent higher",0.471,0.565,0.694,0.821,0.91
+"Blade root studs, fatigue",published,stud stress 25 percent higher,0.308,0.433,0.665,0.945,1.18
+"Blade root studs, fatigue",published,pull by hand,0.205,0.288,0.442,0.628,0.782
+"Blade root studs, fatigue",published,bending counted in full,0.299,0.42,0.645,0.918,1.14
+"Blade root studs, fatigue",published,"steel class 71, if tested",0.173,0.244,0.374,0.532,0.662
+"Pile weld, waves from ahead",published,whole damage allowed,2.54,1.5,1.11,0.983,0.972
+"Pile weld, waves from the side",published,damping 0.5 percent,3.47,2.58,2.02,1.66,1.51
+"Pile weld, waves from the side",published,damping 1.5 percent,2.13,1.55,1.22,1.02,0.891
+"Pile weld, waves from the side",published,firmer ground,2.34,1.61,1.22,0.971,0.853
+"Pile weld, waves from the side",published,softer ground,3.53,2.81,2.4,2.15,1.86
+"Spar cap strain, worst gust",published,laminate factor 1.74,0.673,0.696,0.712,0.692,0.737
+"Spar cap strain, worst gust",published,laminate factor 2.43,0.94,0.973,0.994,0.966,1.03
+"Tower shell, gust that turns",published,"rougher shell, class C",1.4,1.08,2.38,2.7,2.92
+"Tower shell, gust that turns",published,"no buckling, yield alone",0.952,0.73,1.19,1.34,1.45
+Tower base weld,published,steel factor 1.0,1.85,1.02,0.768,0.733,0.784
+Tower base weld,published,steel factor 1.25,2.31,1.27,0.96,0.916,0.981
+Trailing edge at widest chord,published,laminate factor 1.35,0.468,0.568,0.701,0.827,0.914
+Trailing edge at widest chord,published,laminate factor 2.0,0.684,0.831,1.03,1.21,1.34
+Trailing edge at widest chord,published,glass slope 9,0.742,0.908,1.12,1.33,1.47
+Trailing edge at widest chord,published,glass slope 12,0.475,0.568,0.698,0.823,0.91
+"Pitch bearing, worst gust",published,80 mm balls,0.926,0.973,0.981,0.971,1.06
+"Pitch bearing, worst gust",published,150 mm balls,0.492,0.517,0.521,0.516,0.564
+"Blade root strength, worst gust",published,laminate factor 1.9,0.24,0.252,0.254,0.251,0.275
+"Pitch bearing wear, small moves",published,50 small sweeps,0.0889,0.19,0.439,0.983,1.25
+"Root laminate, own weight",published,laminate factor 1.35,0.134,0.162,0.199,0.235,0.26
+"Root laminate, own weight",published,laminate factor 2.0,0.19,0.234,0.293,0.349,0.389
+"Root laminate, own weight",published,glass slope 9,0.206,0.256,0.321,0.384,0.427
+"Root laminate, own weight",published,glass slope 12,0.136,0.163,0.199,0.233,0.259
+Flutter,published,"published answers, 0.85 times rated",1.41,1.41,1.41,1.41,1.41
+Flutter,published,"published answers, 2.3 times rated",0.522,0.522,0.522,0.522,0.522
+Leading edge rain erosion,published,coating strong,1.22,1.22,1.22,1.22,1.22
+Leading edge rain erosion,published,coating weak,1.34,1.34,1.34,1.34,1.34
+Main bearings as published,as drawn,rating 20 MN,4.1,4.61,5.46,6.32,6.93
+Main bearings as published,as drawn,rating 45 MN,1.82,2.05,2.43,2.81,3.08
+"Main bearings, the rows we drew",as drawn,rating 14 percent lower,0.709,0.894,1.12,1.34,1.49
+"Main bearings, the rows we drew",as drawn,"rating of the lamina model, 10 percent higher",0.555,0.7,0.879,1.05,1.16
+"Blade root studs, fatigue",as drawn,stud stress 25 percent higher,0.336,0.449,0.683,0.977,1.22
+"Blade root studs, fatigue",as drawn,pull by hand,0.223,0.298,0.454,0.65,0.808
+"Blade root studs, fatigue",as drawn,bending counted in full,0.326,0.436,0.663,0.949,1.18
+"Blade root studs, fatigue",as drawn,"steel class 71, if tested",0.189,0.253,0.385,0.55,0.684
+"Pile weld, waves from ahead",as drawn,whole damage allowed,3.7,1.93,1.17,0.94,0.897
+"Pile weld, waves from the side",as drawn,damping 0.5 percent,3.77,2.58,2.04,1.61,1.09
+"Pile weld, waves from the side",as drawn,damping 1.5 percent,2.28,1.57,1.18,0.842,0.585
+"Pile weld, waves from the side",as drawn,firmer ground,2.68,1.79,1.32,0.969,0.714
+"Pile weld, waves from the side",as drawn,softer ground,3.57,2.53,1.96,1.36,0.897
+"Spar cap strain, worst gust",as drawn,laminate factor 1.74,0.698,0.703,0.691,0.686,0.728
+"Spar cap strain, worst gust",as drawn,laminate factor 2.43,0.975,0.982,0.964,0.958,1.02
+"Tower shell, gust that turns",as drawn,"rougher shell, class C",1.58,1.9,3.01,3.55,3.88
+"Tower shell, gust that turns",as drawn,"no buckling, yield alone",1.15,0.944,1.5,1.76,1.93
+Tower base weld,as drawn,steel factor 1.0,2.92,1.39,0.85,0.701,0.696
+Tower base weld,as drawn,steel factor 1.25,3.65,1.73,1.06,0.876,0.87
+Trailing edge at widest chord,as drawn,laminate factor 1.35,0.473,0.61,0.73,0.856,0.945
+Trailing edge at widest chord,as drawn,laminate factor 2.0,0.692,0.893,1.07,1.26,1.39
+Trailing edge at widest chord,as drawn,glass slope 9,0.751,0.973,1.17,1.37,1.52
+Trailing edge at widest chord,as drawn,glass slope 12,0.479,0.612,0.728,0.851,0.941
+"Pitch bearing, worst gust",as drawn,80 mm balls,0.978,0.964,0.955,0.964,1.05
+"Pitch bearing, worst gust",as drawn,150 mm balls,0.52,0.512,0.507,0.512,0.557
+"Blade root strength, worst gust",as drawn,laminate factor 1.9,0.253,0.249,0.247,0.249,0.271
+"Pitch bearing wear, small moves",as drawn,50 small sweeps,0.0562,0.121,0.359,0.876,1.01
+"Root laminate, own weight",as drawn,laminate factor 1.35,0.136,0.17,0.206,0.242,0.269
+"Root laminate, own weight",as drawn,laminate factor 2.0,0.193,0.246,0.304,0.361,0.402
+"Root laminate, own weight",as drawn,glass slope 9,0.208,0.269,0.334,0.397,0.442
+"Root laminate, own weight",as drawn,glass slope 12,0.137,0.17,0.205,0.241,0.267
+Flutter,as drawn,"published answers, 0.85 times rated",1.41,1.41,1.41,1.41,1.41
+Flutter,as drawn,"published answers, 2.3 times rated",0.522,0.522,0.522,0.522,0.522
+Leading edge rain erosion,as drawn,coating strong,1.22,1.22,1.22,1.22,1.22
+Leading edge rain erosion,as drawn,coating weak,1.34,1.34,1.34,1.34,1.34

@@ -1,0 +1,390 @@
+{
+ "id": "the-belly-shakes",
+ "verdict": "agrees",
+ "number": 21.187,
+ "unit": "belly swing over top swing",
+ "says": "Our own tower does it: its second note is 0.85 Hz, its belly sits 83 m above the sea and swings 21.2 times as far as the top, in a wind of 24 to 30 m/s at the hub. How far, we cannot say either: from 1 cm to 0.7 m, on numbers nobody has measured at this size. The nacelle would feel 0.002 to 0.1 g, so its alarm may stay silent.",
+ "why_this_test": "Beam of tower, pile and sand from the support work; second mode; then shedding in step with it, with every unsure number swept.",
+ "inputs": {
+  "diameter_at_belly_m": 7.9591,
+  "shear": 0.11,
+  "mass_on_top_t": 947.79,
+  "second_mode_by_footing_Hz": {
+   "pisa": 0.85382,
+   "fixed": 1.0106,
+   "report": 1.008
+  },
+  "belly_height_by_footing_m": {
+   "pisa": 83.278,
+   "fixed": 92.271,
+   "report": 91.268
+  },
+  "top_over_belly_by_footing": {
+   "pisa": 0.047198,
+   "fixed": 0.035199,
+   "report": 0.033986
+  }
+ },
+ "assumed": [
+  "Strouhal 0.24 to 0.30 (the 14 MW paper), 0.20 as a low case",
+  "log decrement 2 to 3 percent",
+  "lift 0.05 (a cylinder at rest) to 0.3 (EN 1991-1-4)",
+  "the pushes agree over 4 to 12 diameters",
+  "the swing does not make the lift grow"
+ ],
+ "would_change_it": "A strain gauge at the belly of a parked machine in a gale.",
+ "numbers": {
+  "sweep": [
+   {
+    "St": 0.2,
+    "wind_at_hub": 36.251,
+    "log_decrement": 0.02,
+    "lift": 0.05,
+    "stretch_diameters": 4,
+    "belly_swing_m": 0.046591,
+    "top_swing_m": 0.002199,
+    "top_g": 0.0064536
+   },
+   {
+    "St": 0.2,
+    "wind_at_hub": 36.251,
+    "log_decrement": 0.02,
+    "lift": 0.05,
+    "stretch_diameters": 12,
+    "belly_swing_m": 0.12311,
+    "top_swing_m": 0.0058105,
+    "top_g": 0.017052
+   },
+   {
+    "St": 0.2,
+    "wind_at_hub": 36.251,
+    "log_decrement": 0.02,
+    "lift": 0.3,
+    "stretch_diameters": 4,
+    "belly_swing_m": 0.27955,
+    "top_swing_m": 0.013194,
+    "top_g": 0.038722
+   },
+   {
+    "St": 0.2,
+    "wind_at_hub": 36.251,
+    "log_decrement": 0.02,
+    "lift": 0.3,
+    "stretch_diameters": 12,
+    "belly_swing_m": 0.73865,
+    "top_swing_m": 0.034863,
+    "top_g": 0.10231
+   },
+   {
+    "St": 0.2,
+    "wind_at_hub": 36.251,
+    "log_decrement": 0.03,
+    "lift": 0.05,
+    "stretch_diameters": 4,
+    "belly_swing_m": 0.031061,
+    "top_swing_m": 0.001466,
+    "top_g": 0.0043024
+   },
+   {
+    "St": 0.2,
+    "wind_at_hub": 36.251,
+    "log_decrement": 0.03,
+    "lift": 0.05,
+    "stretch_diameters": 12,
+    "belly_swing_m": 0.082072,
+    "top_swing_m": 0.0038736,
+    "top_g": 0.011368
+   },
+   {
+    "St": 0.2,
+    "wind_at_hub": 36.251,
+    "log_decrement": 0.03,
+    "lift": 0.3,
+    "stretch_diameters": 4,
+    "belly_swing_m": 0.18636,
+    "top_swing_m": 0.0087961,
+    "top_g": 0.025815
+   },
+   {
+    "St": 0.2,
+    "wind_at_hub": 36.251,
+    "log_decrement": 0.03,
+    "lift": 0.3,
+    "stretch_diameters": 12,
+    "belly_swing_m": 0.49243,
+    "top_swing_m": 0.023242,
+    "top_g": 0.06821
+   },
+   {
+    "St": 0.24,
+    "wind_at_hub": 30.209,
+    "log_decrement": 0.02,
+    "lift": 0.05,
+    "stretch_diameters": 4,
+    "belly_swing_m": 0.032355,
+    "top_swing_m": 0.0015271,
+    "top_g": 0.0044817
+   },
+   {
+    "St": 0.24,
+    "wind_at_hub": 30.209,
+    "log_decrement": 0.02,
+    "lift": 0.05,
+    "stretch_diameters": 12,
+    "belly_swing_m": 0.085491,
+    "top_swing_m": 0.0040351,
+    "top_g": 0.011842
+   },
+   {
+    "St": 0.24,
+    "wind_at_hub": 30.209,
+    "log_decrement": 0.02,
+    "lift": 0.3,
+    "stretch_diameters": 4,
+    "belly_swing_m": 0.19413,
+    "top_swing_m": 0.0091626,
+    "top_g": 0.02689
+   },
+   {
+    "St": 0.24,
+    "wind_at_hub": 30.209,
+    "log_decrement": 0.02,
+    "lift": 0.3,
+    "stretch_diameters": 12,
+    "belly_swing_m": 0.51295,
+    "top_swing_m": 0.02421,
+    "top_g": 0.071052
+   },
+   {
+    "St": 0.24,
+    "wind_at_hub": 30.209,
+    "log_decrement": 0.03,
+    "lift": 0.05,
+    "stretch_diameters": 4,
+    "belly_swing_m": 0.02157,
+    "top_swing_m": 0.0010181,
+    "top_g": 0.0029878
+   },
+   {
+    "St": 0.24,
+    "wind_at_hub": 30.209,
+    "log_decrement": 0.03,
+    "lift": 0.05,
+    "stretch_diameters": 12,
+    "belly_swing_m": 0.056994,
+    "top_swing_m": 0.00269,
+    "top_g": 0.0078947
+   },
+   {
+    "St": 0.24,
+    "wind_at_hub": 30.209,
+    "log_decrement": 0.03,
+    "lift": 0.3,
+    "stretch_diameters": 4,
+    "belly_swing_m": 0.12942,
+    "top_swing_m": 0.0061084,
+    "top_g": 0.017927
+   },
+   {
+    "St": 0.24,
+    "wind_at_hub": 30.209,
+    "log_decrement": 0.03,
+    "lift": 0.3,
+    "stretch_diameters": 12,
+    "belly_swing_m": 0.34197,
+    "top_swing_m": 0.01614,
+    "top_g": 0.047368
+   },
+   {
+    "St": 0.27,
+    "wind_at_hub": 26.852,
+    "log_decrement": 0.02,
+    "lift": 0.05,
+    "stretch_diameters": 4,
+    "belly_swing_m": 0.025564,
+    "top_swing_m": 0.0012066,
+    "top_g": 0.0035411
+   },
+   {
+    "St": 0.27,
+    "wind_at_hub": 26.852,
+    "log_decrement": 0.02,
+    "lift": 0.05,
+    "stretch_diameters": 12,
+    "belly_swing_m": 0.067549,
+    "top_swing_m": 0.0031882,
+    "top_g": 0.0093566
+   },
+   {
+    "St": 0.27,
+    "wind_at_hub": 26.852,
+    "log_decrement": 0.02,
+    "lift": 0.3,
+    "stretch_diameters": 4,
+    "belly_swing_m": 0.15339,
+    "top_swing_m": 0.0072396,
+    "top_g": 0.021247
+   },
+   {
+    "St": 0.27,
+    "wind_at_hub": 26.852,
+    "log_decrement": 0.02,
+    "lift": 0.3,
+    "stretch_diameters": 12,
+    "belly_swing_m": 0.40529,
+    "top_swing_m": 0.019129,
+    "top_g": 0.05614
+   },
+   {
+    "St": 0.27,
+    "wind_at_hub": 26.852,
+    "log_decrement": 0.03,
+    "lift": 0.05,
+    "stretch_diameters": 4,
+    "belly_swing_m": 0.017043,
+    "top_swing_m": 0.0008044,
+    "top_g": 0.0023607
+   },
+   {
+    "St": 0.27,
+    "wind_at_hub": 26.852,
+    "log_decrement": 0.03,
+    "lift": 0.05,
+    "stretch_diameters": 12,
+    "belly_swing_m": 0.045032,
+    "top_swing_m": 0.0021255,
+    "top_g": 0.0062378
+   },
+   {
+    "St": 0.27,
+    "wind_at_hub": 26.852,
+    "log_decrement": 0.03,
+    "lift": 0.3,
+    "stretch_diameters": 4,
+    "belly_swing_m": 0.10226,
+    "top_swing_m": 0.0048264,
+    "top_g": 0.014164
+   },
+   {
+    "St": 0.27,
+    "wind_at_hub": 26.852,
+    "log_decrement": 0.03,
+    "lift": 0.3,
+    "stretch_diameters": 12,
+    "belly_swing_m": 0.27019,
+    "top_swing_m": 0.012753,
+    "top_g": 0.037427
+   },
+   {
+    "St": 0.3,
+    "wind_at_hub": 24.167,
+    "log_decrement": 0.02,
+    "lift": 0.05,
+    "stretch_diameters": 4,
+    "belly_swing_m": 0.020707,
+    "top_swing_m": 0.00097734,
+    "top_g": 0.0028683
+   },
+   {
+    "St": 0.3,
+    "wind_at_hub": 24.167,
+    "log_decrement": 0.02,
+    "lift": 0.05,
+    "stretch_diameters": 12,
+    "belly_swing_m": 0.054714,
+    "top_swing_m": 0.0025824,
+    "top_g": 0.0075789
+   },
+   {
+    "St": 0.3,
+    "wind_at_hub": 24.167,
+    "log_decrement": 0.02,
+    "lift": 0.3,
+    "stretch_diameters": 4,
+    "belly_swing_m": 0.12424,
+    "top_swing_m": 0.005864,
+    "top_g": 0.01721
+   },
+   {
+    "St": 0.3,
+    "wind_at_hub": 24.167,
+    "log_decrement": 0.02,
+    "lift": 0.3,
+    "stretch_diameters": 12,
+    "belly_swing_m": 0.32829,
+    "top_swing_m": 0.015495,
+    "top_g": 0.045473
+   },
+   {
+    "St": 0.3,
+    "wind_at_hub": 24.167,
+    "log_decrement": 0.03,
+    "lift": 0.05,
+    "stretch_diameters": 4,
+    "belly_swing_m": 0.013805,
+    "top_swing_m": 0.00065156,
+    "top_g": 0.0019122
+   },
+   {
+    "St": 0.3,
+    "wind_at_hub": 24.167,
+    "log_decrement": 0.03,
+    "lift": 0.05,
+    "stretch_diameters": 12,
+    "belly_swing_m": 0.036476,
+    "top_swing_m": 0.0017216,
+    "top_g": 0.0050526
+   },
+   {
+    "St": 0.3,
+    "wind_at_hub": 24.167,
+    "log_decrement": 0.03,
+    "lift": 0.3,
+    "stretch_diameters": 4,
+    "belly_swing_m": 0.082828,
+    "top_swing_m": 0.0039094,
+    "top_g": 0.011473
+   },
+   {
+    "St": 0.3,
+    "wind_at_hub": 24.167,
+    "log_decrement": 0.03,
+    "lift": 0.3,
+    "stretch_diameters": 12,
+    "belly_swing_m": 0.21886,
+    "top_swing_m": 0.01033,
+    "top_g": 0.030316
+   }
+  ],
+  "critical_wind_at_hub": {
+   "lowest": 24.167,
+   "highest": 30.209
+  },
+  "swing_belly_m": {
+   "low": 0.013805,
+   "high": 0.73865,
+   "times": 53.507
+  },
+  "top_acceleration_g": {
+   "low": 0.0019122,
+   "high": 0.10231
+  },
+  "wall_stress_MPa_per_m": 395.24,
+  "hours_to_crack_class_90": {
+   "low_swing": 13467000.0,
+   "high_swing": 2.3829
+  },
+  "our_rough_sum_said_Hz": 1.25,
+  "cut_out_m_s": 25,
+  "share_of_cases_top_under_0_1_g": 0.96875
+ },
+ "file": "analysis/frontier/sea.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15.0,
+  "tip_speed_m_s": 95.0,
+  "hub_height_m": 150.0,
+  "water_depth_m": 30.0
+ },
+ "script_sha": "abf365691f1b"
+}

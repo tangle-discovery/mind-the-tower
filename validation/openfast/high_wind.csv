@@ -1,0 +1,177 @@
+wind_m_s,blade,pitch_deg,rotor_speed_rpm,quantity,mean_last_turn,smallest,largest
+18,cannot twist (ElastoDyn),15.549,7.570,aero_power_MW,15.58,15.17,16.12
+18,cannot twist (ElastoDyn),15.549,7.570,aero_thrust_MN,1.021,0.999,1.048
+18,cannot twist (ElastoDyn),15.549,7.570,angle_of_attack_deg_at_49_pct,1.966,1.251,2.723
+18,cannot twist (ElastoDyn),15.549,7.570,lift_coefficient_at_49_pct,0.6324,0.5422,0.7277
+18,cannot twist (ElastoDyn),15.549,7.570,drag_coefficient_at_49_pct,0.01089,0.00839,0.01421
+18,cannot twist (ElastoDyn),15.549,7.570,air_speed_m_s_at_49_pct,51.64,49.51,53.96
+18,cannot twist (ElastoDyn),15.549,7.570,axial_induction_at_49_pct,0.04326,0.03939,0.04689
+18,cannot twist (ElastoDyn),15.549,7.570,angle_of_attack_deg_at_65_pct,-0.2894,-0.7686,0.2349
+18,cannot twist (ElastoDyn),15.549,7.570,lift_coefficient_at_65_pct,0.3343,0.2759,0.3978
+18,cannot twist (ElastoDyn),15.549,7.570,drag_coefficient_at_65_pct,0.007942,0.007275,0.008901
+18,cannot twist (ElastoDyn),15.549,7.570,air_speed_m_s_at_65_pct,66.02,63.4,68.86
+18,cannot twist (ElastoDyn),15.549,7.570,axial_induction_at_65_pct,0.02404,0.02123,0.02726
+18,cannot twist (ElastoDyn),15.549,7.570,angle_of_attack_deg_at_82_pct,-0.9572,-1.278,-0.5918
+18,cannot twist (ElastoDyn),15.549,7.570,lift_coefficient_at_82_pct,0.257,0.2184,0.3009
+18,cannot twist (ElastoDyn),15.549,7.570,drag_coefficient_at_82_pct,0.006653,0.006306,0.007095
+18,cannot twist (ElastoDyn),15.549,7.570,air_speed_m_s_at_82_pct,80.67,77.4,84.16
+18,cannot twist (ElastoDyn),15.549,7.570,axial_induction_at_82_pct,0.01987,0.01749,0.02274
+18,cannot twist (ElastoDyn),15.549,7.570,angle_of_attack_deg_at_90_pct,-1.926,-2.176,-1.631
+18,cannot twist (ElastoDyn),15.549,7.570,lift_coefficient_at_90_pct,0.1371,0.1065,0.1731
+18,cannot twist (ElastoDyn),15.549,7.570,drag_coefficient_at_90_pct,0.00665,0.006545,0.006773
+18,cannot twist (ElastoDyn),15.549,7.570,air_speed_m_s_at_90_pct,88.05,84.4,91.92
+18,cannot twist (ElastoDyn),15.549,7.570,axial_induction_at_90_pct,0.01177,0.009314,0.01477
+18,can twist (BeamDyn),15.549,7.570,aero_power_MW,5.336,4.909,5.696
+18,can twist (BeamDyn),15.549,7.570,aero_thrust_MN,0.4563,0.4324,0.4762
+18,can twist (BeamDyn),15.549,7.570,tip_twist_blade1_deg,-4.399,-4.581,-4.234
+18,can twist (BeamDyn),15.549,7.570,tip_twist_blade2_deg,-4.398,-4.6,-4.252
+18,can twist (BeamDyn),15.549,7.570,tip_twist_blade3_deg,-4.399,-4.578,-4.287
+18,can twist (BeamDyn),15.549,7.570,angle_of_attack_deg_at_49_pct,1.139,0.7412,1.611
+18,can twist (BeamDyn),15.549,7.570,lift_coefficient_at_49_pct,0.5224,0.4746,0.581
+18,can twist (BeamDyn),15.549,7.570,drag_coefficient_at_49_pct,0.01086,0.009895,0.01338
+18,can twist (BeamDyn),15.549,7.570,air_speed_m_s_at_49_pct,51.61,49.82,53.43
+18,can twist (BeamDyn),15.549,7.570,axial_induction_at_49_pct,0.03588,0.0322,0.03794
+18,can twist (BeamDyn),15.549,7.570,angle_of_attack_deg_at_65_pct,-2.067,-2.275,-1.893
+18,can twist (BeamDyn),15.549,7.570,lift_coefficient_at_65_pct,0.1096,0.08663,0.1268
+18,can twist (BeamDyn),15.549,7.570,drag_coefficient_at_65_pct,0.007896,0.007794,0.008027
+18,can twist (BeamDyn),15.549,7.570,air_speed_m_s_at_65_pct,65.91,63.99,67.94
+18,can twist (BeamDyn),15.549,7.570,axial_induction_at_65_pct,0.007947,0.005776,0.008738
+18,can twist (BeamDyn),15.549,7.570,angle_of_attack_deg_at_82_pct,-4.058,-4.348,-3.914
+18,can twist (BeamDyn),15.549,7.570,lift_coefficient_at_82_pct,-0.1276,-0.1609,-0.11
+18,can twist (BeamDyn),15.549,7.570,drag_coefficient_at_82_pct,0.00713,0.006811,0.007672
+18,can twist (BeamDyn),15.549,7.570,air_speed_m_s_at_82_pct,80.38,78.31,82.67
+18,can twist (BeamDyn),15.549,7.570,axial_induction_at_82_pct,-0.009932,-0.01207,-0.007775
+18,can twist (BeamDyn),15.549,7.570,angle_of_attack_deg_at_90_pct,-5.845,-6.169,-5.642
+18,can twist (BeamDyn),15.549,7.570,lift_coefficient_at_90_pct,-0.355,-0.394,-0.3293
+18,can twist (BeamDyn),15.549,7.570,drag_coefficient_at_90_pct,0.008776,0.00831,0.009697
+18,can twist (BeamDyn),15.549,7.570,air_speed_m_s_at_90_pct,87.59,85.42,90.03
+18,can twist (BeamDyn),15.549,7.570,axial_induction_at_90_pct,-0.03093,-0.03526,-0.02671
+18,can twist (BeamDyn),13.600,7.570,aero_power_MW,13.41,12.88,13.83
+18,can twist (BeamDyn),13.600,7.570,aero_thrust_MN,0.9214,0.8943,0.9446
+18,can twist (BeamDyn),13.600,7.570,tip_twist_blade1_deg,-4.699,-4.851,-4.423
+18,can twist (BeamDyn),13.600,7.570,tip_twist_blade2_deg,-4.701,-4.866,-4.463
+18,can twist (BeamDyn),13.600,7.570,tip_twist_blade3_deg,-4.701,-4.851,-4.507
+18,can twist (BeamDyn),13.600,7.570,angle_of_attack_deg_at_49_pct,2.793,2.331,3.4
+18,can twist (BeamDyn),13.600,7.570,lift_coefficient_at_49_pct,0.7411,0.6825,0.8139
+18,can twist (BeamDyn),13.600,7.570,drag_coefficient_at_49_pct,0.01088,0.009227,0.01534
+18,can twist (BeamDyn),13.600,7.570,air_speed_m_s_at_49_pct,51.65,49.82,53.48
+18,can twist (BeamDyn),13.600,7.570,axial_induction_at_49_pct,0.05124,0.04737,0.05386
+18,can twist (BeamDyn),13.600,7.570,angle_of_attack_deg_at_65_pct,-0.2916,-0.5271,0.05945
+18,can twist (BeamDyn),13.600,7.570,lift_coefficient_at_65_pct,0.3347,0.3085,0.3727
+18,can twist (BeamDyn),13.600,7.570,drag_coefficient_at_65_pct,0.00789,0.007102,0.009008
+18,can twist (BeamDyn),13.600,7.570,air_speed_m_s_at_65_pct,66.02,64.07,68.15
+18,can twist (BeamDyn),13.600,7.570,axial_induction_at_65_pct,0.0242,0.02125,0.02592
+18,can twist (BeamDyn),13.600,7.570,angle_of_attack_deg_at_82_pct,-2.2,-2.421,-1.968
+18,can twist (BeamDyn),13.600,7.570,lift_coefficient_at_82_pct,0.1041,0.08013,0.1293
+18,can twist (BeamDyn),13.600,7.570,drag_coefficient_at_82_pct,0.006656,0.006537,0.00676
+18,can twist (BeamDyn),13.600,7.570,air_speed_m_s_at_82_pct,80.63,78.55,83.1
+18,can twist (BeamDyn),13.600,7.570,axial_induction_at_82_pct,0.008054,0.005575,0.009493
+18,can twist (BeamDyn),13.600,7.570,angle_of_attack_deg_at_90_pct,-3.887,-4.133,-3.68
+18,can twist (BeamDyn),13.600,7.570,lift_coefficient_at_90_pct,-0.1063,-0.1347,-0.08274
+18,can twist (BeamDyn),13.600,7.570,drag_coefficient_at_90_pct,0.007022,0.006731,0.007371
+18,can twist (BeamDyn),13.600,7.570,air_speed_m_s_at_90_pct,87.96,85.76,90.65
+18,can twist (BeamDyn),13.600,7.570,axial_induction_at_90_pct,-0.009067,-0.01099,-0.006225
+25,cannot twist (ElastoDyn),22.696,7.566,aero_power_MW,15.51,14.55,15.93
+25,cannot twist (ElastoDyn),22.696,7.566,aero_thrust_MN,0.7789,0.7441,0.7952
+25,cannot twist (ElastoDyn),22.696,7.566,angle_of_attack_deg_at_49_pct,1.905,0.8636,3.124
+25,cannot twist (ElastoDyn),22.696,7.566,lift_coefficient_at_49_pct,0.6239,0.4883,0.7774
+25,cannot twist (ElastoDyn),22.696,7.566,drag_coefficient_at_49_pct,0.01091,0.008107,0.01594
+25,cannot twist (ElastoDyn),22.696,7.566,air_speed_m_s_at_49_pct,54.38,51.7,57.02
+25,cannot twist (ElastoDyn),22.696,7.566,axial_induction_at_49_pct,0.02326,0.01954,0.02702
+25,cannot twist (ElastoDyn),22.696,7.566,angle_of_attack_deg_at_65_pct,-1.688,-2.336,-0.9643
+25,cannot twist (ElastoDyn),22.696,7.566,lift_coefficient_at_65_pct,0.1567,0.07531,0.2458
+25,cannot twist (ElastoDyn),22.696,7.566,drag_coefficient_at_65_pct,0.007907,0.007602,0.008189
+25,cannot twist (ElastoDyn),22.696,7.566,air_speed_m_s_at_65_pct,68.09,64.92,71.08
+25,cannot twist (ElastoDyn),22.696,7.566,axial_induction_at_65_pct,0.006283,0.003163,0.00953
+25,cannot twist (ElastoDyn),22.696,7.566,angle_of_attack_deg_at_82_pct,-3.387,-3.839,-2.928
+25,cannot twist (ElastoDyn),22.696,7.566,lift_coefficient_at_82_pct,-0.04521,-0.1011,0.0118
+25,cannot twist (ElastoDyn),22.696,7.566,drag_coefficient_at_82_pct,0.006901,0.006687,0.007089
+25,cannot twist (ElastoDyn),22.696,7.566,air_speed_m_s_at_82_pct,82.17,78.46,85.74
+25,cannot twist (ElastoDyn),22.696,7.566,axial_induction_at_82_pct,-0.00192,-0.004455,0.0006553
+25,cannot twist (ElastoDyn),22.696,7.566,angle_of_attack_deg_at_90_pct,-4.804,-5.256,-4.339
+25,cannot twist (ElastoDyn),22.696,7.566,lift_coefficient_at_90_pct,-0.2244,-0.2815,-0.1657
+25,cannot twist (ElastoDyn),22.696,7.566,drag_coefficient_at_90_pct,0.007743,0.00728,0.008289
+25,cannot twist (ElastoDyn),22.696,7.566,air_speed_m_s_at_90_pct,89.25,85.26,93.2
+25,cannot twist (ElastoDyn),22.696,7.566,axial_induction_at_90_pct,-0.01134,-0.01435,-0.008456
+25,can twist (BeamDyn),22.696,7.566,aero_power_MW,1.11,0.4434,1.649
+25,can twist (BeamDyn),22.696,7.566,aero_thrust_MN,0.2394,0.2141,0.2577
+25,can twist (BeamDyn),22.696,7.566,tip_twist_blade1_deg,-3.341,-3.638,-3.165
+25,can twist (BeamDyn),22.696,7.566,tip_twist_blade2_deg,-3.336,-3.56,-3.104
+25,can twist (BeamDyn),22.696,7.566,tip_twist_blade3_deg,-3.337,-3.596,-3.147
+25,can twist (BeamDyn),22.696,7.566,angle_of_attack_deg_at_49_pct,1.161,0.4479,2.008
+25,can twist (BeamDyn),22.696,7.566,lift_coefficient_at_49_pct,0.5259,0.4335,0.6325
+25,can twist (BeamDyn),22.696,7.566,drag_coefficient_at_49_pct,0.01087,0.009608,0.01415
+25,can twist (BeamDyn),22.696,7.566,air_speed_m_s_at_49_pct,54.3,51.91,56.71
+25,can twist (BeamDyn),22.696,7.566,axial_induction_at_49_pct,0.01976,0.01684,0.02212
+25,can twist (BeamDyn),22.696,7.566,angle_of_attack_deg_at_65_pct,-3.367,-3.779,-3.141
+25,can twist (BeamDyn),22.696,7.566,lift_coefficient_at_65_pct,-0.05696,-0.1058,-0.02837
+25,can twist (BeamDyn),22.696,7.566,drag_coefficient_at_65_pct,0.008094,0.00764,0.008428
+25,can twist (BeamDyn),22.696,7.566,air_speed_m_s_at_65_pct,67.85,65.2,70.47
+25,can twist (BeamDyn),22.696,7.566,axial_induction_at_65_pct,-0.002226,-0.004287,-0.0009992
+25,can twist (BeamDyn),22.696,7.566,angle_of_attack_deg_at_82_pct,-6.417,-6.92,-6.158
+25,can twist (BeamDyn),22.696,7.566,lift_coefficient_at_82_pct,-0.4274,-0.4874,-0.3947
+25,can twist (BeamDyn),22.696,7.566,drag_coefficient_at_82_pct,0.009325,0.008475,0.01086
+25,can twist (BeamDyn),22.696,7.566,air_speed_m_s_at_82_pct,81.58,78.67,84.43
+25,can twist (BeamDyn),22.696,7.566,axial_induction_at_82_pct,-0.01985,-0.02186,-0.01911
+25,can twist (BeamDyn),22.696,7.566,angle_of_attack_deg_at_90_pct,-8.859,-9.451,-8.482
+25,can twist (BeamDyn),22.696,7.566,lift_coefficient_at_90_pct,-0.7359,-0.808,-0.6884
+25,can twist (BeamDyn),22.696,7.566,drag_coefficient_at_90_pct,0.01237,0.01162,0.01459
+25,can twist (BeamDyn),22.696,7.566,air_speed_m_s_at_90_pct,88.34,85.29,91.33
+25,can twist (BeamDyn),22.696,7.566,axial_induction_at_90_pct,-0.04018,-0.04248,-0.039
+25,can twist (BeamDyn),20.900,7.566,aero_power_MW,11.12,10.39,11.79
+25,can twist (BeamDyn),20.900,7.566,aero_thrust_MN,0.6383,0.6099,0.6631
+25,can twist (BeamDyn),20.900,7.566,tip_twist_blade1_deg,-4.17,-4.391,-3.931
+25,can twist (BeamDyn),20.900,7.566,tip_twist_blade2_deg,-4.168,-4.346,-3.885
+25,can twist (BeamDyn),20.900,7.566,tip_twist_blade3_deg,-4.167,-4.383,-3.957
+25,can twist (BeamDyn),20.900,7.566,angle_of_attack_deg_at_49_pct,2.64,1.841,3.6
+25,can twist (BeamDyn),20.900,7.566,lift_coefficient_at_49_pct,0.7212,0.6194,0.8384
+25,can twist (BeamDyn),20.900,7.566,drag_coefficient_at_49_pct,0.01089,0.008805,0.0162
+25,can twist (BeamDyn),20.900,7.566,air_speed_m_s_at_49_pct,54.36,52,56.74
+25,can twist (BeamDyn),20.900,7.566,axial_induction_at_49_pct,0.02709,0.0242,0.0295
+25,can twist (BeamDyn),20.900,7.566,angle_of_attack_deg_at_65_pct,-1.85,-2.262,-1.47
+25,can twist (BeamDyn),20.900,7.566,lift_coefficient_at_65_pct,0.1372,0.08788,0.1814
+25,can twist (BeamDyn),20.900,7.566,drag_coefficient_at_65_pct,0.007884,0.00774,0.008241
+25,can twist (BeamDyn),20.900,7.566,air_speed_m_s_at_65_pct,68.01,65.42,70.64
+25,can twist (BeamDyn),20.900,7.566,axial_induction_at_65_pct,0.005559,0.003394,0.007107
+25,can twist (BeamDyn),20.900,7.566,angle_of_attack_deg_at_82_pct,-4.832,-5.283,-4.61
+25,can twist (BeamDyn),20.900,7.566,lift_coefficient_at_82_pct,-0.2261,-0.2791,-0.1985
+25,can twist (BeamDyn),20.900,7.566,drag_coefficient_at_82_pct,0.007811,0.00714,0.008897
+25,can twist (BeamDyn),20.900,7.566,air_speed_m_s_at_82_pct,81.94,79.13,84.85
+25,can twist (BeamDyn),20.900,7.566,axial_induction_at_82_pct,-0.01024,-0.01232,-0.009027
+25,can twist (BeamDyn),20.900,7.566,angle_of_attack_deg_at_90_pct,-7.131,-7.666,-6.86
+25,can twist (BeamDyn),20.900,7.566,lift_coefficient_at_90_pct,-0.518,-0.5829,-0.4842
+25,can twist (BeamDyn),20.900,7.566,drag_coefficient_at_90_pct,0.01007,0.009274,0.01171
+25,can twist (BeamDyn),20.900,7.566,air_speed_m_s_at_90_pct,88.88,85.94,91.95
+25,can twist (BeamDyn),20.900,7.566,axial_induction_at_90_pct,-0.02723,-0.02953,-0.0254
+25,"can twist (BeamDyn), dynamic stall off",22.696,7.566,aero_power_MW,1.007,0.3473,1.417
+25,"can twist (BeamDyn), dynamic stall off",22.696,7.566,aero_thrust_MN,0.2348,0.2132,0.2486
+25,"can twist (BeamDyn), dynamic stall off",22.696,7.566,tip_twist_blade1_deg,-3.329,-3.679,-3.145
+25,"can twist (BeamDyn), dynamic stall off",22.696,7.566,angle_of_attack_deg_at_82_pct,-6.414,-6.834,-6.157
+25,"can twist (BeamDyn), dynamic stall off",22.696,7.566,axial_induction_at_82_pct,-0.01984,-0.02132,-0.01897
+25,"can twist (BeamDyn), tip loss off",22.696,7.566,aero_power_MW,1.159,0.5045,1.675
+25,"can twist (BeamDyn), tip loss off",22.696,7.566,aero_thrust_MN,0.2318,0.2071,0.2497
+25,"can twist (BeamDyn), tip loss off",22.696,7.566,tip_twist_blade1_deg,-3.085,-3.406,-2.909
+25,"can twist (BeamDyn), tip loss off",22.696,7.566,angle_of_attack_deg_at_82_pct,-6.387,-6.904,-6.107
+25,"can twist (BeamDyn), tip loss off",22.696,7.566,axial_induction_at_82_pct,-0.01557,-0.0173,-0.01487
+25,"can twist (BeamDyn), pitching moment off",22.696,7.566,aero_power_MW,13,12.24,13.7
+25,"can twist (BeamDyn), pitching moment off",22.696,7.566,aero_thrust_MN,0.6866,0.6584,0.7112
+25,"can twist (BeamDyn), pitching moment off",22.696,7.566,tip_twist_blade1_deg,-0.5999,-1,-0.3543
+25,"can twist (BeamDyn), pitching moment off",22.696,7.566,angle_of_attack_deg_at_82_pct,-3.874,-4.369,-3.676
+25,"can twist (BeamDyn), pitching moment off",22.696,7.566,axial_induction_at_82_pct,-0.004643,-0.007103,-0.003659
+25,"can twist (BeamDyn), no wake (axial induction 0)",22.696,7.566,aero_power_MW,3.852,3.154,4.423
+25,"can twist (BeamDyn), no wake (axial induction 0)",22.696,7.566,aero_thrust_MN,0.2835,0.2589,0.3031
+25,"can twist (BeamDyn), no wake (axial induction 0)",22.696,7.566,tip_twist_blade1_deg,-2.879,-3.248,-2.674
+25,"can twist (BeamDyn), no wake (axial induction 0)",22.696,7.566,angle_of_attack_deg_at_82_pct,-6.545,-7.11,-6.229
+25,"can twist (BeamDyn), no wake (axial induction 0)",22.696,7.566,axial_induction_at_82_pct,0,0,0
+25,"can twist (BeamDyn), WakeMod 11 (skewed momentum, sweep aware projection)",22.696,7.566,aero_power_MW,3.892,3.135,4.501
+25,"can twist (BeamDyn), WakeMod 11 (skewed momentum, sweep aware projection)",22.696,7.566,aero_thrust_MN,0.3341,0.3046,0.355
+25,"can twist (BeamDyn), WakeMod 11 (skewed momentum, sweep aware projection)",22.696,7.566,tip_twist_blade1_deg,-3.725,-4.041,-3.459
+25,"can twist (BeamDyn), WakeMod 11 (skewed momentum, sweep aware projection)",22.696,7.566,angle_of_attack_deg_at_82_pct,-6.521,-6.768,-6.34
+25,"can twist (BeamDyn), WakeMod 11 (skewed momentum, sweep aware projection)",22.696,7.566,axial_induction_at_82_pct,-0.01504,-0.01775,-0.01204
+18,"can twist (BeamDyn), WakeMod 11 (skewed momentum, sweep aware projection)",15.549,7.570,aero_power_MW,6.065,5.618,6.415
+18,"can twist (BeamDyn), WakeMod 11 (skewed momentum, sweep aware projection)",15.549,7.570,aero_thrust_MN,0.4919,0.4674,0.5111
+18,"can twist (BeamDyn), WakeMod 11 (skewed momentum, sweep aware projection)",15.549,7.570,tip_twist_blade1_deg,-4.453,-4.669,-4.239
+18,"can twist (BeamDyn), WakeMod 11 (skewed momentum, sweep aware projection)",15.549,7.570,angle_of_attack_deg_at_82_pct,-4.127,-4.313,-3.856
+18,"can twist (BeamDyn), WakeMod 11 (skewed momentum, sweep aware projection)",15.549,7.570,axial_induction_at_82_pct,-0.007596,-0.009848,-0.004802
+18,can twist (BeamDyn),13.058,,pitch_for_15.66_MW_by_straight_line_deg,13.06,,
+25,can twist (BeamDyn),20.086,,pitch_for_15.66_MW_by_straight_line_deg,20.09,,

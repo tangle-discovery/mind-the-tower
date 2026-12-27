@@ -1,0 +1,91 @@
+{
+ "id": "sounds-like-a-drum",
+ "verdict": "agrees",
+ "number": 4.8237,
+ "unit": "thousandths of a millimetre per kN: how much the cap gives over a metre of missing glue, 50 m out",
+ "says": "Knock where a web should be glued to our blade. 111 m out the cap is 5 mm of carbon, and with one metre of glue missing the spot gives 21 mm for a push of 100 kg: a drum. At 50 m the cap is 96 mm thick and the same hole gives 5 thousandths of a millimetre: it answers as hard as good glue. For a small hammer to notice, half a metre or less must be missing out there, 1.9 m at 88 m and more than 3 m at 50 m. The knock is honest near the tip and deaf where the blade works hardest.",
+ "why_this_test": "Would a knock find a missing glue line under the thickest part of this blade as well as near its tip?",
+ "inputs": {
+  "places_percent": [
+   43,
+   75,
+   95
+  ],
+  "strip_m": 5,
+  "hammer_face_N_per_m": [
+   3000000.0,
+   10000000.0,
+   30000000.0
+  ]
+ },
+ "assumed": [
+  "flat plate, clamped at the front web and at the trailing edge beam",
+  "the web holds the glued line still",
+  "laminates and widths as published with the machine; carbon and glass stiffness from the same file",
+  "a spot is heard when it is softer than the face of the hammer"
+ ],
+ "would_change_it": "A bigger hammer, or an ultrasonic probe from inside.",
+ "numbers": {
+  "gives_m_per_N_by_missing_metres": {
+   "0.43": {
+    "panel_Hz": 44.629,
+    "0.5": 1.5688e-09,
+    "1.0": 4.8237e-09,
+    "2.0": 2.0035e-08,
+    "3.0": 3.5647e-08,
+    "cap_mm": 96.391,
+    "panel_mm": 38.071,
+    "width_m": 2.6916,
+    "out_m": 50.31
+   },
+   "0.75": {
+    "panel_Hz": 66.824,
+    "0.5": 9.6806e-09,
+    "1.0": 2.9616e-08,
+    "2.0": 1.199e-07,
+    "3.0": 2.0458e-07,
+    "cap_mm": 51.816,
+    "panel_mm": 12.929,
+    "width_m": 1.6957,
+    "out_m": 87.75
+   },
+   "0.95": {
+    "panel_Hz": 15.247,
+    "0.5": 7.2083e-06,
+    "1.0": 2.0935e-05,
+    "2.0": 6.9405e-05,
+    "3.0": 9.5697e-05,
+    "cap_mm": 4.8386,
+    "panel_mm": 2.0007,
+    "width_m": 1.4471,
+    "out_m": 111.15
+   }
+  },
+  "missing_metres_needed_by_hammer_face": {
+   "0.43": [
+    null,
+    null,
+    2.8835
+   ],
+   "0.75": [
+    null,
+    1.8702,
+    1.0846
+   ],
+   "0.95": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "file": "analysis/frontier/touch.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "5387bedc6349"
+}

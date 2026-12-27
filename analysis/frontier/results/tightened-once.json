@@ -1,0 +1,47 @@
+{
+ "id": "tightened-once",
+ "verdict": "disagrees",
+ "number": 1.7814,
+ "unit": "% lost to 60 micrometres of bedding",
+ "says": "Settling alone does not slacken our joint: the stud is 828 mm long, so 60 micrometres of bedding costs 1.8 percent of its pull. The same bedding on a stud with 100 mm to stretch costs 14. Ours opens in the worst gust only after losing 35 percent, which would take 1.2 mm. If our crew finds slack studs after a hundred hours, something else is wrong: the glass is creeping or the tensioner did not hand over its pull.",
+ "inputs": {
+  "joint": "analysis/rotor/root_joint.json, 156 M48 10.9, 828 mm long"
+ },
+ "assumed": [
+  "bedding of 10 to 60 micrometres over all faces",
+  "creep of the glass not included"
+ ],
+ "would_change_it": "creep: lift off checks after 500 hours, as the rotor engineer asks",
+ "numbers": {
+  "loss_by_micrometres": {
+   "15": 0.0044536,
+   "30": 0.0089071,
+   "60": 0.017814,
+   "100": 0.02969,
+   "200": 0.059381
+  },
+  "short_stud_loss": {
+   "15": 0.036053,
+   "30": 0.072105,
+   "60": 0.14421,
+   "100": 0.24035
+  },
+  "reserve_at_loss": {
+   "0": 1.549,
+   "0.12": 1.3631,
+   "0.2": 1.2392,
+   "0.3": 1.0843,
+   "0.35": 1.0069
+  },
+  "opens_at_loss": 0.35443
+ },
+ "file": "analysis/frontier/bolts.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "5ce3bcdb46e1"
+}

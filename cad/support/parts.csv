@@ -1,0 +1,68 @@
+id,name,qty,mass_kg,material,process,located_by,held_by,access,reference_mass_kg,kind,note
+tower_section_1,"Tower section 1: 8 cans, 52.0 to 56.0 mm wall",1,3.376e+05,S355 ML,"plasma cut with weld bevels, rolled in a four roll bender, submerged arc seams inside and out, tested by ultrasound",fitting jig on turning rolls,circumferential welds,open at both ends in the shop,853463 (whole tower with 7% outfitting),computed,
+tower_section_2,"Tower section 2: 8 cans, 45.5 to 48.0 mm wall",1,2.763e+05,S355 ML,"plasma cut with weld bevels, rolled in a four roll bender, submerged arc seams inside and out, tested by ultrasound",fitting jig on turning rolls,circumferential welds,open at both ends in the shop,,computed,
+tower_section_3,"Tower section 3: 12 cans, 41.5 to 44.5 mm wall",1,3.358e+05,S355 ML,"plasma cut with weld bevels, rolled in a four roll bender, submerged arc seams inside and out, tested by ultrasound",fitting jig on turning rolls,circumferential welds,open at both ends in the shop,,computed,
+tower_section_4,"Tower section 4: 12 cans, 36.5 to 39.0 mm wall",1,2.485e+05,S355 ML,"plasma cut with weld bevels, rolled in a four roll bender, submerged arc seams inside and out, tested by ultrasound",fitting jig on turning rolls,circumferential welds,open at both ends in the shop,,computed,
+F0_pile_tp_ring_below,"Ring flange, lower, 156 holes 86 mm",1,1.771e+04,S355 NL forging,"seamless rolled ring, turned, drilled on a rotary table, faces machined after welding if out of tolerance","shell bevel, three dowel marks",full penetration weld,from inside,,computed,
+F0_pile_tp_ring_above,"Ring flange, upper, 156 holes 86 mm",1,1.688e+04,S355 NL forging,as lower ring,shell bevel,full penetration weld,from inside,,computed,
+F0_pile_tp_stud,"Stud M80 x 570, 10.9",156,21.16,"34CrNiMo6 +QT, zinc flake","turned, threads rolled after heat treatment",hole clearance,its own stretch,"tensioner 237 mm across, 8 mm from the shell",,computed,
+F0_pile_tp_nut,"Nut M80, class 10",312,3.229,"C45 +QT, zinc flake, wax","forged, tapped",stud,thread,geared socket in the tensioner bridge,,computed,
+F0_pile_tp_washer,Washer 140 x 12,312,0.9526,300 HV steel,"punched, hardened",stud,nut,by hand,,computed,
+F1_tower_base_ring_below,"Ring flange, lower, 176 holes 78 mm",1,1.443e+04,S355 NL forging,"seamless rolled ring, turned, drilled on a rotary table, faces machined after welding if out of tolerance","shell bevel, three dowel marks",full penetration weld,from inside,,computed,
+F1_tower_base_ring_above,"Ring flange, upper, 176 holes 78 mm",1,1.414e+04,S355 NL forging,as lower ring,shell bevel,full penetration weld,from inside,,computed,
+F1_tower_base_stud,"Stud M72 x 520, 10.9",176,15.64,"34CrNiMo6 +QT, zinc flake","turned, threads rolled after heat treatment",hole clearance,its own stretch,"tensioner 214 mm across, 8 mm from the shell",,computed,
+F1_tower_base_nut,"Nut M72, class 10",352,2.493,"C45 +QT, zinc flake, wax","forged, tapped",stud,thread,geared socket in the tensioner bridge,,computed,
+F1_tower_base_washer,Washer 125 x 10,352,0.6257,300 HV steel,"punched, hardened",stud,nut,by hand,,computed,
+F2_section_ring_below,"Ring flange, lower, 196 holes 70 mm",1,1.007e+04,S355 NL forging,"seamless rolled ring, turned, drilled on a rotary table, faces machined after welding if out of tolerance","shell bevel, three dowel marks",full penetration weld,from inside,,computed,
+F2_section_ring_above,"Ring flange, upper, 196 holes 70 mm",1,9786,S355 NL forging,as lower ring,shell bevel,full penetration weld,from inside,,computed,
+F2_section_stud,"Stud M64 x 465, 10.9",196,11.05,"34CrNiMo6 +QT, zinc flake","turned, threads rolled after heat treatment",hole clearance,its own stretch,"tensioner 189 mm across, 8 mm from the shell",,computed,
+F2_section_nut,"Nut M64, class 10",392,1.841,"C45 +QT, zinc flake, wax","forged, tapped",stud,thread,geared socket in the tensioner bridge,,computed,
+F2_section_washer,Washer 115 x 10,392,0.5468,300 HV steel,"punched, hardened",stud,nut,by hand,,computed,
+F3_section_ring_below,"Ring flange, lower, 172 holes 70 mm",1,9678,S355 NL forging,"seamless rolled ring, turned, drilled on a rotary table, faces machined after welding if out of tolerance","shell bevel, three dowel marks",full penetration weld,from inside,,computed,
+F3_section_ring_above,"Ring flange, upper, 172 holes 70 mm",1,9612,S355 NL forging,as lower ring,shell bevel,full penetration weld,from inside,,computed,
+F3_section_stud,"Stud M64 x 465, 10.9",172,11.05,"34CrNiMo6 +QT, zinc flake","turned, threads rolled after heat treatment",hole clearance,its own stretch,"tensioner 189 mm across, 8 mm from the shell",,computed,
+F3_section_nut,"Nut M64, class 10",344,1.841,"C45 +QT, zinc flake, wax","forged, tapped",stud,thread,geared socket in the tensioner bridge,,computed,
+F3_section_washer,Washer 115 x 10,344,0.5468,300 HV steel,"punched, hardened",stud,nut,by hand,,computed,
+F4_section_ring_below,"Ring flange, lower, 148 holes 70 mm",1,8115,S355 NL forging,"seamless rolled ring, turned, drilled on a rotary table, faces machined after welding if out of tolerance","shell bevel, three dowel marks",full penetration weld,from inside,,computed,
+F4_section_ring_above,"Ring flange, upper, 148 holes 70 mm",1,7972,S355 NL forging,as lower ring,shell bevel,full penetration weld,from inside,,computed,
+F4_section_stud,"Stud M64 x 465, 10.9",148,11.05,"34CrNiMo6 +QT, zinc flake","turned, threads rolled after heat treatment",hole clearance,its own stretch,"tensioner 189 mm across, 8 mm from the shell",,computed,
+F4_section_nut,"Nut M64, class 10",296,1.841,"C45 +QT, zinc flake, wax","forged, tapped",stud,thread,geared socket in the tensioner bridge,,computed,
+F4_section_washer,Washer 115 x 10,296,0.5468,300 HV steel,"punched, hardened",stud,nut,by hand,,computed,
+F5_tower_top_ring_below,"Ring flange, lower, 112 holes 78 mm",1,7002,S355 NL forging,"seamless rolled ring, turned, drilled on a rotary table, faces machined after welding if out of tolerance","shell bevel, three dowel marks",full penetration weld,from inside,,computed,
+F5_tower_top_nut,"Nut M72, class 10",112,2.493,"C45 +QT, zinc flake, wax","forged, tapped",stud,thread,geared socket in the tensioner bridge,,computed,
+F5_tower_top_washer,Washer 125 x 10,112,0.6257,300 HV steel,"punched, hardened",stud,nut,by hand,,computed,
+door_frame,"Door frame, 179 x 448 mm bar",1,4328,"S355 NL, Z35","plate cut, bent in two halves, butt welded into the shell, toes ground",cut-out in can 2,full penetration weld,both sides,,computed,
+door_leaf,"Door with seal, lock and hinges",1,145,"S355, EPDM","welded, painted",hinge pins,three hinges,from the landing,,assumed,supplier weight would settle it
+ladder,"Ladder with fall arrest rail, 2.8 m lengths",46,18.2,6082 T6,"extruded, riveted","welded studs, not brackets, to keep a better weld class",M12 clamps,climbed,,assumed,"6.5 kg a metre, supplier weight would settle it"
+service_lift,"Service lift, two people",1,420,"aluminium, wire",bought,two guide wires,traction hoist,door deck,,assumed,
+cables,"Power, fibre and earth cables with ladder and clamps",1,4723,"aluminium XLPE 66 kV, stainless clamps",laid in the yard,cable ladder,cleats at 0.7 m,from the lift,,assumed,7.5 kg a metre a phase
+switchgear,Switchgear 66 kV,3,1250,bought unit,bought,deck frame,bolts,"door deck, front only",,assumed,
+platform_door,Platform at 16.9 m,1,5191,"S355 chequer plate, beams","welded, galvanised",six brackets on welded studs,bolts with slotted holes,ladder and lift,,assumed,68 kg/m2 plate and beams
+platform_F2_section,Platform at 39.7 m,1,5131,"S355 chequer plate, beams","welded, galvanised",six brackets on welded studs,bolts with slotted holes,ladder and lift,,assumed,68 kg/m2 plate and beams
+platform_F3_section,Platform at 65.7 m,1,4146,"S355 chequer plate, beams","welded, galvanised",six brackets on welded studs,bolts with slotted holes,ladder and lift,,assumed,68 kg/m2 plate and beams
+platform_F4_section,Platform at 104.7 m,1,3135,"S355 chequer plate, beams","welded, galvanised",six brackets on welded studs,bolts with slotted holes,ladder and lift,,assumed,68 kg/m2 plate and beams
+platform_F5_tower_top,Platform at 143.1 m,1,2295,"S355 chequer plate, beams","welded, galvanised",six brackets on welded studs,bolts with slotted holes,ladder and lift,,assumed,68 kg/m2 plate and beams
+tower_paint,Paint and metal spray on 6798 m2,1,2447,"zinc epoxy 60 um, epoxy 2 x 130 um, polyurethane 60 um outside; 240 um inside","blast to Sa 2.5, airless spray",the shell,sticks to the blasted steel,"rope, or a platform on the outside",,assumed,
+sway_damper_block,"Sway damper, 8 round plates 1.56 m across",1,3.53e+04,S355 plate,"flame cut, faced, stacked, clamped by the four rods",four rods,nuts under the stack,"ladder, with the block tied to the ring",,computed,"not in the published design; swings 1.85 m freely, analysis/support/waves.py and damper.py"
+sway_damper_rod,"Damper rod 50 mm, 9.8 m",4,168.7,S355,"turned, rolled threads",pins in two cross beams under the top platform,"pin and cotter at the top, nut below",top platform,,computed,
+sway_damper_friction,Oil dampers and brackets of the sway damper,4,90,bought unit,bought,block and cross beams,pins,top platform,,assumed,weight from a maker would settle it
+sway_damper_stop_ring,"Stop ring round the damper, tube 194 x 16, with eight brackets",1,1488,S355 tube,"bent, welded",eight brackets,welds to doubler plates on the shell,ladder,,computed,
+sway_damper_buffer,"Buffer 250 x 250, cellular polyurethane",16,16.2,cellular polyurethane on a steel plate,bought,spigot in the ring,one M24,ladder,,published,"maker's catalogue, analysis/support/rules.json 15.1"
+tp_shell,"Transition piece shell, 4 cans",1,1.402e+05,S355 ML,"plasma cut with weld bevels, rolled in a four roll bender, submerged arc seams inside and out, tested by ultrasound",jig,welds,open ends,"100000 (transition piece, shell not included)",computed,the reference counts this shell inside its monopile
+tp_skirt,"Skirt over the pile flange, 25 mm",1,5.523e+04,S355 ML,"rolled, welded",rubber centring blocks,fillet and butt weld to the shell,from outside only,,computed,
+external_platform,External platform with brackets,1,1.34e+04,"S355, galvanised grating","welded, bolted",sixteen brackets,bolts,"stairs, boat ladder",,assumed,"105 kg/m2 of deck, a structural drawing would settle it"
+external_railing,Railing 1.1 m,1,703.7,S355 tube 42 x 3,"bent, welded",sockets,bolts,deck,,assumed,
+door_stairs,Stairs and landing at the door,1,900,"S355, galvanised",welded,deck,bolts,deck,,assumed,
+platform_crane,Davit crane 2 t at 4.6 m,1,3200,"S355, winch",bought,pedestal flange,16 bolts M30,deck,,assumed,
+boat_landing,"Boat landing, two bumper tubes 457 x 20 and eight stubs",1,7046,S355 tube,"bent, coped, welded",skirt doublers,fillet welds on doubler plates,from a boat,,computed,
+boat_ladder,Boat ladder and rest platform,1,645.2,"S355, galvanised",welded,clamps,bolts,from a boat,,assumed,
+anodes,"Anodes, Al Zn In",48,164.9,Al Zn In,cast on a steel tube,cage,welded,diver or never,,computed,60 A mean current over the life
+anode_cage,Anode cage,1,1.552e+04,S355 tube,welded,skirt lugs,welds,diver,,computed,
+platform_airtight,Airtight deck at 13.7 m with cable hang-off,1,1.226e+04,"S355 plate 10 mm, beams","welded, seal welded",ring bracket,welds,hatch,,assumed,150 kg/m2
+internal_cables,Array cable tails in the pile,2,1710,66 kV XLPE,pulled in,hang-off,armour clamp,airtight deck,,assumed,
+tp_paint,"Paint, 600 um glass flake epoxy",1,1244,epoxy,sprayed,the shell,sticks to the blasted steel,rope,,assumed,
+pile_shell,"Monopile, 26 cans, 70.0 to 87.0 mm wall",1,1.603e+06,S355 ML,"plasma cut with weld bevels, rolled in a four roll bender, submerged arc seams inside and out, tested by ultrasound",turning rolls,welds,open ends,1309950 (pile and transition piece together),computed,
+driving_shoe,"Driving shoe: the first 2.7 m of the pile is 130 mm thick, the extra on the inside",1,3.109e+04,S355 ML,"thicker plate, tapered 1 to 3 on the inside, square edge, no bevel outside",first can,weld,none once driven,,computed,stops a dent from growing while the pile is hammered in: analysis/support/pile_foot.py
+pile_paint,Pile paint from mud to flange,1,1100,epoxy,sprayed,the shell,sticks to the blasted steel,none once driven,,assumed,
+scour_armour,Scour armour rock,1,1.437e+06,"granite, 2650 kg/m3","quarried, graded, dropped by fall pipe",filter layer,own weight,sonar and a diving robot,,assumed,"layout only, see scour_rock.py"
+scour_filter,Scour filter layer,1,1.017e+06,crushed rock 22 to 90 mm,fall pipe,sea bed,own weight,sonar and a diving robot,,assumed,

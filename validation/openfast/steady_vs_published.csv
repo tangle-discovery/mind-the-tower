@@ -1,0 +1,92 @@
+blade_model,wind_m_s,quantity_and_unit,published_table_interpolated,openfast,difference,difference_pct
+ElastoDyn,5,electric power MW,1.3951,1.4692,0.07413,5.31
+ElastoDyn,5,aero CP -,0.41594,0.43597,0.02003,4.82
+ElastoDyn,5,thrust MN,0.54939,0.57293,0.02354,4.29
+ElastoDyn,5,pitch deg,2.8989,2.7337,-0.1652,-5.7
+ElastoDyn,5,rotor speed rpm,5,5.0017,0.0017,0.034
+ElastoDyn,5,generator torque MNm,2.7841,2.9295,0.1454,5.22
+ElastoDyn,5,root flap moment MNm,14.946,18.357,3.411,22.8
+ElastoDyn,7,electric power MW,4.2447,4.4761,0.2314,5.45
+ElastoDyn,7,aero CP -,0.46132,0.48373,0.02241,4.86
+ElastoDyn,7,thrust MN,1.0727,1.1042,0.03154,2.94
+ElastoDyn,7,pitch deg,0.030999,0.071717,0.04072,
+ElastoDyn,7,rotor speed rpm,5.0176,5.0305,0.01292,0.257
+ElastoDyn,7,generator torque MNm,8.4398,8.8736,0.4338,5.14
+ElastoDyn,7,root flap moment MNm,28.609,31.221,2.612,9.13
+ElastoDyn,8,electric power MW,6.3392,6.6681,0.3289,5.19
+ElastoDyn,8,aero CP -,0.46158,0.48288,0.0213,4.61
+ElastoDyn,8,thrust MN,1.3959,1.4456,0.04967,3.56
+ElastoDyn,8,pitch deg,0,0,0,
+ElastoDyn,8,rotor speed rpm,5.6975,5.7397,0.04219,0.741
+ElastoDyn,8,generator torque MNm,11.1,11.586,0.4857,4.38
+ElastoDyn,8,root flap moment MNm,37.216,39.983,2.767,7.43
+ElastoDyn,9,electric power MW,9.0263,9.4438,0.4175,4.63
+ElastoDyn,9,aero CP -,0.46158,0.48036,0.01878,4.07
+ElastoDyn,9,thrust MN,1.7667,1.8201,0.05335,3.02
+ElastoDyn,9,pitch deg,0,0,0,
+ElastoDyn,9,rotor speed rpm,6.4097,6.4418,0.03209,0.501
+ElastoDyn,9,generator torque MNm,14.049,14.62,0.5709,4.06
+ElastoDyn,9,root flap moment MNm,47.103,49.42,2.317,4.92
+ElastoDyn,10,electric power MW,12.395,12.83,0.4347,3.51
+ElastoDyn,10,aero CP -,0.46158,0.47599,0.01441,3.12
+ElastoDyn,10,thrust MN,2.182,2.2261,0.04413,2.02
+ElastoDyn,10,pitch deg,0,0,0,
+ElastoDyn,10,rotor speed rpm,7.1219,7.1316,0.00969,0.136
+ElastoDyn,10,generator torque MNm,17.351,17.941,0.5901,3.4
+ElastoDyn,10,root flap moment MNm,58.173,59.451,1.278,2.2
+ElastoDyn,10.5,electric power MW,14.353,14.764,0.4114,2.87
+ElastoDyn,10.5,aero CP -,0.46175,0.47308,0.01133,2.45
+ElastoDyn,10.5,thrust MN,2.3921,2.4383,0.04623,1.93
+ElastoDyn,10.5,pitch deg,3.7409e-19,0,-3.741e-19,
+ElastoDyn,10.5,rotor speed rpm,7.4302,7.4681,0.03785,0.509
+ElastoDyn,10.5,generator torque MNm,19.261,19.715,0.4543,2.36
+ElastoDyn,10.5,root flap moment MNm,63.742,64.592,0.85,1.33
+ElastoDyn,10.66,electric power MW,15,15,0,0
+ElastoDyn,10.66,aero CP -,0.46176,0.45934,-0.002422,-0.525
+ElastoDyn,10.66,thrust MN,2.454,2.2065,-0.2475,-10.1
+ElastoDyn,10.66,pitch deg,0.022775,1.9186,1.896,
+ElastoDyn,10.66,rotor speed rpm,7.5175,7.5602,0.04265,0.567
+ElastoDyn,10.66,generator torque MNm,19.91,19.787,-0.1231,-0.618
+ElastoDyn,10.66,root flap moment MNm,65.369,58.675,-6.694,-10.2
+ElastoDyn,11,electric power MW,15,15.001,0.001,0.00667
+ElastoDyn,11,aero CP -,0.42144,0.41817,-0.003274,-0.777
+ElastoDyn,11,thrust MN,2.1029,1.9778,-0.1251,-5.95
+ElastoDyn,11,pitch deg,2.6506,3.7003,1.05,39.6
+ElastoDyn,11,rotor speed rpm,7.5175,7.5605,0.04295,0.571
+ElastoDyn,11,generator torque MNm,19.91,19.787,-0.1232,-0.619
+ElastoDyn,11,root flap moment MNm,55.204,52.673,-2.531,-4.58
+ElastoDyn,12,electric power MW,15,15.001,0.001,0.00667
+ElastoDyn,12,aero CP -,0.32476,0.32197,-0.002789,-0.859
+ElastoDyn,12,thrust MN,1.6959,1.6615,-0.03442,-2.03
+ElastoDyn,12,pitch deg,6.1345,6.5531,0.4186,6.82
+ElastoDyn,12,rotor speed rpm,7.5175,7.5604,0.04285,0.57
+ElastoDyn,12,generator torque MNm,19.91,19.787,-0.1231,-0.618
+ElastoDyn,12,root flap moment MNm,42.964,44.01,1.046,2.44
+ElastoDyn,14,electric power MW,15,15.001,0.0009339,0.00623
+ElastoDyn,14,aero CP -,0.20423,0.20274,-0.001488,-0.729
+ElastoDyn,14,thrust MN,1.3559,1.3419,-0.01403,-1.03
+ElastoDyn,14,pitch deg,9.9804,10.233,0.2526,2.53
+ElastoDyn,14,rotor speed rpm,7.5175,7.5605,0.04295,0.571
+ElastoDyn,14,generator torque MNm,19.91,19.787,-0.1232,-0.619
+ElastoDyn,14,root flap moment MNm,31.893,34.597,2.704,8.48
+ElastoDyn,18,electric power MW,15,15.001,0.001,0.00667
+ElastoDyn,18,aero CP -,0.096166,0.095377,-0.0007895,-0.821
+ElastoDyn,18,thrust MN,1.0287,1.026,-0.002746,-0.267
+ElastoDyn,18,pitch deg,15.437,15.549,0.1124,0.728
+ElastoDyn,18,rotor speed rpm,7.5175,7.5603,0.04275,0.569
+ElastoDyn,18,generator torque MNm,19.91,19.787,-0.1231,-0.618
+ElastoDyn,18,root flap moment MNm,19.845,23.984,4.139,20.9
+ElastoDyn,21,electric power MW,15,15.001,0.001,0.00667
+ElastoDyn,21,aero CP -,0.060482,0.060051,-0.000431,-0.713
+ElastoDyn,21,thrust MN,0.89159,0.89578,0.004194,0.47
+ElastoDyn,21,pitch deg,18.815,18.829,0.01434,0.0762
+ElastoDyn,21,rotor speed rpm,7.5175,7.5603,0.04275,0.569
+ElastoDyn,21,generator torque MNm,19.91,19.787,-0.1231,-0.618
+ElastoDyn,21,root flap moment MNm,13.973,18.788,4.815,34.5
+ElastoDyn,25,electric power MW,15,15.001,0.001,0.00667
+ElastoDyn,25,aero CP -,0.035799,0.035581,-0.0002176,
+ElastoDyn,25,thrust MN,0.77372,0.78663,0.01291,1.67
+ElastoDyn,25,pitch deg,22.829,22.696,-0.1327,-0.581
+ElastoDyn,25,rotor speed rpm,7.5175,7.5603,0.04275,0.569
+ElastoDyn,25,generator torque MNm,19.91,19.787,-0.1231,-0.618
+ElastoDyn,25,root flap moment MNm,8.1033,13.544,5.441,67.1

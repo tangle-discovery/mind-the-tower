@@ -1,0 +1,102 @@
+{
+ "id": "fifteen-megawatt-bearing-life",
+ "verdict": "agrees",
+ "number": 1100,
+ "unit": "hours, the biggest catalogue bearings in the published shaft layout",
+ "says": "Put the biggest rolling bearings we found in a catalogue where the published shaft has its two, 1.2 m apart, and our running loads wear the first one out in 1100 hours, 1.5 months; the machine should live 219150. It would take a load rating of 110 MN, 5.3 times the biggest on sale. The pair we drew instead, 1.96 m apart with rollers as thick as a thigh, comes to 32 years with both rows counted, by the standard sum of our bearing analysis: 39 for the row at the hub and 130 for the other. Its finer sum, with the rollers sliced, gives 49 and 380. The loads of our running model, shorter runs and a rougher rule, give 27.",
+ "inputs": {
+  "winds_m_s": [
+   5.5,
+   8.5,
+   11.5,
+   15,
+   20
+  ],
+  "seconds_each": 300,
+  "catalogue": "SKF 2018: 248/1800 with C 20274 kN, C 39/1700 with C 24000 kN; neither bore reaches the 2.2 m nose",
+  "masses": "as built; reference beside it"
+ },
+ "assumed": [
+  "spherical bearing takes the thrust, factors e 0.3, 2.3, 3.4",
+  "plain ISO 281 life, no credit for clean oil",
+  "one seed per wind"
+ ],
+ "would_change_it": "A longer nose: the lever between the bearings does it all.",
+ "numbers": {
+  "reference": {
+   "drawn_life_years": [
+    184,
+    445
+   ],
+   "drawn_mean_radial_MN": [
+    5.09,
+    1.66
+   ],
+   "report_C_needed_MN": [
+    64.8,
+    66.2
+   ],
+   "report_mean_radial_MN": [
+    15.9,
+    12.4
+   ],
+   "catalogue_life_hours": [
+    7980,
+    4250
+   ],
+   "thrust_over_radial_above_0_3": [
+    0,
+    0.0984
+   ]
+  },
+  "as_built": {
+   "drawn_life_years": [
+    33.8,
+    113
+   ],
+   "drawn_mean_radial_MN": [
+    8.82,
+    2.18
+   ],
+   "report_C_needed_MN": [
+    107,
+    99
+   ],
+   "report_mean_radial_MN": [
+    28.1,
+    21.2
+   ],
+   "catalogue_life_hours": [
+    1490,
+    1110
+   ],
+   "thrust_over_radial_above_0_3": [
+    0,
+    0.0158
+   ]
+  },
+  "bearing_team_hand_life_years": {
+   "report_guess_A": [
+    0.015,
+    0.859
+   ],
+   "yaml_guess_B": [
+    1.1,
+    0.107
+   ],
+   "drawn": [
+    39.3,
+    129
+   ]
+  }
+ },
+ "file": "analysis/frontier/bearings.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "30f2e36ae0b1"
+}

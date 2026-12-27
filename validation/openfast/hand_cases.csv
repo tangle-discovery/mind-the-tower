@@ -1,0 +1,4 @@
+case,what,pitch_at_start_deg,seconds_until_speed_above_9.07_rpm,wind_then_m_s,seconds_until_blade_meets_tower,wind_then_m_s,smallest_gap_m,seconds_to_smallest_gap,max_rotor_speed_rpm,max_aero_thrust_MN,max_tip_out_of_plane_m,max_root_flap_moment_MNm,max_tower_base_fore_aft_moment_MNm,seconds_run_after_start,false_spikes
+bite_u11,"pitch driven to -5 deg at 2 deg/s, wind 11 m/s",3.85,never in this run,never in this run,never in this run,never in this run,10.14,33.5,7.56,3.18,21.9,84.9,376,40.0,0
+held_own_to20,"pitch held at 1.92 deg (settled value at rated wind), wind climbs to 20 m/s",1.92,7.9,14.6,15.8,18.5,0.00,15.8,13.58,5.78,33.4,139.6,749,15.8,0
+held_zero_to20,"pitch held at 0 deg (published value at rated wind), wind climbs to 20 m/s",0.00,7.4,14.4,13.7,17.5,0.00,13.7,12.27,5.66,34.5,139.5,730,13.7,0

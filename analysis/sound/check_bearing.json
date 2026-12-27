@@ -1,0 +1,33 @@
+{
+ "designers": {
+  "rollers": 61,
+  "cage": 0.51716,
+  "spin": 10.6125
+ },
+ "sound": {
+  "rollers": 61,
+  "cage": 0.51716,
+  "spin": 10.6125
+ },
+ "knocks_per_turn": {
+  "still_ring": 31.55,
+  "turning_ring": 29.45
+ },
+ "per_second_at_7_5_rpm": {
+  "still_ring": 3.94,
+  "turning_ring_while_loaded": 3.68
+ },
+ "heard": {
+  "still_ring": {
+   "rpm": 7.506,
+   "told_per_second": 3.947,
+   "heard_per_second": 3.944
+  },
+  "turning_ring": {
+   "rpm": 7.506,
+   "told_per_second": 3.685,
+   "heard_per_second": 3.682
+  }
+ },
+ "agrees": true
+}

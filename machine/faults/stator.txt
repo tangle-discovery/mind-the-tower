@@ -1,0 +1,20 @@
+# stator: from commit 09d999a2, checked 07:51 UTC. 17 overlaps, 2 loose, 0 islands
+overlap     1795.7 cm3, 1.2 mm deep: stator.cooler_fin_pack  x  stator.cooler_tube   at [-6049, -690, 153888]
+overlap      419.8 cm3, 18.3 mm deep: stator.fan_motor  x  stator.phase_cable   at [-5129, -1614, 152418]
+overlap       37.7 cm3, 1.6 mm deep: stator.cable_basket_ring  x  stator.collecting_cable   at [-7273, -967, 151273]
+overlap       24.1 cm3, 3.8 mm deep: stator.fan_casing  x  stator.phase_cable   at [-5151, -1588, 152416]
+overlap       13.4 cm3, 1.8 mm deep: stator.fan_guard  x  stator.phase_cable   at [-5114, -1641, 152491]
+overlap        6.1 cm3, 3.3 mm deep: stator.phase_cable  x  stator.ring_main_flange   at [-5084, -3077, 151784]
+overlap        5.6 cm3, 3.3 mm deep: stator.fan_supply_cable  x  stator.phase_cable   at [-5182, -1887, 152302]
+overlap        4.8 cm3, 3.9 mm deep: stator.fan_strut  x  stator.phase_cable   at [-5135, -1790, 152506]
+overlap        3.9 cm3, 2.9 mm deep: stator.filter_box  x  stator.phase_cable   at [-5209, -2373, 152090]
+overlap        3.2 cm3, 4.4 mm deep: stator.rotor_lock_line  x  stator.valve_block_manometer   at [-5877, 2684, 146706]
+overlap        2.2 cm3, 4.3 mm deep: stator.inspection_cover  x  stator.lock_line_tee   at [-7680, 2815, 146764]
+overlap        0.8 cm3, 1.3 mm deep: stator.phase_cable  x  stator.phase_cable_lug   at [-5063, -657, 153767]
+overlap        0.5 cm3, 1.4 mm deep: stator.air_probe_cable  x  stator.fan_supply_cable   at [-5325, -708, 151496]
+overlap        0.5 cm3, 1.2 mm deep: stator.head_spacer_block  x  stator.tooth_coil_insulation   at [-4892, -123, 154261]
+overlap        0.5 cm3, 1.5 mm deep: stator.brace_ring_lacing  x  stator.clamping_stud   at [-7122, 257, 154412]
+overlap        0.3 cm3, 1.3 mm deep: electrical.generator_box_lug  x  stator.terminal_bar_bolt   at [-4910, -2690, 150875]
+overlap        0.1 cm3, 1.1 mm deep: stator.lead_comb_screw  x  stator.stator_rim_plate   at [-5007, 2109, 153636]
+loose    filter_cassette
+loose    ring_cleat_bolt

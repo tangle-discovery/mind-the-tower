@@ -1,0 +1,69 @@
+{
+ "id": "juul-falling-ball",
+ "verdict": "disagrees",
+ "number": 6,
+ "unit": "degrees of rim on the seat",
+ "says": "A ball that must sit still in all normal weather and in an emergency stop needs a rim of 6 degrees here. With that rim it would sleep through every fault we tried: this tower leans and sways more in good weather than those faults add.",
+ "inputs": {
+  "normal": "normal turbulence at 8, 11, 14, 18 and 24 m/s, 400 s each",
+  "felt": "sideways acceleration plus the lean of the tower top, as a share of gravity",
+  "margin": "10 percent"
+ },
+ "assumed": [
+  "the ball rolls off as soon as the pull passes the slope; at these slow beats it has time to",
+  "the broken blade is a hand sum for a one mass tower"
+ ],
+ "numbers": {
+  "normal": [
+   [
+    8,
+    0.041,
+    133
+   ],
+   [
+    11,
+    0.0606,
+    67.6
+   ],
+   [
+    14,
+    0.0665,
+    325
+   ],
+   [
+    18,
+    0.0817,
+    5.36
+   ],
+   [
+    24,
+    0.0948,
+    152
+   ]
+  ],
+  "stops": {
+   "grid_loss_at_rated": [
+    0.0557,
+    5.42
+   ],
+   "grid_loss_at_24": [
+    0.067,
+    5.98
+   ]
+  },
+  "faults": {
+   "one_blade_20_degrees_wrong": 0.0752,
+   "outer_third_of_a_blade_gone": 0.0322,
+   "three_a_turn_on_the_tower_beat": 0.0785
+  }
+ },
+ "file": "analysis/frontier/shaken.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "2381000880e6"
+}

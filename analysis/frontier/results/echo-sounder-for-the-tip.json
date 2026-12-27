@@ -1,0 +1,85 @@
+{
+ "id": "echo-sounder-for-the-tip",
+ "verdict": "agrees",
+ "number": 120,
+ "unit": "ms there and back over the gap between tip and tower",
+ "says": "Our tips pass 20.6 m from the tower at 11 m/s, so an echo needs 120 thousandths of a second. The tip runs at 95 m/s and stays in a sounder's ten degree beam for 62: not every call finds a blade, 51 in a hundred do if the sounder just keeps calling. That is still a hundred echoes in 8.7 minutes. The gap itself wanders by 120 cm from pass to pass, and ten degrees of warmth shift the reading by 37. The ship's instrument was good enough, and still would be.",
+ "why_this_test": "Would one sounder on the tower catch a tip that moves at 95 m/s?",
+ "inputs": {
+  "winds_m_s": [
+   8,
+   11,
+   16
+  ],
+  "seconds_each": 300,
+  "sound_m_s": 340
+ },
+ "assumed": [
+  "one call at a time, the next when the echo is due",
+  "the blade throws back enough sound: a smooth edge may not"
+ ],
+ "would_change_it": "A round, smooth blade edge that throws the sound aside.",
+ "numbers": {
+  "passes": [
+   {
+    "V": 8,
+    "passes": 76,
+    "gap_mean": 23.1,
+    "gap_min": 20.7,
+    "spread": 0.968,
+    "rpm": 5.89
+   },
+   {
+    "V": 11,
+    "passes": 101,
+    "gap_mean": 20.6,
+    "gap_min": 18.2,
+    "spread": 1.17,
+    "rpm": 7.49
+   },
+   {
+    "V": 16,
+    "passes": 102,
+    "gap_mean": 28.1,
+    "gap_min": 24.2,
+    "spread": 1.22,
+    "rpm": 7.4
+   }
+  ],
+  "beams": [
+   {
+    "beam_deg": 5,
+    "spot_m": 4.07,
+    "in_sight_ms": 42.9,
+    "pings_that_find_a_blade": 0.355
+   },
+   {
+    "beam_deg": 10,
+    "spot_m": 5.88,
+    "in_sight_ms": 61.9,
+    "pings_that_find_a_blade": 0.512
+   },
+   {
+    "beam_deg": 20,
+    "spot_m": 9.53,
+    "in_sight_ms": 100,
+    "pings_that_find_a_blade": 0.83
+   }
+  ],
+  "errors": {
+   "ten_degrees_colder_or_warmer_m": 0.37,
+   "wind_along_the_beam_m": 0.0215,
+   "blade_moves_meanwhile_m": 5.74,
+   "a_division_of_0_1_s": 0
+  }
+ },
+ "file": "analysis/frontier/ears.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "9089ac57ae37"
+}

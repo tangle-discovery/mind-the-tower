@@ -1,0 +1,2 @@
+# gen_rotor: from commit 09d999a2, checked 07:57 UTC. 1 overlaps, 0 loose, 0 islands
+overlap        0.3 cm3, 2.3 mm deep: gen_rotor.iron_filings  x  gen_rotor.iron_filings   at [-4965, 2382, 153775]

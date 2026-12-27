@@ -1,0 +1,177 @@
+{
+ "id": "too-tired-to-tighten",
+ "verdict": "agrees",
+ "number": 26,
+ "unit": "hours of 38 m/s until the first bolt cracks when the joint has a tenth of its pull",
+ "says": "Our joint at 106 m has 132 bolts of 72 mm. Lock the rotor, feather it, and let 38 m/s blow, from the worst of five sides: at full pull the bolts last 330 days of that storm, at half pull as long, at a tenth 26 hours, turned by hand 16 hours. No single gust breaks them, the largest pull is 34 percent of what a bolt can take: it is the opening and shutting that does it. The sixth side is worse than all the others: 30 degrees off the nose, where our model shakes the parked blades, it is 16 minutes at a tenth and 45 hours at full pull.",
+ "why_this_test": "Six days, one storm, a joint half done: is it the one great gust that breaks the bolts, or the swaying?",
+ "run": "short version",
+ "inputs": {
+  "wind_m_s": 38,
+  "turbulence": "normal",
+  "degrees_off_the_nose": [
+   0,
+   30,
+   60,
+   90,
+   135,
+   180
+  ],
+  "seconds_each": 150,
+  "joint": "flange at 106 m in analysis/support/flange_checks.csv",
+  "detail": "category 50 with the thickness rule"
+ },
+ "assumed": [
+  "one piece of flange per bolt, opening in three straight lines",
+  "moment at the joint drawn straight on from tower foot and sea bed",
+  "published weights"
+ ],
+ "missing": "The wind of those six days: the source gives only the storm.",
+ "would_change_it": "A flange that is out of round, as theirs was: it opens sooner.",
+ "numbers": {
+  "by_wind_direction": [
+   {
+    "yaw": 0,
+    "largest_moment_MNm": 106,
+    "bolts": {
+     "1": {
+      "pull_over_breaking": 0.693,
+      "hours_to_a_crack": 171000
+     },
+     "0.5": {
+      "pull_over_breaking": 0.356,
+      "hours_to_a_crack": 171000
+     },
+     "0.1": {
+      "pull_over_breaking": 0.23,
+      "hours_to_a_crack": 186
+     },
+     "0.05": {
+      "pull_over_breaking": 0.23,
+      "hours_to_a_crack": 97
+     }
+    }
+   },
+   {
+    "yaw": 30,
+    "largest_moment_MNm": 336,
+    "bolts": {
+     "1": {
+      "pull_over_breaking": 0.822,
+      "hours_to_a_crack": 44.9
+     },
+     "0.5": {
+      "pull_over_breaking": 0.818,
+      "hours_to_a_crack": 1.53
+     },
+     "0.1": {
+      "pull_over_breaking": 0.818,
+      "hours_to_a_crack": 0.269
+     },
+     "0.05": {
+      "pull_over_breaking": 0.818,
+      "hours_to_a_crack": 0.232
+     }
+    }
+   },
+   {
+    "yaw": 60,
+    "largest_moment_MNm": 149,
+    "bolts": {
+     "1": {
+      "pull_over_breaking": 0.702,
+      "hours_to_a_crack": 7980
+     },
+     "0.5": {
+      "pull_over_breaking": 0.389,
+      "hours_to_a_crack": 7980
+     },
+     "0.1": {
+      "pull_over_breaking": 0.341,
+      "hours_to_a_crack": 25.6
+     },
+     "0.05": {
+      "pull_over_breaking": 0.341,
+      "hours_to_a_crack": 16.4
+     }
+    }
+   },
+   {
+    "yaw": 90,
+    "largest_moment_MNm": 95.5,
+    "bolts": {
+     "1": {
+      "pull_over_breaking": 0.69,
+      "hours_to_a_crack": 13100000
+     },
+     "0.5": {
+      "pull_over_breaking": 0.354,
+      "hours_to_a_crack": 13100000
+     },
+     "0.1": {
+      "pull_over_breaking": 0.201,
+      "hours_to_a_crack": 674
+     },
+     "0.05": {
+      "pull_over_breaking": 0.201,
+      "hours_to_a_crack": 461
+     }
+    }
+   },
+   {
+    "yaw": 135,
+    "largest_moment_MNm": 101,
+    "bolts": {
+     "1": {
+      "pull_over_breaking": 0.691,
+      "hours_to_a_crack": 4180000
+     },
+     "0.5": {
+      "pull_over_breaking": 0.355,
+      "hours_to_a_crack": 4180000
+     },
+     "0.1": {
+      "pull_over_breaking": 0.217,
+      "hours_to_a_crack": 390
+     },
+     "0.05": {
+      "pull_over_breaking": 0.217,
+      "hours_to_a_crack": 335
+     }
+    }
+   },
+   {
+    "yaw": 180,
+    "largest_moment_MNm": 100,
+    "bolts": {
+     "1": {
+      "pull_over_breaking": 0.691,
+      "hours_to_a_crack": 9850000
+     },
+     "0.5": {
+      "pull_over_breaking": 0.354,
+      "hours_to_a_crack": 9850000
+     },
+     "0.1": {
+      "pull_over_breaking": 0.211,
+      "hours_to_a_crack": 529
+     },
+     "0.05": {
+      "pull_over_breaking": 0.211,
+      "hours_to_a_crack": 520
+     }
+    }
+   }
+  ],
+  "weight_on_each_bolt_kN": 81.8
+ },
+ "file": "analysis/frontier/still.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "0c96e75ee0cf"
+}

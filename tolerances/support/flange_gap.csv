@@ -1,0 +1,7 @@
+rule,flat_30_mm,flat_all_round_mm,shims,gap30_median_mm,gap30_95_mm,gap90_95_mm,needs_shims_pct,joints_over_life_solver_pct,joints_over_life_hand_pct,damage_median_solver,damage_95_hand
+"ours, 0.7 mm a metre",1.13,1.7,False,0.5757,0.8049,1.5732,0.025,0.0,0.0,0.3344,0.449
+"ours, 0.7 mm a metre",1.13,1.7,True,0.5757,0.8049,1.5732,0.025,0.0,0.0,0.3344,0.449
+"common rule, 1.0 in 30 degrees, 2.0 round",1.0,2.0,False,0.5148,0.7138,1.4014,0.0,0.0,0.0,0.3188,0.3875
+"common rule, 1.0 in 30 degrees, 2.0 round",1.0,2.0,True,0.5148,0.7138,1.4014,0.0,0.0,0.0,0.3188,0.3875
+"loosest the draft allows, 1.4 mm a metre",2.27,3.4,False,1.1575,1.6194,3.1291,50.875,34.05,34.05,0.8221,1.692
+"loosest the draft allows, 1.4 mm a metre",2.27,3.4,True,0.9744,1.2609,2.3153,50.875,0.0,0.0,0.6625,0.919

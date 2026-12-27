@@ -1,0 +1,934 @@
+{
+ "source": "cad/nacelle/rollup.py",
+ "kind": "computed from the part list and the meshes",
+ "rows": [
+  {
+   "item": "Front main bearing",
+   "key": "mb1",
+   "ours_t": 20.2,
+   "reference_t": 48.1,
+   "ratio": 0.42,
+   "ours_x_m": -7.67,
+   "reference_x_m": -7.09,
+   "assumed_share": 0.0,
+   "why": "tapered rows of 3.4 m instead of one spherical pair; the published pair lives under a year with this rotor"
+  },
+  {
+   "item": "Rear main bearing",
+   "key": "mb2",
+   "ours_t": 20.2,
+   "reference_t": 13.5,
+   "ratio": 1.5,
+   "ours_x_m": -5.69,
+   "reference_x_m": -5.9,
+   "assumed_share": 0.0,
+   "why": "same ring as the front one"
+  },
+  {
+   "item": "Main shaft with seals, covers and oil",
+   "key": "lss",
+   "ours_t": 45.2,
+   "reference_t": 15.7,
+   "ratio": 2.87,
+   "ours_x_m": -6.96,
+   "reference_x_m": -6.99,
+   "assumed_share": 0.0,
+   "why": "the published shaft is a bare tube. Ours carries a 200 mm flange for the hub studs, 120 mm of wall behind the ring seats and the seals"
+  },
+  {
+   "item": "Nose with spacer and clamp ring",
+   "key": "nose",
+   "ours_t": 50.2,
+   "reference_t": 10.9,
+   "ratio": 4.62,
+   "ours_x_m": -6.31,
+   "reference_x_m": -6.04,
+   "assumed_share": 0.0,
+   "why": "wall 200 mm, because the preload of the bearing and the gust that turns both go through it"
+  },
+  {
+   "item": "Rotor brake",
+   "key": "brake",
+   "ours_t": 8.6,
+   "reference_t": 24.3,
+   "ratio": 0.36,
+   "ours_x_m": -5.26,
+   "reference_x_m": -7.59,
+   "assumed_share": 0.15,
+   "why": "eight sectors and six calipers hold the locked rotor; the published figure is a rule of thumb for a high speed brake"
+  },
+  {
+   "item": "Generator rotor",
+   "key": "generator_rotor",
+   "ours_t": 143.5,
+   "reference_t": 130.3,
+   "ratio": 1.1,
+   "ours_x_m": -6.89,
+   "reference_x_m": -6.52,
+   "assumed_share": 0.0,
+   "why": ""
+  },
+  {
+   "item": "Generator stator",
+   "key": "generator_stator",
+   "ours_t": 166.9,
+   "reference_t": 238.5,
+   "ratio": 0.7,
+   "ours_x_m": -6.46,
+   "reference_x_m": -6.52,
+   "assumed_share": 0.0,
+   "why": "slot 141 mm deep instead of 400: the published slot is mostly empty"
+  },
+  {
+   "item": "Bedplate",
+   "key": "bedplate",
+   "ours_t": 163.9,
+   "reference_t": 42.3,
+   "ratio": 3.88,
+   "ours_x_m": -1.26,
+   "reference_x_m": -1.28,
+   "assumed_share": 0.0,
+   "why": "the published 50 mm elbow goes oval: 250 to 500 MPa at rest in shells, by how stiff its ends are, against 200 allowed. Ours is 175 to 200 mm of cast iron at 193 MPa in the worst gust"
+  },
+  {
+   "item": "Yaw system",
+   "key": "yaw",
+   "ours_t": 64.7,
+   "reference_t": 28.2,
+   "ratio": 2.29,
+   "ours_x_m": 0.09,
+   "reference_x_m": 0.0,
+   "assumed_share": 0.21,
+   "why": "made for 185 MNm of tilt and 49 MNm of holding; the published weight is a curve over rotor diameter"
+  },
+  {
+   "item": "Frame, floor, crane, stairs, cabinets",
+   "key": "platform",
+   "ours_t": 33.9,
+   "reference_t": 48.7,
+   "ratio": 0.7,
+   "ours_x_m": 3.41,
+   "reference_x_m": 0.0,
+   "assumed_share": 0.29,
+   "why": "published item also holds small equipment that is not drawn here"
+  },
+  {
+   "item": "Transformer",
+   "key": "transformer",
+   "ours_t": 30.6,
+   "reference_t": 30.6,
+   "ratio": 1.0,
+   "ours_x_m": 5.55,
+   "reference_x_m": 0.0,
+   "assumed_share": 1.0,
+   "why": "kept at the published weight"
+  },
+  {
+   "item": "Converter",
+   "key": "converter",
+   "ours_t": 12.0,
+   "reference_t": 12.0,
+   "ratio": 1.0,
+   "ours_x_m": 6.1,
+   "reference_x_m": 0.0,
+   "assumed_share": 1.0,
+   "why": "kept at the published weight"
+  },
+  {
+   "item": "Cooling",
+   "key": "hvac",
+   "ours_t": 7.8,
+   "reference_t": 9.4,
+   "ratio": 0.83,
+   "ours_x_m": 7.45,
+   "reference_x_m": -6.52,
+   "assumed_share": 1.0,
+   "why": "sized from 1162 kW of heat; weight assumed"
+  },
+  {
+   "item": "Cover with hoist deck and rods",
+   "key": "cover",
+   "ours_t": 17.9,
+   "reference_t": 20.6,
+   "ratio": 0.87,
+   "ours_x_m": 3.64,
+   "reference_x_m": -0.25,
+   "assumed_share": 0.26,
+   "why": "9 mm laminate with ribs"
+  }
+ ],
+ "total": {
+  "nacelle_t": 785.6,
+  "reference_t": 673.0,
+  "centre_m": [
+   -3.48,
+   0.07,
+   4.06
+  ],
+  "reference_centre_m": [
+   -4.91,
+   -0.14,
+   4.13
+  ],
+  "rotor_t": 481.3,
+  "reference_rotor_t": 272.8,
+  "tower_top_t": 1266.9,
+  "reference_tower_top_t": 945.8,
+  "lean_MNm": -88.7,
+  "reference_lean_MNm": -67.9
+ },
+ "parts": {
+  "main_shaft": {
+   "mass_kg": 40660.0,
+   "centre_m": [
+    -6.999,
+    0.0,
+    4.688
+   ]
+  },
+  "nose": {
+   "mass_kg": 42030.0,
+   "centre_m": [
+    -6.199,
+    0.0,
+    5.001
+   ]
+  },
+  "mb1_cup": {
+   "mass_kg": 7687.0,
+   "centre_m": [
+    -7.581,
+    -0.0,
+    4.79
+   ]
+  },
+  "mb1_cone": {
+   "mass_kg": 7639.0,
+   "centre_m": [
+    -7.772,
+    0.0,
+    5.166
+   ]
+  },
+  "mb1_cage": {
+   "mass_kg": 78.9,
+   "centre_m": [
+    -7.647,
+    -0.0,
+    5.153
+   ]
+  },
+  "mb1_roller": {
+   "mass_kg": 4782.4,
+   "centre_m": [
+    -7.655,
+    0.0,
+    5.154
+   ]
+  },
+  "mb2_cup": {
+   "mass_kg": 7687.0,
+   "centre_m": [
+    -5.825,
+    0.0,
+    4.605
+   ]
+  },
+  "mb2_cone": {
+   "mass_kg": 7639.0,
+   "centre_m": [
+    -5.559,
+    0.0,
+    4.934
+   ]
+  },
+  "mb2_cage": {
+   "mass_kg": 78.9,
+   "centre_m": [
+    -5.685,
+    -0.0,
+    4.947
+   ]
+  },
+  "mb2_roller": {
+   "mass_kg": 4782.4,
+   "centre_m": [
+    -5.677,
+    0.0,
+    4.946
+   ]
+  },
+  "cone_spacer": {
+   "mass_kg": 4442.0,
+   "centre_m": [
+    -6.666,
+    0.0,
+    5.05
+   ]
+  },
+  "clamp_ring": {
+   "mass_kg": 2385.0,
+   "centre_m": [
+    -7.993,
+    -0.0,
+    5.19
+   ]
+  },
+  "clamp_studs": {
+   "mass_kg": 294.6,
+   "centre_m": [
+    -8.089,
+    0.0,
+    5.2
+   ]
+  },
+  "front_retainer": {
+   "mass_kg": 1013.0,
+   "centre_m": [
+    -7.929,
+    0.0,
+    4.807
+   ]
+  },
+  "front_cover": {
+   "mass_kg": 779.9,
+   "centre_m": [
+    -8.047,
+    -0.0,
+    5.195
+   ]
+  },
+  "inspection_plug": {
+   "mass_kg": 13.8,
+   "centre_m": [
+    -8.065,
+    0.0,
+    5.197
+   ]
+  },
+  "front_cover_screws": {
+   "mass_kg": 4.2,
+   "centre_m": [
+    -8.064,
+    -0.0,
+    5.197
+   ]
+  },
+  "front_seal_1": {
+   "mass_kg": 5.8,
+   "centre_m": [
+    -8.049,
+    -0.0,
+    5.195
+   ]
+  },
+  "front_seal_2": {
+   "mass_kg": 5.8,
+   "centre_m": [
+    -8.027,
+    0.0,
+    5.193
+   ]
+  },
+  "rear_seal_1": {
+   "mass_kg": 5.9,
+   "centre_m": [
+    -5.347,
+    -0.0,
+    4.911
+   ]
+  },
+  "rear_seal_2": {
+   "mass_kg": 5.9,
+   "centre_m": [
+    -5.325,
+    -0.0,
+    4.909
+   ]
+  },
+  "rear_retainer": {
+   "mass_kg": 1982.0,
+   "centre_m": [
+    -5.409,
+    0.0,
+    4.918
+   ]
+  },
+  "rear_retainer_screws": {
+   "mass_kg": 51.0,
+   "centre_m": [
+    -5.437,
+    -0.0,
+    4.921
+   ]
+  },
+  "oil_feed": {
+   "mass_kg": 95.0,
+   "centre_m": [
+    -6.41,
+    -0.463,
+    5.023
+   ]
+  },
+  "oil_jets": {
+   "mass_kg": 3.5,
+   "centre_m": [
+    -7.083,
+    -0.0,
+    5.094
+   ]
+  },
+  "oil_scavenge": {
+   "mass_kg": 60.0,
+   "centre_m": [
+    -6.269,
+    -0.0,
+    3.756
+   ]
+  },
+  "oil_pool": {
+   "mass_kg": 467.3,
+   "centre_m": [
+    -6.852,
+    -0.0,
+    3.28
+   ]
+  },
+  "oil_pool_front": {
+   "mass_kg": 9.9,
+   "centre_m": [
+    -8.156,
+    0.0,
+    3.318
+   ]
+  },
+  "bearing_sensors": {
+   "mass_kg": 2.0,
+   "centre_m": [
+    -7.917,
+    0.003,
+    5.803
+   ]
+  },
+  "slipring_pipe": {
+   "mass_kg": 380.0,
+   "centre_m": [
+    -6.392,
+    -0.0,
+    5.021
+   ]
+  },
+  "slipring": {
+   "mass_kg": 140.0,
+   "centre_m": [
+    -4.642,
+    0.0,
+    4.837
+   ]
+  },
+  "stator_core": {
+   "mass_kg": 57900.0,
+   "centre_m": [
+    -6.517,
+    0.0,
+    5.034
+   ]
+  },
+  "stator_pressure": {
+   "mass_kg": 1313.8,
+   "centre_m": [
+    -6.517,
+    -0.0,
+    5.034
+   ]
+  },
+  "stator_core_bolts": {
+   "mass_kg": 441.4,
+   "centre_m": [
+    -6.517,
+    0.0,
+    5.034
+   ]
+  },
+  "stator_key": {
+   "mass_kg": 371.4,
+   "centre_m": [
+    -6.517,
+    -0.0,
+    5.034
+   ]
+  },
+  "stator_key_screws": {
+   "mass_kg": 72.3,
+   "centre_m": [
+    -6.517,
+    -0.0,
+    5.034
+   ]
+  },
+  "stator_coil": {
+   "mass_kg": 25560.0,
+   "centre_m": [
+    -6.513,
+    0.0,
+    5.034
+   ]
+  },
+  "coil_lashing": {
+   "mass_kg": 84.0,
+   "centre_m": [
+    -6.517,
+    -0.0,
+    5.034
+   ]
+  },
+  "surge_ring_front": {
+   "mass_kg": 39.4,
+   "centre_m": [
+    -7.671,
+    0.0,
+    5.156
+   ]
+  },
+  "surge_ring_rear": {
+   "mass_kg": 39.4,
+   "centre_m": [
+    -5.363,
+    0.0,
+    4.913
+   ]
+  },
+  "slot_wedge": {
+   "mass_kg": 553.9,
+   "centre_m": [
+    -6.517,
+    0.0,
+    5.034
+   ]
+  },
+  "phase_ring_1": {
+   "mass_kg": 75.9,
+   "centre_m": [
+    -5.39,
+    -0.0,
+    4.916
+   ]
+  },
+  "phase_ring_2": {
+   "mass_kg": 75.4,
+   "centre_m": [
+    -5.39,
+    -0.0,
+    4.916
+   ]
+  },
+  "phase_ring_3": {
+   "mass_kg": 74.9,
+   "centre_m": [
+    -5.39,
+    -0.0,
+    4.916
+   ]
+  },
+  "phase_ring_4": {
+   "mass_kg": 74.3,
+   "centre_m": [
+    -5.39,
+    -0.0,
+    4.916
+   ]
+  },
+  "ring_cleat": {
+   "mass_kg": 36.0,
+   "centre_m": [
+    -5.396,
+    -0.0,
+    4.917
+   ]
+  },
+  "stator_frame": {
+   "mass_kg": 79110.0,
+   "centre_m": [
+    -6.425,
+    0.0,
+    5.025
+   ]
+  },
+  "rotor_plate": {
+   "mass_kg": 34500.0,
+   "centre_m": [
+    -7.979,
+    -0.0,
+    5.188
+   ]
+  },
+  "rotor_bolts": {
+   "mass_kg": 308.3,
+   "centre_m": [
+    -7.763,
+    -0.0,
+    5.165
+   ]
+  },
+  "rotor_rim": {
+   "mass_kg": 76900.0,
+   "centre_m": [
+    -6.55,
+    0.0,
+    5.038
+   ]
+  },
+  "magnet_row": {
+   "mass_kg": 23920.0,
+   "centre_m": [
+    -6.517,
+    0.0,
+    5.034
+   ]
+  },
+  "magnet_carrier": {
+   "mass_kg": 5888.0,
+   "centre_m": [
+    -6.517,
+    0.0,
+    5.034
+   ]
+  },
+  "magnet_hood": {
+   "mass_kg": 512.6,
+   "centre_m": [
+    -6.517,
+    0.0,
+    5.034
+   ]
+  },
+  "magnet_key": {
+   "mass_kg": 1452.4,
+   "centre_m": [
+    -6.517,
+    0.0,
+    5.034
+   ]
+  },
+  "brake_disc": {
+   "mass_kg": 6832.0,
+   "centre_m": [
+    -5.264,
+    -0.0,
+    4.903
+   ]
+  },
+  "rotor_caliper": {
+   "mass_kg": 1272.0,
+   "centre_m": [
+    -5.264,
+    -0.0,
+    4.903
+   ]
+  },
+  "caliper_bracket": {
+   "mass_kg": 531.2,
+   "centre_m": [
+    -5.239,
+    0.0,
+    4.9
+   ]
+  },
+  "bedplate": {
+   "mass_kg": 163900.0,
+   "centre_m": [
+    -1.263,
+    -0.0,
+    3.159
+   ]
+  },
+  "nose_studs": {
+   "mass_kg": 485.1,
+   "centre_m": [
+    -4.821,
+    -0.0,
+    4.856
+   ]
+  },
+  "nose_studs_outer": {
+   "mass_kg": 606.3,
+   "centre_m": [
+    -4.821,
+    0.0,
+    4.856
+   ]
+  },
+  "stator_studs": {
+   "mass_kg": 545.7,
+   "centre_m": [
+    -4.821,
+    -0.0,
+    4.856
+   ]
+  },
+  "yaw_outer_ring": {
+   "mass_kg": 11990.0,
+   "centre_m": [
+    0.0,
+    -0.0,
+    0.201
+   ]
+  },
+  "yaw_inner_ring": {
+   "mass_kg": 15290.0,
+   "centre_m": [
+    -0.0,
+    0.0,
+    0.215
+   ]
+  },
+  "yaw_balls": {
+   "mass_kg": 1960.4,
+   "centre_m": [
+    2.956,
+    -0.0,
+    0.213
+   ]
+  },
+  "yaw_disc": {
+   "mass_kg": 4493.0,
+   "centre_m": [
+    0.0,
+    0.0,
+    0.02
+   ]
+  },
+  "tower_top_flange": {
+   "mass_kg": 0.0,
+   "centre_m": [
+    0.0,
+    0.0,
+    -0.1
+   ]
+  },
+  "yaw_studs_lower": {
+   "mass_kg": 1919.7,
+   "centre_m": [
+    -0.0,
+    0.0,
+    -0.197
+   ]
+  },
+  "yaw_stud_sleeves": {
+   "mass_kg": 480.3,
+   "centre_m": [
+    -0.0,
+    -0.0,
+    0.56
+   ]
+  },
+  "yaw_studs_upper": {
+   "mass_kg": 1478.5,
+   "centre_m": [
+    0.0,
+    -0.0,
+    0.656
+   ]
+  },
+  "yaw_pinion": {
+   "mass_kg": 2560.0,
+   "centre_m": [
+    -0.0,
+    0.0,
+    0.178
+   ]
+  },
+  "yaw_drive_ring": {
+   "mass_kg": 1232.0,
+   "centre_m": [
+    0.0,
+    -0.0,
+    0.549
+   ]
+  },
+  "yaw_drive": {
+   "mass_kg": 13500.0,
+   "centre_m": [
+    0.0,
+    -0.0,
+    1.004
+   ]
+  },
+  "yaw_caliper": {
+   "mass_kg": 5040.0,
+   "centre_m": [
+    -0.0,
+    -0.0,
+    0.017
+   ]
+  },
+  "yaw_pads": {
+   "mass_kg": 100.7,
+   "centre_m": [
+    0.0,
+    0.0,
+    0.02
+   ]
+  },
+  "yaw_caliper_block": {
+   "mass_kg": 3192.0,
+   "centre_m": [
+    -0.0,
+    0.0,
+    0.263
+   ]
+  },
+  "yaw_caliper_screws": {
+   "mass_kg": 1444.1,
+   "centre_m": [
+    -0.0,
+    0.0,
+    0.489
+   ]
+  },
+  "rear_frame": {
+   "mass_kg": 11430.0,
+   "centre_m": [
+    4.559,
+    0.0,
+    0.353
+   ]
+  },
+  "floor": {
+   "mass_kg": 5002.0,
+   "centre_m": [
+    3.842,
+    0.0,
+    0.617
+   ]
+  },
+  "floor_hatch": {
+   "mass_kg": 190.0,
+   "centre_m": [
+    7.95,
+    -0.0,
+    0.61
+   ]
+  },
+  "transformer": {
+   "mass_kg": 30640.0,
+   "centre_m": [
+    5.55,
+    2.812,
+    1.957
+   ]
+  },
+  "converter": {
+   "mass_kg": 11980.0,
+   "centre_m": [
+    6.095,
+    -3.969,
+    1.819
+   ]
+  },
+  "control_cabinets": {
+   "mass_kg": 1500.0,
+   "centre_m": [
+    0.496,
+    4.299,
+    1.682
+   ]
+  },
+  "hydraulic_unit": {
+   "mass_kg": 900.0,
+   "centre_m": [
+    2.892,
+    4.35,
+    1.125
+   ]
+  },
+  "roof_cooler": {
+   "mass_kg": 5200.0,
+   "centre_m": [
+    8.699,
+    0.004,
+    11.845
+   ]
+  },
+  "coolant_loop": {
+   "mass_kg": 2600.0,
+   "centre_m": [
+    4.938,
+    4.061,
+    4.321
+   ]
+  },
+  "crane_rails": {
+   "mass_kg": 7745.0,
+   "centre_m": [
+    3.226,
+    -0.0,
+    6.438
+   ]
+  },
+  "service_crane": {
+   "mass_kg": 4200.0,
+   "centre_m": [
+    5.6,
+    -0.671,
+    9.277
+   ]
+  },
+  "stairs": {
+   "mass_kg": 2900.0,
+   "centre_m": [
+    -3.182,
+    -0.378,
+    4.87
+   ]
+  },
+  "cover": {
+   "mass_kg": 10640.0,
+   "centre_m": [
+    3.551,
+    0.0,
+    4.874
+   ]
+  },
+  "cover_ribs": {
+   "mass_kg": 1899.0,
+   "centre_m": [
+    3.017,
+    0.0,
+    4.876
+   ]
+  },
+  "helihoist_deck": {
+   "mass_kg": 3900.0,
+   "centre_m": [
+    4.3,
+    -0.0,
+    10.449
+   ]
+  },
+  "helihoist_rails": {
+   "mass_kg": 720.0,
+   "centre_m": [
+    4.162,
+    -0.153,
+    11.261
+   ]
+  },
+  "lightning_rods": {
+   "mass_kg": 160.0,
+   "centre_m": [
+    8.896,
+    -0.382,
+    13.473
+   ]
+  },
+  "drop_cables": {
+   "mass_kg": 620.0,
+   "centre_m": [
+    0.987,
+    -0.615,
+    -0.442
+   ]
+  }
+ }
+}

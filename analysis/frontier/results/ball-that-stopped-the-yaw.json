@@ -1,0 +1,175 @@
+{
+ "id": "ball-that-stopped-the-yaw",
+ "verdict": "agrees",
+ "number": 3,
+ "unit": "minutes at most until turning away has the rotor back under rated speed",
+ "says": "With no generator torque and the pitch stuck, our rotor runs to 1.77 times rated speed and stays there if the nacelle cannot turn; turning away at half a degree a second brings it back under rated speed in about 3 minutes. But yaw is no first brake: the rush takes 58 s and the peak is still 1.66, and we say the blades go at 1.6. The worst wind is a light one, 10 m/s, where the blades stand at their finest angle; stuck at the angle it runs at in 25 m/s the rotor only reaches 1.15.",
+ "inputs": {
+  "wind": "smooth wind at 10, 12, 18 and 25 m/s",
+  "pitch": "frozen at the running angle of that wind; three runs where the wind then rises to 25 m/s",
+  "yaw": "0.5 degrees a second to 90, as this machine's controller asks; 0.25 for comparison",
+  "speed_where_we_say_blades_go": 1.6
+ },
+ "assumed": [
+  "strength limits lifted so that the run goes on; runs stop at 2.2 times rated speed",
+  "section data past 60 degrees of yaw are flat plate like"
+ ],
+ "would_change_it": "how fast the wind rises against how fast the nacelle turns: from 10 to 25 m/s in two minutes yaw does not save it",
+ "numbers": {
+  "nacelle_frozen": [
+   {
+    "V": 10,
+    "yaw_deg_per_s": 0,
+    "pitch": 0,
+    "peak_over_rated": 1.77,
+    "at_s": 57.6,
+    "back_under_rated_at_s": null,
+    "end": 1.59
+   },
+   {
+    "V": 12,
+    "yaw_deg_per_s": 0,
+    "pitch": 3.86,
+    "peak_over_rated": 1.62,
+    "at_s": 41.5,
+    "back_under_rated_at_s": null,
+    "end": 1.59
+   },
+   {
+    "V": 18,
+    "yaw_deg_per_s": 0,
+    "pitch": 12.9,
+    "peak_over_rated": 1.23,
+    "at_s": 41.5,
+    "back_under_rated_at_s": null,
+    "end": 1.23
+   },
+   {
+    "V": 25,
+    "yaw_deg_per_s": 0,
+    "pitch": 20.3,
+    "peak_over_rated": 1.15,
+    "at_s": 151,
+    "back_under_rated_at_s": null,
+    "end": 1.14
+   }
+  ],
+  "yaw_half_degree": [
+   {
+    "V": 10,
+    "yaw_deg_per_s": 0.5,
+    "pitch": 0,
+    "peak_over_rated": 1.66,
+    "at_s": 39.8,
+    "back_under_rated_at_s": 183,
+    "end": 0.432
+   },
+   {
+    "V": 12,
+    "yaw_deg_per_s": 0.5,
+    "pitch": 3.86,
+    "peak_over_rated": 1.58,
+    "at_s": 40.6,
+    "back_under_rated_at_s": 151,
+    "end": 0.502
+   },
+   {
+    "V": 18,
+    "yaw_deg_per_s": 0.5,
+    "pitch": 12.9,
+    "peak_over_rated": 1.22,
+    "at_s": 13.2,
+    "back_under_rated_at_s": 86.6,
+    "end": 0.137
+   },
+   {
+    "V": 25,
+    "yaw_deg_per_s": 0.5,
+    "pitch": 20.3,
+    "peak_over_rated": 1.14,
+    "at_s": 6.7,
+    "back_under_rated_at_s": 63,
+    "end": -0.00136
+   }
+  ],
+  "yaw_quarter_degree": [
+   {
+    "V": 10,
+    "yaw_deg_per_s": 0.25,
+    "pitch": 0,
+    "peak_over_rated": 1.72,
+    "at_s": 58.1,
+    "back_under_rated_at_s": 314,
+    "end": 0.673
+   },
+   {
+    "V": 12,
+    "yaw_deg_per_s": 0.25,
+    "pitch": 3.86,
+    "peak_over_rated": 1.61,
+    "at_s": 41.5,
+    "back_under_rated_at_s": 283,
+    "end": 0.635
+   },
+   {
+    "V": 18,
+    "yaw_deg_per_s": 0.25,
+    "pitch": 12.9,
+    "peak_over_rated": 1.23,
+    "at_s": 24.1,
+    "back_under_rated_at_s": 169,
+    "end": 0.223
+   },
+   {
+    "V": 25,
+    "yaw_deg_per_s": 0.25,
+    "pitch": 20.3,
+    "peak_over_rated": 1.15,
+    "at_s": 6.7,
+    "back_under_rated_at_s": 123,
+    "end": -0.0142
+   }
+  ],
+  "wind_rises_from_10": [
+   {
+    "V": 25,
+    "yaw_deg_per_s": 0,
+    "wind_rose_from_10_in_s": 600,
+    "pitch": 0,
+    "peak_over_rated": 2.19,
+    "at_s": 166,
+    "back_under_rated_at_s": null,
+    "end": null
+   },
+   {
+    "V": 25,
+    "yaw_deg_per_s": 0.5,
+    "wind_rose_from_10_in_s": 600,
+    "pitch": 0,
+    "peak_over_rated": 1.75,
+    "at_s": 62.6,
+    "back_under_rated_at_s": 199,
+    "end": 0.492
+   },
+   {
+    "V": 25,
+    "yaw_deg_per_s": 0.5,
+    "wind_rose_from_10_in_s": 120,
+    "pitch": 0,
+    "peak_over_rated": 2.2,
+    "at_s": 73.4,
+    "back_under_rated_at_s": null,
+    "end": 296000000000000000
+   }
+  ]
+ },
+ "file": "analysis/frontier/shaken.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "ee729aa507d5"
+}

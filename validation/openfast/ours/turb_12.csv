@@ -1,0 +1,11 @@
+case,quantity,value,lowest,highest,runs
+turb_12,smallest_gap_m,20.340,20.050,20.964,4
+turb_12,root_flap_swing_MNm,47.946,43.795,49.411,4
+turb_12,root_edge_swing_MNm,46.284,45.074,47.488,4
+turb_12,root_flap_std_MNm,7.3883,7.1109,7.5268,4
+turb_12,mean_aero_thrust_MN,1.6380,1.6165,1.6730,4
+turb_12,max_tower_base_moment_MNm,236.57,225.94,243.51,4
+turb_12,max_rotor_speed_rpm,7.7561,7.7386,7.8765,4
+turb_12,hub_wind_std_m_s,1.8189,1.5776,2.1426,4
+turb_12,rotor_average_wind_std_m_s,0.72257,0.66358,0.78969,4
+turb_12,tower_base_fore_aft_std_MNm,23.210,21.754,25.243,4

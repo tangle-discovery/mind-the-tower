@@ -1,0 +1,118 @@
+{
+ "id": "three-millimetres-to-spare",
+ "verdict": "agrees",
+ "number": 28.056,
+ "unit": "times the room in the hole: how far the best held blade still wanders, edge on, 10 m/s",
+ "says": "Hang our blade edge on in 10 m/s and let a good crew pull with up to 26 kN, half a second late as people are. It still wanders 4.2 cm each way, flat to the wind 20. Its root stays within a millimetre and a half of its place for 1.8 s at a time, a little longer than the one second we had guessed. Nobody pushes 160 bolts home in that. A guide pin that catches five centimetres off its hole has 157 s edge on and 6.0 flat. So the last three millimetres are not the crane's work. They belong to the long pins that go in first, and to turning the blade's edge to the wind.",
+ "why_this_test": "Six ropes, two winches, a millimetre and a half: for how long at a time?",
+ "inputs": {
+  "blade_and_yoke_t": 128.52,
+  "rope_m": 25.0,
+  "ropes": "6 of 1 kN by hand, 2 winches of 10 kN; the best of five pulls is taken",
+  "winds_m_s": [
+   8,
+   10
+  ],
+  "bolt_circle_m": 5.1
+ },
+ "assumed": [
+  "a pendulum in one direction, gusts 10 percent",
+  "the hub stands still; at sea it does not",
+  "winch pull assumed"
+ ],
+ "would_change_it": "The hub sways too: see blade-mating-waves.",
+ "numbers": {
+  "cases": {
+   "edge 8": {
+    "swing_cm": 2.7247,
+    "ropes_kN": 12.0,
+    "bolt in hole": {
+     "share_of_time": 0.061516,
+     "usual_spell_s": 2.95,
+     "longest_spell_s": 17.1
+    },
+    "guide pin 20 mm": {
+     "share_of_time": 0.69238,
+     "usual_spell_s": 62.35,
+     "longest_spell_s": 199.3
+    },
+    "guide pin 50 mm": {
+     "share_of_time": 0.99213,
+     "usual_spell_s": 999.25,
+     "longest_spell_s": 1300.0
+    }
+   },
+   "edge 10": {
+    "swing_cm": 4.2084,
+    "ropes_kN": 12.0,
+    "bolt in hole": {
+     "share_of_time": 0.040122,
+     "usual_spell_s": 1.75,
+     "longest_spell_s": 9.2
+    },
+    "guide pin 20 mm": {
+     "share_of_time": 0.47175,
+     "usual_spell_s": 27.3,
+     "longest_spell_s": 112.55
+    },
+    "guide pin 50 mm": {
+     "share_of_time": 0.90896,
+     "usual_spell_s": 157.45,
+     "longest_spell_s": 509.35
+    }
+   },
+   "flat 8": {
+    "swing_cm": 12.889,
+    "ropes_kN": 12.0,
+    "bolt in hole": {
+     "share_of_time": 0.012949,
+     "usual_spell_s": 0.55,
+     "longest_spell_s": 3.5
+    },
+    "guide pin 20 mm": {
+     "share_of_time": 0.16892,
+     "usual_spell_s": 8.5,
+     "longest_spell_s": 40.95
+    },
+    "guide pin 50 mm": {
+     "share_of_time": 0.38593,
+     "usual_spell_s": 24.8,
+     "longest_spell_s": 100.85
+    }
+   },
+   "flat 10": {
+    "swing_cm": 19.634,
+    "ropes_kN": 26.0,
+    "bolt in hole": {
+     "share_of_time": 0.0081026,
+     "usual_spell_s": 0.05,
+     "longest_spell_s": 0.4
+    },
+    "guide pin 20 mm": {
+     "share_of_time": 0.11021,
+     "usual_spell_s": 1.05,
+     "longest_spell_s": 3.15
+    },
+    "guide pin 50 mm": {
+     "share_of_time": 0.26639,
+     "usual_spell_s": 5.95,
+     "longest_spell_s": 39.6
+    }
+   }
+  },
+  "turn_of_the_blade_that_fits_deg": 0.033703,
+  "bare_tower_shed_into_its_beat_from_m_s": [
+   25.047,
+   38.5
+  ]
+ },
+ "file": "analysis/frontier/foot.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "c6ff65e7ebb9"
+}

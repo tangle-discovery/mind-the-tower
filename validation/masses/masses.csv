@@ -1,0 +1,8 @@
+quantity,unit,reference,as_built,change_pct
+"weight on the tower top",t,947.8,1246,31.4
+"first tower frequency, fore and aft, ring-down of the whole model",Hz,0.1719,0.1507,-12.4
+"first tower frequency, side to side",Hz,0.1746,0.1529,-12.4
+"smallest tip gap in the operating gust at rated wind, four start angles",m,16.50,16.29,-1.2
+"front main bearing, radial, steady rated wind, rows as drawn",MN,9.366,17.38,85.5
+"largest bending moment at the seabed in that gust",MN m,523.2,503.7,-3.7
+"largest use of the tower steel in that gust",-,0.4083,0.4043,-1.0

@@ -1,0 +1,48 @@
+{
+ "id": "heavier-day-by-day",
+ "verdict": "agrees",
+ "number": 6.3,
+ "unit": "mornings until one blade stands out",
+ "says": "Let the friction of one of our pitch bearings grow by a hundredth of its first value every day and make the same small move each morning. Read off a two second move and wind and weight hide it for 190 days. Read instead one move that lasts a whole turn, and it stands out after 6.3: the weight of the blade then comes out even. The mill of 1898 needed no meter for it: a man's arm did the same move every day.",
+ "why_this_test": "Two ways to read the same motor: once, or out and back so that the wind and the weight cancel and only the friction is left.",
+ "run": "short version",
+ "inputs": {
+  "mornings": 8,
+  "wind_m_s": "7 to 9, normal turbulence",
+  "friction_at_first_kNm": 317,
+  "stands_out": "three times the scatter against the mean of the other two blades"
+ },
+ "assumed": [
+  "friction coefficient 0.004 of a crossed roller bearing, growing by 1 percent of the first value a day"
+ ],
+ "would_change_it": "A bearing that roughens in one place only: then the reading depends on where it stands.",
+ "numbers": {
+  "days_needed": {
+   "short_out": 187,
+   "short_out_and_back": 107,
+   "whole_turn_out": 6.32,
+   "whole_turn_out_and_back": 6.67
+  },
+  "scatter_kNm": {
+   "short": {
+    "M": 36.3,
+    "out": 198,
+    "half": 113
+   },
+   "whole_turn": {
+    "M": 35.7,
+    "out": 6.67,
+    "half": 7.04
+   }
+  }
+ },
+ "file": "analysis/frontier/days.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "5a93a2eae321"
+}

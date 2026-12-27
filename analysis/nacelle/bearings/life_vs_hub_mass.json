@@ -1,0 +1,197 @@
+{
+ "kind": "computed",
+ "made_by": "analysis/nacelle/bearings/life_curve.py",
+ "target_years": 25,
+ "bearing": {
+  "rollers": "61 of 160 x 500 mm a row",
+  "pitch_circle_mm": 3400,
+  "bore_mm": 2850.0,
+  "outside_mm": 3980.0,
+  "stations_mm": [
+   -7685,
+   -5720
+  ],
+  "rating_each_MN": 36.04,
+  "pair_t": 41.5
+ },
+ "masses_held_fixed_t": {
+  "three blades": 223.8,
+  "generator rotor": 158.3,
+  "main shaft": 70.0
+ },
+ "masses_from": {
+  "three blades": "cad/rotor/masses.json: laminate 3 x 70.5 t with the centre of the reference blade, 2.25 m upwind of the hub centre, and root steel 3 x 4.1 t at the root, 0.28 m upwind",
+  "hub with pitch system": "cad/rotor/masses.json: casting 186 t and spinner 3.2 t put at the hub centre, pitch system 108 t on the cone, 0.28 m upwind; 190 t before the hub was drawn",
+  "generator rotor": "cad/nacelle/parts.csv: rotor_* without the caliper, magnet*, brake_disc; heavier than the report value of 145 t. Centre by hand from the stations in cad/nacelle/layout.py, the front plate pulls it upwind",
+  "main shaft": "analysis/nacelle/bearings/drive_masses.json (weigh.py): main shaft, outer rings, rollers, cages, front cover, retainers, seals, oil lying in the shaft"
+ },
+ "hub_side_mass_today_t": 297.5,
+ "life_today": {
+  "front_hand": 31.48,
+  "rear_hand": 106.69,
+  "pair_hand": 25.75,
+  "front_strip": 38.6,
+  "rear_strip": 316.84,
+  "pair_strip": 35.65
+ },
+ "life_at_290_t": {
+  "front_hand": 32.74,
+  "rear_hand": 110.6,
+  "pair_hand": 26.77,
+  "front_strip": 40.28,
+  "rear_strip": 328.22,
+  "pair_strip": 37.17
+ },
+ "hub_side_mass_where_the_pair_falls_under_target_t": {
+  "hand": 303.3,
+  "strip_model": 363.9
+ },
+ "front_row_force_in_steady_rated_wind": {
+  "wind_m_s": 10.64,
+  "masses as drawn": {
+   "at_the_pressure_centres_MN": 8.76,
+   "at_the_roller_middles_MN": 17.59
+  },
+  "reference masses": {
+   "at_the_pressure_centres_MN": 4.58,
+   "at_the_roller_middles_MN": 8.96
+  }
+ },
+ "rows": [
+  {
+   "hub_side_mass_t": 180,
+   "front_hand": 61.9,
+   "rear_hand": 195.72,
+   "pair_hand": 49.91,
+   "front_strip": 79.66,
+   "rear_strip": 572.21,
+   "pair_strip": 72.68
+  },
+  {
+   "hub_side_mass_t": 190,
+   "front_hand": 58.13,
+   "rear_hand": 185.22,
+   "pair_hand": 46.95,
+   "front_strip": 74.51,
+   "rear_strip": 542.52,
+   "pair_strip": 68.06
+  },
+  {
+   "hub_side_mass_t": 200,
+   "front_hand": 54.65,
+   "rear_hand": 175.4,
+   "pair_hand": 44.21,
+   "front_strip": 69.76,
+   "rear_strip": 514.61,
+   "pair_strip": 63.81
+  },
+  {
+   "hub_side_mass_t": 210,
+   "front_hand": 51.43,
+   "rear_hand": 166.22,
+   "pair_hand": 41.67,
+   "front_strip": 65.38,
+   "rear_strip": 488.39,
+   "pair_strip": 59.87
+  },
+  {
+   "hub_side_mass_t": 220,
+   "front_hand": 48.45,
+   "rear_hand": 157.63,
+   "pair_hand": 39.31,
+   "front_strip": 61.34,
+   "rear_strip": 463.76,
+   "pair_strip": 56.24
+  },
+  {
+   "hub_side_mass_t": 230,
+   "front_hand": 45.69,
+   "rear_hand": 149.57,
+   "pair_hand": 37.12,
+   "front_strip": 57.61,
+   "rear_strip": 440.64,
+   "pair_strip": 52.87
+  },
+  {
+   "hub_side_mass_t": 240,
+   "front_hand": 43.13,
+   "rear_hand": 142.0,
+   "pair_hand": 35.08,
+   "front_strip": 54.15,
+   "rear_strip": 418.93,
+   "pair_strip": 49.75
+  },
+  {
+   "hub_side_mass_t": 250,
+   "front_hand": 40.74,
+   "rear_hand": 134.9,
+   "pair_hand": 33.18,
+   "front_strip": 50.95,
+   "rear_strip": 398.53,
+   "pair_strip": 46.86
+  },
+  {
+   "hub_side_mass_t": 260,
+   "front_hand": 38.53,
+   "rear_hand": 128.25,
+   "pair_hand": 31.41,
+   "front_strip": 47.98,
+   "rear_strip": 379.34,
+   "pair_strip": 44.17
+  },
+  {
+   "hub_side_mass_t": 270,
+   "front_hand": 36.46,
+   "rear_hand": 122.0,
+   "pair_hand": 29.75,
+   "front_strip": 45.23,
+   "rear_strip": 361.27,
+   "pair_strip": 41.67
+  },
+  {
+   "hub_side_mass_t": 280,
+   "front_hand": 34.54,
+   "rear_hand": 116.12,
+   "pair_hand": 28.21,
+   "front_strip": 42.66,
+   "rear_strip": 344.25,
+   "pair_strip": 39.34
+  },
+  {
+   "hub_side_mass_t": 290,
+   "front_hand": 32.74,
+   "rear_hand": 110.6,
+   "pair_hand": 26.77,
+   "front_strip": 40.28,
+   "rear_strip": 328.22,
+   "pair_strip": 37.17
+  },
+  {
+   "hub_side_mass_t": 300,
+   "front_hand": 31.06,
+   "rear_hand": 105.41,
+   "pair_hand": 25.42,
+   "front_strip": 38.06,
+   "rear_strip": 313.09,
+   "pair_strip": 35.15
+  },
+  {
+   "hub_side_mass_t": 310,
+   "front_hand": 29.49,
+   "rear_hand": 100.52,
+   "pair_hand": 24.16,
+   "front_strip": 35.98,
+   "rear_strip": 298.82,
+   "pair_strip": 33.26
+  },
+  {
+   "hub_side_mass_t": 320,
+   "front_hand": 28.02,
+   "rear_hand": 95.91,
+   "pair_hand": 22.97,
+   "front_strip": 34.05,
+   "rear_strip": 285.33,
+   "pair_strip": 31.5
+  }
+ ]
+}

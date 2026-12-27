@@ -1,0 +1,62 @@
+{
+ "id": "loose-bolts-no-pattern",
+ "verdict": "cannot say",
+ "number": 1.0419,
+ "unit": "times the scatter of pure chance",
+ "says": "If each bolt settles by its own luck, fifty rings come out alike: at most 10 loose ones on a ring, 1.0 times the scatter of pure chance. Wavy flanges, pulled shut in one pass or two, give at most 1.0 times chance, so neither cause we can compute explains the large difference that was found.",
+ "inputs": {
+  "rings": "50 rings of 84 M72 on 5.8 m, two passes, four tensioners",
+  "waves": "1 to 2 mm round the ring",
+  "bedding": "10 to 60 micrometres a bolt, even odds",
+  "loose": "the cut is set so that 5.6 percent of all bolts are loose, the share of the first campaign"
+ },
+ "assumed": [
+  "tensioner scatter 3 percent of the pull",
+  "shape of the waves as in tolerances/support/flange_gap.py",
+  "flange 120 mm, wall 60 mm"
+ ],
+ "would_change_it": "pull of every bolt logged from the first minute beside a scan of the gap before closing",
+ "numbers": {
+  "bedding only": {
+   "cut_as_share_of_full_pull": 0.92361,
+   "mean_pull": 0.97293,
+   "rings_with_none": 0,
+   "most_on_one_ring": 10,
+   "spread_over_chance": 1.006,
+   "link_of_pull_to_gap": 0.0
+  },
+  "waves only": {
+   "cut_as_share_of_full_pull": 0.94959,
+   "mean_pull": 0.99882,
+   "rings_with_none": 0,
+   "most_on_one_ring": 12,
+   "spread_over_chance": 1.024,
+   "link_of_pull_to_gap": -0.0081497
+  },
+  "both": {
+   "cut_as_share_of_full_pull": 0.92215,
+   "mean_pull": 0.97201,
+   "rings_with_none": 0,
+   "most_on_one_ring": 9,
+   "spread_over_chance": 0.71869,
+   "link_of_pull_to_gap": -0.011114
+  },
+  "both, pulled in one pass": {
+   "cut_as_share_of_full_pull": 0.91543,
+   "mean_pull": 0.96541,
+   "rings_with_none": 0,
+   "most_on_one_ring": 11,
+   "spread_over_chance": 1.0419,
+   "link_of_pull_to_gap": -0.038109
+  }
+ },
+ "file": "analysis/frontier/bolts.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15.0,
+  "tip_speed_m_s": 95.0,
+  "hub_height_m": 150.0,
+  "water_depth_m": 30.0
+ },
+ "script_sha": "0b2dc09c4208"
+}

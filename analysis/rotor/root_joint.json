@@ -1,0 +1,338 @@
+{
+ "M_ultimate_design": {
+  "value": 130.977,
+  "unit": "MNm",
+  "kind": "computed",
+  "how": "resultant 97.0 MNm times 1.35; analysis/loads/design_loads.json, 2026-12-24T04:47Z"
+ },
+ "stud": {
+  "value": "M48 10.9",
+  "unit": "-",
+  "kind": "computed",
+  "how": "see params.size_root"
+ },
+ "studs": {
+  "value": 156,
+  "unit": "-",
+  "kind": "computed",
+  "how": "inserts 1.28 diameters apart, as close as a tested 84.5 m blade"
+ },
+ "stud_pitch": {
+  "value": 102.7059,
+  "unit": "mm",
+  "kind": "computed",
+  "how": "on the 5.1 m circle"
+ },
+ "stud_line_load_ultimate": {
+  "value": 658.5068,
+  "unit": "kN",
+  "kind": "computed",
+  "how": "4 M / (n D), blade pull on the worst pitch"
+ },
+ "preload": {
+  "value": 974.8582,
+  "unit": "kN",
+  "kind": "computed",
+  "how": "0.7 x 1040 x As / 1.1, stretched with a hydraulic tensioner"
+ },
+ "preload_loss": {
+  "value": 0.12,
+  "unit": "-",
+  "kind": "assumed",
+  "how": "embedding of five faces, creep of the glass and tensioner scatter; settled by lift-off checks after 500 h"
+ },
+ "free_length": {
+  "value": 828,
+  "unit": "mm",
+  "kind": "computed",
+  "how": "inner ring + plate + washer + sleeve under the nut + the free bore of the insert"
+ },
+ "stud_stiffness": {
+  "value": 0.3064,
+  "unit": "kN/um",
+  "kind": "computed",
+  "how": "waisted shank + thread ends"
+ },
+ "clamped_stiffness": {
+  "value": 5.2288,
+  "unit": "kN/um",
+  "kind": "computed",
+  "how": "mean of the pressure cone and the full ring section of one pitch"
+ },
+ "load_factor": {
+  "value": 0.0443,
+  "unit": "-",
+  "kind": "computed",
+  "how": "share of blade pull the stud feels while the joint stays shut; the 0.8 is for load entering below the face. The sector model checks it"
+ },
+ "axial_pull_per_stud": {
+  "value": 25.3298,
+  "unit": "kN",
+  "kind": "computed",
+  "how": "centrifugal force and weight, shared evenly"
+ },
+ "separation_reserve": {
+  "value": 1.3126,
+  "unit": "-",
+  "kind": "computed",
+  "how": "clamp left over blade pull; below 1 the joint opens"
+ },
+ "stud_peak_stress": {
+  "value": 826.0918,
+  "unit": "MPa",
+  "kind": "computed",
+  "how": "preload plus its share, on the slim shank"
+ },
+ "stud_spacing": {
+  "value": 102.699,
+  "unit": "mm",
+  "kind": "computed",
+  "how": "straight line between two studs"
+ },
+ "tool_spacing_needed": {
+  "value": 100.5,
+  "unit": "mm",
+  "kind": "published",
+  "how": "Tentec Aero WTB48: 111 mm wide, 286.5 mm high, pulls 1222 kN. Data sheet Tentec TDR189R1"
+ },
+ "revolutions_25_years": {
+  "value": 83816391.17,
+  "unit": "-",
+  "kind": "computed",
+  "how": "at rated speed 85% of the time; the lower speeds in light wind make it fewer"
+ },
+ "edge_equivalent_range": {
+  "value": 39.0788,
+  "unit": "MNm",
+  "kind": "computed",
+  "how": "turbulent runs of analysis/loads, one to three series a wind speed, one-per-turn equivalent, largest over slopes 3, 4 and 10. By hand from the blade weight plus 10%: 40.7"
+ },
+ "flap_equivalent_range": {
+  "value": 36.5511,
+  "unit": "MNm",
+  "kind": "computed",
+  "how": "turbulent runs of analysis/loads, one to three series a wind speed, one-per-turn equivalent, largest over slopes 3, 4 and 10. Before these runs we assumed 47.5"
+ },
+ "worst_stud_equivalent_range": {
+  "value": 39.0788,
+  "unit": "MNm",
+  "kind": "computed",
+  "how": "flap and gravity peaks come a quarter turn apart or unrelated, so no single stud feels both in full: the range at angle t is sqrt(E2 cos2 t + F2 sin2 t), at most the larger one"
+ },
+ "stud_line_load_range": {
+  "value": 196.4746,
+  "unit": "kN",
+  "kind": "computed",
+  "how": "4 M / (n D)"
+ },
+ "thread_stress_per_kN": {
+  "value": 0.0704,
+  "unit": "MPa/kN",
+  "kind": "computed",
+  "how": "axial plus bending at the first thread, sector model n156_plate30"
+ },
+ "load_factor_sector_model": {
+  "value": 0.067,
+  "unit": "-",
+  "kind": "computed",
+  "how": "CalculiX sector n156_plate30"
+ },
+ "stud_stress_range": {
+  "value": 13.8397,
+  "unit": "MPa",
+  "kind": "computed",
+  "how": "at the first thread, on the stress area"
+ },
+ "stud_allowable_range_iec_50": {
+  "value": 18.1822,
+  "unit": "MPa",
+  "kind": "computed",
+  "how": "class 50 with the size factor (30/d)^0.1 and factor 1.1 of the IEC 61400-6 amendment, see analysis/support/rules.json, at 8.4e+07 cycles, slope 5"
+ },
+ "stud_reserve_iec_50": {
+  "value": 1.3138,
+  "unit": "-",
+  "kind": "computed",
+  "how": "allowable over range"
+ },
+ "stud_allowable_range_ec3_50": {
+  "value": 16.2078,
+  "unit": "MPa",
+  "kind": "computed",
+  "how": "EN 1993-1-9 class 50, bolts in tension, size factor (30/d)^0.25, gamma 1.15, at 8.4e+07 cycles, slope 5, no threshold"
+ },
+ "stud_reserve_ec3_50": {
+  "value": 1.1711,
+  "unit": "-",
+  "kind": "computed",
+  "how": "allowable over range"
+ },
+ "stud_damage_ec3_50": {
+  "value": 0.454,
+  "unit": "-",
+  "kind": "computed",
+  "how": "over 25 years"
+ },
+ "stud_allowable_range_gl_71": {
+  "value": 23.0151,
+  "unit": "MPa",
+  "kind": "computed",
+  "how": "class 71 for uncoated bolts after the GL offshore guideline of 2012, as reported by Schaumann and Eichstaedt, ISOPE 2015; their M36 tests support it, gamma 1.15, at 8.4e+07 cycles, slope 5, no threshold"
+ },
+ "stud_reserve_gl_71": {
+  "value": 1.663,
+  "unit": "-",
+  "kind": "computed",
+  "how": "allowable over range"
+ },
+ "stud_damage_gl_71": {
+  "value": 0.0786,
+  "unit": "-",
+  "kind": "computed",
+  "how": "over 25 years"
+ },
+ "stud_allowable_range_vdi": {
+  "value": 73.6313,
+  "unit": "MPa",
+  "kind": "computed",
+  "how": "VDI 2230 endurance range 2 x 0.85 (150/d + 45), less 10% for nut and washer sets. The wind guideline does not let a designer use this threshold; here for comparison"
+ },
+ "life_model_use": {
+  "value": 0.7616,
+  "unit": "-",
+  "kind": "computed",
+  "how": "the life engineer's 1.32 for 144 studs at 0.1127 MPa per kN (analysis/edge, 03:20), scaled by our stress per kN and our count; to be run there again"
+ },
+ "insert_shear_average": {
+  "value": 4.4722,
+  "unit": "MPa",
+  "kind": "computed",
+  "how": "ultimate pull over the bonded cylinder"
+ },
+ "insert_shear_peak_by_hand": {
+  "value": 81.4623,
+  "unit": "MPa",
+  "kind": "computed",
+  "how": "Volkersen shear lag with a 6 mm soft layer of resin rich glass; the taper on the insert end lowers it"
+ },
+ "interlaminar_shear_strength": {
+  "value": 19.7778,
+  "unit": "MPa",
+  "kind": "published",
+  "how": "lowest of ten lap shear tests on infused root laminate, 26.7 MPa (mean 28.9), Coatings 2024 14(1) 129, over a material factor 1.35"
+ },
+ "insert_shear_peak_sector_model": {
+  "value": 13.3327,
+  "unit": "MPa",
+  "kind": "computed",
+  "how": "3 mm into the glass, sector n156_plate30. The hand sum above ignores the taper and the stiff ring behind and is far too severe"
+ },
+ "pull_out_reserve": {
+  "value": 1.4834,
+  "unit": "-",
+  "kind": "computed",
+  "how": "strength over peak"
+ },
+ "insert_shear_range": {
+  "value": 3.8306,
+  "unit": "MPa",
+  "kind": "computed",
+  "how": "the peak scaled from the ultimate pull to the equivalent range"
+ },
+ "insert_bond_damage_25_years": {
+  "value": 0.0174,
+  "unit": "-",
+  "kind": "assumed",
+  "how": "slope 10, strength 26.7 MPa static shear as the one-cycle amplitude, factor 1.5; settled by coupon tests"
+ },
+ "glass_cover_over_insert": {
+  "value": 11.0,
+  "unit": "mm",
+  "kind": "computed",
+  "how": "laminate each side of the insert"
+ },
+ "glass_between_inserts": {
+  "value": 24.7059,
+  "unit": "mm",
+  "kind": "computed",
+  "how": "on the bolt circle"
+ },
+ "laminate_stress_at_insert": {
+  "value": 124.5098,
+  "unit": "MPa",
+  "kind": "computed",
+  "how": "all of the pull in the glass left between inserts, at the inner end where it has all arrived"
+ },
+ "laminate_allowable": {
+  "value": 218.1818,
+  "unit": "MPa",
+  "kind": "assumed",
+  "how": "triax tension along the fibre mix 480 MPa over factors 2.2"
+ },
+ "tbolt_cross_hole": {
+  "value": 100.8,
+  "unit": "mm",
+  "kind": "computed",
+  "how": "the same thread as T-bolt: its cross bolt is as wide as the stud pitch of 103 mm, so the holes would run into each other"
+ },
+ "tbolts_that_fit": {
+  "value": 66,
+  "unit": "-",
+  "kind": "computed",
+  "how": "cross holes need about 2.4 diameters of pitch"
+ },
+ "tbolt_separation_reserve": {
+  "value": 0.5767,
+  "unit": "-",
+  "kind": "computed",
+  "how": "with that many"
+ },
+ "real_blade_beside_it": {
+  "value": 0.3745,
+  "unit": "kN/mm2",
+  "kind": "published",
+  "how": "the 84.5 m blade of Coatings 2024 14(1) 129: 112 M36 on 2.8 m, 62 x 410 mm bushings, 306 kN each at the static test load, preload 375 kN"
+ },
+ "ours_beside_it": {
+  "value": 0.4642,
+  "unit": "kN/mm2",
+  "kind": "computed",
+  "how": "pull per stress area at our design moment"
+ },
+ "stud_mass": {
+  "value": 9.548,
+  "unit": "kg",
+  "kind": "computed",
+  "how": "turned stud"
+ },
+ "insert_mass": {
+  "value": 12.7973,
+  "unit": "kg",
+  "kind": "computed",
+  "how": "tapered insert"
+ },
+ "steel_per_blade": {
+  "value": 3712.0657,
+  "unit": "kg",
+  "kind": "computed",
+  "how": "studs, inserts, nuts, washers. The reference blade carries plain laminate to its root plane and none of this"
+ },
+ "glass_displaced": {
+  "value": 794.0954,
+  "unit": "kg",
+  "kind": "computed",
+  "how": "glass the inserts replace"
+ },
+ "checks": {
+  "joint stays shut at the ultimate moment": true,
+  "stud below 0.9 of proof 940 MPa": true,
+  "tensioner fits between the studs": true,
+  "tensioner is strong enough with 10% over-pull": true,
+  "stud fatigue, IEC 61400-6 amendment": true,
+  "stud fatigue, EN 1993-1-9 class 50": true,
+  "stud fatigue, class 71 uncoated (GL 2012)": true,
+  "insert bond holds at the ultimate": true,
+  "insert bond fatigue below 1": true,
+  "laminate net section": true
+ }
+}

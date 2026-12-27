@@ -1,0 +1,74 @@
+{
+ "id": "whistle-once-a-turn",
+ "verdict": "agrees",
+ "number": 7.2993,
+ "unit": "dB of swell once a turn, one blade, 178 m downwind",
+ "says": "Put a steady 2000 Hz whistle on one of our tips and stand 178 m away. Downwind it swells and fades by 7 dB once a turn; from the side by 14, and there it slides from 1564 to 2774 Hz. With the same whistle on all three blades it would hardly swell at all, 0.6 dB. So the ear can count blades. At our tip speed that note wants an edge 14 to 24 mm across, the size of a drain hole, and as the rotor slows to 5 turns a minute it should sink to 1333 Hz. A cricket's note does not.",
+ "why_this_test": "Can you tell one whistling blade from three with nothing but your ears?",
+ "inputs": {
+  "tip_speed_m_s": 95.0,
+  "distance_m": 178,
+  "ear_m": 1.7,
+  "tone_Hz": 2000
+ },
+ "assumed": [
+  "the whistle sounds the same in all directions when it stands still",
+  "an edge tone: speed over width times 0.3 to 0.5",
+  "no wind bending the sound"
+ ],
+ "would_change_it": "A hole on the shaded side of the blade: then it may be silent from one side.",
+ "numbers": {
+  "places": {
+   "downwind": {
+    "lowest_Hz": 1725.8,
+    "highest_Hz": 2377.7,
+    "one_blade_swells_dB": 7.2993,
+    "three_blades_swell_dB": 0.56702,
+    "seconds_within_3_dB_of_loudest": 3.1003
+   },
+   "upwind": {
+    "lowest_Hz": 1707.8,
+    "highest_Hz": 2412.8,
+    "one_blade_swells_dB": 8.1626,
+    "three_blades_swell_dB": 0.80924,
+    "seconds_within_3_dB_of_loudest": 2.7892
+   },
+   "beside": {
+    "lowest_Hz": 1563.9,
+    "highest_Hz": 2773.5,
+    "one_blade_swells_dB": 14.28,
+    "three_blades_swell_dB": 3.474,
+    "seconds_within_3_dB_of_loudest": 1.6446
+   },
+   "beside_far": {
+    "lowest_Hz": 1563.3,
+    "highest_Hz": 2775.3,
+    "one_blade_swells_dB": 10.564,
+    "three_blades_swell_dB": 1.0658,
+    "seconds_within_3_dB_of_loudest": 2.4891
+   },
+   "downwind_far": {
+    "lowest_Hz": 1878.5,
+    "highest_Hz": 2138.3,
+    "one_blade_swells_dB": 2.3751,
+    "three_blades_swell_dB": 0.014778,
+    "seconds_within_3_dB_of_loudest": 8.0008
+   }
+  },
+  "hole_mm": [
+   14.25,
+   23.75
+  ],
+  "tone_at_slowest_turning_Hz": 1333.5,
+  "pressure_pumped_to_the_tip_kPa": 5.5278
+ },
+ "file": "analysis/frontier/touch.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "1b3d4cc3b249"
+}

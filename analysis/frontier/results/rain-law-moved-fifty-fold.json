@@ -1,0 +1,182 @@
+{
+ "id": "rain-law-moved-fifty-fold",
+ "verdict": "agrees",
+ "number": 4,
+ "unit": "times between the longest and the shortest answer, same coating, same rain",
+ "says": "One coating, one rain, one test at 120 m/s: the old law gives our tip 1.2 years, the Danish power 2.7, the steepest fit 4.8. That is 4 times apart, before anybody touches the constant that moved fifty fold. The law also decides the cure: turning the whole machine down to 80 m/s buys 2.6 times the life by the old law and 7.2 by the steepest, while slowing only in heavy rain buys 1.06 to 1.07.",
+ "why_this_test": "The erosion work's own rain sum with only the power of the law changed, all laws tied together where the test arms run.",
+ "inputs": {
+  "tip_speed_m_s": 95,
+  "slowing": "70 m/s at the tip when it rains more than 10 mm an hour",
+  "rain": "rain_nantucket.json: 8.9 years of hourly reports"
+ },
+ "assumed": [
+  "a present day topcoat of Bech 2022 sets the level at 120 m/s: 4.25 m of rain",
+  "one power for all drop sizes"
+ ],
+ "would_change_it": "An arm test of the chosen coating at 90 to 100 m/s, where the blade lives, instead of 120 and more.",
+ "numbers": {
+  "table": {
+   "nantucket, set equal at 110 m/s": [
+    {
+     "law": "old law of the 1970s",
+     "power": 5.7,
+     "years": 0.737,
+     "years_when_slowing": 0.78,
+     "gain": 1.06
+    },
+    {
+     "law": "Danish whirling arm",
+     "power": 9.26,
+     "years": 1.22,
+     "years_when_slowing": 1.3,
+     "gain": 1.07
+    },
+    {
+     "law": "steepest fit",
+     "power": 11.85,
+     "years": 1.7,
+     "years_when_slowing": 1.83,
+     "gain": 1.07
+    }
+   ],
+   "nantucket, set equal at 120 m/s": [
+    {
+     "law": "old law of the 1970s",
+     "power": 5.7,
+     "years": 1.21,
+     "years_when_slowing": 1.28,
+     "gain": 1.06
+    },
+    {
+     "law": "Danish whirling arm",
+     "power": 9.26,
+     "years": 2.73,
+     "years_when_slowing": 2.92,
+     "gain": 1.07
+    },
+    {
+     "law": "steepest fit",
+     "power": 11.85,
+     "years": 4.78,
+     "years_when_slowing": 5.13,
+     "gain": 1.07
+    }
+   ],
+   "nantucket, set equal at 140 m/s": [
+    {
+     "law": "old law of the 1970s",
+     "power": 5.7,
+     "years": 2.91,
+     "years_when_slowing": 3.08,
+     "gain": 1.06
+    },
+    {
+     "law": "Danish whirling arm",
+     "power": 9.26,
+     "years": 11.4,
+     "years_when_slowing": 12.2,
+     "gain": 1.07
+    },
+    {
+     "law": "steepest fit",
+     "power": 11.85,
+     "years": 29.7,
+     "years_when_slowing": 31.9,
+     "gain": 1.07
+    }
+   ],
+   "dekooy, set equal at 110 m/s": [
+    {
+     "law": "old law of the 1970s",
+     "power": 5.7,
+     "years": 0.977,
+     "years_when_slowing": 1.02,
+     "gain": 1.04
+    },
+    {
+     "law": "Danish whirling arm",
+     "power": 9.26,
+     "years": 1.64,
+     "years_when_slowing": 1.72,
+     "gain": 1.05
+    },
+    {
+     "law": "steepest fit",
+     "power": 11.85,
+     "years": 2.31,
+     "years_when_slowing": 2.43,
+     "gain": 1.05
+    }
+   ],
+   "dekooy, set equal at 120 m/s": [
+    {
+     "law": "old law of the 1970s",
+     "power": 5.7,
+     "years": 1.6,
+     "years_when_slowing": 1.67,
+     "gain": 1.04
+    },
+    {
+     "law": "Danish whirling arm",
+     "power": 9.26,
+     "years": 3.67,
+     "years_when_slowing": 3.85,
+     "gain": 1.05
+    },
+    {
+     "law": "steepest fit",
+     "power": 11.85,
+     "years": 6.48,
+     "years_when_slowing": 6.83,
+     "gain": 1.05
+    }
+   ],
+   "dekooy, set equal at 140 m/s": [
+    {
+     "law": "old law of the 1970s",
+     "power": 5.7,
+     "years": 3.86,
+     "years_when_slowing": 4.03,
+     "gain": 1.04
+    },
+    {
+     "law": "Danish whirling arm",
+     "power": 9.26,
+     "years": 15.3,
+     "years_when_slowing": 16.1,
+     "gain": 1.05
+    },
+    {
+     "law": "steepest fit",
+     "power": 11.85,
+     "years": 40.2,
+     "years_when_slowing": 42.4,
+     "gain": 1.05
+    }
+   ]
+  },
+  "spread_all": [
+   2.31,
+   3.95,
+   10.2,
+   2.36,
+   4.05,
+   10.4
+  ],
+  "gain_from_80_m_s": [
+   2.61,
+   4.69,
+   7.16
+  ]
+ },
+ "file": "analysis/frontier/rain.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "9e1b86d3154c"
+}

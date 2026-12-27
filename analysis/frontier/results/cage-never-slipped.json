@@ -1,0 +1,46 @@
+{
+ "id": "cage-never-slipped",
+ "verdict": "agrees",
+ "number": 7.3625,
+ "unit": "times more pull than drag",
+ "says": "The loaded rollers can pull on the cage with 184 kN and more even in the lightest hour, and everything that rubs in the bearing adds up to 25 kN. So the cage keeps time, 31.5 rollers a turn. But only 40 percent of the upwind rollers carry load at any moment; the rest could skid and the timing would never show it.",
+ "why_this_test": "Lightest row load, times the pull an oil film can give, against all friction in the bearing as if it all held the cage back.",
+ "inputs": {
+  "rollers": 61,
+  "roller_mm": 160,
+  "pitch_circle_mm": 3400,
+  "contact_angle_deg": 45.0,
+  "least_row_load_MN": 6.125,
+  "friction_torque_kNm": 42.427
+ },
+ "assumed": [
+  "film traction 0.03; 0.01 and 0.06 tried",
+  "inner ring stands, outer ring turns"
+ ],
+ "would_change_it": "A bearing with much more play, or one row left without load.",
+ "numbers": {
+  "passes_per_turn": 31.515,
+  "passes_per_second_at_rated": 3.939,
+  "pull_kN": {
+   "0.01": 61.25,
+   "0.03": 183.75,
+   "0.06": 367.5
+  },
+  "drag_kN": 24.957,
+  "loaded_share_of_rollers": [
+   0.39946,
+   0.99992
+  ],
+  "idle_still_carries_rotor_weight_MN": 2.6937,
+  "two_percent_rule_MN": 0.7208
+ },
+ "file": "analysis/frontier/hand.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "9d109ef6a165"
+}

@@ -1,0 +1,73 @@
+{
+ "source": "analysis/nacelle/airgap/stack.py",
+ "gap_mm": 10.16,
+ "pull_stiffness_MN_per_mm": 0.29,
+ "rotor_stiffness_MN_per_mm": 2.54,
+ "pull_amplifies_offsets_by": 1.129,
+ "set_stator_low_by_mm": [
+  1.34,
+  1.16,
+  1.02
+ ],
+ "cases": {
+  "as built, no correction, linear worst case": {
+   "closes_mm": [
+    11.67,
+    10.66,
+    8.88
+   ],
+   "left_mm": [
+    -1.51,
+    -0.5,
+    1.28
+   ],
+   "smallest_left_mm": -1.51,
+   "smallest_left_pct": -15
+  },
+  "stator set low on purpose by the steady drop, tolerances by root sum of squares": {
+   "closes_mm": [
+    9.02,
+    8.21,
+    6.59
+   ],
+   "left_mm": [
+    1.14,
+    1.95,
+    3.57
+   ],
+   "smallest_left_mm": 1.14,
+   "smallest_left_pct": 11
+  },
+  "steady running at rated wind, stator set low": {
+   "closes_mm": [
+    1.83,
+    2.24,
+    1.84
+   ],
+   "left_mm": [
+    8.33,
+    7.92,
+    8.32
+   ],
+   "smallest_left_mm": 7.92,
+   "smallest_left_pct": 78
+  }
+ },
+ "mesh_refinement": [
+  {
+   "nt": 80,
+   "rotor_sag_rear_mm": 0.972,
+   "rotor_pull_mean_middle_mm": -0.207,
+   "stator_pull_mean_middle_mm": 0.32,
+   "stress_MPa": 18.7
+  },
+  {
+   "nt": 120,
+   "rotor_sag_rear_mm": 0.973,
+   "rotor_pull_mean_middle_mm": -0.207,
+   "stator_pull_mean_middle_mm": 0.323,
+   "stress_MPa": 17.3
+  }
+ ],
+ "not_covered": "vibration, short circuit pull, wear"
+}

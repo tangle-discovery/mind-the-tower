@@ -1,0 +1,114 @@
+{
+ "source": "analysis/nacelle/hot_day.py",
+ "kind": "computed by hand on the lumped heat network; nothing measured",
+ "limits": {
+  "winding as cool as designed": "hot_spot_C 135.8",
+  "class F, 155 C at the hot spot": "hot_spot_C 155.0",
+  "magnets under 100 C": "magnet_C 100.0"
+ },
+ "why_100_C": "above the knee of N40SH a short circuit leaves 0.21 T at 100 C and 0.01 T at 120 C (generator/results.json)",
+ "rows": [
+  {
+   "outside_C": 20,
+   "full_power": {
+    "torque": 1.0,
+    "power_MW": 15.0,
+    "generator_air_C": 35.5,
+    "copper_C": 108.4,
+    "hot_spot_C": 130.3,
+    "magnet_C": 80.8,
+    "heat_kW": 1167.1
+   },
+   "most_MW": {
+    "winding as cool as designed": 15.0,
+    "class F, 155 C at the hot spot": 15.0,
+    "magnets under 100 C": 15.0
+   }
+  },
+  {
+   "outside_C": 25,
+   "full_power": {
+    "torque": 1.0,
+    "power_MW": 15.0,
+    "generator_air_C": 40.6,
+    "copper_C": 114.4,
+    "hot_spot_C": 136.6,
+    "magnet_C": 86.1,
+    "heat_kW": 1173.8
+   },
+   "most_MW": {
+    "winding as cool as designed": 14.95,
+    "class F, 155 C at the hot spot": 15.0,
+    "magnets under 100 C": 15.0
+   }
+  },
+  {
+   "outside_C": 30,
+   "full_power": {
+    "torque": 1.0,
+    "power_MW": 15.0,
+    "generator_air_C": 45.7,
+    "copper_C": 120.5,
+    "hot_spot_C": 142.9,
+    "magnet_C": 91.4,
+    "heat_kW": 1180.6
+   },
+   "most_MW": {
+    "winding as cool as designed": 14.52,
+    "class F, 155 C at the hot spot": 15.0,
+    "magnets under 100 C": 15.0
+   }
+  },
+  {
+   "outside_C": 35,
+   "full_power": {
+    "torque": 1.0,
+    "power_MW": 15.0,
+    "generator_air_C": 50.8,
+    "copper_C": 126.6,
+    "hot_spot_C": 149.2,
+    "magnet_C": 96.7,
+    "heat_kW": 1187.3
+   },
+   "most_MW": {
+    "winding as cool as designed": 14.08,
+    "class F, 155 C at the hot spot": 15.0,
+    "magnets under 100 C": 15.0
+   }
+  },
+  {
+   "outside_C": 40,
+   "full_power": {
+    "torque": 1.0,
+    "power_MW": 15.0,
+    "generator_air_C": 56.0,
+    "copper_C": 132.7,
+    "hot_spot_C": 155.5,
+    "magnet_C": 102.0,
+    "heat_kW": 1194.1
+   },
+   "most_MW": {
+    "winding as cool as designed": 13.63,
+    "class F, 155 C at the hot spot": 14.97,
+    "magnets under 100 C": 14.68
+   }
+  },
+  {
+   "outside_C": 45,
+   "full_power": {
+    "torque": 1.0,
+    "power_MW": 15.0,
+    "generator_air_C": 61.1,
+    "copper_C": 138.8,
+    "hot_spot_C": 161.8,
+    "magnet_C": 107.3,
+    "heat_kW": 1201.0
+   },
+   "most_MW": {
+    "winding as cool as designed": 13.17,
+    "class F, 155 C at the hot spot": 14.56,
+    "magnets under 100 C": 13.79
+   }
+  }
+ ]
+}

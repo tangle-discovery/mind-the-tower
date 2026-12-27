@@ -1,0 +1,20 @@
+// The lamps that burn outside in this weather: at the door, on the deck, at the ladder, the yellow light that warns ships, the red ones on the roof that warn aircraft. Each is a real lamp of the machine; here they get their glow in the rain and their light on what stands near.
+import { InstancedBufferGeometry, BufferAttribute, InstancedBufferAttribute, ShaderMaterial, Mesh, CustomBlending, OneFactor, Vector3, DynamicDrawUsage } from 'three';
+import { ENV, PROJ } from './glsl.js'; import { still } from './world.js'; import { LAMPS } from './wet.js';
+// [part, colour, strength of its light on things near by, size of its glow, blink: 0 steady, 1 aircraft (on 1 s, off 0.5 s), 2 ships (morse U, 15 s)]
+const WARM = [1, .80, .52], WHITE = [.92, .97, 1], RED = [1, .045, .02], AMBER = [1, .62, .10], KIND = [[/^door_lamp/, WARM, 26, 1, 0], [/^deck_lamp_glass|^deck_lamp$/, WARM, 20, 1, 0], [/^davit_jib_lamp_glass/, WHITE, 16, .8, 0], [/^landing_flood_light/, WHITE, 16, 1, 0], [/^nav_light_lens/, AMBER, 6, 1.1, 2], [/^obstruction_light$/, RED, 9, 1.5, 1], [/^roof_lamp_glass/, WARM, 8, .6, 0], [/^deck_edge_light/, [.3, 1, .4], 0, .4, 0]];
+export function makeLamps(weather, m, wet) {
+  const L = [], v = new Vector3(), mm = (p, i) => { const a = m.at(p.id, i); return m.centre ? m.centre(p.id, i, v) : v.setFromMatrixPosition(a); }; for (const p of m.parts) { if (p.sub === 'vessel' || p.sub === 'electrical') continue; const k = KIND.find(q => q[0].test(p.name)); if (k) for (let i = 0; i < Math.min(p.count, 12); i++) L.push({ p, i, k, at: new Vector3() }); }
+  const n = L.length; if (!n) return { update() {}, list: L }; const g = new InstancedBufferGeometry(), P = new Float32Array(n * 4), C = new Float32Array(n * 4); g.setAttribute('position', new BufferAttribute(new Float32Array([-1, -1, 0, 1, -1, 0, 1, 1, 0, -1, 1, 0]), 3)); g.setIndex([0, 1, 2, 0, 2, 3]); const aP = new InstancedBufferAttribute(P, 4), aC = new InstancedBufferAttribute(C, 4); for (const a of [aP, aC]) a.setUsage(DynamicDrawUsage); g.setAttribute('lp', aP); g.setAttribute('lc', aC); g.instanceCount = n;
+  const mat = new ShaderMaterial({ uniforms: weather.U, transparent: true, depthWrite: false, blending: CustomBlending, blendSrc: OneFactor, blendDst: OneFactor, vertexShader: PROJ + /* glsl */`attribute vec4 lp,lc; uniform vec3 uCam; uniform float uPx; varying vec2 vQ; varying vec4 vC; varying float vD; void main(){ vec3 e=lp.xyz-uCam; float d=length(e); e/=d; vec3 r=normalize(cross(e,vec3(0.,0.,1.))+vec3(1e-4)), u=cross(r,e); float s=min(lp.w*(.55+d*.012),d*.09)+d*uPx*2.2; vQ=position.xy; vC=lc; vD=d; gl_Position=proj(lp.xyz-e*min(.5,d*.2)+(r*position.x+u*position.y)*s); }`,
+    fragmentShader: ENV + /* glsl */`varying vec2 vQ; varying vec4 vC; varying float vD; void main(){ float r=length(vQ); if(r>1.) discard; float core=exp(-r*r*46.), halo=pow(1.-r,3.)*.20*(.75+.5*texture2D(uNoise,vQ*.3+uT*.03).a); vec3 c=(vC.rgb*halo+mix(vC.rgb,vec3(1.),.55)*core*2.2)*vC.a*exp(-vD*5e-4);
+#ifdef LOW
+      gl_FragColor=vec4(1.-exp(-c*1.5),0.);
+#else
+      gl_FragColor=vec4(c*1.6,0.);
+#endif
+    }` }); const mesh = still(new Mesh(g, mat)); mesh.renderOrder = 30; weather.extra.push(mesh); if (weather.simple) mat.defines = { LOW: 1 }; weather.hard.add(mesh);
+  const blink = (b, t) => b === 1 ? (t % 1.5 < 1 ? 1 : .03) : b === 2 ? (x => x < .5 || (x > 1 && x < 1.5) || (x > 2 && x < 3.5) ? 1 : 0)(t % 15) : 1; let near = [];
+  return { list: L, update(cam, t) { const e = cam.position, fade = .35 + .65 * (1.15 - .15 * weather.U.uDay.value); L.forEach((l, i) => { l.at.copy(mm(l.p, l.i)); l.on = blink(l.k[4], t); l.d = l.at.distanceTo(e); P.set([l.at.x, l.at.y, l.at.z, l.k[3]], i * 4); C.set([...l.k[1], l.on * fade], i * 4); }); aP.needsUpdate = aC.needsUpdate = true;
+    near = L.filter(l => l.k[2]).sort((a, b) => a.d - b.d); for (let i = 0; i < LAMPS; i++) { const l = near[i]; if (!l) { wet.lamp[i].w = 0; continue; } wet.lamp[i].set(l.at.x, l.at.y, l.at.z, l.k[2] * .05 * l.on); wet.tint[i].set(...l.k[1]); } } };
+}

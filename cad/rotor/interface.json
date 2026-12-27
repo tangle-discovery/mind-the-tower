@@ -1,0 +1,81 @@
+{
+ "note": "What the rotor hands to its neighbours. Rotor frame, mm: origin at the hub centre, x downwind along the shaft, z along blade 1. Written by cad/rotor/design.py.",
+ "main_shaft_joint": {
+  "taken_from": "cad/nacelle/interface.json",
+  "hub_flange_face_x": 3970.0,
+  "thread": "M64",
+  "bolts": 84,
+  "bolt_circle": 4200,
+  "stud_pitch_mm": 157.0,
+  "tool": "Tentec Aero WTB64",
+  "tool_od_mm": 150,
+  "tool_height_mm": 352,
+  "tool_room_needed_mm": 124,
+  "tool_source": "Atlas Copco Tentec Aero WTB data sheet TDR189R1, smallest stud spacing",
+  "flange_thickness_mm": 480,
+  "number_owner": "the rotor designer: 84, taken over by the nacelle",
+  "seat_flat_to_radius": 2181.0,
+  "hub_flange_od": 4460,
+  "hub_flange_thickness": 480,
+  "hub_opening_diameter": 3920,
+  "nuts": "inside the hub, on a turned seat",
+  "first_bolt": "half a pitch from blade 1"
+ },
+ "blade_root_joint": {
+  "read_by": "analysis/life/capacity, analysis/edge/capacity.json",
+  "root_diameter": 5200.0,
+  "thread": "M48",
+  "bolts": 156,
+  "bolt_circle": 5100.0,
+  "stud_pitch_mm": 102.7,
+  "tool": "Tentec Aero WTB48",
+  "tool_od_mm": 111,
+  "tool_height_mm": 286.5,
+  "tool_room_needed_mm": 100.5,
+  "tool_source": "Atlas Copco Tentec Aero WTB data sheet TDR189R1, smallest stud spacing",
+  "flange_thickness_mm": 770,
+  "stress_area_mm2": 1473,
+  "preload_kN": 975,
+  "stress_per_kN_of_pull_MPa": 0.0704,
+  "detail_category_MPa": 50,
+  "file": "analysis/rotor/root_joint.json",
+  "before": "144 studs at 0.1127 MPa per kN (root_sector_b45.json), then 160 at 0.0685; both held the raceway flat, which it is not"
+ },
+ "pitch_bearing_joint": {
+  "thread": "M64",
+  "bolts": 140,
+  "bolt_circle": 5636.0,
+  "stud_pitch_mm": 126.5,
+  "tool": "Tentec Aero WTB64",
+  "tool_od_mm": 150,
+  "tool_height_mm": 352,
+  "tool_room_needed_mm": 124,
+  "tool_source": "Atlas Copco Tentec Aero WTB data sheet TDR189R1, smallest stud spacing",
+  "flange_thickness_mm": 450,
+  "stress_per_kN_of_pull_MPa": 0.041
+ },
+ "spinner": {
+  "outer_radius": 5070,
+  "rear_edge_x": 3150,
+  "nose_x": -5370
+ },
+ "blade_root_plane_radius": 3970.0,
+ "pitch": {
+  "gear_ratio_ring_to_pinion": 14.117647058823529,
+  "local_axis": "z of node pitch_N, feather is negative"
+ },
+ "page_nodes": {
+  "individual_studs": "blade_stud_<blade>_<n> under blade_studs_<blade>, hub_stud_<blade>_<n>, main_shaft_bolt_<n>: each node has its own matrix, origin on the bolt circle",
+  "rollers": "pitch_rollers_1/roller_<level>_<n> and radial_<level>_<n>, seen through the opened outer ring of blade 1",
+  "between_the_webs": "blade_segment_25_* with down_conductor_25, cap_bonding_strap_25",
+  "hub_inside": "hub, hub_interior/*, grease_pump_<blade>, grease_lines_<blade>, blade_hatch_<blade>",
+  "stand_here_m": {
+   "hub": [
+    -2.0,
+    0,
+    -2.2
+   ],
+   "between_webs": "blade frame: x -0.3, y 0.2, z 27.6"
+  }
+ }
+}

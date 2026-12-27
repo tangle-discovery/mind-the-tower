@@ -1,0 +1,45 @@
+{
+ "id": "lightning-wrote-its-own-clock",
+ "verdict": "cannot say",
+ "number": 9.7773,
+ "unit": "cm of burn on our track for 63 ms",
+ "says": "The clock works and our earthing track would keep it too: at 7.5 turns a minute the same stroke writes 10 cm. The charge is another matter. A plain triangle gives 1418 coulombs, but the same peak with a thin tail of 5 kiloamperes gives 360, on a burn of the same length. The length tells the time. How much steel is missing would tell the charge: at most 3 cubic centimetres for the big one, under one for the small.",
+ "inputs": {
+  "track": "3952 mm across, earth_contact_track in the model",
+  "speed": "7.5 turns a minute",
+  "stroke": "63 ms, 45 kA peak, as told to the ministry"
+ },
+ "assumed": [
+  "the foot of the arc sits still on one side and slides on the other",
+  "17 volts at the foot of the arc, all of its heat into the metal, so the melted volume is an upper bound",
+  "a tail of 1 to 10 kA for the other shape"
+ ],
+ "missing": "The shape of the current between the first moment and the last. The record holds a peak and a burn, nothing in between.",
+ "would_change_it": "The volume of steel missing from the burn, taken with a cast, or a current ring round the blade root that records the whole stroke.",
+ "numbers": {
+  "burn_m": 0.097773,
+  "track_speed_m_s": 1.5519,
+  "speed_that_wrote_15_cm_m_s": 2.381,
+  "charge_triangle_C": 1417.5,
+  "charge_with_tail_C": {
+   "1": 108.0,
+   "3": 234.0,
+   "5": 360.0,
+   "10": 675.0
+  },
+  "steel_melted_cm3": {
+   "triangle": 3.1928,
+   "tail_5_kA": 0.81087,
+   "design_300_C": 0.67572
+  }
+ },
+ "file": "analysis/frontier/parts.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "72e3239fb740"
+}

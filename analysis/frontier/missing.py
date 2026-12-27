@@ -1,0 +1,21 @@
+#!/usr/bin/env python3
+"""rows: six-bolts-passed, torque-check-blind
+A ring of preloaded bolts under a tube, with a run of neighbours missing. The tube wall is an elastic sheet standing on the ring, each bolt a spring that opens when the pull passes its preload; missing places can push but not pull.
+First against the inquiry's own two numbers for the 60 bolt ring in Kyoto, then for our 172 bolts at the tower top."""
+from fr import *
+# Kyoto: 60 bolts, 17 gone, 26.2 to 84.6 MPa. Diameter, wall and ring height are not in the pages on file, so a range is run and the moment is set to give their 26.2 with all bolts in.
+cases = []
+for R in (.9, 1.1, 1.3):
+    for t in (.012, .018, .025):
+        for h in (.06, .1):
+            As = 353e-6; Fp = .7 * 1040e6 * As; kb = E * As / (2 * h + .02); geo = (R, t, h, .15, 8 * kb, kb, Fp); N = 45e3 * G; lo, hi = 1e3, 8e6
+            for _ in range(26): M = (lo + hi) / 2; lo, hi = (M, hi) if ring(60, *geo, [], N, M)[1].max() < 26.2 else (lo, M)
+            f, st = ring(60, *geo, gap(60, 17), N, M); cases.append(dict(R=R, wall_mm=t * 1e3, ring_mm=h * 1e3, moment_MNm=M / 1e6, after_MPa=st.max(), ratio=st.max() / 26.2, worst_bolt_over_preload=f.max() / Fp))
+q = np.array([c['ratio'] for c in cases]); life = 21 * 12 / q ** 4; odds = math.comb(43, 6) / math.comb(60, 6)
+# the tower top of this machine: bolts, wall and height from cad/support and cad/nacelle
+j = read('analysis/support/results.json')['flange']['joints']['F5_tower_top']; n = 172; R = 6.301 / 2 * s; t = max(.024 * s, D['tower']['sections'][-1]['wall_mm'] / 1e3); h = .12 * s; Fp = j['preload_kN'] * 1e3; kb = E * 1473e-6 / (2 * h + .06); kc = kb / j['load_factor']; geo = (R, t, h, .2 * s, kc, kb, Fp); RNA = D['masses']['nacelle_kg'] + D['masses']['hub_kg'] + 3 * D['blade']['mass_kg']; Mn = 35e6 * s ** 3
+ks = list(range(0, 62, 2)); ours = [(k, *(lambda r: (r[1].max(), r[0].max() / Fp))(ring(n, *geo, gap(n, k), RNA * G, Mn))) for k in ks]; base = ours[0][1]; rel = {k: v / base for k, v, _ in ours}
+need = {(L, T): next((k for k in ks if L / rel[k] ** 4 < T), None) for L in (25, 50, 100) for T in (.5, 1.)}; half = [need[(L, .5)] for L in (25, 50, 100)]; pub = 84.6 / 26.2; ok = q.min() < pub * 1.3 and q.max() > pub * .7
+common = dict(inputs={'method': 'wall as an elastic half sheet on a ring of springs that open at preload; bending of the wall by the offset of the bolts not included', 'kyoto': '60 bolts, 17 neighbours gone on the pulled side, 26.2 MPa before', 'ours': f'172 M48, wall {t * 1e3:.0f} mm, ring 120 mm, moment 35 MNm and {RNA / 1e3:.0f} t on top'}, assumed=['Kyoto ring size swept: radius 0.9 to 1.3 m, wall 12 to 25 mm, ring 60 to 100 mm, M24 bolts', 'life goes with stress to the fourth power, as the inquiry took it', 'our weld would last 25 to 100 years with all bolts in', '35 MNm as the usual working moment at the tower top'], numbers=dict(kyoto=cases, ratio_published=pub, ours_ratio_by_missing=rel, ours_worst_bolt_over_preload={k: b for k, _, b in ours}, missing_until_half_a_year_or_one=[[L, T, v] for (L, T), v in need.items()], odds_six_random_miss_seventeen=odds))
+verdict(__file__, 'six-bolts-passed', 'agrees' if ok else 'disagrees', f"With 17 of 60 neighbours gone our ring gives {q.min():.1f} to {q.max():.1f} times the wall stress, where the inquiry computed 3.2, so 21 years shrink to between {life.min():.1g} and {life.max():.2g} months. And if six bolts are picked blind, one time in {1 / odds:.0f} all six miss every one of the seventeen, before the wrench has even proved blind to cracks.", number=float(np.median(q)), unit='times the stress with 17 of 60 gone', **common)
+known = [v for v in half if v]; verdict(__file__, 'torque-check-blind', 'agrees' if known else 'disagrees', (f"On our tower top {min(known)} to {max(known)} missing neighbours out of 172 bring the weld under half a year, the usual time between checks" if known else 'Even 60 missing neighbours of 172 do not bring our tower top under half a year') + f": the stress is {rel[10]:.1f} times higher with 10 gone and {rel[20]:.1f} with 20. Cracks the wrench cannot feel have room to do that between two visits.", number=float(min(known)) if known else 60., unit='missing neighbours of 172, worst case', **common)

@@ -1,0 +1,68 @@
+{
+ "id": "scissors-and-tape",
+ "verdict": "agrees",
+ "number": 2.7,
+ "unit": "times the jolt at the blade root on passing the tower, behind it against in front",
+ "says": "Move our blades behind the tower and each one gets 2.7 times the jolt when it passes: 6.7 MNm at the root instead of 2.5, in a smooth 10 m/s with a hole of 30 percent in the wind. In gusty wind the blade root would then last 42 percent as long; with a hole of 20 percent 63, of 50 percent 17. The tape was right. What it costs is that the blade now bends toward the tower.",
+ "why_this_test": "The same blades, the same gusts, only the tower's mark in the air changed.",
+ "inputs": {
+  "wind_m_s": 10,
+  "seeds": 2,
+  "seconds_each": 300,
+  "hole": "one tower diameter to each side, 20, 30 or 50 percent deep"
+ },
+ "assumed": [
+  "cone, tilt and prebend stay as drawn, so only the air is compared",
+  "glass counted with slope 10",
+  "the hole stands still; a real one sheds vortices and wanders"
+ ],
+ "would_change_it": "A lattice tower or a wider gap makes the hole shallower.",
+ "numbers": {
+  "cases": {
+   "in_front": {
+    "calm_swing_MNm": 4.78,
+    "calm_dip_at_tower_MNm": 2.47,
+    "gusty_wear10_MNm": 22.2,
+    "gusty_wear4_MNm": 13.7
+   },
+   "no_tower_at_all": {
+    "calm_swing_MNm": 3.93,
+    "calm_dip_at_tower_MNm": 1.51,
+    "gusty_wear10_MNm": 22.3,
+    "gusty_wear4_MNm": 13.7
+   },
+   "behind_20_percent": {
+    "calm_swing_MNm": 7.44,
+    "calm_dip_at_tower_MNm": 4.84,
+    "gusty_wear10_MNm": 23.2,
+    "gusty_wear4_MNm": 14.1
+   },
+   "behind_30_percent": {
+    "calm_swing_MNm": 9.35,
+    "calm_dip_at_tower_MNm": 6.72,
+    "gusty_wear10_MNm": 24.2,
+    "gusty_wear4_MNm": 14.5
+   },
+   "behind_50_percent": {
+    "calm_swing_MNm": 13.2,
+    "calm_dip_at_tower_MNm": 10.5,
+    "gusty_wear10_MNm": 26.4,
+    "gusty_wear4_MNm": 15.7
+   }
+  },
+  "life_against_in_front": {
+   "behind_20": 0.625,
+   "behind_30": 0.422,
+   "behind_50": 0.175
+  }
+ },
+ "file": "analysis/frontier/behind.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "b2809201110e"
+}

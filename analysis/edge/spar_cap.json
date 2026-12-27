@@ -1,0 +1,116 @@
+{
+ "case": "IEC 61400-1 DLC 1.4, coherent gust with direction change near rated wind",
+ "root_flap_moment_openfast_MNm": 94.961,
+ "carbon_failure_strain_compression_microstrain": 9144.104803493448,
+ "load_factor": 1.35,
+ "roads": {
+  "hand: published stiffness, half the section thickness, OpenFAST moment": {
+   "root_moment_MNm": 94.961,
+   "worst_at_span": 0.3,
+   "strain_microstrain": 3399.5458126153635,
+   "utilisation": {
+    "2.205": 1.1066800102549847,
+    "2.43": 1.2196065419136566,
+    "1.74": 0.8732985114937293
+   }
+  },
+  "section.py: our stiffness and carbon distance, OpenFAST moment": {
+   "root_moment_MNm": 94.961,
+   "worst_at_span": 0.2,
+   "strain_microstrain": 3514.5702258896454,
+   "utilisation": {
+    "2.205": 1.144124782550618,
+    "2.43": 1.2608722093414972,
+    "1.74": 0.9028467671828007
+   }
+  },
+  "running model, its own bent shape": {
+   "root_moment_MNm": 84.908,
+   "worst_at_span": null,
+   "strain_microstrain": 2577,
+   "wind_m_s": 10.642,
+   "utilisation": {
+    "2.205": 0.8389104143982811,
+    "2.43": 0.9245135179083098,
+    "1.74": 0.6619973338108884
+   }
+  },
+  "hand: published stiffness, half the section thickness, our model moment": {
+   "root_moment_MNm": 84.908,
+   "worst_at_span": 0.3,
+   "strain_microstrain": 3039.6545514215863,
+   "utilisation": {
+    "2.205": 0.9895218701438511,
+    "2.43": 1.0904934895462848,
+    "1.74": 0.7808471900454877
+   }
+  }
+ },
+ "material_factors": [
+  "2.205 (GL 2010 for pultruded, post-cured carbon: 1.35 x 1.35 x 1.1 x 1.1, as in the IEA 22 MW report)",
+  "2.43 (one more 1.1: not post-cured)",
+  "1.74 (Camarena and others, NREL big rotor project, as quoted in the IEA 22 MW report)"
+ ],
+ "strain_by_span_hand": {
+  "0.10": [
+   2647,
+   2675
+  ],
+  "0.15": [
+   3127,
+   3449
+  ],
+  "0.20": [
+   3120,
+   3515
+  ],
+  "0.25": [
+   3372,
+   3484
+  ],
+  "0.30": [
+   3400,
+   3246
+  ],
+  "0.35": [
+   3209,
+   3108
+  ],
+  "0.40": [
+   3342,
+   3028
+  ],
+  "0.45": [
+   3138,
+   3008
+  ],
+  "0.50": [
+   3291,
+   3031
+  ],
+  "0.55": [
+   3215,
+   3008
+  ],
+  "0.60": [
+   3234,
+   2924
+  ],
+  "0.65": [
+   3056,
+   2800
+  ],
+  "0.70": [
+   2954,
+   2721
+  ],
+  "0.75": [
+   3074,
+   2816
+  ],
+  "0.80": [
+   3248,
+   3051
+  ]
+ }
+}

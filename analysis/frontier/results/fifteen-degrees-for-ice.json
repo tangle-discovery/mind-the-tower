@@ -1,0 +1,288 @@
+{
+ "id": "fifteen-degrees-for-ice",
+ "verdict": "agrees",
+ "number": 97.194,
+ "unit": "% fewer lumps on nacelle and hub, two blades",
+ "says": "Park with one blade straight down: then no ice falls on our nacelle or hub, and the price is 15 percent of that blade's ice on the platform at the foot of the tower. With one blade up, 78 percent of a blade's ice comes down on the machine. No blade is then flatter than 30 degrees, the most three can have, so snow slides off all of them. Growian's fifteen degrees are right for two blades: they keep 97 percent off. With three the same angle keeps 97 percent off, but lays one blade within 15 degrees of level, where snow stays, and drops 8 percent of a blade's ice on its neighbour.",
+ "why_this_test": "Lumps of 0.1, 0.3 and 1 kg let go every 5 m along the nose of every blade, wind 0 to 15 m/s, against hub, generator, cover, the other blades and the platform as drawn; then every parking angle from 0 to 60 degrees.",
+ "inputs": {
+  "cover_width_m": 10.4,
+  "cover_top_m": 154.54,
+  "platform_radius_m": 8.1,
+  "platform_height_m": 15,
+  "lumps_per_angle": 1242,
+  "drag_coefficient": 1.1,
+  "ice_kg_m3": 700
+ },
+ "assumed": [
+  "blades feathered, noses to the wind",
+  "ice weight grows to half radius and is even beyond",
+  "lumps do not break up or lift",
+  "the platform is a full ring; the tower wall is not counted"
+ ],
+ "would_change_it": "Wind across the nacelle does not: with one blade down still nothing lands on the machine, from any side we tried, while with one blade up as much as 66 percent does. Ice that breaks up or sails like a plate might.",
+ "numbers": {
+  "three_blades_by_angle": {
+   "0": {
+    "machine": 0.77763,
+    "blade": 0.0,
+    "platform": 0.013131,
+    "hardest_hit_J": 566.32,
+    "flattest_blade_deg_from_level": 30.0
+   },
+   "5": {
+    "machine": 0.27764,
+    "blade": 0.13704,
+    "platform": 0.044775,
+    "hardest_hit_J": 564.13,
+    "flattest_blade_deg_from_level": 25.0
+   },
+   "10": {
+    "machine": 0.050534,
+    "blade": 0.18914,
+    "platform": 0.0055506,
+    "hardest_hit_J": 524.37,
+    "flattest_blade_deg_from_level": 20.0
+   },
+   "15": {
+    "machine": 0.021823,
+    "blade": 0.081528,
+    "platform": 0.001813,
+    "hardest_hit_J": 523.59,
+    "flattest_blade_deg_from_level": 15.0
+   },
+   "20": {
+    "machine": 0.0081583,
+    "blade": 0.067424,
+    "platform": 0.001813,
+    "hardest_hit_J": 522.8,
+    "flattest_blade_deg_from_level": 10.0
+   },
+   "25": {
+    "machine": 0.0081583,
+    "blade": 0.045564,
+    "platform": 0.0032247,
+    "hardest_hit_J": 522.0,
+    "flattest_blade_deg_from_level": 5.0
+   },
+   "30": {
+    "machine": 0.0,
+    "blade": 0.034291,
+    "platform": 0.003678,
+    "hardest_hit_J": 521.98,
+    "flattest_blade_deg_from_level": 0.0
+   },
+   "35": {
+    "machine": 0.0,
+    "blade": 0.02319,
+    "platform": 0.0053424,
+    "hardest_hit_J": 521.18,
+    "flattest_blade_deg_from_level": 5.0
+   },
+   "40": {
+    "machine": 0.0,
+    "blade": 0.014615,
+    "platform": 0.0086712,
+    "hardest_hit_J": 521.17,
+    "flattest_blade_deg_from_level": 10.0
+   },
+   "45": {
+    "machine": 0.0,
+    "blade": 0.0066501,
+    "platform": 0.021741,
+    "hardest_hit_J": 524.78,
+    "flattest_blade_deg_from_level": 15.0
+   },
+   "50": {
+    "machine": 0.0,
+    "blade": 0.0013597,
+    "platform": 0.048142,
+    "hardest_hit_J": 529.03,
+    "flattest_blade_deg_from_level": 20.0
+   },
+   "55": {
+    "machine": 0.0,
+    "blade": 0.0,
+    "platform": 0.1316,
+    "hardest_hit_J": 528.42,
+    "flattest_blade_deg_from_level": 25.0
+   },
+   "60": {
+    "machine": 0.0,
+    "blade": 0.0,
+    "platform": 0.15107,
+    "hardest_hit_J": 527.8,
+    "flattest_blade_deg_from_level": 30.0
+   }
+  },
+  "two_blades": {
+   "0": {
+    "machine": 0.77763,
+    "blade": 0.0,
+    "platform": 0.16239,
+    "hardest_hit_J": 566.32,
+    "flattest_blade_deg_from_level": 90.0
+   },
+   "15": {
+    "machine": 0.021823,
+    "blade": 0.0,
+    "platform": 0.032137,
+    "hardest_hit_J": 543.04,
+    "flattest_blade_deg_from_level": 75.0
+   }
+  },
+  "side_wind_degrees": {
+   "-90": {
+    "0": {
+     "machine": 0.30533,
+     "blade": 0.46965,
+     "platform": 0.0,
+     "hardest_hit_J": 494.18,
+     "flattest_blade_deg_from_level": 30.0
+    },
+    "15": {
+     "machine": 0.22744,
+     "blade": 0.62892,
+     "platform": 0.0,
+     "hardest_hit_J": 533.28,
+     "flattest_blade_deg_from_level": 15.0
+    },
+    "60": {
+     "machine": 0.0,
+     "blade": 0.0070068,
+     "platform": 0.0,
+     "hardest_hit_J": 0.0,
+     "flattest_blade_deg_from_level": 30.0
+    }
+   },
+   "-45": {
+    "0": {
+     "machine": 0.41945,
+     "blade": 0.0,
+     "platform": 0.022046,
+     "hardest_hit_J": 542.6,
+     "flattest_blade_deg_from_level": 30.0
+    },
+    "15": {
+     "machine": 0.22514,
+     "blade": 0.091425,
+     "platform": 0.11694,
+     "hardest_hit_J": 571.69,
+     "flattest_blade_deg_from_level": 15.0
+    },
+    "60": {
+     "machine": 0.0,
+     "blade": 0.0,
+     "platform": 0.015738,
+     "hardest_hit_J": 557.2,
+     "flattest_blade_deg_from_level": 30.0
+    }
+   },
+   "-20": {
+    "0": {
+     "machine": 0.66448,
+     "blade": 0.0,
+     "platform": 0.022721,
+     "hardest_hit_J": 568.76,
+     "flattest_blade_deg_from_level": 30.0
+    },
+    "15": {
+     "machine": 0.047919,
+     "blade": 0.084708,
+     "platform": 0.023919,
+     "hardest_hit_J": 555.21,
+     "flattest_blade_deg_from_level": 15.0
+    },
+    "60": {
+     "machine": 0.0,
+     "blade": 0.0,
+     "platform": 0.061524,
+     "hardest_hit_J": 538.73,
+     "flattest_blade_deg_from_level": 30.0
+    }
+   },
+   "20": {
+    "0": {
+     "machine": 0.66448,
+     "blade": 0.0,
+     "platform": 0.022721,
+     "hardest_hit_J": 568.76,
+     "flattest_blade_deg_from_level": 30.0
+    },
+    "15": {
+     "machine": 0.013805,
+     "blade": 0.085258,
+     "platform": 0.003678,
+     "hardest_hit_J": 528.23,
+     "flattest_blade_deg_from_level": 15.0
+    },
+    "60": {
+     "machine": 0.0,
+     "blade": 0.0,
+     "platform": 0.061524,
+     "hardest_hit_J": 538.73,
+     "flattest_blade_deg_from_level": 30.0
+    }
+   },
+   "45": {
+    "0": {
+     "machine": 0.41945,
+     "blade": 0.0,
+     "platform": 0.022046,
+     "hardest_hit_J": 542.6,
+     "flattest_blade_deg_from_level": 30.0
+    },
+    "15": {
+     "machine": 0.011487,
+     "blade": 0.09439,
+     "platform": 0.015433,
+     "hardest_hit_J": 551.56,
+     "flattest_blade_deg_from_level": 15.0
+    },
+    "60": {
+     "machine": 0.0,
+     "blade": 0.0,
+     "platform": 0.015738,
+     "hardest_hit_J": 557.2,
+     "flattest_blade_deg_from_level": 30.0
+    }
+   },
+   "90": {
+    "0": {
+     "machine": 0.30533,
+     "blade": 0.46965,
+     "platform": 0.0,
+     "hardest_hit_J": 494.18,
+     "flattest_blade_deg_from_level": 30.0
+    },
+    "15": {
+     "machine": 0.010328,
+     "blade": 0.18329,
+     "platform": 0.0,
+     "hardest_hit_J": 109.41,
+     "flattest_blade_deg_from_level": 15.0
+    },
+    "60": {
+     "machine": 0.0,
+     "blade": 0.0070068,
+     "platform": 0.0,
+     "hardest_hit_J": 0.0,
+     "flattest_blade_deg_from_level": 30.0
+    }
+   }
+  },
+  "angles_with_no_hit_and_none_flat": [
+   60
+  ],
+  "angle_120_minus_x_is_the_mirror_of_x": true
+ },
+ "file": "analysis/frontier/hand.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "cd6d6faec918"
+}

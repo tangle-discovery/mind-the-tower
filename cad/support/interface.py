@@ -1,0 +1,12 @@
+#!/usr/bin/env python
+"""Writes interface.json: what the support structure hands to its neighbours, all read from the layout and the result files. Millimetres; the tower top face is at zero."""
+import json, math, sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from layout import layout, HERE, ROOT
+L = layout(); R = json.loads((ROOT / 'analysis/support/results.json').read_text()); J = R['flange']['joints']; out = dict(note='What the support structure hands to its neighbours, at the scale of the build. Millimetres, tower top face at zero. Written by cad/support/interface.py; do not edit.', scale=L['s'], support_design=L['design'])
+for f in L['flanges']:
+    q, b = f['lo'], f['lo']['bolt']; need = b['tool_od'] / 2 + b['af'] / 2 / math.cos(math.pi / 6) + 4; top = f['hi'] is None; j = J[f['id']]
+    out['tower_top_joint' if top else f['id']] = dict(z_above_sea_m=round(f['z'], 3), **({'tower_outside_diameter': round(2e3 * L['od'](L['tt']) / 2)} if top else {}), bolt_circle=round(2e3 * q['r_bc'], 1), bolts=f['n'], thread=f"M{f['d']}", grade='10.9', hole_mm=b['dh'], preload_kN=round(b['Fp'] / 1e3), flange_inside_diameter=round(2e3 * q['r_in']), flange_thickness=round(1e3 * q['tf']), flange_thickness_mm=round(1e3 * q['tf']), stud_pitch_mm=round(1e3 * q['pitch'], 1), tool_od_mm=b['tool_od'], tool_height_mm=b['tool_h'], tool_room_needed_mm=round(need, 1), tool_to_shell_spare_mm=round(1e3 * q['a'] - b['tool_od'] / 2, 1), strength_used=round(j['util'], 3), life_used_25_years=round(j['damage_at_drawing_flatness'], 3), kind='computed, hand calculation, analysis/support/flange.py')
+t = out['tower_top_joint']; t.update(studs='nuts from below, inside the tower', clear_bore_radius=t['flange_inside_diameter'] / 2, bore_note='brake calipers and yaw gear must stay inside this radius less 20')
+if L['damper']: out['sway_damper'] = {k: L['damper'][k] for k in ('mass_kg', 'z_m', 'f_Hz', 'length_m', 'free_swing_m', 'stop_m', 'stop_force_MN') if k in L['damper']}
+g = R['turning_gear']; out['turning_gear'] = dict(level_blade_torque_MNm=round(g['one_blade_level_MNm'], 1), rated_torque_MNm=round(g['rated_torque_MNm'], 1), file='analysis/support/turning_gear.py'); out['hub_sway'] = dict(file='analysis/support/docking.csv')
+(HERE / 'interface.json').write_text(json.dumps(out, indent=1)); print({k: (v['bolts'], v['thread'], v['bolt_circle'], v['stud_pitch_mm'], v['tool_room_needed_mm'], v['tool_to_shell_spare_mm']) for k, v in out.items() if isinstance(v, dict) and 'bolts' in v})

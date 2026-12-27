@@ -1,0 +1,203 @@
+{
+ "id": "ear-beat-the-meter",
+ "verdict": "agrees",
+ "number": 26,
+ "unit": "dB: how far the beat of an 11 mm pit in the turning ring stands out of the noise at its own pace",
+ "says": "Put a pit of 11 mm into the turning ring of our main bearing and the level beside it rises by 0.85 dB. The weather alone moves the same meter by 1.2, between 10 and 18 m/s and from gust to gust. So the meter sees weather. But the knock comes 3.7 times a second, and at that pace it stands 26 dB out of the noise. An ear follows a pace. The meter is not blind for long: a pit of 11 mm in the standing ring, or 12.5 mm in the turning one, lifts it past what weather does.",
+ "why_this_test": "The same bearing, once pitted and once only in other weather: which of the two does the meter see?",
+ "inputs": {
+  "place": "beside the main bearing, sound made by page/sound/sound.js",
+  "pits": "analysis/sound/ear_beat_the_meter.json",
+  "smooth_winds_m_s": [
+   10,
+   14,
+   18
+  ],
+  "gusty_runs_at_14_m_s": 2,
+  "seconds_each": 26
+ },
+ "assumed": [
+  "how hard a pit knocks is an estimate of the sound model, not a measurement"
+ ],
+ "would_change_it": "A recording of a pitted 3 m bearing at eight turns a minute.",
+ "numbers": {
+  "weather_moves_the_level_dB": {
+   "smooth_wind_against_14": {
+    "10": -0.239,
+    "18": -0.421
+   },
+   "gusts_against_smooth": [
+    0.767,
+    -0.438
+   ],
+   "from_lowest_to_highest": 1.21
+  },
+  "pits_turning_ring": [
+   {
+    "severity": 0.02,
+    "pit_mm": 11,
+    "dBA_more": 0.853,
+    "dB_more": 0.808,
+    "crest": 5.54,
+    "kurtosis": 3.33,
+    "beat": 0.117,
+    "floor": 0.00585,
+    "beat_over_floor_dB": 26
+   },
+   {
+    "severity": 0.05,
+    "pit_mm": 12.5,
+    "dBA_more": 1.36,
+    "dB_more": 1.31,
+    "crest": 5.74,
+    "kurtosis": 4.21,
+    "beat": 0.168,
+    "floor": 0.00696,
+    "beat_over_floor_dB": 27.6
+   },
+   {
+    "severity": 0.1,
+    "pit_mm": 15,
+    "dBA_more": 1.97,
+    "dB_more": 1.2,
+    "crest": 5.61,
+    "kurtosis": 3.95,
+    "beat": 0.224,
+    "floor": 0.00817,
+    "beat_over_floor_dB": 28.7
+   },
+   {
+    "severity": 0.2,
+    "pit_mm": 20,
+    "dBA_more": 1.86,
+    "dB_more": 1.58,
+    "crest": 5.74,
+    "kurtosis": 4.21,
+    "beat": 0.209,
+    "floor": 0.00906,
+    "beat_over_floor_dB": 27.3
+   },
+   {
+    "severity": 0.4,
+    "pit_mm": 30,
+    "dBA_more": 3.05,
+    "dB_more": 2.8,
+    "crest": 4.99,
+    "kurtosis": 5.2,
+    "beat": 0.308,
+    "floor": 0.00957,
+    "beat_over_floor_dB": 30.1
+   },
+   {
+    "severity": 0.7,
+    "pit_mm": 45,
+    "dBA_more": 3.99,
+    "dB_more": 2.81,
+    "crest": 5,
+    "kurtosis": 5.25,
+    "beat": 0.338,
+    "floor": 0.0123,
+    "beat_over_floor_dB": 28.8
+   },
+   {
+    "severity": 1,
+    "pit_mm": 60,
+    "dBA_more": 3.84,
+    "dB_more": 3.19,
+    "crest": 4.78,
+    "kurtosis": 5.02,
+    "beat": 0.243,
+    "floor": 0.00783,
+    "beat_over_floor_dB": 29.8
+   }
+  ],
+  "pits_standing_ring": [
+   {
+    "severity": 0.02,
+    "pit_mm": 11,
+    "dBA_more": 3.71,
+    "dB_more": 3.58,
+    "crest": 4.46,
+    "kurtosis": 3.35,
+    "beat": 0.438,
+    "floor": 0.00577,
+    "beat_over_floor_dB": 37.6
+   },
+   {
+    "severity": 0.05,
+    "pit_mm": 12.5,
+    "dBA_more": 5,
+    "dB_more": 4.86,
+    "crest": 3.92,
+    "kurtosis": 3.83,
+    "beat": 0.536,
+    "floor": 0.006,
+    "beat_over_floor_dB": 39
+   },
+   {
+    "severity": 0.1,
+    "pit_mm": 15,
+    "dBA_more": 6.54,
+    "dB_more": 4.66,
+    "crest": 4.02,
+    "kurtosis": 3.81,
+    "beat": 0.685,
+    "floor": 0.00685,
+    "beat_over_floor_dB": 40
+   },
+   {
+    "severity": 0.2,
+    "pit_mm": 20,
+    "dBA_more": 6.2,
+    "dB_more": 5.61,
+    "crest": 3.62,
+    "kurtosis": 3.42,
+    "beat": 0.622,
+    "floor": 0.00391,
+    "beat_over_floor_dB": 44
+   },
+   {
+    "severity": 0.4,
+    "pit_mm": 30,
+    "dBA_more": 7.37,
+    "dB_more": 6.8,
+    "crest": 3.16,
+    "kurtosis": 3.25,
+    "beat": 0.712,
+    "floor": 0.00691,
+    "beat_over_floor_dB": 40.3
+   },
+   {
+    "severity": 0.7,
+    "pit_mm": 45,
+    "dBA_more": 8.73,
+    "dB_more": 6.66,
+    "crest": 3.21,
+    "kurtosis": 3.41,
+    "beat": 0.692,
+    "floor": 0.00599,
+    "beat_over_floor_dB": 41.3
+   },
+   {
+    "severity": 1,
+    "pit_mm": 60,
+    "dBA_more": 8.08,
+    "dB_more": 6.98,
+    "crest": 3.09,
+    "kurtosis": 3.08,
+    "beat": 0.424,
+    "floor": 0.00249,
+    "beat_over_floor_dB": 44.6
+   }
+  ]
+ },
+ "file": "analysis/frontier/ears.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "34b9e38c4839"
+}

@@ -1,0 +1,3 @@
+load,slope,range_12_m_s_published_gains_MNm,range_12_m_s_gains_cut_15_pct_MNm,damage_ratio_at_12_m_s,life_range_1Hz_published_gains_MNm,life_range_1Hz_gains_cut_15_pct_MNm,life_range_change_pct,life_damage_ratio
+blade_root_flap_moment,10,31.5,25.11,9.66,29.74,28.95,-2.679,1.312
+tower_base_My,4,87.15,51.76,8.039,62.94,55.71,-11.48,1.629

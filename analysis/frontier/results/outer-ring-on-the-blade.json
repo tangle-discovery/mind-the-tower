@@ -1,0 +1,135 @@
+{
+ "id": "outer-ring-on-the-blade",
+ "verdict": "agrees",
+ "number": 21.314,
+ "unit": "times wider on the blade than on the hub",
+ "says": "Cut the ring of a ball bearing under 60 MNm and its ends spring out 2.4 mm on the hub casting but 50 mm on the blade root. A ball of 80 mm starts to ride over its lip at about 2 mm and is free at about 16. So on the hub it hangs on for a while, and on the blade it lets go. Our outer ring sits on the hub, and its rollers press up and down, not outward, so nothing pulls that ring open.",
+ "why_this_test": "The cut ring as a bent bar, pushed out by the balls, held by the wall behind it and by the friction of its bolts.",
+ "inputs": {
+  "ring_section_mm": [
+   220.0,
+   300.0
+  ],
+  "ball_circle_m": 5.2,
+  "studs": 144,
+  "stud_pull_MN": 1.0,
+  "friction": 0.3
+ },
+ "assumed": [
+  "one row of 80 mm balls at 45 degrees; the shared load of a second row would halve it",
+  "laminate 30 GPa along and 14 GPa round, hub iron 169 GPa",
+  "crack at the most loaded place"
+ ],
+ "would_change_it": "Two rows of balls, or a stiffening ring on the blade root.",
+ "numbers": {
+  "cases": [
+   {
+    "moment_MNm": 30.0,
+    "ring_on": "hub, cast iron 180 mm",
+    "ends_move_out_mm": 1.0436,
+    "gap_mm": 0.43384,
+    "slipping_share": 0.061026,
+    "hoop_pull_before_cut_MN": 2.3382
+   },
+   {
+    "moment_MNm": 30.0,
+    "ring_on": "hub, cast iron 120 mm",
+    "ends_move_out_mm": 1.8671,
+    "gap_mm": 0.89547,
+    "slipping_share": 0.083218,
+    "hoop_pull_before_cut_MN": 2.3382
+   },
+   {
+    "moment_MNm": 30.0,
+    "ring_on": "blade root laminate 100 mm",
+    "ends_move_out_mm": 18.491,
+    "gap_mm": 12.843,
+    "slipping_share": 0.11373,
+    "hoop_pull_before_cut_MN": 2.3382
+   },
+   {
+    "moment_MNm": 30.0,
+    "ring_on": "blade root laminate 70 mm",
+    "ends_move_out_mm": 28.047,
+    "gap_mm": 20.303,
+    "slipping_share": 0.12483,
+    "hoop_pull_before_cut_MN": 2.3382
+   },
+   {
+    "moment_MNm": 60.0,
+    "ring_on": "hub, cast iron 180 mm",
+    "ends_move_out_mm": 2.3536,
+    "gap_mm": 1.4477,
+    "slipping_share": 0.14147,
+    "hoop_pull_before_cut_MN": 4.6763
+   },
+   {
+    "moment_MNm": 60.0,
+    "ring_on": "hub, cast iron 120 mm",
+    "ends_move_out_mm": 4.3254,
+    "gap_mm": 3.0266,
+    "slipping_share": 0.16921,
+    "hoop_pull_before_cut_MN": 4.6763
+   },
+   {
+    "moment_MNm": 60.0,
+    "ring_on": "blade root laminate 100 mm",
+    "ends_move_out_mm": 50.165,
+    "gap_mm": 44.781,
+    "slipping_share": 0.21082,
+    "hoop_pull_before_cut_MN": 4.6763
+   },
+   {
+    "moment_MNm": 60.0,
+    "ring_on": "blade root laminate 70 mm",
+    "ends_move_out_mm": 80.065,
+    "gap_mm": 74.256,
+    "slipping_share": 0.2552,
+    "hoop_pull_before_cut_MN": 4.6763
+   },
+   {
+    "moment_MNm": 90.0,
+    "ring_on": "hub, cast iron 180 mm",
+    "ends_move_out_mm": 3.6277,
+    "gap_mm": 2.8705,
+    "slipping_share": 0.19695,
+    "hoop_pull_before_cut_MN": 7.0145
+   },
+   {
+    "moment_MNm": 90.0,
+    "ring_on": "hub, cast iron 120 mm",
+    "ends_move_out_mm": 6.7061,
+    "gap_mm": 5.8973,
+    "slipping_share": 0.38558,
+    "hoop_pull_before_cut_MN": 7.0145
+   },
+   {
+    "moment_MNm": 90.0,
+    "ring_on": "blade root laminate 100 mm",
+    "ends_move_out_mm": 83.439,
+    "gap_mm": 85.751,
+    "slipping_share": 0.61304,
+    "hoop_pull_before_cut_MN": 7.0145
+   },
+   {
+    "moment_MNm": 90.0,
+    "ring_on": "blade root laminate 70 mm",
+    "ends_move_out_mm": 136.81,
+    "gap_mm": 151.48,
+    "slipping_share": 0.57143,
+    "hoop_pull_before_cut_MN": 7.0145
+   }
+  ],
+  "lip_mm": 1.8,
+  "free_mm": 16.0
+ },
+ "file": "analysis/frontier/hand.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "9d109ef6a165"
+}

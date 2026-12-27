@@ -1,0 +1,498 @@
+{
+ "tag": "final",
+ "nodes": 13180,
+ "mesh_mm": 14.0,
+ "raceway": "free to tilt",
+ "blade_studs": "156 x M48",
+ "hub_studs": "140 x M64",
+ "upper_lip_mm": 155,
+ "lower_lip_mm": 45,
+ "lip_fillet_mm": 20,
+ "nose_mm": 110,
+ "inner_ring_mm": 440,
+ "plate_mm": 20,
+ "sleeve_mm": 300,
+ "outer_diameter_mm": 5866.0,
+ "land_outside_holes_mm": 80,
+ "pad_mm": 150.0,
+ "neck_wall_mm": 85,
+ "inner_ring_t": 10.63,
+ "outer_ring_t": 13.15,
+ "collar_t": 5.65,
+ "collar_mm": [
+  2440,
+  2612.0,
+  300
+ ],
+ "plate_t": 3.23,
+ "pull_per_blade_stud_kN": 656.8,
+ "pull_per_hub_stud_kN": 731.9,
+ "blade_stud_MPa_per_kN": 0.0817,
+ "hub_stud_MPa_per_kN": 0.041,
+ "blade_stud_peak_MPa": 714.3,
+ "hub_stud_peak_MPa": 700.1,
+ "lip_peak_MPa": 340.3,
+ "nose_peak_MPa": 413.5,
+ "iron_peak_MPa": 156.5,
+ "plate_peak_MPa": 419.9,
+ "tilt_between_races_mrad": -2.4,
+ "roller_end_load_over_mean": 1.21,
+ "roller_contact_MPa": 3517,
+ "static_factor": 1.29,
+ "joints_closed_at_ultimate": [
+  0.9,
+  0.55,
+  1.0,
+  0.92
+ ],
+ "table": [
+  {
+   "share": -1,
+   "hub_stud_kN": 1783.0,
+   "hub_edges": [
+    658.0,
+    674.6,
+    654.9,
+    677.7
+   ],
+   "blade_stud_kN": 927.0,
+   "blade_edges": [
+    652.2,
+    606.5,
+    632.2,
+    626.4
+   ],
+   "lip_MPa": 181.7,
+   "nose_MPa": 342.6,
+   "iron_MPa": 156.5,
+   "plate_MPa": 419.9,
+   "tilt_outer": 3.17,
+   "tilt_inner": 3.16,
+   "tilt_pad": 2.59,
+   "roller_peak_over_mean": 1.03,
+   "roller_line_load": 7170.0,
+   "closed": [
+    1.0,
+    1.0,
+    0.66,
+    1.0
+   ]
+  },
+  {
+   "share": -0.6,
+   "hub_stud_kN": 1770.3,
+   "hub_edges": [
+    661.2,
+    661.9,
+    652.6,
+    670.5
+   ],
+   "blade_stud_kN": 946.2,
+   "blade_edges": [
+    656.6,
+    628.1,
+    641.0,
+    643.7
+   ],
+   "lip_MPa": 140.6,
+   "nose_MPa": 186.5,
+   "iron_MPa": 92.1,
+   "plate_MPa": 338.9,
+   "tilt_outer": 1.7,
+   "tilt_inner": 1.95,
+   "tilt_pad": 1.34,
+   "roller_peak_over_mean": 1.05,
+   "roller_line_load": 4413.0,
+   "closed": [
+    1.0,
+    1.0,
+    0.66,
+    1.0
+   ]
+  },
+  {
+   "share": -0.3,
+   "hub_stud_kN": 1767.9,
+   "hub_edges": [
+    663.5,
+    657.9,
+    654.1,
+    667.2
+   ],
+   "blade_stud_kN": 960.5,
+   "blade_edges": [
+    659.8,
+    644.4,
+    647.6,
+    656.6
+   ],
+   "lip_MPa": 162.1,
+   "nose_MPa": 122.2,
+   "iron_MPa": 74.5,
+   "plate_MPa": 278.3,
+   "tilt_outer": 0.7,
+   "tilt_inner": 1.05,
+   "tilt_pad": 0.47,
+   "roller_peak_over_mean": 1.1,
+   "roller_line_load": 2794.0,
+   "closed": [
+    1.0,
+    1.0,
+    0.71,
+    1.0
+   ]
+  },
+  {
+   "share": 0,
+   "hub_stud_kN": 1771.0,
+   "hub_edges": [
+    665.5,
+    658.1,
+    658.0,
+    665.7
+   ],
+   "blade_stud_kN": 974.8,
+   "blade_edges": [
+    663.1,
+    660.5,
+    654.2,
+    669.4
+   ],
+   "lip_MPa": 186.6,
+   "nose_MPa": 199.2,
+   "iron_MPa": 69.8,
+   "plate_MPa": 218.2,
+   "tilt_outer": -0.18,
+   "tilt_inner": 0.34,
+   "tilt_pad": -0.38,
+   "roller_peak_over_mean": 1.23,
+   "roller_line_load": 1508.0,
+   "closed": [
+    1.0,
+    1.0,
+    0.76,
+    1.0
+   ]
+  },
+  {
+   "share": 0.1,
+   "hub_stud_kN": 1772.2,
+   "hub_edges": [
+    666.2,
+    658.3,
+    659.3,
+    665.2
+   ],
+   "blade_stud_kN": 979.6,
+   "blade_edges": [
+    664.2,
+    665.9,
+    656.4,
+    673.7
+   ],
+   "lip_MPa": 174.3,
+   "nose_MPa": 156.2,
+   "iron_MPa": 68.2,
+   "plate_MPa": 198.2,
+   "tilt_outer": -0.54,
+   "tilt_inner": 0.04,
+   "tilt_pad": -0.65,
+   "roller_peak_over_mean": 1.2,
+   "roller_line_load": 1798.0,
+   "closed": [
+    1.0,
+    1.0,
+    0.76,
+    1.0
+   ]
+  },
+  {
+   "share": 0.2,
+   "hub_stud_kN": 1773.6,
+   "hub_edges": [
+    666.9,
+    658.7,
+    660.8,
+    664.8
+   ],
+   "blade_stud_kN": 984.4,
+   "blade_edges": [
+    665.3,
+    671.3,
+    658.5,
+    678.0
+   ],
+   "lip_MPa": 161.5,
+   "nose_MPa": 115.3,
+   "iron_MPa": 66.8,
+   "plate_MPa": 178.4,
+   "tilt_outer": -0.9,
+   "tilt_inner": -0.27,
+   "tilt_pad": -0.93,
+   "roller_peak_over_mean": 1.18,
+   "roller_line_load": 2104.0,
+   "closed": [
+    1.0,
+    1.0,
+    0.76,
+    1.0
+   ]
+  },
+  {
+   "share": 0.3,
+   "hub_stud_kN": 1776.0,
+   "hub_edges": [
+    667.5,
+    659.9,
+    662.6,
+    664.7
+   ],
+   "blade_stud_kN": 989.1,
+   "blade_edges": [
+    666.4,
+    676.6,
+    660.7,
+    682.3
+   ],
+   "lip_MPa": 145.5,
+   "nose_MPa": 82.1,
+   "iron_MPa": 65.5,
+   "plate_MPa": 158.7,
+   "tilt_outer": -1.3,
+   "tilt_inner": -0.57,
+   "tilt_pad": -1.2,
+   "roller_peak_over_mean": 1.16,
+   "roller_line_load": 2484.0,
+   "closed": [
+    1.0,
+    0.76,
+    0.81,
+    1.0
+   ]
+  },
+  {
+   "share": 0.4,
+   "hub_stud_kN": 1783.4,
+   "hub_edges": [
+    667.9,
+    664.9,
+    666.7,
+    666.2
+   ],
+   "blade_stud_kN": 993.8,
+   "blade_edges": [
+    667.4,
+    682.0,
+    662.9,
+    686.5
+   ],
+   "lip_MPa": 124.7,
+   "nose_MPa": 121.2,
+   "iron_MPa": 65.4,
+   "plate_MPa": 139.1,
+   "tilt_outer": -1.85,
+   "tilt_inner": -0.89,
+   "tilt_pad": -1.43,
+   "roller_peak_over_mean": 1.16,
+   "roller_line_load": 3227.0,
+   "closed": [
+    1.0,
+    0.72,
+    0.9,
+    1.0
+   ]
+  },
+  {
+   "share": 0.5,
+   "hub_stud_kN": 1791.4,
+   "hub_edges": [
+    668.4,
+    670.5,
+    671.0,
+    667.9
+   ],
+   "blade_stud_kN": 998.6,
+   "blade_edges": [
+    668.5,
+    687.4,
+    665.0,
+    690.8
+   ],
+   "lip_MPa": 155.7,
+   "nose_MPa": 165.7,
+   "iron_MPa": 78.7,
+   "plate_MPa": 119.5,
+   "tilt_outer": -2.41,
+   "tilt_inner": -1.22,
+   "tilt_pad": -1.66,
+   "roller_peak_over_mean": 1.16,
+   "roller_line_load": 4052.0,
+   "closed": [
+    1.0,
+    0.69,
+    0.95,
+    1.0
+   ]
+  },
+  {
+   "share": 0.6,
+   "hub_stud_kN": 1799.5,
+   "hub_edges": [
+    668.8,
+    676.1,
+    675.4,
+    669.6
+   ],
+   "blade_stud_kN": 1003.3,
+   "blade_edges": [
+    669.5,
+    692.7,
+    667.1,
+    695.1
+   ],
+   "lip_MPa": 187.2,
+   "nose_MPa": 212.8,
+   "iron_MPa": 93.4,
+   "plate_MPa": 100.2,
+   "tilt_outer": -2.98,
+   "tilt_inner": -1.55,
+   "tilt_pad": -1.88,
+   "roller_peak_over_mean": 1.17,
+   "roller_line_load": 4902.0,
+   "closed": [
+    1.0,
+    0.69,
+    0.95,
+    1.0
+   ]
+  },
+  {
+   "share": 0.7,
+   "hub_stud_kN": 1807.6,
+   "hub_edges": [
+    669.2,
+    681.8,
+    679.7,
+    671.3
+   ],
+   "blade_stud_kN": 1008.0,
+   "blade_edges": [
+    670.6,
+    698.1,
+    669.3,
+    699.4
+   ],
+   "lip_MPa": 225.5,
+   "nose_MPa": 260.0,
+   "iron_MPa": 108.1,
+   "plate_MPa": 97.0,
+   "tilt_outer": -3.55,
+   "tilt_inner": -1.88,
+   "tilt_pad": -2.1,
+   "roller_peak_over_mean": 1.18,
+   "roller_line_load": 5773.0,
+   "closed": [
+    1.0,
+    0.64,
+    0.95,
+    1.0
+   ]
+  },
+  {
+   "share": 0.8,
+   "hub_stud_kN": 1815.8,
+   "hub_edges": [
+    669.5,
+    687.6,
+    684.0,
+    673.1
+   ],
+   "blade_stud_kN": 1012.8,
+   "blade_edges": [
+    671.6,
+    703.5,
+    671.4,
+    703.7
+   ],
+   "lip_MPa": 263.7,
+   "nose_MPa": 307.3,
+   "iron_MPa": 122.8,
+   "plate_MPa": 94.1,
+   "tilt_outer": -4.12,
+   "tilt_inner": -2.21,
+   "tilt_pad": -2.32,
+   "roller_peak_over_mean": 1.19,
+   "roller_line_load": 6648.0,
+   "closed": [
+    1.0,
+    0.62,
+    0.95,
+    1.0
+   ]
+  },
+  {
+   "share": 0.9,
+   "hub_stud_kN": 1824.1,
+   "hub_edges": [
+    669.7,
+    693.6,
+    688.2,
+    675.1
+   ],
+   "blade_stud_kN": 1017.5,
+   "blade_edges": [
+    672.6,
+    708.9,
+    673.6,
+    708.0
+   ],
+   "lip_MPa": 302.0,
+   "nose_MPa": 360.4,
+   "iron_MPa": 137.4,
+   "plate_MPa": 91.4,
+   "tilt_outer": -4.7,
+   "tilt_inner": -2.54,
+   "tilt_pad": -2.54,
+   "roller_peak_over_mean": 1.2,
+   "roller_line_load": 7536.0,
+   "closed": [
+    1.0,
+    0.6,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "share": 1,
+   "hub_stud_kN": 1832.8,
+   "hub_edges": [
+    669.7,
+    700.1,
+    692.5,
+    677.4
+   ],
+   "blade_stud_kN": 1022.2,
+   "blade_edges": [
+    673.6,
+    714.3,
+    675.7,
+    712.3
+   ],
+   "lip_MPa": 340.3,
+   "nose_MPa": 413.5,
+   "iron_MPa": 152.0,
+   "plate_MPa": 93.1,
+   "tilt_outer": -5.27,
+   "tilt_inner": -2.87,
+   "tilt_pad": -2.75,
+   "roller_peak_over_mean": 1.21,
+   "roller_line_load": 8446.0,
+   "closed": [
+    0.9,
+    0.55,
+    1.0,
+    0.92
+   ]
+  }
+ ]
+}

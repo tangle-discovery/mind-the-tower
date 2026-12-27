@@ -1,0 +1,3579 @@
+{
+ "note": "The true build order of the whole turbine. Made by cad/support/build_order.py from the three designers; it writes nothing when the order does not hold. Every hour says where it comes from; read assumed as assumed. parts: what comes in at the step, null means all of them.",
+ "scale": 1,
+ "phases": [
+  {
+   "phase": "steel yard",
+   "steps": 14,
+   "work_h": 2633.7
+  },
+  {
+   "phase": "blade works",
+   "steps": 4,
+   "work_h": 202
+  },
+  {
+   "phase": "hub hall",
+   "steps": 3,
+   "work_h": 166
+  },
+  {
+   "phase": "nacelle hall",
+   "steps": 25,
+   "work_h": 776.0
+  },
+  {
+   "phase": "quay",
+   "steps": 6,
+   "work_h": 104
+  },
+  {
+   "phase": "sea",
+   "steps": 27,
+   "work_h": 327.7
+  },
+  {
+   "phase": "first year",
+   "steps": 2,
+   "work_h": 41.8
+  }
+ ],
+ "longest_path": [
+  "y_pile_cans",
+  "y_pile_shoe",
+  "y_pile_joined",
+  "y_grind",
+  "y_pile_flange",
+  "q_load_foundation",
+  "position_1",
+  "pile_upend",
+  "pile_drive",
+  "flange_survey",
+  "tp_set",
+  "tp_bolt",
+  "cable_pull",
+  "position_2",
+  "tower_lower",
+  "tower_base_bolt",
+  "tower_upper",
+  "tower_mid_bolt",
+  "nacelle",
+  "yaw_bolt",
+  "damper_free",
+  "blade_1",
+  "turn_1",
+  "blade_2",
+  "turn_2",
+  "blade_3",
+  "finish",
+  "commission"
+ ],
+ "turbine_ship_hours_no_weather": 57.6,
+ "weather": {
+  "claim": "Real 15 MW farms took about six days a turbine, weather and port calls included",
+  "source": "knowledge/build-at-sea.md, computed from published report dates"
+ },
+ "blade_bolts": "The crane may let go when every second stud, 78 of 156, has its full pull. The level blade and a gust of 15 m/s bend the root with 21 MN m; 25 studs spread round the ring would just keep the joint shut with a load factor of 1.35 and a tenth of the pull lost, so 78 have 3.1 times that. Studs stand 103 mm apart: a catalogue M48 tensioner, 142 mm wide, needs 99 mm beside a bare stud and 118 beside a nut. So the first round is done with nuts on every second stud only, and the second round needs a tool of at most 111 mm, which has to be made for it.",
+ "steps": [
+  {
+   "id": "y_pile_cans",
+   "phase": "steel yard",
+   "what": "Cut, roll and seam 26 pile cans of 70 to 87 mm plate, two half shells each",
+   "parts": {
+    "pile_shell": null
+   },
+   "waits_for": [],
+   "duration_h": {
+    "value": 208.0,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "rolling hall",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 79.4,
+    "kind": "computed",
+    "source": "parts lists"
+   },
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "rollers and welders, two shifts, assumed",
+   "tools": [
+    "four roll bender",
+    "submerged arc machines inside and out",
+    "ultrasonic scanner"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Roll a plate past its curve and it has to go back through the press: at 87 mm there is no bending it back by hand.",
+   "how_it_feels": "The plate is 87 mm thick, about the width of a palm, and one can of it weighs 79 t.",
+   "who_says": "cad/support/layout.py; drawing S-104",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "y_pile_shoe",
+   "phase": "steel yard",
+   "what": "Weld in the thick first ring at the foot, 130 mm, all of the extra on the inside",
+   "parts": {
+    "driving_shoe": null
+   },
+   "waits_for": [
+    "y_pile_cans"
+   ],
+   "duration_h": {
+    "value": 60,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "rolling hall",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 31.1,
+    "kind": "computed",
+    "source": "parts lists"
+   },
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "welders",
+   "tools": [
+    "preheat mats",
+    "submerged arc machine"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "No bevel on the edge: a bevel steers the wall inwards in hard sand, and a small dent then grows with every metre.",
+   "how_it_feels": null,
+   "who_says": "analysis/support/pile_foot.py; Randolph, IPA Newsletter 3(1), 2018",
+   "earliest_start_h": 208.0
+  },
+  {
+   "id": "y_pile_joined",
+   "phase": "steel yard",
+   "what": "Join the cans on turning rolls: 25 ring welds of 31 m each",
+   "parts": {},
+   "waits_for": [
+    "y_pile_shoe"
+   ],
+   "duration_h": {
+    "value": 500,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "long hall",
+   "crane": "none, the rolls carry it",
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "welders",
+   "tools": [
+    "turning rolls",
+    "offset gauge",
+    "submerged arc machines"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Edges that miss each other by more than 3 mm bend the wall at every wave for 25 years.",
+   "how_it_feels": null,
+   "who_says": "DNVGL-RP-C203 eq. 3.3.5; analysis/support/fatigue.py",
+   "earliest_start_h": 268.0
+  },
+  {
+   "id": "y_grind",
+   "phase": "steel yard",
+   "what": "Grind 31 ring welds flush, inside and outside, and test each for cracks",
+   "parts": {},
+   "waits_for": [
+    "y_pile_joined"
+   ],
+   "duration_h": {
+    "value": 121.74,
+    "kind": "assumed",
+    "source": "2 m of weld an hour for one grinder, eight grinders; no source on file, a timed trial would settle it"
+   },
+   "where": "long hall",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "eight grinders, assumed",
+   "tools": [
+    "belt grinders to grit 40 to 60, then finer",
+    "magnetic particle test",
+    "ultrasonic scanner"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Leave the weld caps on and the worst of these welds uses 2.8 lives in 25 years, factor 3 and hammering counted. A score mark across the finished weld is a new place for a crack to start.",
+   "how_it_feels": "1.9 km of weld under machines held by hand.",
+   "who_says": "DNVGL-RP-C203 section 7.3 and table A-5; analysis/support/fatigue.py",
+   "earliest_start_h": 768.0
+  },
+  {
+   "id": "y_pile_flange",
+   "phase": "steel yard",
+   "what": "Weld on the pile flange, measure it, machine it if it is out of true",
+   "parts": {
+    "F0_pile_tp_ring_below": null,
+    "pile_paint": null
+   },
+   "waits_for": [
+    "y_grind"
+   ],
+   "duration_h": {
+    "value": 60,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "long hall",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 17.7,
+    "kind": "computed",
+    "source": "parts lists"
+   },
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "welders, surveyor",
+   "tools": [
+    "laser flatness gauge",
+    "mobile milling machine"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "More than 0.7 mm of wave in a metre of ring and the joint needs shims at sea.",
+   "how_it_feels": "That is the thickness of a bank card. The eye does not see it in a ring 10 m across; a laser does.",
+   "who_says": "drawing S-101; IEC 61400-6 AMD1, final draft 2025, clause 6.7",
+   "earliest_start_h": 889.74
+  },
+  {
+   "id": "y_tp",
+   "phase": "steel yard",
+   "what": "Build the transition piece: shell, two flanges, skirt",
+   "parts": {
+    "tp_shell": null,
+    "tp_skirt": null,
+    "F0_pile_tp_ring_above": null,
+    "F1_tower_base_ring_below": null
+   },
+   "waits_for": [],
+   "duration_h": {
+    "value": 300,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "steel yard",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 226.7,
+    "kind": "computed",
+    "source": "parts lists"
+   },
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "welders",
+   "tools": [
+    "jig",
+    "laser flatness gauge"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Weld the skirt before the flange is measured and the ring moves again.",
+   "how_it_feels": null,
+   "who_says": "our own reasoning",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "y_tp_outfit",
+   "phase": "steel yard",
+   "what": "Fit out the transition piece: decks, railings, boat landing, ladder, crane, anodes, paint",
+   "parts": {
+    "external_platform": null,
+    "external_railing": null,
+    "door_stairs": null,
+    "platform_crane": null,
+    "boat_landing": null,
+    "boat_ladder": null,
+    "anodes": null,
+    "anode_cage": null,
+    "platform_airtight": null,
+    "tp_paint": null
+   },
+   "waits_for": [
+    "y_tp"
+   ],
+   "duration_h": {
+    "value": 200,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "steel yard",
+   "crane": "yard crane",
+   "lift": null,
+   "limits": {
+    "wind_m_s": 12,
+    "Hs_m": null,
+    "kind": "assumed",
+    "source": "the crane driver decides; the maker of the quay crane would settle it"
+   },
+   "crew": "fitters, painters",
+   "tools": [
+    "airless spray",
+    "torque wrenches"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Every bracket welded on after painting is a rust spot in the splash zone, where nobody can repaint for 25 years.",
+   "how_it_feels": "The platform is a grating. The yard floor is visible between your boots; later it will be the sea.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 300
+  },
+  {
+   "id": "y_tower_1",
+   "phase": "steel yard",
+   "what": "Build tower section 1: 8 cans, 52 to 56 mm, 26 m long",
+   "parts": {
+    "tower_section_1": null,
+    "F1_tower_base_ring_above": null,
+    "F2_section_ring_below": null,
+    "door_frame": null
+   },
+   "waits_for": [],
+   "duration_h": {
+    "value": 188,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "tower works",
+   "crane": "hall cranes",
+   "lift": {
+    "mass_t": 361.8,
+    "kind": "computed",
+    "source": "parts lists"
+   },
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "rollers, welders",
+   "tools": [
+    "roll bender",
+    "turning rolls",
+    "laser flatness gauge"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Cut the door before the neighbouring cans are on and the shell springs out of round.",
+   "how_it_feels": null,
+   "who_says": "our own reasoning",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "y_tower_2",
+   "phase": "steel yard",
+   "what": "Build tower section 2: 8 cans, 46 to 48 mm, 26 m long",
+   "parts": {
+    "tower_section_2": null,
+    "F2_section_ring_above": null,
+    "F3_section_ring_below": null
+   },
+   "waits_for": [],
+   "duration_h": {
+    "value": 188,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "tower works",
+   "crane": "hall cranes",
+   "lift": {
+    "mass_t": 295.7,
+    "kind": "computed",
+    "source": "parts lists"
+   },
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "rollers, welders",
+   "tools": [
+    "roll bender",
+    "turning rolls",
+    "laser flatness gauge"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Each flange is welded with the ring held flat. Let it cool too fast on one side and it dishes.",
+   "how_it_feels": null,
+   "who_says": "our own reasoning",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "y_tower_3",
+   "phase": "steel yard",
+   "what": "Build tower section 3: 12 cans, 42 to 44 mm, 39 m long",
+   "parts": {
+    "tower_section_3": null,
+    "F3_section_ring_above": null,
+    "F4_section_ring_below": null
+   },
+   "waits_for": [],
+   "duration_h": {
+    "value": 252,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "tower works",
+   "crane": "hall cranes",
+   "lift": {
+    "mass_t": 353.5,
+    "kind": "computed",
+    "source": "parts lists"
+   },
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "rollers, welders",
+   "tools": [
+    "roll bender",
+    "turning rolls",
+    "laser flatness gauge"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Each flange is welded with the ring held flat. Let it cool too fast on one side and it dishes.",
+   "how_it_feels": null,
+   "who_says": "our own reasoning",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "y_tower_4",
+   "phase": "steel yard",
+   "what": "Build tower section 4: 12 cans, 36 to 39 mm, 38 m long",
+   "parts": {
+    "tower_section_4": null,
+    "F4_section_ring_above": null,
+    "F5_tower_top_ring_below": null
+   },
+   "waits_for": [],
+   "duration_h": {
+    "value": 252,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "tower works",
+   "crane": "hall cranes",
+   "lift": {
+    "mass_t": 263.5,
+    "kind": "computed",
+    "source": "parts lists"
+   },
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "rollers, welders",
+   "tools": [
+    "roll bender",
+    "turning rolls",
+    "laser flatness gauge"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Each flange is welded with the ring held flat. Let it cool too fast on one side and it dishes.",
+   "how_it_feels": null,
+   "who_says": "our own reasoning",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "y_tower_paint",
+   "phase": "steel yard",
+   "what": "Blast, zinc and paint all four sections inside and out",
+   "parts": {
+    "tower_paint": null
+   },
+   "waits_for": [
+    "y_tower_1",
+    "y_tower_2",
+    "y_tower_3",
+    "y_tower_4"
+   ],
+   "duration_h": {
+    "value": 160,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "paint hall",
+   "crane": "floor rollers",
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "steel at least 3 degrees above the dew point, assumed"
+   },
+   "crew": "painters",
+   "tools": [
+    "blast room",
+    "airless spray",
+    "paint thickness gauge"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Paint under the washers thicker than 98 um settles later and the bolts lose their pull. The flange faces get metal spray only.",
+   "how_it_feels": null,
+   "who_says": "IEC 61400-6 AMD1, final draft 2025, clause 6.7, settlement; rules.json 16.4",
+   "earliest_start_h": 252
+  },
+  {
+   "id": "y_tower_outfit",
+   "phase": "steel yard",
+   "what": "Fit out: ladder, lift, cables, switchgear, platforms, door",
+   "parts": {
+    "ladder": null,
+    "service_lift": null,
+    "cables": null,
+    "switchgear": null,
+    "door_leaf": null,
+    "platform_door": null,
+    "platform_F2_section": null,
+    "platform_F3_section": null,
+    "platform_F4_section": null,
+    "platform_F5_tower_top": null
+   },
+   "waits_for": [
+    "y_tower_paint"
+   ],
+   "duration_h": {
+    "value": 120,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "tower works",
+   "crane": "forklift",
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "fitters, electricians",
+   "tools": [
+    "torque wrenches",
+    "cable cleats"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Brackets are held by welded studs, never by a welded plate: each plate is a place where the shell can crack.",
+   "how_it_feels": "A lying tower is a tunnel 7 to 10 m high, and the ladder runs along its wall.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 412
+  },
+  {
+   "id": "y_damper",
+   "phase": "steel yard",
+   "what": "Hang the 35 t sway damper in the top section and tie the block to its ring",
+   "parts": {
+    "sway_damper_block": null,
+    "sway_damper_rod": null,
+    "sway_damper_friction": null,
+    "sway_damper_stop_ring": null,
+    "sway_damper_buffer": null
+   },
+   "waits_for": [
+    "y_tower_outfit"
+   ],
+   "duration_h": {
+    "value": 24,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "tower works",
+   "crane": "hall crane through the open end",
+   "lift": {
+    "mass_t": 35.3,
+    "kind": "computed",
+    "source": "parts lists"
+   },
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "fitters",
+   "tools": [
+    "four tie rods",
+    "oil dampers",
+    "16 polyurethane buffers"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Tie it with rods, not with straps. It must not move until the nacelle is bolted on, and a strap in the sun lets go a little every day.",
+   "how_it_feels": "The block is 1.6 m across and hangs in the middle of the tower where the light used to come down.",
+   "who_says": "analysis/support/damper.py",
+   "earliest_start_h": 532
+  },
+  {
+   "id": "b_skins",
+   "phase": "blade works",
+   "what": "Lay glass skins, core and carbon caps in both half moulds, draw the resin in under vacuum, three blades",
+   "parts": {
+    "blade_skin": null,
+    "blade_core": null,
+    "blade_spar_cap": null,
+    "blade_edges": null,
+    "root_insert": null
+   },
+   "waits_for": [],
+   "duration_h": {
+    "value": 96,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "blade works",
+   "crane": "gantry",
+   "lift": {
+    "mass_t": 68.3,
+    "kind": "computed",
+    "source": "parts lists"
+   },
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "mould crew",
+   "tools": [
+    "two half moulds 117 m long",
+    "vacuum pumps",
+    "heated moulds"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "A wrinkle in a carbon cap is invisible from outside and takes a large part of its strength. Every cap is scanned.",
+   "how_it_feels": null,
+   "who_says": "written by the tower designer from cad/rotor/parts.csv; the rotor designer has no file of steps yet",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "b_close",
+   "phase": "blade works",
+   "what": "Set the two webs, glue the halves together",
+   "parts": {
+    "blade_web": null,
+    "blade_bond": null
+   },
+   "waits_for": [
+    "b_skins"
+   ],
+   "duration_h": {
+    "value": 30,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "blade works",
+   "crane": "gantry",
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "mould crew",
+   "tools": [
+    "glue machine",
+    "closing frame"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The closing glue line cannot be seen. Glue missing over a few metres is found by ultrasound or by the first storm.",
+   "how_it_feels": null,
+   "who_says": "written by the tower designer from cad/rotor/parts.csv; the rotor designer has no file of steps yet",
+   "earliest_start_h": 96
+  },
+  {
+   "id": "b_finish",
+   "phase": "blade works",
+   "what": "Trim, coat, leading edge shell, lightning receptors, drain, fins",
+   "parts": {
+    "blade_le_shell": null,
+    "blade_receptor": null,
+    "blade_down_conductor": null,
+    "cap_bonding_strap": null,
+    "blade_walkway": null,
+    "blade_vortex_generators": null,
+    "blade_drain": null
+   },
+   "waits_for": [
+    "b_close"
+   ],
+   "duration_h": {
+    "value": 60,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "blade works",
+   "crane": "two trolleys",
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "finishers",
+   "tools": [
+    "resistance meter",
+    "balance scale"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Weigh all three: a set that is out of balance shakes the machine once a turn for 25 years.",
+   "how_it_feels": null,
+   "who_says": "written by the tower designer from cad/rotor/parts.csv; the rotor designer has no file of steps yet",
+   "earliest_start_h": 126
+  },
+  {
+   "id": "b_studs",
+   "phase": "blade works",
+   "what": "Screw 468 studs into the roots, 156 a blade",
+   "parts": {
+    "blade_stud": null
+   },
+   "waits_for": [
+    "b_finish"
+   ],
+   "duration_h": {
+    "value": 16,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "blade works",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "fitters 2",
+   "tools": [
+    "stud driver",
+    "depth gauge",
+    "protective caps"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "One stud 2 mm proud of the others and the blade will not seat at sea.",
+   "how_it_feels": "A stud weighs 10 kg. One blade's worth is 1.6 t, stud by stud.",
+   "who_says": "written by the tower designer from cad/rotor/parts.csv; the rotor designer has no file of steps yet",
+   "earliest_start_h": 186
+  },
+  {
+   "id": "r_hub",
+   "phase": "hub hall",
+   "what": "Set the machined hub casting on its shaft face and measure the three bearing seats",
+   "parts": {
+    "hub": null
+   },
+   "waits_for": [],
+   "duration_h": {
+    "value": 16,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "hub hall",
+   "crane": "hall crane 200 t",
+   "lift": {
+    "mass_t": 111.3,
+    "kind": "computed",
+    "source": "parts lists"
+   },
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "laser tracker"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "If a bearing seat is out of flat the rollers carry on a few spots only.",
+   "how_it_feels": "The hub is a room with three round openings, each about 5 m across.",
+   "who_says": "written by the tower designer from cad/rotor/parts.csv; the rotor designer has no file of steps yet",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "r_bearings",
+   "phase": "hub hall",
+   "what": "Bolt on three pitch bearings and the plates that close the blade roots",
+   "parts": {
+    "pitch_bearing_inner": null,
+    "pitch_bearing_outer_upper": null,
+    "pitch_bearing_outer_lower": null,
+    "pitch_roller_axial": null,
+    "pitch_roller_radial": null,
+    "pitch_cage": null,
+    "pitch_seal": null,
+    "hub_stud": null,
+    "pitch_bearing_nut_ring": null,
+    "stiffener_plate": null,
+    "blade_hatch": null
+   },
+   "waits_for": [
+    "r_hub"
+   ],
+   "duration_h": {
+    "value": 90,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "hub hall",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 11.2,
+    "kind": "computed",
+    "source": "parts lists"
+   },
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "hall crew 6, assumed",
+   "tools": [
+    "tensioners",
+    "feeler gauges"
+   ],
+   "bolts_to_tension": [
+    {
+     "joint": "pitch bearing to hub, three rings",
+     "count": 420,
+     "size": "M48",
+     "grade": "10.9",
+     "preload_kN": 975,
+     "tensioner_mm": 142,
+     "tools": 3,
+     "rounds": 2,
+     "hours": 14.0,
+     "kind": "computed",
+     "source": "2 rounds, 3 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them"
+    }
+   ],
+   "what_goes_wrong": "A ring that is pulled down unevenly runs heavy on one side. Turn it by hand after each round.",
+   "how_it_feels": null,
+   "who_says": "written by the tower designer from cad/rotor/parts.csv; the rotor designer has no file of steps yet",
+   "earliest_start_h": 16
+  },
+  {
+   "id": "r_drives",
+   "phase": "hub hall",
+   "what": "Fit pitch drives, cabinets, grease lines, wiring, rungs",
+   "parts": {
+    "pitch_drive_bracket": null,
+    "drive_bracket_bolt": null,
+    "pitch_gearbox": null,
+    "pitch_motor": null,
+    "pitch_pinion": null,
+    "hub_cabinet": null,
+    "grease_pump": null,
+    "grease_lines": null,
+    "hub_rungs": null,
+    "hub_cable_loom": null
+   },
+   "waits_for": [
+    "r_bearings"
+   ],
+   "duration_h": {
+    "value": 60,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "hub hall",
+   "crane": "hoist",
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "crew": "fitters, electricians",
+   "tools": [
+    "backlash gauge",
+    "grease pump"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Backlash set on the wrong tooth: find the high spot of the ring first.",
+   "how_it_feels": null,
+   "who_says": "written by the tower designer from cad/rotor/parts.csv; the rotor designer has no file of steps yet",
+   "earliest_start_h": 106
+  },
+  {
+   "id": "n_bed_measure",
+   "what": "Lay the bedplate on its yaw face and measure both machined faces",
+   "waits_for": [],
+   "duration_h": {
+    "value": 6,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "hall crane 200 t",
+   "lift": {
+    "mass_t": 166.6,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "laser tracker"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "If the two faces are not at 84 degrees to each other within 0.1 mm per metre the tilt of the whole rotor is wrong, and nothing later can correct it.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {
+    "bedplate": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 0
+  },
+  {
+   "id": "n_nose",
+   "what": "Stand the nose on its big flange, bearing seats up, and clean the seats",
+   "waits_for": [],
+   "duration_h": {
+    "value": 4,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 43.1,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "climate tent at 20 C"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "A chip under a ring that weighs 4 t is found again as a noise at sea.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {
+    "nose": null,
+    "oil_feed": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 0
+  },
+  {
+   "id": "n_rear_seal",
+   "what": "Drop the rear seal carrier over the nose, down to the flange",
+   "waits_for": [
+    "n_nose"
+   ],
+   "duration_h": {
+    "value": 2,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 2.0,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "rope sling with cloth"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Forget it here and the rear bearing has to come off again: the carrier cannot pass the ring once the ring is on.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {
+    "rear_retainer": null,
+    "rear_seal_1": null,
+    "rear_seal_2": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 4
+  },
+  {
+   "id": "n_cups",
+   "what": "Heat the shaft 62 K above the outer rings and drop both rings in, one from each end",
+   "waits_for": [],
+   "duration_h": {
+    "value": 16,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "hall crane with three point lift",
+   "lift": {
+    "mass_t": 7.7,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "heating mats",
+    "thermometers",
+    "two hook turning gear for the second end"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The fit is 1.88 to 2.319 mm tight. If a ring stops half way it stays there: practise with a gauge ring first.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {
+    "main_shaft": null,
+    "mb1_cup": null,
+    "mb2_cup": null,
+    "front_retainer": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 0
+  },
+  {
+   "id": "n_bearing_rear",
+   "what": "Warm the rear inner ring, slide it on the nose and lay in 61 rollers with their cage pieces",
+   "waits_for": [
+    "n_rear_seal"
+   ],
+   "duration_h": {
+    "value": 10,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 12.5,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "induction heater",
+    "roller lifter",
+    "band round the row"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Every roller weighs 78 kg. The big end must touch the guide rib or it will skew.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {
+    "mb2_cone": null,
+    "mb2_roller": null,
+    "mb2_cage": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 6
+  },
+  {
+   "id": "n_shaft_over",
+   "what": "Lower the shaft with its outer rings over the nose, hub flange up",
+   "waits_for": [
+    "n_bearing_rear",
+    "n_cups"
+   ],
+   "duration_h": {
+    "value": 8,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "hall crane 60 t, 0.1 m a minute",
+   "lift": {
+    "mass_t": 56.0,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "three guide rods"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The rollers of the rear row meet the outer ring blind. Touch, stop, turn the shaft by hand, lower again.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {
+    "rear_retainer_screws": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 16
+  },
+  {
+   "id": "n_bearing_front",
+   "what": "Lay in the front rollers, press on the front inner ring, measure the gap and grind the spacer to it",
+   "waits_for": [
+    "n_shaft_over"
+   ],
+   "duration_h": {
+    "value": 24,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 12.5,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "depth gauge",
+    "surface grinder"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "This one length sets the preload for 25 years. 0.05 mm too long and the rows run loose in the gust.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {
+    "cone_spacer": null,
+    "mb1_roller": null,
+    "mb1_cage": null,
+    "mb1_cone": null,
+    "oil_jets": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 24
+  },
+  {
+   "id": "n_clamp",
+   "what": "Tension the clamp ring while the shaft turns, then close the front seal",
+   "waits_for": [
+    "n_bearing_front"
+   ],
+   "duration_h": {
+    "value": 6,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 3.2,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "tensioner M48",
+    "turning motor",
+    "torque meter"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Turn it or the rollers do not seat. Check the friction: about 82 kNm warm by our sum. This is the last time anybody can feel the bearing alone.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {
+    "clamp_ring": null,
+    "clamp_studs": null,
+    "front_seal_1": null,
+    "front_seal_2": null,
+    "front_cover": null,
+    "front_cover_screws": null,
+    "inspection_plug": null,
+    "bearing_sensors": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 48
+  },
+  {
+   "id": "n_turn_over",
+   "what": "Turn the bearing unit upside down and stand it on its hub flange in the pit",
+   "waits_for": [
+    "n_clamp"
+   ],
+   "duration_h": {
+    "value": 8,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "two hooks, 120 t each",
+   "lift": {
+    "mass_t": 133.3,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "turning frame bolted to the nose flange",
+    "locks between shaft and nose",
+    "stand with 24 studs in the hub bolt holes",
+    "pit about 3 m deep, assumed, so that people can reach the hub end from below"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Lock shaft and nose together first. During the turn the preload carries the weight sideways; a jerk of the crane lands on a few rollers.",
+   "who_says": "our own reasoning, the shaft flange is wider than stator and rotor bores (faults.md F23), so both must come from the nose end",
+   "phase": "nacelle hall",
+   "parts": {},
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 54
+  },
+  {
+   "id": "n_rotor",
+   "what": "Weld the rotor drum, relieve it, turn the bore round, screw in the keys",
+   "waits_for": [],
+   "duration_h": {
+    "value": 200,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 111.7,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "welders and turners 6, assumed",
+   "tools": [
+    "vertical lathe 11 m"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Turn the bore after the heat treatment, never before.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {
+    "rotor_plate": null,
+    "rotor_rim": null,
+    "magnet_key": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 0
+  },
+  {
+   "id": "n_stator_ring",
+   "what": "Hang 20 stator segments on the stator frame, connect the four winding systems, test each for insulation",
+   "waits_for": [],
+   "duration_h": {
+    "value": 120,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "hall crane 200 t",
+   "lift": {
+    "mass_t": 166.2,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "winding crew 8, assumed",
+   "tools": [
+    "surge tester",
+    "partial discharge tester",
+    "laser tracker for roundness"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Outside must be round to 0.6 mm: every tenth of a millimetre here is taken from the air gap.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {
+    "stator_frame": null,
+    "stator_core": null,
+    "stator_core_bolts": null,
+    "stator_key": null,
+    "stator_key_screws": null,
+    "stator_pressure": null,
+    "stator_coil": null,
+    "coil_lashing": null,
+    "surge_ring_front": null,
+    "surge_ring_rear": null,
+    "slot_wedge": null,
+    "phase_ring_1": null,
+    "phase_ring_2": null,
+    "phase_ring_3": null,
+    "phase_ring_4": null,
+    "ring_cleat": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 0
+  },
+  {
+   "id": "n_rotor_on",
+   "what": "Lower the empty rotor drum, open end up, over the nose flange onto the back of the shaft flange, and bolt it",
+   "waits_for": [
+    "n_turn_over",
+    "n_rotor"
+   ],
+   "duration_h": {
+    "value": 12,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "hall crane 200 t",
+   "lift": {
+    "mass_t": 111.7,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "four guide rods in the bolt holes",
+    "soft slings"
+   ],
+   "bolts_to_tension": [
+    {
+     "joint": "generator rotor to shaft",
+     "size": "90 x M42 grade 10.9",
+     "preload_kN": 706,
+     "rounds": 2,
+     "kind": "computed",
+     "source": "analysis/nacelle/joints.py"
+    }
+   ],
+   "what_goes_wrong": "The bore clears the nose flange by about 300 mm all round and the drum swings on a long rope. Three people hold it with ropes, none stands under it.",
+   "who_says": "Siemens patent JP6242589B2, How to assemble a wind turbine generator vertically (2013): shaft upright, the outer rotor stands first, the stator is lowered into it along guide blocks, magnets go in after that",
+   "phase": "nacelle hall",
+   "parts": {
+    "rotor_bolts": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 200
+  },
+  {
+   "id": "n_stator_in",
+   "what": "Lower the stator into the drum until it sits on twelve dogs on the rim of the nose flange",
+   "waits_for": [
+    "n_rotor_on",
+    "n_stator_ring"
+   ],
+   "duration_h": {
+    "value": 16,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "hall crane 200 t, 0.1 m a minute",
+   "lift": {
+    "mass_t": 166.2,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "twenty 8 mm plastic strips hung in the gap",
+    "guide blocks on the stator frame",
+    "twelve steel dogs screwed into the nose flange rim, 136 kN each",
+    "laser tracker"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "10 mm of air on a ring ten metres across. Without magnets nothing pulls, so the strips are enough. With magnets already in, the drum would suck the stator in with about 407 kN and sideways with 290 kN for every millimetre off centre. That is why the magnets come later. The dogs stay in, backed off, once the bedplate carries the stator.",
+   "who_says": "Siemens patent JP6242589B2, How to assemble a wind turbine generator vertically (2013): shaft upright, the outer rotor stands first, the stator is lowered into it along guide blocks, magnets go in after that",
+   "phase": "nacelle hall",
+   "parts": {},
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 212
+  },
+  {
+   "id": "n_bed_on",
+   "what": "Turn the bedplate nose face down, lower it on nose and stator, set the stator off centre on purpose, tension both joints",
+   "waits_for": [
+    "n_stator_in",
+    "n_bed_measure"
+   ],
+   "duration_h": {
+    "value": 30,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "hall crane 200 t with a second hook to turn it",
+   "lift": {
+    "mass_t": 166.6,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "three long guide studs",
+    "tensioner M56",
+    "laser tracker",
+    "eccentric setting pins"
+   ],
+   "bolts_to_tension": [
+    {
+     "joint": "nose to bedplate",
+     "size": "144 x M56 grade 10.9",
+     "preload_kN": 1279,
+     "rounds": 2,
+     "kind": "computed",
+     "source": "analysis/nacelle/joints.py"
+    }
+   ],
+   "what_goes_wrong": "Tension inner and outer row in turn; one row alone tilts the flange and bends the wall. Then the stator joint: 72 studs. Set the stator towards the later underside by 1.43 mm at the front and 1.03 mm at the rear (analysis/nacelle/airgap/results.json), so that the gap is even once rotor and hub hang on the nose.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {
+    "nose_studs": null,
+    "nose_studs_outer": null,
+    "stator_studs": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 228
+  },
+  {
+   "id": "n_magnets",
+   "what": "Lower 200 magnet rows into the drum from above, north and south in turn, always two opposite each other",
+   "waits_for": [
+    "n_bed_on"
+   ],
+   "duration_h": {
+    "value": 50.0,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "two small hoists on a ring rail over the drum",
+   "lift": {
+    "mass_t": 0.1,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "magnet crew 4, no steel on them, assumed",
+   "tools": [
+    "guide rails into the keyways",
+    "plastic plate in the gap",
+    "screw jack for the last half metre",
+    "brass wedges",
+    "field meter",
+    "exclusion line 3 m"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "A row in its slot is pulled towards the stator with 67 kN, the weight of 7 t. One row alone bends the drum out of round; its twin on the other side cancels it. A wrong pole is felt at once: the row will not go in.",
+   "who_says": "Siemens patent JP6242589B2, How to assemble a wind turbine generator vertically (2013): shaft upright, the outer rotor stands first, the stator is lowered into it along guide blocks, magnets go in after that. patent US7750522B2, Slow-speed direct-drive generator (2007): magnets partitioned and put in piece by piece after rotor and stator are joined, along guide poles, with a Teflon plate in the gap",
+   "force": {
+    "pull_to_stator_per_row_kN": 67,
+    "push_needed_kN": 17,
+    "kind": "computed",
+    "source": "field pressure on one row of 128 x 2170 mm; push with friction 0.25, assumed"
+   },
+   "phase": "nacelle hall",
+   "parts": {
+    "magnet_row": null,
+    "magnet_carrier": null,
+    "magnet_hood": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 258
+  },
+  {
+   "id": "n_brake",
+   "what": "Close the open end: disc sectors, calipers, lock pins",
+   "waits_for": [
+    "n_magnets"
+   ],
+   "duration_h": {
+    "value": 12,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 8.1,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "torque wrench"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "From here the machine is a live generator: any turning makes voltage. Short the three phases of each system first.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {
+    "brake_disc": null,
+    "rotor_caliper": null,
+    "caliper_bracket": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 308.0
+  },
+  {
+   "id": "n_gap_upright",
+   "what": "Turn the rotor by its drive and measure the gap at 24 places, shaft still upright",
+   "waits_for": [
+    "n_brake"
+   ],
+   "duration_h": {
+    "value": 8,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": null,
+   "lift": null,
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "gap gauge through the wedge slots",
+    "turning gear"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Upright, gravity cannot hide anything: what is uneven now is a bad ring, not a sagging one. This is the last cheap moment to pull a segment.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {},
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 320.0
+  },
+  {
+   "id": "n_yaw_ring",
+   "what": "Bolt the yaw bearing and the brake disc on the stand that will carry the nacelle",
+   "waits_for": [],
+   "duration_h": {
+    "value": 24,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 33.7,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "stand as stiff as a tower top",
+    "dial gauge"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "A soft stand makes the ring wavy and the balls remember it.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {
+    "yaw_outer_ring": null,
+    "yaw_inner_ring": null,
+    "yaw_balls": null,
+    "yaw_disc": null,
+    "yaw_caliper": null,
+    "yaw_pads": null,
+    "yaw_caliper_block": null,
+    "yaw_caliper_screws": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 0
+  },
+  {
+   "id": "n_tilt",
+   "what": "Tip the whole stack through 84 degrees and set the bedplate down on the yaw bearing",
+   "waits_for": [
+    "n_gap_upright",
+    "n_yaw_ring"
+   ],
+   "duration_h": {
+    "value": 16,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "no crane: hinged cradle with two hydraulic cylinders",
+   "lift": {
+    "mass_t": 615.7,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "hinged cradle",
+    "two cylinders of 1510 kN each at the start of the turn",
+    "rotor locked to stator at the open end",
+    "three guide pins in the yaw ring"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The only heavy move of the build, and the only one in which the air gap carries a side load. Lock the drum to the stator before the first degree and count the strips out afterwards.",
+   "who_says": "our own reasoning; how makers turn a finished machine of this size is not on file",
+   "force": {
+    "cradle_push_kN": 3020,
+    "kind": "computed",
+    "source": "by hand: hinge at the edge of the drum, cylinders on the far edge, so half the weight at the start"
+   },
+   "phase": "nacelle hall",
+   "parts": {},
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 328.0
+  },
+  {
+   "id": "n_yaw_drives",
+   "what": "Tension the upper yaw studs, drop in drives and pinions, set the backlash",
+   "waits_for": [
+    "n_tilt"
+   ],
+   "duration_h": {
+    "value": 24,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 1.6,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "hydraulic tensioner",
+    "feeler gauges"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Set the backlash at the high spot of the gear, marked by the ring maker, or one drive will carry the load of ten.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {
+    "yaw_studs_upper": null,
+    "yaw_stud_sleeves": null,
+    "yaw_pinion": null,
+    "yaw_drive_ring": null,
+    "yaw_drive": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 344.0
+  },
+  {
+   "id": "n_gap_check",
+   "what": "Measure the gap again, lying down, front and rear",
+   "waits_for": [
+    "n_tilt"
+   ],
+   "duration_h": {
+    "value": 8,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": null,
+   "lift": null,
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "gap gauge through the wedge slots",
+    "turning gear"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Nominal 10.16 mm. Below 8 mm anywhere at rest, stand it up again: tolerances/nacelle/air_gap_stack.csv says why.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {},
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 344.0
+  },
+  {
+   "id": "n_rear_frame",
+   "what": "Bolt the rear frame, floor, converter, transformer and cooler",
+   "waits_for": [
+    "n_yaw_drives"
+   ],
+   "duration_h": {
+    "value": 60,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 30.6,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "electricians and fitters 8, assumed",
+   "tools": [
+    "hall crane"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The transformer is the last heavy piece behind the tower. Until it stands, the nacelle leans forward on its stand and the yaw bolts hold it.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {
+    "rear_frame": null,
+    "floor": null,
+    "floor_hatch": null,
+    "transformer": null,
+    "converter": null,
+    "control_cabinets": null,
+    "hydraulic_unit": null,
+    "roof_cooler": null,
+    "coolant_loop": null,
+    "stairs": null,
+    "slipring_pipe": null,
+    "slipring": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 368.0
+  },
+  {
+   "id": "n_oil",
+   "what": "Flush the oil loop, fill it, run the pump",
+   "waits_for": [
+    "n_rear_frame"
+   ],
+   "duration_h": {
+    "value": 24,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": null,
+   "lift": null,
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "flushing skid 10 micrometre",
+    "particle counter"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Most early bearing damage is dirt from the build. Flush until the counter agrees, not until the shift ends.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {
+    "oil_scavenge": null,
+    "oil_pool": null,
+    "oil_pool_front": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 428.0
+  },
+  {
+   "id": "n_cover",
+   "what": "Close the cover, helihoist deck, rails and lightning rods",
+   "waits_for": [
+    "n_rear_frame",
+    "n_gap_check"
+   ],
+   "duration_h": {
+    "value": 40,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 17.2,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "sealant"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Connect every lightning rod down to the yaw ring and measure it before the panels hide the cable.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {
+    "cover": null,
+    "cover_ribs": null,
+    "crane_rails": null,
+    "service_crane": null,
+    "helihoist_deck": null,
+    "helihoist_rails": null,
+    "lightning_rods": null
+   },
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 428.0
+  },
+  {
+   "id": "n_run",
+   "what": "Run it at full speed without load for a day, then with load if the hall has a grid",
+   "waits_for": [
+    "n_cover",
+    "n_oil"
+   ],
+   "duration_h": {
+    "value": 48,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "crane": null,
+   "lift": null,
+   "crew": "test crew 4, assumed",
+   "tools": [
+    "drive motor",
+    "thermometers in the winding and both bearing rows"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Not on file: no test of this machine exists.",
+   "who_says": "our own reasoning",
+   "phase": "nacelle hall",
+   "parts": {},
+   "where": "assembly hall",
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "does not apply",
+    "source": "under a roof"
+   },
+   "from_file": "cad/nacelle/build_steps.json",
+   "how_it_feels": null,
+   "earliest_start_h": 468.0
+  },
+  {
+   "id": "q_tower_low",
+   "phase": "quay",
+   "what": "Stand section 1 on the quay frame, set section 2 on it, tighten the joint",
+   "parts": {
+    "F2_section_stud": null,
+    "F2_section_nut": null,
+    "F2_section_washer": null
+   },
+   "waits_for": [
+    "y_tower_outfit"
+   ],
+   "duration_h": {
+    "value": 10,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "construction quay",
+   "crane": "crawler crane",
+   "lift": {
+    "mass_t": 690,
+    "hook_above_sea_m": 76.5,
+    "hook_above_deck_m": 58.5,
+    "radius_m": 35,
+    "kind": "computed",
+    "source": "analysis/support/lift.py"
+   },
+   "limits": {
+    "wind_m_s": 12,
+    "Hs_m": null,
+    "kind": "assumed",
+    "source": "the crane driver decides; the maker of the quay crane would settle it"
+   },
+   "crew": "tower crew 6, assumed",
+   "tools": [
+    "three guide studs",
+    "four hydraulic tensioners",
+    "ultrasonic length gauge"
+   ],
+   "bolts_to_tension": [
+    {
+     "joint": "F2_section",
+     "count": 196,
+     "size": "M64",
+     "grade": "10.9",
+     "preload_kN": 1873,
+     "tensioner_mm": 189,
+     "tools": 4,
+     "rounds": 2,
+     "hours": 4.9,
+     "kind": "computed",
+     "source": "2 rounds, 4 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them; two full rounds: IEC 61400-6 AMD1, final draft 2025, clause 6.7"
+    }
+   ],
+   "what_goes_wrong": "Measure the gap all round before the first pull. After it the bolts hide it and carry it for 25 years.",
+   "how_it_feels": "Bare and clamped at the foot the tower rocks in step with a wind of 29 m/s: rope on spoilers if it has to wait.",
+   "who_says": "analysis/support/lift.py; BVG Associates, Guide to an Offshore Wind Farm, 2019, tower sections are bolted together on land",
+   "earliest_start_h": 532
+  },
+  {
+   "id": "q_tower_up",
+   "phase": "quay",
+   "what": "Stand section 3 on the next frame, set section 4 on it, tighten the joint",
+   "parts": {
+    "F4_section_stud": null,
+    "F4_section_nut": null,
+    "F4_section_washer": null
+   },
+   "waits_for": [
+    "y_damper"
+   ],
+   "duration_h": {
+    "value": 10,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "construction quay",
+   "crane": "crawler crane",
+   "lift": {
+    "mass_t": 648,
+    "hook_above_sea_m": 153.9,
+    "hook_above_deck_m": 135.9,
+    "radius_m": 35,
+    "kind": "computed",
+    "source": "analysis/support/lift.py"
+   },
+   "limits": {
+    "wind_m_s": 12,
+    "Hs_m": null,
+    "kind": "assumed",
+    "source": "the crane driver decides; the maker of the quay crane would settle it"
+   },
+   "crew": "tower crew 6, assumed",
+   "tools": [
+    "three guide studs",
+    "four hydraulic tensioners",
+    "ultrasonic length gauge"
+   ],
+   "bolts_to_tension": [
+    {
+     "joint": "F4_section",
+     "count": 148,
+     "size": "M64",
+     "grade": "10.9",
+     "preload_kN": 1873,
+     "tensioner_mm": 189,
+     "tools": 4,
+     "rounds": 2,
+     "hours": 3.7,
+     "kind": "computed",
+     "source": "2 rounds, 4 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them; two full rounds: IEC 61400-6 AMD1, final draft 2025, clause 6.7"
+    }
+   ],
+   "what_goes_wrong": "The damper block travels tied. Check the four ties by hand from the platform before the section is stood up.",
+   "how_it_feels": null,
+   "who_says": "analysis/support/damper.py",
+   "earliest_start_h": 556
+  },
+  {
+   "id": "q_hub_on",
+   "phase": "quay",
+   "what": "Bolt the hub to the main shaft, 84 studs M64, nuts inside the hub",
+   "parts": {
+    "main_shaft_bolt": null
+   },
+   "waits_for": [
+    "r_drives",
+    "n_run"
+   ],
+   "duration_h": {
+    "value": 24,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "construction quay",
+   "crane": "two quay cranes",
+   "lift": {
+    "mass_t": 291.3,
+    "kind": "computed",
+    "source": "parts lists"
+   },
+   "limits": {
+    "wind_m_s": 12,
+    "Hs_m": null,
+    "kind": "assumed",
+    "source": "the crane driver decides; the maker of the quay crane would settle it"
+   },
+   "crew": "nacelle crew 6, assumed",
+   "tools": [
+    "hydraulic tensioners",
+    "guide studs"
+   ],
+   "bolts_to_tension": [
+    {
+     "joint": "hub to main shaft",
+     "count": 84,
+     "size": "M64",
+     "grade": "10.9",
+     "preload_kN": 1873,
+     "tensioner_mm": 189,
+     "tools": 2,
+     "rounds": 2,
+     "hours": 4.2,
+     "kind": "computed",
+     "source": "2 rounds, 2 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them",
+     "note": "both sides want the count lowered, faults.md F24"
+    }
+   ],
+   "what_goes_wrong": "The studs stand 157 mm apart and the tensioner for M64 that the flange check counts with needs 153 mm: one goes on after the other, never two side by side.",
+   "how_it_feels": "The nuts are inside the hub.",
+   "who_says": "cad/nacelle/interface.json, next_step; faults.md F24",
+   "earliest_start_h": 516.0
+  },
+  {
+   "id": "q_spinner",
+   "phase": "quay",
+   "what": "Close the front opening, put on the spinner",
+   "parts": {
+    "hub_front_cover": null,
+    "main_joint_cover_screws": null,
+    "spinner": null,
+    "spinner_collar": null
+   },
+   "waits_for": [
+    "q_hub_on"
+   ],
+   "duration_h": {
+    "value": 12,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "construction quay",
+   "crane": "quay crane",
+   "lift": null,
+   "limits": {
+    "wind_m_s": 12,
+    "Hs_m": null,
+    "kind": "assumed",
+    "source": "the crane driver decides; the maker of the quay crane would settle it"
+   },
+   "crew": "nacelle crew 4, assumed",
+   "tools": [
+    "torque wrenches"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Check every nut of the shaft joint again first: behind the spinner nobody sees them at sea.",
+   "how_it_feels": null,
+   "who_says": "our own reasoning",
+   "earliest_start_h": 540.0
+  },
+  {
+   "id": "q_load_foundation",
+   "phase": "quay",
+   "what": "Pile and transition piece go to the foundation ship",
+   "parts": {},
+   "waits_for": [
+    "y_pile_flange",
+    "y_tp_outfit"
+   ],
+   "duration_h": {
+    "value": 24,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "construction quay",
+   "crane": "ship's crane or float out with plugs",
+   "lift": {
+    "mass_t": 1621,
+    "hook_above_sea_m": 60.5,
+    "hook_above_deck_m": 42.5,
+    "radius_m": 35,
+    "kind": "computed",
+    "source": "analysis/support/lift.py"
+   },
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "not on file",
+    "source": "the marine warranty surveyor sets it"
+   },
+   "crew": "ship crew",
+   "tools": [
+    "self propelled trailers",
+    "saddles",
+    "sea fastening"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The pile weighs 1621 t. That is more than the 1600 t crane of the turbine ship: the foundation ship must be a bigger one.",
+   "how_it_feels": null,
+   "who_says": "analysis/support/lift.py; rules.json 19.2",
+   "earliest_start_h": 949.74
+  },
+  {
+   "id": "q_load_turbine",
+   "phase": "quay",
+   "what": "Tower halves upright, nacelle with hub, three blades in racks: on deck and lashed down",
+   "parts": {},
+   "waits_for": [
+    "q_tower_low",
+    "q_tower_up",
+    "q_spinner",
+    "b_studs"
+   ],
+   "duration_h": {
+    "value": 24,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "construction quay",
+   "crane": "ship's main crane",
+   "lift": {
+    "mass_t": 1087,
+    "hook_above_sea_m": 172.4,
+    "hook_above_deck_m": 154.4,
+    "radius_m": 35,
+    "kind": "computed",
+    "source": "analysis/support/lift.py"
+   },
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "not on file",
+    "source": "set by the ship"
+   },
+   "crew": "ship crew, turbine crew",
+   "tools": [
+    "deck frames",
+    "blade racks",
+    "accelerometers"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Shaking on deck must stay under about 0.5 g, or the maker takes no responsibility for the bearings.",
+   "how_it_feels": null,
+   "who_says": "BVG Associates, Guide to an Offshore Wind Farm, 2019, p. 97; knowledge/build-at-sea.md",
+   "earliest_start_h": 566
+  },
+  {
+   "id": "survey",
+   "phase": "sea",
+   "what": "Look for boulders and old bombs, test the seabed at each leg and at the pile",
+   "parts": {},
+   "waits_for": [],
+   "duration_h": {
+    "value": 24,
+    "kind": "assumed",
+    "source": "no source on file; a survey contractor would settle it"
+   },
+   "where": "survey ship",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "not on file",
+    "source": "not on file"
+   },
+   "crew": "surveyors",
+   "tools": [
+    "sonar",
+    "magnetometer",
+    "cone test"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "A stiff layer over a soft one lets a jack-up leg punch through. Shengping 001 was lost this way in July 2021. A boulder under the pile starts the dent that grows.",
+   "how_it_feels": null,
+   "who_says": "knowledge/build-at-sea.md, Processes 14(21) 3501; analysis/support/pile_foot.py",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "scour_filter",
+   "phase": "sea",
+   "what": "Drop the filter layer, 1017 t of small rock",
+   "parts": {
+    "scour_filter": null
+   },
+   "waits_for": [
+    "survey"
+   ],
+   "duration_h": {
+    "value": 8,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "rock ship with fall pipe",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "not on file",
+    "source": "not on file"
+   },
+   "crew": "ship crew",
+   "tools": [
+    "fall pipe",
+    "sonar"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Too coarse and the pile will not go through it; too fine and the tide takes it away before the pile is in.",
+   "how_it_feels": null,
+   "who_says": "our own reasoning",
+   "earliest_start_h": 24
+  },
+  {
+   "id": "position_1",
+   "phase": "sea",
+   "what": "Foundation ship takes position",
+   "parts": {},
+   "waits_for": [
+    "scour_filter",
+    "q_load_foundation"
+   ],
+   "duration_h": {
+    "value": 4,
+    "kind": "published",
+    "source": "BVG Associates, Guide to an Offshore Wind Farm, 2019, p. 81, jack-up"
+   },
+   "where": "foundation ship, floating or jack-up",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": 2.0,
+    "kind": "published",
+    "source": "Guachamin-Acero and others, Wind Energy, 2020, p. 13, leg setting in practice"
+   },
+   "crew": "ship crew",
+   "tools": [
+    "position keeping",
+    "leg preload"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Setting legs is worst near a 9 s wave, not in the highest wave.",
+   "how_it_feels": null,
+   "who_says": "Guachamin-Acero and others, Wind Energy, 2020",
+   "earliest_start_h": 973.74
+  },
+  {
+   "id": "pile_upend",
+   "phase": "sea",
+   "what": "Upend the pile and stand it in the gripper",
+   "parts": {},
+   "waits_for": [
+    "position_1"
+   ],
+   "duration_h": {
+    "value": 1,
+    "kind": "published",
+    "source": "BVG Associates, Guide to an Offshore Wind Farm, 2019, p. 81"
+   },
+   "where": "foundation ship, floating or jack-up",
+   "crane": "main crane and upending frame",
+   "lift": {
+    "mass_t": 1621,
+    "hook_above_sea_m": 60.5,
+    "hook_above_deck_m": 42.5,
+    "radius_m": 35,
+    "kind": "computed",
+    "source": "analysis/support/lift.py"
+   },
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "not on file",
+    "source": "not on file"
+   },
+   "crew": "deck crew 8, assumed",
+   "tools": [
+    "upending hinge",
+    "gripper",
+    "flange lifting tool"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The lifting tool grips the bolt flange. A dent there is a gap under the tower for 25 years.",
+   "how_it_feels": "80 m of steel tube stands up beside the deck. Nobody is under it or behind it.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 977.74
+  },
+  {
+   "id": "pile_drive",
+   "phase": "sea",
+   "what": "Drive the pile 45 m into the sand",
+   "parts": {},
+   "waits_for": [
+    "pile_upend"
+   ],
+   "duration_h": {
+    "value": 2.25,
+    "kind": "published",
+    "source": "ORBIT defaults, 20 m an hour; the BVG guide says 6 h with handling"
+   },
+   "where": "foundation ship, floating or jack-up",
+   "crane": "main crane holds the hammer",
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "not on file",
+    "source": "not on file"
+   },
+   "crew": "hammer crew",
+   "tools": [
+    "hydraulic hammer",
+    "bubble curtain",
+    "anvil on the bolt flange"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Hammering on the bolt flange takes 0.4 of the life of the weld below it. A dent at the foot grows as it goes down and nobody on deck would know: watch the blows for each metre, and look inside with a camera before the next step.",
+   "how_it_feels": "About 30 blows a minute: one every two seconds, for hours.",
+   "who_says": "rules.json 17.2, 17.3; analysis/support/pile_foot.py; Randolph 2018",
+   "earliest_start_h": 978.74
+  },
+  {
+   "id": "flange_survey",
+   "phase": "sea",
+   "what": "Clean, dry and measure the pile flange",
+   "parts": {},
+   "waits_for": [
+    "pile_drive"
+   ],
+   "duration_h": {
+    "value": 1,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "foundation ship, floating or jack-up",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "not on file",
+    "source": "not on file"
+   },
+   "crew": "bolting crew 4, assumed",
+   "tools": [
+    "laser flatness gauge",
+    "feeler gauges 0.05 to 3 mm",
+    "heat gun",
+    "shims in steps of 0.5 mm"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Shim any gap above 1.3 mm over 30 degrees, 2.1 over 60, 2.4 over 90 or 2.9 over 120, at most three plates high.",
+   "how_it_feels": "Blade after blade into the gap: goes, goes, sticks. The one that sticks is the number.",
+   "who_says": "analysis/support/flange.py; IEC 61400-6 AMD1, final draft 2025, clause 6.7",
+   "earliest_start_h": 980.99
+  },
+  {
+   "id": "tp_set",
+   "phase": "sea",
+   "what": "Set the transition piece on the pile flange",
+   "parts": {},
+   "waits_for": [
+    "flange_survey"
+   ],
+   "duration_h": {
+    "value": 2,
+    "kind": "published",
+    "source": "ORBIT, NREL/TP-5000-77081, 2020, Table 4, p. 21, release"
+   },
+   "where": "foundation ship, floating or jack-up",
+   "crane": "main crane",
+   "lift": {
+    "mass_t": 290,
+    "hook_above_sea_m": 29.5,
+    "hook_above_deck_m": 11.5,
+    "radius_m": 35,
+    "kind": "computed",
+    "source": "analysis/support/lift.py"
+   },
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "not on file",
+    "source": "not on file"
+   },
+   "crew": "bolting crew 6, assumed",
+   "tools": [
+    "three long guide studs",
+    "tag lines",
+    "gas meter"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The skirt hides the flange from outside: the only eyes on the joint are inside the pile, in air that has to be checked for gas first.",
+   "how_it_feels": null,
+   "who_says": "our own reasoning",
+   "earliest_start_h": 981.99
+  },
+  {
+   "id": "tp_bolt",
+   "phase": "sea",
+   "what": "Tension the pile to transition piece joint",
+   "parts": {
+    "F0_pile_tp_stud": null,
+    "F0_pile_tp_nut": null,
+    "F0_pile_tp_washer": null
+   },
+   "waits_for": [
+    "tp_set"
+   ],
+   "duration_h": {
+    "value": 4,
+    "kind": "published",
+    "source": "ORBIT, NREL/TP-5000-77081, 2020, Table 4, p. 21"
+   },
+   "where": "foundation ship, floating or jack-up",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "not on file",
+    "source": "not on file"
+   },
+   "crew": "bolting crew 6, assumed",
+   "tools": [
+    "four hydraulic tensioners",
+    "pump 1500 bar",
+    "dehumidifier"
+   ],
+   "bolts_to_tension": [
+    {
+     "joint": "F0_pile_tp",
+     "count": 156,
+     "size": "M80",
+     "grade": "10.9",
+     "preload_kN": 3041,
+     "tensioner_mm": 237,
+     "tools": 4,
+     "rounds": 2,
+     "hours": 3.9,
+     "kind": "computed",
+     "source": "2 rounds, 4 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them; two full rounds: IEC 61400-6 AMD1, final draft 2025, clause 6.7"
+    }
+   ],
+   "what_goes_wrong": "On one farm of this type about 5% of 4200 bolts had dropped below 70% of yield at the first check.",
+   "how_it_feels": "One stud with two nuts weighs 28 kg: two people, or a hoist.",
+   "who_says": "Vanden Haute and Pire, Results in Engineering 5, 2020",
+   "earliest_start_h": 983.99
+  },
+  {
+   "id": "cable_pull",
+   "phase": "sea",
+   "what": "Pull the array cables through the pile wall and hang them off on the airtight deck",
+   "parts": {
+    "internal_cables": null
+   },
+   "waits_for": [
+    "tp_bolt"
+   ],
+   "duration_h": {
+    "value": 12,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "cable ship",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "not on file",
+    "source": "not on file"
+   },
+   "crew": "cable crew",
+   "tools": [
+    "winch",
+    "pull-in head",
+    "cable protection sleeve"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The cable is bent at the hole in the wall. A protection sleeve that slides on the rock wears through.",
+   "how_it_feels": null,
+   "who_says": "not on file",
+   "earliest_start_h": 987.99
+  },
+  {
+   "id": "scour_armour",
+   "phase": "sea",
+   "what": "Drop the armour rock over filter and cable",
+   "parts": {
+    "scour_armour": null
+   },
+   "waits_for": [
+    "cable_pull"
+   ],
+   "duration_h": {
+    "value": 8,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "rock ship with fall pipe",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "not on file",
+    "source": "not on file"
+   },
+   "crew": "ship crew",
+   "tools": [
+    "fall pipe",
+    "sonar"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Leave it out and the first swing falls from 0.163 to 0.149 Hz with a hole 1.3 widths deep, and the damper in the tower top is tuned to the wrong beat.",
+   "how_it_feels": null,
+   "who_says": "analysis/support/frequency.py, waves.py",
+   "earliest_start_h": 999.99
+  },
+  {
+   "id": "position_2",
+   "phase": "sea",
+   "what": "Turbine ship arrives, jacks up and presses its legs in",
+   "parts": {},
+   "waits_for": [
+    "tp_bolt",
+    "cable_pull",
+    "q_load_turbine"
+   ],
+   "duration_h": {
+    "value": 3,
+    "kind": "published",
+    "source": "ORBIT, NREL/TP-5000-77081, 2020, Table 4: position 2, survey 1"
+   },
+   "where": "jack-up turbine ship",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": 2.0,
+    "kind": "published",
+    "source": "Guachamin-Acero and others, Wind Energy, 2020, p. 13"
+   },
+   "crew": "ship crew",
+   "tools": [
+    "leg preload"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "This is a load test of the seabed one leg at a time, before anything is lifted.",
+   "how_it_feels": null,
+   "who_says": "knowledge/build-at-sea.md",
+   "earliest_start_h": 999.99
+  },
+  {
+   "id": "tower_lower",
+   "phase": "sea",
+   "what": "Lift the lower half of the tower onto the transition piece",
+   "parts": {
+    "F1_tower_base_stud": null,
+    "F1_tower_base_nut": null,
+    "F1_tower_base_washer": null
+   },
+   "waits_for": [
+    "position_2"
+   ],
+   "duration_h": {
+    "value": 3.67,
+    "kind": "published",
+    "source": "ORBIT, NREL/TP-5000-77081, 2020: release 3 h plus hoist at 100 m an hour"
+   },
+   "where": "jack-up turbine ship",
+   "crane": "main crane",
+   "lift": {
+    "mass_t": 690,
+    "hook_above_sea_m": 76.5,
+    "hook_above_deck_m": 58.5,
+    "radius_m": 35,
+    "kind": "computed",
+    "source": "analysis/support/lift.py"
+   },
+   "limits": {
+    "wind_m_s": 15,
+    "Hs_m": null,
+    "kind": "published",
+    "source": "ORBIT, NREL/TP-5000-77081, 2020, example ship"
+   },
+   "crew": "tower crew 6, assumed",
+   "tools": [
+    "lifting brackets on the top flange",
+    "three guide studs",
+    "tag lines",
+    "feeler gauges"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Rain on the nut wax. The fallen tower at Lemnhult had wet nuts: the wrench clicked and the bolt was slack.",
+   "how_it_feels": "The gap is felt with a steel blade while 690 t still hang on the hook.",
+   "who_says": "Statens haverikommission RO 2017:01 (Lemnhult), p. 96",
+   "earliest_start_h": 1002.99
+  },
+  {
+   "id": "tower_base_bolt",
+   "phase": "sea",
+   "what": "Tension the tower base joint",
+   "parts": {},
+   "waits_for": [
+    "tower_lower"
+   ],
+   "duration_h": {
+    "value": 6,
+    "kind": "published",
+    "source": "ORBIT, NREL/TP-5000-77081, 2020, p. 7: attach 6 h"
+   },
+   "where": "jack-up turbine ship",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "not on file",
+    "source": "not on file"
+   },
+   "crew": "bolting crew 6, assumed",
+   "tools": [
+    "four hydraulic tensioners",
+    "pump 1500 bar",
+    "ultrasonic length gauge"
+   ],
+   "bolts_to_tension": [
+    {
+     "joint": "F1_tower_base",
+     "count": 176,
+     "size": "M72",
+     "grade": "10.9",
+     "preload_kN": 2422,
+     "tensioner_mm": 214,
+     "tools": 4,
+     "rounds": 2,
+     "hours": 4.4,
+     "kind": "computed",
+     "source": "2 rounds, 4 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them; two full rounds: IEC 61400-6 AMD1, final draft 2025, clause 6.7"
+    }
+   ],
+   "what_goes_wrong": "Do not leave it half tight. The maker at Lemnhult allowed seven days between passes; the tower stood about three weeks.",
+   "how_it_feels": "Under the pump the stud grows by 1.0 mm; then the nut is run down by hand and the pump lets go.",
+   "who_says": "Statens haverikommission RO 2017:01 (Lemnhult), p. 95",
+   "earliest_start_h": 1006.66
+  },
+  {
+   "id": "tower_upper",
+   "phase": "sea",
+   "what": "Lift the upper half of the tower",
+   "parts": {
+    "F3_section_stud": null,
+    "F3_section_nut": null,
+    "F3_section_washer": null
+   },
+   "waits_for": [
+    "tower_base_bolt"
+   ],
+   "duration_h": {
+    "value": 4.44,
+    "kind": "published",
+    "source": "ORBIT, NREL/TP-5000-77081, 2020: release 3 h plus hoist at 100 m an hour"
+   },
+   "where": "jack-up turbine ship",
+   "crane": "main crane",
+   "lift": {
+    "mass_t": 648,
+    "hook_above_sea_m": 153.9,
+    "hook_above_deck_m": 135.9,
+    "radius_m": 35,
+    "kind": "computed",
+    "source": "analysis/support/lift.py"
+   },
+   "limits": {
+    "wind_m_s": 15,
+    "Hs_m": null,
+    "kind": "published",
+    "source": "ORBIT, NREL/TP-5000-77081, 2020, example ship"
+   },
+   "crew": "tower crew 6, assumed",
+   "tools": [
+    "lifting brackets",
+    "three guide studs"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "From now until the nacelle is on, the bare tower swings 0.39 times a second and a steady wind of 15 m/s at the top pushes in step with it: about 0.5 m of sway by the Eurocode hand rule. Have the nacelle hooked on in the same weather window. The damper stays tied: it is tuned to the finished machine.",
+   "how_it_feels": "Nobody may stand in the tower under the hook.",
+   "who_says": "analysis/support/lift.py; patent US 11585321 speaks of 2 m in the field",
+   "earliest_start_h": 1012.66
+  },
+  {
+   "id": "tower_mid_bolt",
+   "phase": "sea",
+   "what": "Tension the middle joint",
+   "parts": {},
+   "waits_for": [
+    "tower_upper"
+   ],
+   "duration_h": {
+    "value": 6,
+    "kind": "published",
+    "source": "ORBIT, NREL/TP-5000-77081, 2020, p. 7: attach 6 h"
+   },
+   "where": "jack-up turbine ship",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "not on file",
+    "source": "not on file"
+   },
+   "crew": "bolting crew 6, assumed",
+   "tools": [
+    "four hydraulic tensioners"
+   ],
+   "bolts_to_tension": [
+    {
+     "joint": "F3_section",
+     "count": 172,
+     "size": "M64",
+     "grade": "10.9",
+     "preload_kN": 1873,
+     "tensioner_mm": 189,
+     "tools": 4,
+     "rounds": 2,
+     "hours": 4.3,
+     "kind": "computed",
+     "source": "2 rounds, 4 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them; two full rounds: IEC 61400-6 AMD1, final draft 2025, clause 6.7"
+    }
+   ],
+   "what_goes_wrong": "No nacelle before this joint is tight: the nacelle and hub alone hang 1087 t over one side.",
+   "how_it_feels": "The lift does not reach this platform yet. The tools come up by the tower winch, you by the ladder.",
+   "who_says": "our own reasoning from cad/support",
+   "earliest_start_h": 1017.1
+  },
+  {
+   "id": "nacelle",
+   "phase": "sea",
+   "what": "Lift the nacelle with hub and generator",
+   "parts": {
+    "F5_tower_top_nut": null,
+    "F5_tower_top_washer": null,
+    "yaw_studs_lower": null
+   },
+   "waits_for": [
+    "tower_mid_bolt"
+   ],
+   "duration_h": {
+    "value": 5.5,
+    "kind": "published",
+    "source": "ORBIT, NREL/TP-5000-77081, 2020: release 3, hoist 1.5, crane change 1"
+   },
+   "where": "jack-up turbine ship",
+   "crane": "main crane",
+   "lift": {
+    "mass_t": 1087,
+    "hook_above_sea_m": 172.4,
+    "hook_above_deck_m": 154.4,
+    "radius_m": 35,
+    "kind": "computed",
+    "source": "analysis/support/lift.py"
+   },
+   "limits": {
+    "wind_m_s": 15,
+    "Hs_m": null,
+    "kind": "published",
+    "source": "ORBIT, NREL/TP-5000-77081, 2020, example ship"
+   },
+   "crew": "nacelle crew 4 in the tower top, assumed",
+   "tools": [
+    "lifting frame",
+    "four guide pins"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "This lift picks the ship: 1087 t at 154 m of hook above the deck. Wind Orca is published with 1600 t at 40 m reach and 160 m of hook: 6 m to spare. The dead weight before we drew the parts was 742 t.",
+   "how_it_feels": "Seen from the yaw deck a floor 6 m across comes down from the sky, and four guide pins look for their holes.",
+   "who_says": "analysis/support/lift.py; rules.json 19.2; faults.md F02",
+   "earliest_start_h": 1023.1
+  },
+  {
+   "id": "yaw_bolt",
+   "phase": "sea",
+   "what": "Bolt the yaw ring to the tower top, nuts from below",
+   "parts": {
+    "drop_cables": null
+   },
+   "waits_for": [
+    "nacelle"
+   ],
+   "duration_h": {
+    "value": 6,
+    "kind": "published",
+    "source": "ORBIT, NREL/TP-5000-77081, 2020, p. 7: attach 6 h"
+   },
+   "where": "jack-up turbine ship",
+   "crane": "main crane holds until half the studs are tight",
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "not on file",
+    "source": "not on file"
+   },
+   "crew": "nacelle crew 6, assumed",
+   "tools": [
+    "three hydraulic tensioners"
+   ],
+   "bolts_to_tension": [
+    {
+     "joint": "F5_tower_top",
+     "count": 112,
+     "size": "M72",
+     "grade": "10.9",
+     "preload_kN": 2422,
+     "tensioner_mm": 214,
+     "tools": 3,
+     "rounds": 2,
+     "hours": 3.7,
+     "kind": "computed",
+     "source": "2 rounds, 3 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them"
+    }
+   ],
+   "what_goes_wrong": "The crane holds the load until enough studs are tight. The ship cannot leave this step half done.",
+   "how_it_feels": "The nuts are overhead: arms up, for hours.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 1028.6
+  },
+  {
+   "id": "damper_free",
+   "phase": "sea",
+   "what": "Climb to the damper, take out the ties, step back behind the ladder guard, let it swing",
+   "parts": {},
+   "waits_for": [
+    "yaw_bolt"
+   ],
+   "duration_h": {
+    "value": 1,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "in the tower",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": 1.0,
+    "kind": "assumed",
+    "source": "free it while the tower is calm; the first swing should be small"
+   },
+   "crew": "two people",
+   "tools": [
+    "four tie rods to carry down"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Untie it before the blades and the hub sways half as much: 122 mm in 1.6 m waves with it, 229 without. From here on nobody passes the block unless it is tied again: it leaves half a metre beside the ladder and weighs 35 t.",
+   "how_it_feels": "It swings once in 6 seconds.",
+   "who_says": "analysis/support/lift.py, damper.py; Oelker and others, Energies 14, 3778, 2021 for the 1.6 m limit",
+   "earliest_start_h": 1034.6
+  },
+  {
+   "id": "blade_1",
+   "phase": "sea",
+   "what": "Lift blade 1 level with the hub, slide its 156 studs home, pull every second one tight",
+   "parts": {},
+   "waits_for": [
+    "damper_free"
+   ],
+   "duration_h": {
+    "value": 6.0,
+    "kind": "published",
+    "source": "ORBIT, NREL/TP-5000-77081, 2020: release 1, hoist 1.5, attach 3.5; measured 4 h each at Borkum II (Oelker and others, Energies 14, 3778, 2021)"
+   },
+   "where": "jack-up turbine ship",
+   "crane": "main crane with blade yoke",
+   "lift": {
+    "mass_t": 135,
+    "hook_above_sea_m": 168.0,
+    "hook_above_deck_m": 150.0,
+    "radius_m": 35,
+    "kind": "computed",
+    "source": "analysis/support/lift.py"
+   },
+   "limits": {
+    "wind_m_s": 12,
+    "Hs_m": 1.6,
+    "kind": "published",
+    "source": "Oelker and others, Energies 14, 3778, 2021, p. 8 and 9: 12 m/s; waves 1.0 m, or 1.6 m with a damper in the tower top"
+   },
+   "crew": "three in the hub, two on tag lines, one on the radio, assumed",
+   "tools": [
+    "blade yoke",
+    "two long guide studs",
+    "tag line winches",
+    "three slim tensioners"
+   ],
+   "bolts_to_tension": [
+    {
+     "joint": "blade 1 root, first round with the crane on",
+     "count": 156,
+     "size": "M48",
+     "grade": "10.9",
+     "preload_kN": 975,
+     "tensioner_mm": 142,
+     "tools": 3,
+     "rounds": 0.5,
+     "hours": 1.3,
+     "kind": "computed",
+     "source": "0.5 rounds, 3 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them",
+     "note": "The crane may let go when every second stud, 78 of 156, has its full pull. The level blade and a gust of 15 m/s bend the root with 21 MN m; 25 studs spread round the ring would just keep the joint shut with a load factor of 1.35 and a tenth of the pull lost, so 78 have 3.1 times that. Studs stand 103 mm apart: a catalogue M48 tensioner, 142 mm wide, needs 99 mm beside a bare stud and 118 beside a nut. So the first round is done with nuts on every second stud only, and the second round needs a tool of at most 111 mm, which has to be made for it."
+    }
+   ],
+   "what_goes_wrong": "The hub moves, not the blade. In 1 m waves a hub without damper sways plus or minus 143 mm at 7.9 s and 277 mm at 6 s, because the tower's own swing takes 5.6 s. Watch the period, not the height. The hole gives 2 mm each way, and shop errors eat most of it.",
+   "how_it_feels": "For the people in the hub the floor seems to tilt 1.0 degrees to one side and then the other, 2.0 in the short waves.",
+   "who_says": "analysis/support/lift.py; Guachamin-Acero and others, Wind Energy, 2020, p. 1; tolerances/support/docking_stack.csv",
+   "earliest_start_h": 1035.6
+  },
+  {
+   "id": "turn_1",
+   "phase": "sea",
+   "what": "Turn the hub 120 degrees and pin it",
+   "parts": {},
+   "waits_for": [
+    "blade_1"
+   ],
+   "duration_h": {
+    "value": 1,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "jack-up turbine ship",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": 12,
+    "Hs_m": null,
+    "kind": "assumed",
+    "source": "as the blade lift"
+   },
+   "crew": "two in the nacelle",
+   "tools": [
+    "turning gear",
+    "rotor lock pins"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "One blade held level pulls back with 22.9 MN m; rated torque is 19.9. The generator with its own converter cannot turn it. Two ways out are on sale or patented: an extra converter for the build, or a yoke that brings each blade at its own angle and leaves the hub pinned.",
+   "how_it_feels": null,
+   "who_says": "analysis/support/turning_gear.py; rules.json 18.1, 18.2",
+   "earliest_start_h": 1041.6
+  },
+  {
+   "id": "blade_2",
+   "phase": "sea",
+   "what": "Lift blade 2 level with the hub, slide its 156 studs home, pull every second one tight",
+   "parts": {},
+   "waits_for": [
+    "turn_1"
+   ],
+   "duration_h": {
+    "value": 6.0,
+    "kind": "published",
+    "source": "ORBIT, NREL/TP-5000-77081, 2020: release 1, hoist 1.5, attach 3.5; measured 4 h each at Borkum II (Oelker and others, Energies 14, 3778, 2021)"
+   },
+   "where": "jack-up turbine ship",
+   "crane": "main crane with blade yoke",
+   "lift": {
+    "mass_t": 135,
+    "hook_above_sea_m": 168.0,
+    "hook_above_deck_m": 150.0,
+    "radius_m": 35,
+    "kind": "computed",
+    "source": "analysis/support/lift.py"
+   },
+   "limits": {
+    "wind_m_s": 12,
+    "Hs_m": 1.6,
+    "kind": "published",
+    "source": "Oelker and others, Energies 14, 3778, 2021, p. 8 and 9: 12 m/s; waves 1.0 m, or 1.6 m with a damper in the tower top"
+   },
+   "crew": "three in the hub, two on tag lines, one on the radio, assumed",
+   "tools": [
+    "blade yoke",
+    "two long guide studs",
+    "tag line winches",
+    "three slim tensioners"
+   ],
+   "bolts_to_tension": [
+    {
+     "joint": "blade 2 root, first round with the crane on",
+     "count": 156,
+     "size": "M48",
+     "grade": "10.9",
+     "preload_kN": 975,
+     "tensioner_mm": 142,
+     "tools": 3,
+     "rounds": 0.5,
+     "hours": 1.3,
+     "kind": "computed",
+     "source": "0.5 rounds, 3 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them",
+     "note": "The crane may let go when every second stud, 78 of 156, has its full pull. The level blade and a gust of 15 m/s bend the root with 21 MN m; 25 studs spread round the ring would just keep the joint shut with a load factor of 1.35 and a tenth of the pull lost, so 78 have 3.1 times that. Studs stand 103 mm apart: a catalogue M48 tensioner, 142 mm wide, needs 99 mm beside a bare stud and 118 beside a nut. So the first round is done with nuts on every second stud only, and the second round needs a tool of at most 111 mm, which has to be made for it."
+    }
+   ],
+   "what_goes_wrong": "The hub moves, not the blade. In 1 m waves a hub without damper sways plus or minus 143 mm at 7.9 s and 277 mm at 6 s, because the tower's own swing takes 5.6 s. Watch the period, not the height. The hole gives 2 mm each way, and shop errors eat most of it.",
+   "how_it_feels": "For the people in the hub the floor seems to tilt 1.0 degrees to one side and then the other, 2.0 in the short waves.",
+   "who_says": "analysis/support/lift.py; Guachamin-Acero and others, Wind Energy, 2020, p. 1; tolerances/support/docking_stack.csv",
+   "earliest_start_h": 1042.6
+  },
+  {
+   "id": "turn_2",
+   "phase": "sea",
+   "what": "Turn the hub 120 degrees and pin it",
+   "parts": {},
+   "waits_for": [
+    "blade_2"
+   ],
+   "duration_h": {
+    "value": 1,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "jack-up turbine ship",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": 12,
+    "Hs_m": null,
+    "kind": "assumed",
+    "source": "as the blade lift"
+   },
+   "crew": "two in the nacelle",
+   "tools": [
+    "turning gear",
+    "rotor lock pins"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "One blade held level pulls back with 22.9 MN m; rated torque is 19.9. The generator with its own converter cannot turn it. Two ways out are on sale or patented: an extra converter for the build, or a yoke that brings each blade at its own angle and leaves the hub pinned.",
+   "how_it_feels": null,
+   "who_says": "analysis/support/turning_gear.py; rules.json 18.1, 18.2",
+   "earliest_start_h": 1048.6
+  },
+  {
+   "id": "blade_3",
+   "phase": "sea",
+   "what": "Lift blade 3 level with the hub, slide its 156 studs home, pull every second one tight",
+   "parts": {},
+   "waits_for": [
+    "turn_2"
+   ],
+   "duration_h": {
+    "value": 6.0,
+    "kind": "published",
+    "source": "ORBIT, NREL/TP-5000-77081, 2020: release 1, hoist 1.5, attach 3.5; measured 4 h each at Borkum II (Oelker and others, Energies 14, 3778, 2021)"
+   },
+   "where": "jack-up turbine ship",
+   "crane": "main crane with blade yoke",
+   "lift": {
+    "mass_t": 135,
+    "hook_above_sea_m": 168.0,
+    "hook_above_deck_m": 150.0,
+    "radius_m": 35,
+    "kind": "computed",
+    "source": "analysis/support/lift.py"
+   },
+   "limits": {
+    "wind_m_s": 12,
+    "Hs_m": 1.6,
+    "kind": "published",
+    "source": "Oelker and others, Energies 14, 3778, 2021, p. 8 and 9: 12 m/s; waves 1.0 m, or 1.6 m with a damper in the tower top"
+   },
+   "crew": "three in the hub, two on tag lines, one on the radio, assumed",
+   "tools": [
+    "blade yoke",
+    "two long guide studs",
+    "tag line winches",
+    "three slim tensioners"
+   ],
+   "bolts_to_tension": [
+    {
+     "joint": "blade 3 root, first round with the crane on",
+     "count": 156,
+     "size": "M48",
+     "grade": "10.9",
+     "preload_kN": 975,
+     "tensioner_mm": 142,
+     "tools": 3,
+     "rounds": 0.5,
+     "hours": 1.3,
+     "kind": "computed",
+     "source": "0.5 rounds, 3 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them",
+     "note": "The crane may let go when every second stud, 78 of 156, has its full pull. The level blade and a gust of 15 m/s bend the root with 21 MN m; 25 studs spread round the ring would just keep the joint shut with a load factor of 1.35 and a tenth of the pull lost, so 78 have 3.1 times that. Studs stand 103 mm apart: a catalogue M48 tensioner, 142 mm wide, needs 99 mm beside a bare stud and 118 beside a nut. So the first round is done with nuts on every second stud only, and the second round needs a tool of at most 111 mm, which has to be made for it."
+    }
+   ],
+   "what_goes_wrong": "The hub moves, not the blade. In 1 m waves a hub without damper sways plus or minus 143 mm at 7.9 s and 277 mm at 6 s, because the tower's own swing takes 5.6 s. Watch the period, not the height. The hole gives 2 mm each way, and shop errors eat most of it.",
+   "how_it_feels": "For the people in the hub the floor seems to tilt 1.0 degrees to one side and then the other, 2.0 in the short waves.",
+   "who_says": "analysis/support/lift.py; Guachamin-Acero and others, Wind Energy, 2020, p. 1; tolerances/support/docking_stack.csv",
+   "earliest_start_h": 1049.6
+  },
+  {
+   "id": "ship_leaves",
+   "phase": "sea",
+   "what": "Legs up, ship leaves",
+   "parts": {},
+   "waits_for": [
+    "blade_3"
+   ],
+   "duration_h": {
+    "value": 3,
+    "kind": "published",
+    "source": "Guachamin-Acero and others, Wind Energy, 2020, Table 1, p. 5"
+   },
+   "where": "jack-up turbine ship",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": 2.0,
+    "kind": "published",
+    "source": "Guachamin-Acero and others, Wind Energy, 2020, p. 13"
+   },
+   "crew": "ship crew",
+   "tools": [
+    "jetting on the legs"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Leg holes stay in the seabed and the next ship must miss them.",
+   "how_it_feels": null,
+   "who_says": "our own reasoning",
+   "earliest_start_h": 1055.6
+  },
+  {
+   "id": "blade_bolts_2",
+   "phase": "sea",
+   "what": "Second round in the hub, without the crane: nuts on the other 78 studs of each blade, then all 156",
+   "parts": {
+    "nut_washer": null
+   },
+   "waits_for": [
+    "blade_3"
+   ],
+   "duration_h": {
+    "value": 10.8,
+    "kind": "computed",
+    "source": "468 pulls, three tools, 3 minutes a pull, and an hour a blade to move"
+   },
+   "where": "crew boat or service ship",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": 1.5,
+    "kind": "assumed",
+    "source": "boat landing limit; the crew boat operator would settle it"
+   },
+   "crew": "three in the hub",
+   "tools": [
+    "three slim tensioners",
+    "ultrasonic length gauge",
+    "rotor lock pins"
+   ],
+   "bolts_to_tension": [
+    {
+     "joint": "three blade roots, second round",
+     "count": 468,
+     "size": "M48",
+     "grade": "10.9",
+     "preload_kN": 975,
+     "tensioner_mm": 111,
+     "tools": 3,
+     "rounds": 1,
+     "hours": 7.8,
+     "kind": "computed",
+     "source": "1 rounds, 3 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them",
+     "note": "tool to be made, none in the catalogue on file is this slim"
+    }
+   ],
+   "what_goes_wrong": "The rotor stays pinned until the last nut. The half that was pulled first has lost a little to its neighbours, so all of them are pulled again.",
+   "how_it_feels": "You stand in a ring 5 m across with 117 m of hollow blade behind the plate.",
+   "who_says": "IEC 61400-6 AMD1, final draft 2025, clause 6.7: two full rounds; hours computed here",
+   "earliest_start_h": 1055.6
+  },
+  {
+   "id": "finish",
+   "phase": "sea",
+   "what": "Tower cables, lift and lights",
+   "parts": {},
+   "waits_for": [
+    "blade_3"
+   ],
+   "duration_h": {
+    "value": 72,
+    "kind": "assumed",
+    "source": "not on file"
+   },
+   "where": "crew boat or service ship",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": 1.5,
+    "kind": "assumed",
+    "source": "boat landing limit; the crew boat operator would settle it"
+   },
+   "crew": "finishing crew 6, assumed",
+   "tools": [
+    "cable tools"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The ladder is the only way until the lift is signed off.",
+   "how_it_feels": "129 m of ladder is about 462 rungs.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 1055.6
+  },
+  {
+   "id": "commission",
+   "phase": "sea",
+   "what": "Power on, first turns, first power",
+   "parts": {},
+   "waits_for": [
+    "finish",
+    "blade_bolts_2",
+    "scour_armour"
+   ],
+   "duration_h": {
+    "value": 120,
+    "kind": "assumed",
+    "source": "not on file"
+   },
+   "where": "service ship",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": null,
+    "kind": "not on file",
+    "source": "not on file"
+   },
+   "crew": "commissioning crew 4, assumed",
+   "tools": [
+    "test gear"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Without grid power the drying heaters stand still and the generator takes in salt air.",
+   "how_it_feels": null,
+   "who_says": "BVG Associates, Guide to an Offshore Wind Farm, 2019: commissioning; hours not on file",
+   "earliest_start_h": 1127.6
+  },
+  {
+   "id": "retighten",
+   "phase": "first year",
+   "what": "Pull every stud again, after at least 240 hours of making power and within six months",
+   "parts": {},
+   "waits_for": [
+    "commission"
+   ],
+   "duration_h": {
+    "value": 37.8,
+    "kind": "computed",
+    "source": "one round, two tools"
+   },
+   "where": "service ship",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": 1.5,
+    "kind": "assumed",
+    "source": "boat landing limit"
+   },
+   "crew": "bolting crew 4, assumed",
+   "tools": [
+    "tensioners",
+    "ultrasonic length gauge"
+   ],
+   "bolts_to_tension": [
+    {
+     "joint": "F0_pile_tp",
+     "count": 156,
+     "size": "M80",
+     "grade": "10.9",
+     "preload_kN": 3041,
+     "tensioner_mm": 237,
+     "tools": 2,
+     "rounds": 1,
+     "hours": 3.9,
+     "kind": "computed",
+     "source": "1 rounds, 2 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them; IEC 61400-6 AMD1, final draft 2025, clause 6.7"
+    },
+    {
+     "joint": "F1_tower_base",
+     "count": 176,
+     "size": "M72",
+     "grade": "10.9",
+     "preload_kN": 2422,
+     "tensioner_mm": 214,
+     "tools": 2,
+     "rounds": 1,
+     "hours": 4.4,
+     "kind": "computed",
+     "source": "1 rounds, 2 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them; IEC 61400-6 AMD1, final draft 2025, clause 6.7"
+    },
+    {
+     "joint": "F2_section",
+     "count": 196,
+     "size": "M64",
+     "grade": "10.9",
+     "preload_kN": 1873,
+     "tensioner_mm": 189,
+     "tools": 2,
+     "rounds": 1,
+     "hours": 4.9,
+     "kind": "computed",
+     "source": "1 rounds, 2 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them; IEC 61400-6 AMD1, final draft 2025, clause 6.7"
+    },
+    {
+     "joint": "F3_section",
+     "count": 172,
+     "size": "M64",
+     "grade": "10.9",
+     "preload_kN": 1873,
+     "tensioner_mm": 189,
+     "tools": 2,
+     "rounds": 1,
+     "hours": 4.3,
+     "kind": "computed",
+     "source": "1 rounds, 2 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them; IEC 61400-6 AMD1, final draft 2025, clause 6.7"
+    },
+    {
+     "joint": "F4_section",
+     "count": 148,
+     "size": "M64",
+     "grade": "10.9",
+     "preload_kN": 1873,
+     "tensioner_mm": 189,
+     "tools": 2,
+     "rounds": 1,
+     "hours": 3.7,
+     "kind": "computed",
+     "source": "1 rounds, 2 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them; IEC 61400-6 AMD1, final draft 2025, clause 6.7"
+    },
+    {
+     "joint": "F5_tower_top",
+     "count": 112,
+     "size": "M72",
+     "grade": "10.9",
+     "preload_kN": 2422,
+     "tensioner_mm": 214,
+     "tools": 2,
+     "rounds": 1,
+     "hours": 2.8,
+     "kind": "computed",
+     "source": "1 rounds, 2 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them"
+    },
+    {
+     "joint": "three blade roots",
+     "count": 468,
+     "size": "M48",
+     "grade": "10.9",
+     "preload_kN": 975,
+     "tensioner_mm": 111,
+     "tools": 2,
+     "rounds": 1,
+     "hours": 11.7,
+     "kind": "computed",
+     "source": "1 rounds, 2 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them"
+    },
+    {
+     "joint": "hub to main shaft",
+     "count": 84,
+     "size": "M64",
+     "grade": "10.9",
+     "preload_kN": 1873,
+     "tensioner_mm": 153,
+     "tools": 2,
+     "rounds": 1,
+     "hours": 2.1,
+     "kind": "computed",
+     "source": "1 rounds, 2 tensioners, 3 minutes a pull; the minutes are assumed, a timed trial would settle them"
+    }
+   ],
+   "what_goes_wrong": "Paint and thread have settled by now. The joints are sized for the pull that is left after this round; skip it and that is a different joint.",
+   "how_it_feels": null,
+   "who_says": "IEC 61400-6 AMD1, final draft 2025, clause 6.7; rules.json 16.4",
+   "earliest_start_h": 1247.6
+  },
+  {
+   "id": "scour_check",
+   "phase": "first year",
+   "what": "Sound the seabed round the pile, and after every storm above the yearly one",
+   "parts": {},
+   "waits_for": [
+    "commission"
+   ],
+   "duration_h": {
+    "value": 4,
+    "kind": "assumed",
+    "source": "no source on file; a trial at the works would settle it"
+   },
+   "where": "survey boat",
+   "crane": null,
+   "lift": null,
+   "limits": {
+    "wind_m_s": null,
+    "Hs_m": 1.5,
+    "kind": "assumed",
+    "source": "sonar needs calm water"
+   },
+   "crew": "surveyors",
+   "tools": [
+    "sonar"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Fill a hole before it is one pile width deep. At 1.3 widths the first swing is 0.149 Hz and the damper no longer fits it. After a storm that has sent the block into its buffers, change the buffers.",
+   "how_it_feels": null,
+   "who_says": "analysis/support/waves.py, damper.py",
+   "earliest_start_h": 1247.6
+  }
+ ]
+}

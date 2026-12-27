@@ -1,0 +1,61 @@
+name,value,unit,range,kind,source or reason,what would settle it
+safety.gf_extreme,1.35,,,published,"IEC 61400-1, normal and turbulence cases; used the same way in SAND2013-2569 table 30",
+safety.gm_deflection,1.1,,,published,"IEC 61400-1 Amd 1 (2010), 7.6.5.1: 1.1 on elastic properties unless tested",
+safety.gm_laminate_static,2.43,,,published,"GL 2010 as quoted in a textile composites chapter on ScienceDirect (typical 2.43 static, 1.80 fatigue); the guideline itself was not read",
+safety.gm_laminate_fatigue,1.8,,"[1.35, 2.0]",published,same,
+safety.gm_steel_fatigue,1.15,,"[1.0, 1.25]",assumed,"usual value for steel parts that can be inspected; tower and pile weld design by DNV uses a damage limit instead, 1/3 below water",the certification basis
+safety.gm_carbon_static,2.205,,"[1.74, 2.43]",published,"GL 2010 section 5.5.2.1 as written out in the IEA 22 MW report (DTU Wind E-0243, table 5): 1.35 x 1.35 ageing x 1.1 heat x 1.1 pultruded or infused x 1.0 post-cured. That report calls it conservative; 1.74 is what NREL used for its big rotor",the certification basis
+laminate.glass_uni_te,Rt=0.01366; Rc=0.01064; m=10,,"[9, 12]",published,"strengths and E1 of glass_uni in the reference YAML (609.2, 474.7, 44600 MPa); slope 10 for epoxy glass, GL 2010",
+laminate.glass_triax_root,Rt=0.0138; Rc=0.01564; m=10,,,published,"glass_triax in the reference YAML (396, 448.9, 28700 MPa)",
+laminate.carbon_cap,Rt=0.0135; Rc=0.00914; m=14,,,published,"CarbonUD in the reference YAML (1546, 1047, 114500 MPa); slope 14 for carbon epoxy, GL 2010",
+weld.tower_D_air,a1=12.164; m1=3; a2=15.606; m2=5; knee=10000000.0; tref_mm=25; k=0.2,,,published,"DNV-RP-C203 (2011), table 2-1, curve D",
+weld.pile_D_seawater_cp,a1=11.764; m1=3; a2=15.606; m2=5; knee=1000000.0; tref_mm=25; k=0.2,,,published,"DNV-RP-C203 (2011), table 2-2, curve D with cathodic protection",
+weld.damage_limit_tower,1.0,,,assumed,with 1.15 on stress,
+weld.damage_limit_pile,0.333,,,assumed,design fatigue factor 3 for a weld nobody can reach,DNV-ST-0126 table on fatigue factors
+stud.detail_category_MPa,50,,"[50, 71]",published,"IEC 61400-6:2020/AMD1 final draft (2025), 6.7.5.4, page 25: category 50; higher only where tests or an approval support it",fatigue test or approval of the M48 stud
+stud.knee_cycles,2000000.0,,,published,same page: slopes 3 and 5 meet at 2 million cycles,
+stud.size_exponent,0.1,,"[0.1, 0.25]",published,"same page, formula 44: (30/d)^0.1 up to 72 mm, times (72/d)^0.25 above",
+stud.gm,1.1,,"[1.1, 1.15]",published,same page,
+stud.bending_counted,1,,"[1, 1.6645]",published,"same page, formula 43: bending counts by 0.5 + 0.5 log(d/36)/log(150/36), 0.60 for M48; this is a further factor on it, 1 as published",
+stud.count_at_ref,160,,,computed,"rotor designer, analysis/rotor/root_joint.json of 03:47: 160 bonded inserts for M48, with a 300 mm steel sleeve under each nut. Before that 144 without sleeve; the prediction of 02:24 used 128, assumed",
+stud.bolt_circle_over_root,0.9808,,,computed,160 studs 100.14 mm apart (analysis/rotor/root_joint.json) stand on a 5.10 m circle in a 5.20 m root,
+stud.thread,48,mm,,assumed,,
+stud.stress_area_mm2,1473,,,published,"ISO 898-1, M48",
+stud.pull_MPa_per_kN,0.0382,MPa/kN,"[0.0287, 0.0478]",computed,"rotor designer's finite element sector, analysis/rotor/root_sector_n160_sleeve300_fine.json, within 1 percent of a coarser mesh: load factor 0.0563 over the thread area 1473 mm2",a strain gauged stud
+stud.bending_MPa_per_kN,0.0303,MPa/kN,"[0.0227, 0.0379]",computed,"rotor designer's finite element sector, analysis/rotor/root_sector_n160_sleeve300_fine.json, within 1 percent of a coarser mesh: 0.0686 in all at the first thread, less the pull",same
+stud.withdrawn,0.2005,MPa/kN,,computed,"read earlier from the same sector with the level of bending in place of its change with load; used in the prediction of 02:24 and in lives.csv until 03:15. Wrong, and no longer used anywhere",
+pitch_bearing.stress_limit_MPa,4200,,,published,"ISO 76 and NREL DG03 (2024), table 7, point contact",
+pitch_bearing.rows,2,,,assumed,,
+pitch_bearing.contact_points,4,,,assumed,two row four point ball bearing,
+pitch_bearing.pitch_diameter_over_root_diameter,1.0,,,assumed,,
+pitch_bearing.ball_mm_at_ref,120,,"[80, 150]",assumed,largest common ball in a slewing ring of this size,
+pitch_bearing.osculation,0.53,,,published,DG03 examples,
+pitch_bearing.contact_angle_deg,45,,,assumed,,
+pitch_bearing.small_sweeps_allowed,100,,"[50, 100]",published,"Behnke and Schleich 2023 (WES 8, 289): on 2.6 m ball bearings one long sweep every 50 small ones left no wear in 40,000 cycles, one every 100 left a first mark",a run on a 5 m bearing
+pitch_bearing.renewing_sweep_x_2b,30,,,published,"Stammler 2023 (WES 8, 1821): x/2b 30 partly protected a 5 m bearing; contact width 2b 2.8 mm at the reference size, as in the 2.6 m tests",same
+pitch_bearing.roller_pitch_deg,1.4516,,,computed,"rotor designer, analysis/rotor/pitch_bearing.json: angle between rollers of the three row bearing; does not change with size",
+main_bearing.C_MN_at_ref,28,,"[20, 45]",computed,"ISO 281 for a two row spherical roller bearing between the 2.2 m nose and the 2.8 m shaft bore: rollers 120 x 150 mm, 55 a row, contact angle 10 deg, fc 85, bm 1.15",the maker's catalogue for the real bearing; not on file
+main_bearing.size_exponent,1.852,,,published,ISO 281: C goes with L^(7/9) D^(29/27) when every length grows together,
+main_bearing.Y,3.8,,,computed,"0.67 cot(alpha) for alpha 10 deg, heavy axial load",
+main_bearing.Y1,2.55,,,computed,"0.45 cot(alpha) for alpha 10 deg, light axial load",
+main_bearing.hub_mass_t_at_ref,190,,"[69, 230]",published,IEA 15 MW report as read by the nacelle engineer; the ElastoDyn file says 69 t,
+main_bearing.hub_mass_t_drawn,297.5,,"[190, 297.5]",computed,"cad/rotor/masses.json: casting 186.2 t, pitch bearings with drives, plates and studs 108.1 t, spinner 3.2 t, volumes of the drawn solids",a lighter casting; the bearing asks for 215 t or less
+main_bearing.team_C_MN_at_ref,26.75,,"[23.2, 31.1]",computed,"nacelle engineer, analysis/nacelle/bearings/results.json: 57 rollers 160 x 360 mm, 45 deg, 3.2 m pitch circle",
+main_bearing.team_front_row_from_tower_axis_m,7.8,,,assumed,"analysis/nacelle/bearings/design.json, station_mb1",
+main_bearing.team_spacing_m,2.15,,,assumed,"analysis/nacelle/bearings/design.json, stations -7800 and -5650 mm",
+main_bearing.team_half_spread_m,1.6,,,computed,"half the 3.2 m pitch circle times tan 45 deg: back to back tapered rows act where their contact lines meet the shaft axis, 5.35 m apart instead of 2.15",
+tower.margin_1P,1.1,,,published,"10% margin on rotor frequencies, common practice in DNV-ST-0126",
+tower.margin_3P,0.9,,,published,same,
+crane.best_turbine_vessels,"[{""t"": 1600, ""hook_above_deck_m"": 159, ""ship"": ""Wind Orca and Wind Osprey after refit, at 40 m radius""}, {""t"": 2000, ""hook_above_deck_m"": 180.5, ""ship"": ""Cadeler X class""}]",,,published,"Offshore Magazine 2022, article 14224067",
+crane.deck_above_sea_m,20,,,assumed,,
+crane.rigging_above_hub_m,25,,,assumed,"half the nacelle, slings and spreader",
+crane.dynamic_factor,1.15,,,assumed,,
+road.max_root_diameter_m,4.4,,,assumed,bridge clearance of 4.5 m on most roads; not needed for a blade that leaves by sea,
+erosion.target_years,25,,,assumed,same life as everything else; nobody expects a coating to do it,
+parked_blade.structural_damping_pct,0.48,,,published,"structural damping used by the team model, model/sim.js",
+flutter.speed_needed_over_rated,1.2,,"[1.15, 1.35]",assumed,the overspeed trip of the machine sits at 1.2 times rated and flutter has to stay beyond it,the certification basis
+pile_side.damping_across_the_wind_pct,0.82,,,assumed,"support designer, analysis/support/waves.py: report 2% log decrement plus 0.5% for soil",
+pile_side.damping_from_damper_pct,3.54,,,computed,"support designer, analysis/support/results.json waves.damper: 25 t pendulum in the tower top, 2% of the moving mass",
+pile_side.pile_wall_over_diameter,0.00835,,,computed,"support designer, analysis/support/results.json fixes.pile_120: 83.5 mm on 10 m, so that the pile can be driven",
+pile_side.wave_directions_deg_and_share,"[[0, 0.3], [22.5, 0.3], [45, 0.2], [67.5, 0.12], [90, 0.08]]",,,assumed,"support designer, waves.py",a scatter table of wind and wave direction for the site
+pile_side.clamped_below_seabed_in_diameters,1.6,,"[0, 1.9]",computed,"support designer's soil stiffness, analysis/support/results.json frequency.mudline_K: 4.89 GN/m, -30.3 GN, 454 GNm/rad",measured frequency of a standing pile at the site

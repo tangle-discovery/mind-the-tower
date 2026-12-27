@@ -1,0 +1,281 @@
+{
+ "source": "loads.py",
+ "note": "Loads at the hub centre for the main bearings. Swap \"bins\" for OpenFAST results when they exist: same keys, and set \"source\" to its name, then bearings.py leaves the file alone.",
+ "scale": 1,
+ "frame": "x along the shaft downwind, z up, Mtilt positive nose up",
+ "kinds": {
+  "masses": "published and computed, see each line",
+  "T_mean_N": "published: performance table, scaled with s^2",
+  "Mtilt_mean_Nm": "computed: wind shear and tower blockage on a strip model with frozen wake",
+  "T_std_N": "computed: Kaimal turbulence, IEC 90 percent level; pitch loop at 0.2 rad/s assumed",
+  "Mtilt_std_Nm": "computed: same field, coherence over the disc, three blades",
+  "Myaw_std_Nm": "computed: as Mtilt",
+  "Myaw_mean_Nm": "assumed: zero mean yaw error",
+  "fraction_of_time": "computed: site Weibull; assumed: the machine always runs between cut in and cut out",
+  "extreme": "computed: extreme turbulence of IEC 61400-1 load case 1.3; assumed: peak at 3.5 standard deviations with thrust and moment together, load factor 1.35 on wind and 1.1 on weight"
+ },
+ "masses": [
+  {
+   "name": "three blades",
+   "kg": 221913.04372956906,
+   "station_m": -14.251479622056088,
+   "kind": "computed",
+   "note": "cad/rotor/masses.json: laminate 3 x 70.5 t with the centre of the reference blade, 2.25 m upwind of the hub centre, and root steel 3 x 3.5 t at the root, 0.28 m upwind"
+  },
+  {
+   "name": "hub with pitch system",
+   "kg": 259369.05111054605,
+   "station_m": -12.248614967542316,
+   "kind": "computed",
+   "note": "cad/rotor/masses.json: casting 111 t and spinner 3.9 t put at the hub centre, pitch system 141 t on the cone, 0.28 m upwind; 190 t before the hub was drawn"
+  },
+  {
+   "name": "generator rotor",
+   "kg": 150313.34,
+   "station_m": -6.75,
+   "kind": "computed",
+   "note": "cad/nacelle/parts.csv: rotor_* without the caliper, magnet*, brake_disc; heavier than the report value of 145 t. Centre by hand from the stations in cad/nacelle/layout.py, the front plate pulls it upwind"
+  },
+  {
+   "name": "main shaft",
+   "kg": 70102.01,
+   "station_m": -6.8631920668487565,
+   "kind": "computed",
+   "note": "analysis/nacelle/bearings/drive_masses.json (weigh.py): main shaft, outer rings, rollers, cages, front cover, retainers, seals, oil lying in the shaft"
+  }
+ ],
+ "bins": [
+  {
+   "wind_m_s": 4.0,
+   "fraction_of_time": 0.13619391033547124,
+   "sigma1_m_s": 1.204,
+   "rpm": 4.999999999999999,
+   "T_mean_N": 349573.2945193588,
+   "T_std_N": 117514.75618275494,
+   "T_top_N": 861368.1862154406,
+   "Mtilt_mean_Nm": 1300160.3021430664,
+   "Mtilt_std_Nm": 3006956.078263335,
+   "Myaw_mean_Nm": 0.0,
+   "Myaw_std_Nm": 3006956.078263335
+  },
+  {
+   "wind_m_s": 6.0,
+   "fraction_of_time": 0.17471693623089668,
+   "sigma1_m_s": 1.4140000000000001,
+   "rpm": 4.999999999999999,
+   "T_mean_N": 793696.7204276221,
+   "T_std_N": 217049.35500400775,
+   "T_top_N": 1643288.6714029647,
+   "Mtilt_mean_Nm": 1950240.4532145998,
+   "Mtilt_std_Nm": 3524486.8462212766,
+   "Myaw_mean_Nm": 0.0,
+   "Myaw_std_Nm": 3524486.8462212766
+  },
+  {
+   "wind_m_s": 8.0,
+   "fraction_of_time": 0.17910837675652425,
+   "sigma1_m_s": 1.624,
+   "rpm": 5.697508804958358,
+   "T_mean_N": 1395927.601200852,
+   "T_std_N": 332347.211264616,
+   "T_top_N": 2538893.7034321353,
+   "Mtilt_mean_Nm": 2963069.9077269766,
+   "Mtilt_std_Nm": 4608722.1456451835,
+   "Myaw_mean_Nm": 0.0,
+   "Myaw_std_Nm": 4608722.145645184
+  },
+  {
+   "wind_m_s": 10.0,
+   "fraction_of_time": 0.15516302693869433,
+   "sigma1_m_s": 1.834,
+   "rpm": 7.121909526026631,
+   "T_mean_N": 2181973.502188286,
+   "T_std_N": 297057.63761655753,
+   "T_top_N": 2624140.1693033776,
+   "Mtilt_mean_Nm": 4629812.020597186,
+   "Mtilt_std_Nm": 6503763.825380363,
+   "Myaw_mean_Nm": 0.0,
+   "Myaw_std_Nm": 6503763.825380364
+  },
+  {
+   "wind_m_s": 12.0,
+   "fraction_of_time": 0.1163327970211927,
+   "sigma1_m_s": 2.044,
+   "rpm": 7.51755,
+   "T_mean_N": 1695924.1547533954,
+   "T_std_N": 309723.2153391253,
+   "T_top_N": 2664235.8830236015,
+   "Mtilt_mean_Nm": 5864412.047625367,
+   "Mtilt_std_Nm": 7650734.009120447,
+   "Myaw_mean_Nm": 0.0,
+   "Myaw_std_Nm": 7650734.009120448
+  },
+  {
+   "wind_m_s": 14.0,
+   "fraction_of_time": 0.07639120685818368,
+   "sigma1_m_s": 2.2540000000000004,
+   "rpm": 7.51755,
+   "T_mean_N": 1355931.2333022677,
+   "T_std_N": 211877.8355436786,
+   "T_top_N": 2728452.871921097,
+   "Mtilt_mean_Nm": 6841814.055562928,
+   "Mtilt_std_Nm": 8437613.295557613,
+   "Myaw_mean_Nm": 0.0,
+   "Myaw_std_Nm": 8437613.295557613
+  },
+  {
+   "wind_m_s": 16.0,
+   "fraction_of_time": 0.04422401618746363,
+   "sigma1_m_s": 2.4640000000000004,
+   "rpm": 7.51755,
+   "T_mean_N": 1161506.1298446902,
+   "T_std_N": 154384.1404696482,
+   "T_top_N": 2119122.0753751555,
+   "Mtilt_mean_Nm": 7819216.06350049,
+   "Mtilt_std_Nm": 9225505.573685933,
+   "Myaw_mean_Nm": 0.0,
+   "Myaw_std_Nm": 9225505.573685933
+  },
+  {
+   "wind_m_s": 18.0,
+   "fraction_of_time": 0.022656367554705015,
+   "sigma1_m_s": 2.6740000000000004,
+   "rpm": 7.51755,
+   "T_mean_N": 1028746.4391383337,
+   "T_std_N": 142724.13519214818,
+   "T_top_N": 1832827.6566836687,
+   "Mtilt_mean_Nm": 8796618.071438052,
+   "Mtilt_std_Nm": 10014289.48729223,
+   "Myaw_mean_Nm": 0.0,
+   "Myaw_std_Nm": 10014289.487292232
+  },
+  {
+   "wind_m_s": 20.0,
+   "fraction_of_time": 0.010294583802025525,
+   "sigma1_m_s": 2.8840000000000003,
+   "rpm": 7.51755,
+   "T_mean_N": 930920.2489050182,
+   "T_std_N": 145359.76924483167,
+   "T_top_N": 1692509.7494427038,
+   "Mtilt_mean_Nm": 9774020.07937561,
+   "Mtilt_std_Nm": 10803884.459926108,
+   "Myaw_mean_Nm": 0.0,
+   "Myaw_std_Nm": 10803884.459926108
+  },
+  {
+   "wind_m_s": 22.0,
+   "fraction_of_time": 0.004154127047679812,
+   "sigma1_m_s": 3.0940000000000003,
+   "rpm": 7.51755,
+   "T_mean_N": 856869.136594203,
+   "T_std_N": 154523.09178105366,
+   "T_top_N": 1615952.3313024044,
+   "Mtilt_mean_Nm": 10751422.087313175,
+   "Mtilt_std_Nm": 11594233.595633777,
+   "Myaw_mean_Nm": 0.0,
+   "Myaw_std_Nm": 11594233.595633779
+  },
+  {
+   "wind_m_s": 24.0,
+   "fraction_of_time": 0.0014897615845657075,
+   "sigma1_m_s": 3.3040000000000007,
+   "rpm": 7.51755,
+   "T_mean_N": 798424.141458756,
+   "T_std_N": 166155.36261441465,
+   "T_top_N": 1576052.5453880653,
+   "Mtilt_mean_Nm": 11728824.095250733,
+   "Mtilt_std_Nm": 12385294.618512517,
+   "Myaw_mean_Nm": 0.0,
+   "Myaw_std_Nm": 12385294.618512517
+  }
+ ],
+ "extreme": [
+  {
+   "name": "extreme turbulence 11 m/s, nose down",
+   "wind_m_s": 11.0,
+   "sigma1_m_s": 3.0419200000000006,
+   "rpm": 7.51755,
+   "T_N": 3729356.830491477,
+   "Mtilt_Nm": -46541600.440731086,
+   "Myaw_Nm": 15371088.671333568,
+   "weight_factor": 1.1
+  },
+  {
+   "name": "extreme turbulence 11 m/s, nose up",
+   "wind_m_s": 11.0,
+   "sigma1_m_s": 3.0419200000000006,
+   "rpm": 7.51755,
+   "T_N": 3729356.830491477,
+   "Mtilt_Nm": 61056020.25860388,
+   "Myaw_Nm": 15371088.671333568,
+   "weight_factor": 1.1
+  },
+  {
+   "name": "extreme turbulence 14 m/s, nose down",
+   "wind_m_s": 14.0,
+   "sigma1_m_s": 3.28384,
+   "rpm": 7.51755,
+   "T_N": 3761046.348073334,
+   "Mtilt_Nm": -48846613.54060073,
+   "Myaw_Nm": 16595160.718745913,
+   "weight_factor": 1.1
+  },
+  {
+   "name": "extreme turbulence 14 m/s, nose up",
+   "wind_m_s": 14.0,
+   "sigma1_m_s": 3.28384,
+   "rpm": 7.51755,
+   "T_N": 3761046.348073334,
+   "Mtilt_Nm": 67319511.49062064,
+   "Myaw_Nm": 16595160.718745913,
+   "weight_factor": 1.1
+  },
+  {
+   "name": "extreme turbulence 18 m/s, nose down",
+   "wind_m_s": 18.0,
+   "sigma1_m_s": 3.6064000000000003,
+   "rpm": 7.51755,
+   "T_N": 3112295.734196929,
+   "Mtilt_Nm": -51941280.74676602,
+   "Myaw_Nm": 18233347.183773544,
+   "weight_factor": 1.1
+  },
+  {
+   "name": "extreme turbulence 18 m/s, nose up",
+   "wind_m_s": 18.0,
+   "sigma1_m_s": 3.6064000000000003,
+   "rpm": 7.51755,
+   "T_N": 3112295.734196929,
+   "Mtilt_Nm": 75692149.53964876,
+   "Myaw_Nm": 18233347.183773544,
+   "weight_factor": 1.1
+  },
+  {
+   "name": "extreme turbulence 25 m/s, nose down",
+   "wind_m_s": 25.0,
+   "sigma1_m_s": 4.17088,
+   "rpm": 7.51755,
+   "T_N": 2387069.658340025,
+   "Mtilt_Nm": -57393694.91765551,
+   "Myaw_Nm": 21110672.51474339,
+   "weight_factor": 1.1
+  },
+  {
+   "name": "extreme turbulence 25 m/s, nose up",
+   "wind_m_s": 25.0,
+   "sigma1_m_s": 4.17088,
+   "rpm": 7.51755,
+   "T_N": 2387069.658340025,
+   "Mtilt_Nm": 90381012.6855482,
+   "Myaw_Nm": 21110672.51474339,
+   "weight_factor": 1.1
+  }
+ ],
+ "not_covered": [
+  "parked rotor in the 50 year storm",
+  "emergency stop",
+  "generator short circuit",
+  "side pull of the air gap",
+  "sea motion"
+ ]
+}

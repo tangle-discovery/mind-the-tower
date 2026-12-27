@@ -1,0 +1,23 @@
+{
+ "parts": 426,
+ "limit_mm": 4.0,
+ "touching_on_purpose": {
+  "spinner_mount + spinner": "the rubber pad is pressed on the shell",
+  "spinner_mount + spinner_frame": "the shoe is clamped on the hoop",
+  "spinner + spinner": "panels bolted flange to flange",
+  "spinner_hatch + spinner": "the lid lies on the nose",
+  "spinner_frame + hub": "the feet stand on the casting",
+  "pitch_pinion + pitch_gearbox": "the pinion shaft runs in the gearbox",
+  "pitch_motor + pitch_gearbox": "spigot",
+  "pitch_drive_bracket + pitch_gearbox": "the gearbox stands through its hole in the shelf",
+  "main_shaft_bolt + hub": "stud in its hole; the page mesh has no holes",
+  "hub_rungs + hub": "rung feet are welded to studs in the wall",
+  "hub_cabinet + hub": "rubber feet on a curved wall",
+  "grease_lines + hub": "the hose ends in its drilled way",
+  "grease_lines + grease_pump": "hose connection",
+  "blade_hatch + stiffener_plate": "hinge",
+  "pitch_pinion + pitch_bearing_inner": "teeth in mesh",
+  "hub_front_cover + hub": "bolted on"
+ },
+ "clashes": []
+}

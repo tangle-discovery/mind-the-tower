@@ -1,0 +1,148 @@
+{
+ "id": "use-the-swing",
+ "verdict": "agrees",
+ "number": 2.7531,
+ "unit": "times less swing when the ropes pull against the motion",
+ "says": "Hang our blade on 25 m of rope in a wind of 8 m/s. Flat to the wind it swings 37 cm each way by itself, edge on 7.8. Two rope teams with 5 kN each who always pull it back to the middle do worse than nothing: half a second late, as people are, they feed the swing past 2 metres. The same men pulling only against its motion bring it down to 13 cm. Even a second and a half late they still calm it, to 19; three and a half seconds late they drive it up. At the end of each swing it stands within 2 cm for 1.1 s by itself and 1.8 s in good hands: that is the moment for the bolt.",
+ "why_this_test": "Same men, same ropes, three orders.",
+ "inputs": {
+  "blade_and_yoke_t": 128.52,
+  "rope_m": 25.0,
+  "period_s": 10.03,
+  "wind_m_s": 8.0,
+  "gusts_percent": 10,
+  "ropes_kN": 10
+ },
+ "assumed": [
+  "a pendulum in one direction, damping 0.5 percent",
+  "half a second from eye to rope; 1.5, 2.5 and 3.5 tried",
+  "ropes pull with full force or not at all; men would let go long before metres of swing",
+  "gusts smaller than the blade even out"
+ ],
+ "would_change_it": "A hub that sways too: see blade-mating-waves.",
+ "numbers": {
+  "runs": [
+   {
+    "side": "edge",
+    "order": "let it be",
+    "delay_s": 0,
+    "swing_cm": 7.7878,
+    "longest_still_s": 29.0,
+    "still_2_s_every_min": 0.56531,
+    "speed_through_the_middle_cm_s": 4.4901
+   },
+   {
+    "side": "edge",
+    "order": "pull to the middle",
+    "delay_s": 0.5,
+    "swing_cm": 681.61,
+    "longest_still_s": 0.0,
+    "still_2_s_every_min": 1320.0,
+    "speed_through_the_middle_cm_s": 434.4
+   },
+   {
+    "side": "edge",
+    "order": "pull against the speed",
+    "delay_s": 0.5,
+    "swing_cm": 2.8288,
+    "longest_still_s": 233.7,
+    "still_2_s_every_min": 0.90102,
+    "speed_through_the_middle_cm_s": 0.27558
+   },
+   {
+    "side": "edge",
+    "order": "pull against the speed",
+    "delay_s": 1.5,
+    "swing_cm": 13.097,
+    "longest_still_s": 0.0,
+    "still_2_s_every_min": 1320.0,
+    "speed_through_the_middle_cm_s": 13.674
+   },
+   {
+    "side": "edge",
+    "order": "pull against the speed",
+    "delay_s": 2.5,
+    "swing_cm": 186.02,
+    "longest_still_s": 0.0,
+    "still_2_s_every_min": 1320.0,
+    "speed_through_the_middle_cm_s": 124.16
+   },
+   {
+    "side": "edge",
+    "order": "pull against the speed",
+    "delay_s": 3.5,
+    "swing_cm": 1408.8,
+    "longest_still_s": 0.0,
+    "still_2_s_every_min": 1320.0,
+    "speed_through_the_middle_cm_s": 888.79
+   },
+   {
+    "side": "flat",
+    "order": "let it be",
+    "delay_s": 0,
+    "swing_cm": 36.841,
+    "longest_still_s": 11.4,
+    "still_2_s_every_min": 8.8591,
+    "speed_through_the_middle_cm_s": 21.241
+   },
+   {
+    "side": "flat",
+    "order": "pull to the middle",
+    "delay_s": 0.5,
+    "swing_cm": 683.5,
+    "longest_still_s": 0.0,
+    "still_2_s_every_min": 1320.0,
+    "speed_through_the_middle_cm_s": 435.52
+   },
+   {
+    "side": "flat",
+    "order": "pull against the speed",
+    "delay_s": 0.5,
+    "swing_cm": 13.382,
+    "longest_still_s": 40.0,
+    "still_2_s_every_min": 0.62589,
+    "speed_through_the_middle_cm_s": 1.3036
+   },
+   {
+    "side": "flat",
+    "order": "pull against the speed",
+    "delay_s": 1.5,
+    "swing_cm": 19.441,
+    "longest_still_s": 1.2,
+    "still_2_s_every_min": 1320.0,
+    "speed_through_the_middle_cm_s": 14.081
+   },
+   {
+    "side": "flat",
+    "order": "pull against the speed",
+    "delay_s": 2.5,
+    "swing_cm": 189.23,
+    "longest_still_s": 0.0,
+    "still_2_s_every_min": 1320.0,
+    "speed_through_the_middle_cm_s": 125.81
+   },
+   {
+    "side": "flat",
+    "order": "pull against the speed",
+    "delay_s": 3.5,
+    "swing_cm": 1409.7,
+    "longest_still_s": 0.0,
+    "still_2_s_every_min": 1320.0,
+    "speed_through_the_middle_cm_s": 889.23
+   }
+  ],
+  "moment_at_the_turn_s": [
+   1.0569,
+   1.7681
+  ]
+ },
+ "file": "analysis/frontier/touch.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "482f8f29fa12"
+}

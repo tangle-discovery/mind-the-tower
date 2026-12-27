@@ -1,0 +1,36 @@
+{
+ "id": "turn-the-ring-a-quarter",
+ "verdict": "agrees",
+ "number": 2.7321,
+ "unit": "times slower wear at the worst spot",
+ "says": "The mills are right, but against wear rather than tired steel. Turn our still ring a quarter now and then and its worst spot wears 2.7 times slower. The standard sum for tired steel gives only 14 percent more life, since it counts every weak spot on the ring and not only the worst.",
+ "inputs": {
+  "bearing": "analysis/nacelle/bearings/results.json, upwind row, push over weight 1.25, rollers at 43 degrees"
+ },
+ "assumed": [
+  "the mean load only: the wind moves the loaded side about, which makes the gain smaller",
+  "wear in step with roller load",
+  "four equal turns in one life"
+ ],
+ "would_change_it": "the load on every roller through one turbulent hour in each wind, put on the ring as it stands",
+ "numbers": {
+  "share_of_ring_loaded": 0.56319,
+  "load_at_0_90_180": [
+   1.0,
+   0.13443,
+   0.0
+  ],
+  "life_gain_tired_steel": 1.14,
+  "life_gain_if_one_quarter_carried_all": 1.1665,
+  "wear_gain": 2.7321
+ },
+ "file": "analysis/frontier/parts.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "72e3239fb740"
+}

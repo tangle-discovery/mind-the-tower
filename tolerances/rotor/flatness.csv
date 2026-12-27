@@ -1,0 +1,5 @@
+root_face_flat_mm,ring_face_flat_mm,plate_waviness_mm,clamp_kN,lost_at_worst_stud_median_kN,lost_at_worst_stud_95_of_100_kN,reserve_against_opening_flat,reserve_against_opening_95_of_100,wave_left_in_ring_95_of_100_mm,extra_on_a_roller_that_flattens_it_kN,worst_roller_kN,static_factor_flat,static_factor_with_wave,note
+0.3,0.15,0.1,858,33.8,45.9,1.31,1.24,0.282,34.5,664,1.51,1.44,as drawn
+0.5,0.15,0.1,858,51.1,69.8,1.31,1.21,0.416,52.6,664,1.51,1.4,"root face as many mills leave it, assumed"
+1.0,0.15,0.1,858,97.4,131.8,1.31,1.11,0.795,99.2,664,1.51,1.32,root face not milled again after the cure
+0.3,0.3,0.1,858,42.3,58.0,1.31,1.22,0.344,43.7,664,1.51,1.42,ring face twice as wavy

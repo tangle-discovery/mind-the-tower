@@ -1,0 +1,122 @@
+{
+ "id": "glue-rattle-weekly",
+ "verdict": "agrees",
+ "number": 2.7189,
+ "unit": "rpm, below which the whole blade can rattle",
+ "says": "At full speed a loose crumb further out than 15.9 m is pinned and silent; at 5 rpm, the slowest we run, further than 36 m. Below 2.7 rpm even one at the tip lets go. At 2 rpm a crumb 60 m out slides 56 m and knocks. So the listening has to be slow, and must be ordered: our machine never turns that slowly while it earns.",
+ "why_this_test": "Force balance and then the full slide of a crumb along the blade, with and without rubbing.",
+ "inputs": {
+  "radius_from_axis": true,
+  "hub_radius_m": 3.97,
+  "blade_m": 117
+ },
+ "assumed": [
+  "a crumb with nothing in its way: webs, bond beads and bulkheads would stop it sooner",
+  "rubbing 0, 0.3 and 0.6 on the laminate"
+ ],
+ "would_change_it": "Whether the sound carries out of a blade at 150 m is not in the sum.",
+ "numbers": {
+  "silent_beyond_m": {
+   "7.5 rpm": {
+    "rubbing 0": 15.872,
+    "rubbing 0.3": 15.872,
+    "rubbing 0.6": 15.872
+   },
+   "5 rpm": {
+    "rubbing 0": 35.736,
+    "rubbing 0.3": 35.736,
+    "rubbing 0.6": 35.736
+   },
+   "3 rpm": {
+    "rubbing 0": 99.332,
+    "rubbing 0.3": 99.332,
+    "rubbing 0.6": 99.332
+   },
+   "2 rpm": {
+    "rubbing 0": 120.97,
+    "rubbing 0.3": 120.97,
+    "rubbing 0.6": 120.97
+   },
+   "1 rpm": {
+    "rubbing 0": 120.97,
+    "rubbing 0.3": 120.97,
+    "rubbing 0.6": 120.97
+   }
+  },
+  "slide": {
+   "7.5 rpm, crumb at 10 m": {
+    "slid_m": 6.03,
+    "knocks": 1
+   },
+   "7.5 rpm, crumb at 20 m": {
+    "slid_m": 0,
+    "knocks": 1
+   },
+   "7.5 rpm, crumb at 60 m": {
+    "slid_m": 0,
+    "knocks": 1
+   },
+   "7.5 rpm, crumb at 110 m": {
+    "slid_m": 0,
+    "knocks": 1
+   },
+   "5 rpm, crumb at 10 m": {
+    "slid_m": 6.03,
+    "knocks": 1
+   },
+   "5 rpm, crumb at 20 m": {
+    "slid_m": 16.03,
+    "knocks": 1
+   },
+   "5 rpm, crumb at 60 m": {
+    "slid_m": 0,
+    "knocks": 1
+   },
+   "5 rpm, crumb at 110 m": {
+    "slid_m": 0,
+    "knocks": 1
+   },
+   "2 rpm, crumb at 10 m": {
+    "slid_m": 6.03,
+    "knocks": 2
+   },
+   "2 rpm, crumb at 20 m": {
+    "slid_m": 16.03,
+    "knocks": 2
+   },
+   "2 rpm, crumb at 60 m": {
+    "slid_m": 56.03,
+    "knocks": 2
+   },
+   "2 rpm, crumb at 110 m": {
+    "slid_m": 106.03,
+    "knocks": 2
+   },
+   "1 rpm, crumb at 10 m": {
+    "slid_m": 6.03,
+    "knocks": 2
+   },
+   "1 rpm, crumb at 20 m": {
+    "slid_m": 16.03,
+    "knocks": 2
+   },
+   "1 rpm, crumb at 60 m": {
+    "slid_m": 56.03,
+    "knocks": 2
+   },
+   "1 rpm, crumb at 110 m": {
+    "slid_m": 106.03,
+    "knocks": 2
+   }
+  }
+ },
+ "file": "analysis/frontier/hand.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "9d109ef6a165"
+}

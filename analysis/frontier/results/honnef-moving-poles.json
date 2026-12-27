@@ -1,0 +1,98 @@
+{
+ "id": "honnef-moving-poles",
+ "verdict": "cannot say",
+ "number": 69.204,
+ "unit": "t saved, middle case",
+ "says": "On our machine poles on motors would save 29 to 105 tonnes net out of 270, for about 23 kW of drive power. That is at best more than the 60 tonnes we set as worth a second look, and it hangs on how much of the frame must stay for torque and weight.",
+ "inputs": {
+  "masses": "cad/nacelle/parts.csv",
+  "pull_per_pole_group_kN": 335.43,
+  "groups": 40
+ },
+ "assumed": [
+  "35 to 70 percent of the rotor box and stator frame must stay for torque and weight",
+  "300 to 1200 kg per pole group for motor, guide and lock",
+  "motors work against the full pull once a turn over a fifth of the gap at 60 percent efficiency",
+  "cost and the 40 new things that can jam not counted"
+ ],
+ "would_change_it": "a frame designed for torque alone",
+ "numbers": {
+  "cases": [
+   {
+    "steel_kept": 0.35,
+    "kg_per_pole_group": 300,
+    "saved_t": 117.2,
+    "added_t": 12.0,
+    "net_t": 105.2
+   },
+   {
+    "steel_kept": 0.35,
+    "kg_per_pole_group": 600,
+    "saved_t": 117.2,
+    "added_t": 24.0,
+    "net_t": 93.204
+   },
+   {
+    "steel_kept": 0.35,
+    "kg_per_pole_group": 1200,
+    "saved_t": 117.2,
+    "added_t": 48.0,
+    "net_t": 69.204
+   },
+   {
+    "steel_kept": 0.5,
+    "kg_per_pole_group": 300,
+    "saved_t": 100.05,
+    "added_t": 12.0,
+    "net_t": 88.049
+   },
+   {
+    "steel_kept": 0.5,
+    "kg_per_pole_group": 600,
+    "saved_t": 100.05,
+    "added_t": 24.0,
+    "net_t": 76.049
+   },
+   {
+    "steel_kept": 0.5,
+    "kg_per_pole_group": 1200,
+    "saved_t": 100.05,
+    "added_t": 48.0,
+    "net_t": 52.049
+   },
+   {
+    "steel_kept": 0.7,
+    "kg_per_pole_group": 300,
+    "saved_t": 77.175,
+    "added_t": 12.0,
+    "net_t": 65.175
+   },
+   {
+    "steel_kept": 0.7,
+    "kg_per_pole_group": 600,
+    "saved_t": 77.175,
+    "added_t": 24.0,
+    "net_t": 53.175
+   },
+   {
+    "steel_kept": 0.7,
+    "kg_per_pole_group": 1200,
+    "saved_t": 77.175,
+    "added_t": 48.0,
+    "net_t": 29.175
+   }
+  ],
+  "rim_t": 85.68,
+  "rotor_box_t": 34.53,
+  "stator_frame_t": 79.84
+ },
+ "file": "analysis/frontier/generator.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15.0,
+  "tip_speed_m_s": 95.0,
+  "hub_height_m": 150.0,
+  "water_depth_m": 30.0
+ },
+ "script_sha": "df454046157c"
+}

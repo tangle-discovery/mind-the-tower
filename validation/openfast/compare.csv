@@ -1,0 +1,360 @@
+quantity,wind_m_s,openfast,ours,gap_pct,cause_when_above_10_pct,condition,case,openfast_blade_model,ours_twist_locked,gap_pct_twist_locked,openfast_runs,ours_runs
+power_electric_MW,5,1.469,1.432,-2.5,,"steady wind, controller on",steady,ElastoDyn,1.486,1.1,1,1
+power_aero_MW,5,1.534,1.496,-2.5,,"steady wind, controller on",steady,ElastoDyn,1.552,1.2,1,1
+thrust_aero_MN,5,0.5729,0.5007,-12.6,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -0.3 %","steady wind, controller on",steady,ElastoDyn,0.5711,-0.3,1,1
+rotor_speed_rpm,5,5.002,5,-0.0,,"steady wind, controller on",steady,ElastoDyn,5,-0.0,1,1
+pitch_deg,5,2.734,2.865,4.8,,"steady wind, controller on",steady,ElastoDyn,2.815,3.0,1,1
+root_flap_moment_mean_MNm,5,18.38,16.25,-11.6,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +0.6 %","steady wind, controller on",steady,ElastoDyn,18.48,0.6,1,1
+root_edge_moment_amp_MNm,5,18.58,18.68,0.6,,"steady wind, controller on",steady,ElastoDyn,18.62,0.3,1,1
+tip_out_of_plane_mean_m,5,4.386,3.928,-10.4,not found (with our twist locked the gap is +7.6 %),"steady wind, controller on",steady,ElastoDyn,4.721,7.6,1,1
+tip_out_of_plane_amp_m,5,0.1583,0.4192,164.8,"ElastoDyn leaves the prebend out of the blade. BeamDyn has it and swings more too: 0.36 against 0.20 m at 10 m/s, 0.26 against 0.12 at 12 (fixed speed, runs twist/bd and twist/ed). The rest is not found","steady wind, controller on",steady,ElastoDyn,0.257,62.3,1,1
+tip_tower_clearance_min_m,5,27.08,26.57,-1.9,,"steady wind, controller on",steady,ElastoDyn,25.9,-4.3,1,1
+tower_top_displacement_from_seabed_m,5,-0.14,-0.1905,36.1,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -0.5 %","steady wind, controller on",steady,ElastoDyn,-0.1393,-0.5,1,1
+tower_base_moment_mean_MNm,5,5.915,-4.669,-178.9,not found (with our twist locked the gap is -10.5 %),"steady wind, controller on",steady,ElastoDyn,5.291,-10.5,1,1
+mudline_moment_mean_MNm,5,31.94,17.93,-43.9,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -2.6 %","steady wind, controller on",steady,ElastoDyn,31.11,-2.6,1,1
+power_electric_MW,7,4.476,4.405,-1.6,,"steady wind, controller on",steady,ElastoDyn,4.461,-0.3,1,1
+power_aero_MW,7,4.672,4.601,-1.5,,"steady wind, controller on",steady,ElastoDyn,4.66,-0.3,1,1
+thrust_aero_MN,7,1.104,1.027,-7.0,,"steady wind, controller on",steady,ElastoDyn,1.092,-1.1,1,1
+rotor_speed_rpm,7,5.03,5,-0.6,,"steady wind, controller on",steady,ElastoDyn,5,-0.6,1,1
+pitch_deg,7,0.07172,0.1484,106.9,not found (with our twist locked the gap is +80.8 %),"steady wind, controller on",steady,ElastoDyn,0.1297,80.8,1,1
+root_flap_moment_mean_MNm,7,31.22,29.09,-6.8,,"steady wind, controller on",steady,ElastoDyn,31.19,-0.1,1,1
+root_edge_moment_amp_MNm,7,18.54,18.67,0.7,,"steady wind, controller on",steady,ElastoDyn,18.64,0.6,1,1
+tip_out_of_plane_mean_m,7,7.612,7.295,-4.2,,"steady wind, controller on",steady,ElastoDyn,8.032,5.5,1,1
+tip_out_of_plane_amp_m,7,0.1382,0.362,162.0,"ElastoDyn leaves the prebend out of the blade. BeamDyn has it and swings more too: 0.36 against 0.20 m at 10 m/s, 0.26 against 0.12 at 12 (fixed speed, runs twist/bd and twist/ed). The rest is not found","steady wind, controller on",steady,ElastoDyn,0.2899,109.8,1,1
+tip_tower_clearance_min_m,7,24.08,23.73,-1.5,,"steady wind, controller on",steady,ElastoDyn,23.11,-4.0,1,1
+tower_top_displacement_from_seabed_m,7,0.2378,0.1932,-18.8,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +1.3 %","steady wind, controller on",steady,ElastoDyn,0.2409,1.3,1,1
+tower_base_moment_mean_MNm,7,81.78,69.9,-14.5,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -3.2 %","steady wind, controller on",steady,ElastoDyn,79.19,-3.2,1,1
+mudline_moment_mean_MNm,7,131.9,116.5,-11.7,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -2.4 %","steady wind, controller on",steady,ElastoDyn,128.8,-2.4,1,1
+power_electric_MW,8,6.668,6.539,-1.9,,"steady wind, controller on",steady,ElastoDyn,6.652,-0.2,1,1
+power_aero_MW,8,6.962,6.831,-1.9,,"steady wind, controller on",steady,ElastoDyn,6.949,-0.2,1,1
+thrust_aero_MN,8,1.446,1.321,-8.6,,"steady wind, controller on",steady,ElastoDyn,1.431,-1.0,1,1
+rotor_speed_rpm,8,5.74,5.65,-1.6,,"steady wind, controller on",steady,ElastoDyn,5.682,-1.0,1,1
+root_flap_moment_mean_MNm,8,39.98,36.61,-8.4,,"steady wind, controller on",steady,ElastoDyn,39.92,-0.1,1,1
+root_edge_moment_amp_MNm,8,18.52,18.69,0.9,,"steady wind, controller on",steady,ElastoDyn,18.71,1.0,1,1
+tip_out_of_plane_mean_m,8,9.809,9.146,-6.8,,"steady wind, controller on",steady,ElastoDyn,10.32,5.2,1,1
+tip_out_of_plane_amp_m,8,0.159,0.3465,117.9,"ElastoDyn leaves the prebend out of the blade. BeamDyn has it and swings more too: 0.36 against 0.20 m at 10 m/s, 0.26 against 0.12 at 12 (fixed speed, runs twist/bd and twist/ed). The rest is not found","steady wind, controller on",steady,ElastoDyn,0.354,122.6,1,1
+tip_tower_clearance_min_m,8,21.95,22.13,0.8,,"steady wind, controller on",steady,ElastoDyn,21.09,-3.9,1,1
+tower_top_displacement_from_seabed_m,8,0.4786,0.4058,-15.2,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +1.4 %","steady wind, controller on",steady,ElastoDyn,0.4856,1.4,1,1
+tower_base_moment_mean_MNm,8,130.3,111.3,-14.5,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -2.6 %","steady wind, controller on",steady,ElastoDyn,126.9,-2.6,1,1
+mudline_moment_mean_MNm,8,195.9,171.4,-12.5,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -2.0 %","steady wind, controller on",steady,ElastoDyn,191.9,-2.0,1,1
+power_electric_MW,9,9.444,9.211,-2.5,,"steady wind, controller on",steady,ElastoDyn,9.444,-0.0,1,1
+power_aero_MW,9,9.861,9.623,-2.4,,"steady wind, controller on",steady,ElastoDyn,9.866,0.1,1,1
+thrust_aero_MN,9,1.82,1.633,-10.3,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -0.8 %","steady wind, controller on",steady,ElastoDyn,1.806,-0.8,1,1
+rotor_speed_rpm,9,6.442,6.333,-1.7,,"steady wind, controller on",steady,ElastoDyn,6.386,-0.9,1,1
+root_flap_moment_mean_MNm,9,49.42,44.24,-10.5,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +0.1 %","steady wind, controller on",steady,ElastoDyn,49.45,0.1,1,1
+root_edge_moment_amp_MNm,9,18.46,18.61,0.8,,"steady wind, controller on",steady,ElastoDyn,18.67,1.1,1,1
+tip_out_of_plane_mean_m,9,12.17,10.95,-10.0,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +5.0 %","steady wind, controller on",steady,ElastoDyn,12.78,5.0,1,1
+tip_out_of_plane_amp_m,9,0.18,0.3129,73.8,"ElastoDyn leaves the prebend out of the blade. BeamDyn has it and swings more too: 0.36 against 0.20 m at 10 m/s, 0.26 against 0.12 at 12 (fixed speed, runs twist/bd and twist/ed). The rest is not found","steady wind, controller on",steady,ElastoDyn,0.4328,140.5,1,1
+tip_tower_clearance_min_m,9,19.65,20.54,4.5,,"steady wind, controller on",steady,ElastoDyn,18.87,-4.0,1,1
+tower_top_displacement_from_seabed_m,9,0.7426,0.6316,-14.9,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +1.8 %","steady wind, controller on",steady,ElastoDyn,0.7556,1.8,1,1
+tower_base_moment_mean_MNm,9,183.4,155.4,-15.3,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -2.1 %","steady wind, controller on",steady,ElastoDyn,179.6,-2.1,1,1
+mudline_moment_mean_MNm,9,266,229.6,-13.7,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -1.6 %","steady wind, controller on",steady,ElastoDyn,261.8,-1.6,1,1
+power_electric_MW,10,12.83,12.45,-2.9,,"steady wind, controller on",steady,ElastoDyn,12.89,0.5,1,1
+power_aero_MW,10,13.4,13.01,-2.9,,"steady wind, controller on",steady,ElastoDyn,13.47,0.5,1,1
+thrust_aero_MN,10,2.226,1.962,-11.9,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -0.4 %","steady wind, controller on",steady,ElastoDyn,2.218,-0.4,1,1
+rotor_speed_rpm,10,7.132,7.003,-1.8,,"steady wind, controller on",steady,ElastoDyn,7.084,-0.7,1,1
+root_flap_moment_mean_MNm,10,59.45,52.05,-12.5,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +0.4 %","steady wind, controller on",steady,ElastoDyn,59.69,0.4,1,1
+root_edge_moment_amp_MNm,10,18.32,18.57,1.4,,"steady wind, controller on",steady,ElastoDyn,18.56,1.3,1,1
+tip_out_of_plane_mean_m,10,14.68,12.71,-13.4,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +4.8 %","steady wind, controller on",steady,ElastoDyn,15.38,4.8,1,1
+tip_out_of_plane_amp_m,10,0.2208,0.2925,32.5,"ElastoDyn leaves the prebend out of the blade. BeamDyn has it and swings more too: 0.36 against 0.20 m at 10 m/s, 0.26 against 0.12 at 12 (fixed speed, runs twist/bd and twist/ed). The rest is not found","steady wind, controller on",steady,ElastoDyn,0.5336,141.6,1,1
+tip_tower_clearance_min_m,10,17.17,19,10.6,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -5.0 %","steady wind, controller on",steady,ElastoDyn,16.32,-5.0,1,1
+tower_top_displacement_from_seabed_m,10,1.029,0.8697,-15.5,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +2.1 %","steady wind, controller on",steady,ElastoDyn,1.051,2.1,1,1
+tower_base_moment_mean_MNm,10,241,201.8,-16.3,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -1.5 %","steady wind, controller on",steady,ElastoDyn,237.3,-1.5,1,1
+mudline_moment_mean_MNm,10,342,291,-14.9,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -1.1 %","steady wind, controller on",steady,ElastoDyn,338.3,-1.1,1,1
+power_electric_MW,10.5,14.76,14.29,-3.2,,"steady wind, controller on",steady,ElastoDyn,14.87,0.7,1,1
+power_aero_MW,10.5,15.42,14.93,-3.2,,"steady wind, controller on",steady,ElastoDyn,15.54,0.8,1,1
+thrust_aero_MN,10.5,2.438,2.13,-12.6,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -0.0 %","steady wind, controller on",steady,ElastoDyn,2.437,-0.0,1,1
+rotor_speed_rpm,10.5,7.468,7.332,-1.8,,"steady wind, controller on",steady,ElastoDyn,7.435,-0.4,1,1
+root_flap_moment_mean_MNm,10.5,64.59,56.01,-13.3,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +0.8 %","steady wind, controller on",steady,ElastoDyn,65.11,0.8,1,1
+root_edge_moment_amp_MNm,10.5,18.31,18.56,1.4,,"steady wind, controller on",steady,ElastoDyn,18.58,1.4,1,1
+tip_out_of_plane_mean_m,10.5,15.96,13.57,-15.0,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +4.9 %","steady wind, controller on",steady,ElastoDyn,16.74,4.9,1,1
+tip_out_of_plane_amp_m,10.5,0.2552,0.2911,14.1,"ElastoDyn leaves the prebend out of the blade. BeamDyn has it and swings more too: 0.36 against 0.20 m at 10 m/s, 0.26 against 0.12 at 12 (fixed speed, runs twist/bd and twist/ed). The rest is not found","steady wind, controller on",steady,ElastoDyn,0.5898,131.1,1,1
+tip_tower_clearance_min_m,10.5,15.91,18.26,14.8,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -6.0 %","steady wind, controller on",steady,ElastoDyn,14.95,-6.0,1,1
+tower_top_displacement_from_seabed_m,10.5,1.178,0.9923,-15.8,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +2.5 %","steady wind, controller on",steady,ElastoDyn,1.208,2.5,1,1
+tower_base_moment_mean_MNm,10.5,271.1,225.6,-16.8,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -1.1 %","steady wind, controller on",steady,ElastoDyn,268.1,-1.1,1,1
+mudline_moment_mean_MNm,10.5,381.8,322.6,-15.5,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -0.7 %","steady wind, controller on",steady,ElastoDyn,379,-0.7,1,1
+power_electric_MW,10.66,15,14.91,-0.6,,"steady wind, controller on",steady,ElastoDyn,15,0.0,1,1
+power_aero_MW,10.66,15.67,15.58,-0.6,,"steady wind, controller on",steady,ElastoDyn,15.67,0.0,1,1
+thrust_aero_MN,10.66,2.207,2.188,-0.8,,"steady wind, controller on",steady,ElastoDyn,2.187,-0.9,1,1
+rotor_speed_rpm,10.66,7.56,7.456,-1.4,,"steady wind, controller on",steady,ElastoDyn,7.499,-0.8,1,1
+pitch_deg,10.66,1.919,0,-100.0,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +4.5 %","steady wind, controller on",steady,ElastoDyn,2.005,4.5,1,1
+root_flap_moment_mean_MNm,10.66,58.85,57.39,-2.5,,"steady wind, controller on",steady,ElastoDyn,58.62,-0.4,1,1
+root_edge_moment_amp_MNm,10.66,18.46,18.56,0.5,,"steady wind, controller on",steady,ElastoDyn,18.6,0.7,1,1
+tip_out_of_plane_mean_m,10.66,14.21,13.86,-2.4,,"steady wind, controller on",steady,ElastoDyn,14.88,4.7,1,1
+tip_out_of_plane_amp_m,10.66,0.2131,0.2936,37.8,"ElastoDyn leaves the prebend out of the blade. BeamDyn has it and swings more too: 0.36 against 0.20 m at 10 m/s, 0.26 against 0.12 at 12 (fixed speed, runs twist/bd and twist/ed). The rest is not found","steady wind, controller on",steady,ElastoDyn,0.5143,141.3,1,1
+tip_tower_clearance_min_m,10.66,17.67,18,1.9,,"steady wind, controller on",steady,ElastoDyn,16.81,-4.9,1,1
+tower_top_displacement_from_seabed_m,10.66,1.018,1.034,1.6,,"steady wind, controller on",steady,ElastoDyn,1.029,1.1,1,1
+tower_base_moment_mean_MNm,10.66,238.8,233.8,-2.1,,"steady wind, controller on",steady,ElastoDyn,233,-2.4,1,1
+mudline_moment_mean_MNm,10.66,339.2,333.4,-1.7,,"steady wind, controller on",steady,ElastoDyn,332.5,-2.0,1,1
+power_electric_MW,11,15,15,-0.0,,"steady wind, controller on",steady,ElastoDyn,15,-0.0,1,1
+power_aero_MW,11,15.67,15.67,-0.0,,"steady wind, controller on",steady,ElastoDyn,15.67,-0.0,1,1
+thrust_aero_MN,11,1.978,1.995,0.9,,"steady wind, controller on",steady,ElastoDyn,1.972,-0.3,1,1
+rotor_speed_rpm,11,7.561,7.499,-0.8,,"steady wind, controller on",steady,ElastoDyn,7.499,-0.8,1,1
+pitch_deg,11,3.7,1.629,-56.0,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +0.3 %","steady wind, controller on",steady,ElastoDyn,3.713,0.3,1,1
+root_flap_moment_mean_MNm,11,52.96,52.12,-1.6,,"steady wind, controller on",steady,ElastoDyn,52.93,-0.1,1,1
+root_edge_moment_amp_MNm,11,18.51,18.57,0.3,,"steady wind, controller on",steady,ElastoDyn,18.6,0.5,1,1
+tip_out_of_plane_mean_m,11,12.43,12.22,-1.7,,"steady wind, controller on",steady,ElastoDyn,13.2,6.2,1,1
+tip_out_of_plane_amp_m,11,0.2078,0.2681,29.1,"ElastoDyn leaves the prebend out of the blade. BeamDyn has it and swings more too: 0.36 against 0.20 m at 10 m/s, 0.26 against 0.12 at 12 (fixed speed, runs twist/bd and twist/ed). The rest is not found","steady wind, controller on",steady,ElastoDyn,0.451,117.1,1,1
+tip_tower_clearance_min_m,11,19.41,19.47,0.3,,"steady wind, controller on",steady,ElastoDyn,18.43,-5.0,1,1
+tower_top_displacement_from_seabed_m,11,0.8595,0.8955,4.2,,"steady wind, controller on",steady,ElastoDyn,0.8746,1.8,1,1
+tower_base_moment_mean_MNm,11,206.9,206.7,-0.1,,"steady wind, controller on",steady,ElastoDyn,202.9,-1.9,1,1
+mudline_moment_mean_MNm,11,297.2,297.5,0.1,,"steady wind, controller on",steady,ElastoDyn,292.6,-1.6,1,1
+power_electric_MW,12,15,15,-0.0,,"steady wind, controller on",steady,ElastoDyn,15,-0.0,1,1
+power_aero_MW,12,15.67,15.67,0.0,,"steady wind, controller on",steady,ElastoDyn,15.67,0.0,1,1
+thrust_aero_MN,12,1.661,1.684,1.4,,"steady wind, controller on",steady,ElastoDyn,1.663,0.1,1,1
+rotor_speed_rpm,12,7.56,7.499,-0.8,,"steady wind, controller on",steady,ElastoDyn,7.499,-0.8,1,1
+pitch_deg,12,6.553,4.394,-32.9,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -0.3 %","steady wind, controller on",steady,ElastoDyn,6.534,-0.3,1,1
+root_flap_moment_mean_MNm,12,44.43,43.36,-2.4,,"steady wind, controller on",steady,ElastoDyn,44.44,0.0,1,1
+root_edge_moment_amp_MNm,12,18.48,18.57,0.5,,"steady wind, controller on",steady,ElastoDyn,18.58,0.5,1,1
+tip_out_of_plane_mean_m,12,9.799,9.442,-3.6,,"steady wind, controller on",steady,ElastoDyn,10.6,8.1,1,1
+tip_out_of_plane_amp_m,12,0.1447,0.2401,66.0,"ElastoDyn leaves the prebend out of the blade. BeamDyn has it and swings more too: 0.36 against 0.20 m at 10 m/s, 0.26 against 0.12 at 12 (fixed speed, runs twist/bd and twist/ed). The rest is not found","steady wind, controller on",steady,ElastoDyn,0.3627,150.7,1,1
+tip_tower_clearance_min_m,12,22.04,21.92,-0.5,,"steady wind, controller on",steady,ElastoDyn,20.78,-5.7,1,1
+tower_top_displacement_from_seabed_m,12,0.6409,0.6715,4.8,,"steady wind, controller on",steady,ElastoDyn,0.6536,2.0,1,1
+tower_base_moment_mean_MNm,12,162.9,163,0.0,,"steady wind, controller on",steady,ElastoDyn,159.7,-2.0,1,1
+mudline_moment_mean_MNm,12,239.4,239.6,0.1,,"steady wind, controller on",steady,ElastoDyn,235.3,-1.7,1,1
+power_electric_MW,14,15,15,-0.0,,"steady wind, controller on",steady,ElastoDyn,15,-0.0,1,1
+power_aero_MW,14,15.66,15.67,0.0,,"steady wind, controller on",steady,ElastoDyn,15.67,0.0,1,1
+thrust_aero_MN,14,1.342,1.371,2.2,,"steady wind, controller on",steady,ElastoDyn,1.348,0.4,1,1
+rotor_speed_rpm,14,7.561,7.499,-0.8,,"steady wind, controller on",steady,ElastoDyn,7.499,-0.8,1,1
+pitch_deg,14,10.23,7.897,-22.8,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -0.3 %","steady wind, controller on",steady,ElastoDyn,10.2,-0.3,1,1
+root_flap_moment_mean_MNm,14,35.14,33.87,-3.6,,"steady wind, controller on",steady,ElastoDyn,35.17,0.1,1,1
+root_edge_moment_amp_MNm,14,18.36,18.55,1.0,,"steady wind, controller on",steady,ElastoDyn,18.47,0.6,1,1
+tip_out_of_plane_mean_m,14,6.808,6.24,-8.3,,"steady wind, controller on",steady,ElastoDyn,7.577,11.3,1,1
+tip_out_of_plane_amp_m,14,0.1064,0.1925,80.9,"ElastoDyn leaves the prebend out of the blade. BeamDyn has it and swings more too: 0.36 against 0.20 m at 10 m/s, 0.26 against 0.12 at 12 (fixed speed, runs twist/bd and twist/ed). The rest is not found","steady wind, controller on",steady,ElastoDyn,0.2458,130.9,1,1
+tip_tower_clearance_min_m,14,24.96,24.72,-1.0,,"steady wind, controller on",steady,ElastoDyn,23.47,-6.0,1,1
+tower_top_displacement_from_seabed_m,14,0.4231,0.4467,5.6,,"steady wind, controller on",steady,ElastoDyn,0.4291,1.4,1,1
+tower_base_moment_mean_MNm,14,119.1,119.1,-0.1,,"steady wind, controller on",steady,ElastoDyn,115.7,-2.9,1,1
+mudline_moment_mean_MNm,14,182.1,181.4,-0.4,,"steady wind, controller on",steady,ElastoDyn,177,-2.8,1,1
+power_electric_MW,18,15,15,-0.0,,"steady wind, controller on",steady,ElastoDyn,15,-0.0,1,1
+power_aero_MW,18,15.66,15.66,0.0,,"steady wind, controller on",steady,ElastoDyn,15.66,0.0,1,1
+thrust_aero_MN,18,1.026,1.06,3.4,,"steady wind, controller on",steady,ElastoDyn,1.033,0.7,1,1
+rotor_speed_rpm,18,7.56,7.499,-0.8,,"steady wind, controller on",steady,ElastoDyn,7.499,-0.8,1,1
+pitch_deg,18,15.55,13.02,-16.2,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -0.1 %","steady wind, controller on",steady,ElastoDyn,15.54,-0.1,1,1
+root_flap_moment_mean_MNm,18,24.73,23.25,-6.0,,"steady wind, controller on",steady,ElastoDyn,24.71,-0.1,1,1
+root_edge_moment_amp_MNm,18,18.23,18.38,0.8,,"steady wind, controller on",steady,ElastoDyn,18.11,-0.7,1,1
+tip_out_of_plane_mean_m,18,3.188,2.367,-25.8,"the tip hardly bends at this wind, so percent misleads: -0.82 m, and +0.69 m with our twist locked. BeamDyn, which has the prebend, also bends more than ElastoDyn for the same load (twist.csv)","steady wind, controller on",steady,ElastoDyn,3.877,21.6,1,1
+tip_out_of_plane_amp_m,18,0.1362,0.07719,-43.3,"ElastoDyn leaves the prebend out of the blade. BeamDyn has it and swings more too: 0.36 against 0.20 m at 10 m/s, 0.26 against 0.12 at 12 (fixed speed, runs twist/bd and twist/ed). The rest is not found","steady wind, controller on",steady,ElastoDyn,0.1222,-10.3,1,1
+tip_tower_clearance_min_m,18,28.5,28.06,-1.6,,"steady wind, controller on",steady,ElastoDyn,26.7,-6.3,1,1
+tower_top_displacement_from_seabed_m,18,0.2181,0.2281,4.6,,"steady wind, controller on",steady,ElastoDyn,0.2097,-3.9,1,1
+tower_base_moment_mean_MNm,18,77.91,76.12,-2.3,,"steady wind, controller on",steady,ElastoDyn,72.51,-6.9,1,1
+mudline_moment_mean_MNm,18,128.7,124.3,-3.4,,"steady wind, controller on",steady,ElastoDyn,119.5,-7.1,1,1
+power_electric_MW,21,15,15,-0.0,,"steady wind, controller on",steady,ElastoDyn,15,-0.0,1,1
+power_aero_MW,21,15.66,15.66,0.0,,"steady wind, controller on",steady,ElastoDyn,15.66,0.0,1,1
+thrust_aero_MN,21,0.8958,0.9298,3.8,,"steady wind, controller on",steady,ElastoDyn,0.9006,0.5,1,1
+rotor_speed_rpm,21,7.56,7.499,-0.8,,"steady wind, controller on",steady,ElastoDyn,7.499,-0.8,1,1
+pitch_deg,21,18.83,16.29,-13.5,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +0.2 %","steady wind, controller on",steady,ElastoDyn,18.86,0.2,1,1
+root_flap_moment_mean_MNm,21,19.71,18.1,-8.2,,"steady wind, controller on",steady,ElastoDyn,19.55,-0.8,1,1
+root_edge_moment_amp_MNm,21,18.45,18.16,-1.5,,"steady wind, controller on",steady,ElastoDyn,17.73,-3.9,1,1
+tip_out_of_plane_mean_m,21,1.278,0.3603,-71.8,"the tip hardly bends at this wind, so percent misleads: -0.92 m, and +0.63 m with our twist locked. BeamDyn, which has the prebend, also bends more than ElastoDyn for the same load (twist.csv)","steady wind, controller on",steady,ElastoDyn,1.906,49.2,1,1
+tip_out_of_plane_amp_m,21,0.269,0.1995,-25.8,"ElastoDyn leaves the prebend out of the blade. BeamDyn has it and swings more too: 0.36 against 0.20 m at 10 m/s, 0.26 against 0.12 at 12 (fixed speed, runs twist/bd and twist/ed). The rest is not found","steady wind, controller on",steady,ElastoDyn,0.2689,-0.1,1,1
+tip_tower_clearance_min_m,21,30.38,29.81,-1.9,,"steady wind, controller on",steady,ElastoDyn,28.44,-6.4,1,1
+tower_top_displacement_from_seabed_m,21,0.1434,0.1396,-2.7,,"steady wind, controller on",steady,ElastoDyn,0.1215,-15.3,1,1
+tower_base_moment_mean_MNm,21,62.82,58.55,-6.8,,"steady wind, controller on",steady,ElastoDyn,54.9,-12.6,1,1
+mudline_moment_mean_MNm,21,109.5,100.8,-7.9,,"steady wind, controller on",steady,ElastoDyn,95.89,-12.4,1,1
+power_electric_MW,25,15,15,-0.0,,"steady wind, controller on",steady,ElastoDyn,15,-0.0,1,1
+power_aero_MW,25,15.65,15.66,0.0,,"steady wind, controller on",steady,ElastoDyn,15.66,0.0,1,1
+thrust_aero_MN,25,0.7866,0.8172,3.9,,"steady wind, controller on",steady,ElastoDyn,0.7865,-0.0,1,1
+rotor_speed_rpm,25,7.56,7.499,-0.8,,"steady wind, controller on",steady,ElastoDyn,7.499,-0.8,1,1
+pitch_deg,25,22.7,20.29,-10.6,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +0.6 %","steady wind, controller on",steady,ElastoDyn,22.82,0.6,1,1
+root_flap_moment_mean_MNm,25,14.74,12.93,-12.3,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -2.5 %","steady wind, controller on",steady,ElastoDyn,14.38,-2.5,1,1
+root_edge_moment_amp_MNm,25,17.83,17.71,-0.7,,"steady wind, controller on",steady,ElastoDyn,17.08,-4.2,1,1
+tip_out_of_plane_mean_m,25,-0.788,-1.734,120.0,"the tip hardly bends at this wind, so percent misleads: -0.95 m, and +0.61 m with our twist locked. BeamDyn, which has the prebend, also bends more than ElastoDyn for the same load (twist.csv)","steady wind, controller on",steady,ElastoDyn,-0.1758,-77.7,1,1
+tip_out_of_plane_amp_m,25,0.531,0.4224,-20.5,"ElastoDyn leaves the prebend out of the blade. BeamDyn has it and swings more too: 0.36 against 0.20 m at 10 m/s, 0.26 against 0.12 at 12 (fixed speed, runs twist/bd and twist/ed). The rest is not found","steady wind, controller on",steady,ElastoDyn,0.5713,7.6,1,1
+tip_tower_clearance_min_m,25,32.5,31.64,-2.6,,"steady wind, controller on",steady,ElastoDyn,30.32,-6.7,1,1
+tower_top_displacement_from_seabed_m,25,0.0951,0.06726,-29.3,"partly the wind's push on the tower itself: ours is about half of OpenFAST's (parked, 0.5 to 50 m/s, our tower base rises 35 MNm, 11 of it from the rotor; OpenFAST's tower drag at 50 m/s is 48 MNm by hand). That covers about 6.0 MNm at this wind. The rest is not found","steady wind, controller on",steady,ElastoDyn,0.05202,-45.3,1,1
+tower_base_moment_mean_MNm,25,52.89,43.97,-16.9,"partly the wind's push on the tower itself: ours is about half of OpenFAST's (parked, 0.5 to 50 m/s, our tower base rises 35 MNm, 11 of it from the rotor; OpenFAST's tower drag at 50 m/s is 48 MNm by hand). That covers about 6.0 MNm at this wind. The rest is not found","steady wind, controller on",steady,ElastoDyn,40.67,-23.1,1,1
+mudline_moment_mean_MNm,25,97.45,81.16,-16.7,"partly the wind's push on the tower itself: ours is about half of OpenFAST's (parked, 0.5 to 50 m/s, our tower base rises 35 MNm, 11 of it from the rotor; OpenFAST's tower drag at 50 m/s is 48 MNm by hand). That covers about 6.0 MNm at this wind. The rest is not found","steady wind, controller on",steady,ElastoDyn,76.55,-21.4,1,1
+thrust_aero_MN,8,1.334,1.321,-1.0,,"steady wind, blade that can twist, pitch 0, OpenFAST at fixed speed",twist,BeamDyn,,,1,1
+power_aero_MW,8,6.823,6.831,0.1,,"steady wind, blade that can twist, pitch 0, OpenFAST at fixed speed",twist,BeamDyn,,,1,1
+tip_out_of_plane_mean_m,8,10.02,9.146,-8.7,,"steady wind, blade that can twist, pitch 0, OpenFAST at fixed speed",twist,BeamDyn,,,1,1
+root_flap_moment_mean_MNm,8,36.39,36.61,0.6,,"steady wind, blade that can twist, pitch 0, OpenFAST at fixed speed",twist,BeamDyn,,,1,1
+tip_twist_mean_deg,8,-2.43,-2.172,-10.6,not found,"steady wind, blade that can twist, pitch 0, OpenFAST at fixed speed",twist,BeamDyn,,,1,1
+tip_tower_clearance_min_m,8,21.91,22.13,1.0,,"steady wind, blade that can twist, pitch 0, OpenFAST at fixed speed",twist,BeamDyn,,,1,1
+thrust_aero_MN,10,1.968,1.962,-0.3,,"steady wind, blade that can twist, pitch 0, OpenFAST at fixed speed",twist,BeamDyn,,,1,1
+power_aero_MW,10,12.92,13.01,0.7,,"steady wind, blade that can twist, pitch 0, OpenFAST at fixed speed",twist,BeamDyn,,,1,1
+tip_out_of_plane_mean_m,10,13.7,12.71,-7.2,,"steady wind, blade that can twist, pitch 0, OpenFAST at fixed speed",twist,BeamDyn,,,1,1
+root_flap_moment_mean_MNm,10,51.25,52.05,1.6,,"steady wind, blade that can twist, pitch 0, OpenFAST at fixed speed",twist,BeamDyn,,,1,1
+tip_twist_mean_deg,10,-3.535,-3.285,-7.1,,"steady wind, blade that can twist, pitch 0, OpenFAST at fixed speed",twist,BeamDyn,,,1,1
+tip_tower_clearance_min_m,10,18.34,19,3.6,,"steady wind, blade that can twist, pitch 0, OpenFAST at fixed speed",twist,BeamDyn,,,1,1
+pitch_deg,12,4.44,4.394,-1.0,,"steady wind, blade that can twist, controller on",twist_with_controller,BeamDyn,,,1,1
+power_electric_MW,12,15,15,0.0,,"steady wind, blade that can twist, controller on",twist_with_controller,BeamDyn,,,1,1
+tip_twist_mean_deg,12,-4.69,-4.062,-13.4,not found,"steady wind, blade that can twist, controller on",twist_with_controller,BeamDyn,,,1,1
+pitch_each_way_deg,11.4,2.94,0.002855,-99.9,"OpenFAST hunts and ours does not, or far less. Drive at once in both: ours sits still at 11.4, 12 and 13 m/s, and when a gust kicks it by 3.7 deg at 12 m/s the swing dies by about 28 % a cycle where that of OpenFAST grows by about 15 %. What makes ours hunt is its drive lag; OpenFAST needs only the twisting blade and the wake memory. Which part of wake or blade makes the difference is not found","steady wind, blade that can twist, wake with memory, published gains, pitch drive at once in both",hunting,BeamDyn,,,1,1
+pitch_each_way_deg,12.0,4.48,0.00287,-99.9,"OpenFAST hunts and ours does not, or far less. Drive at once in both: ours sits still at 11.4, 12 and 13 m/s, and when a gust kicks it by 3.7 deg at 12 m/s the swing dies by about 28 % a cycle where that of OpenFAST grows by about 15 %. What makes ours hunt is its drive lag; OpenFAST needs only the twisting blade and the wake memory. Which part of wake or blade makes the difference is not found","steady wind, blade that can twist, wake with memory, published gains, pitch drive at once in both",hunting,BeamDyn,,,1,1
+pitch_each_way_deg,12.0,5.44,0.5397,-90.1,"OpenFAST hunts and ours does not, or far less. Drive at once in both: ours sits still at 11.4, 12 and 13 m/s, and when a gust kicks it by 3.7 deg at 12 m/s the swing dies by about 28 % a cycle where that of OpenFAST grows by about 15 %. What makes ours hunt is its drive lag; OpenFAST needs only the twisting blade and the wake memory. Which part of wake or blade makes the difference is not found","steady wind, blade that can twist, wake with memory, published gains, pitch drive with lag in both",hunting_with_drive_lag,BeamDyn,,,1,1
+pitch_each_way_deg,13.0,0.944,0.002665,-99.7,"the swing is dying in OpenFAST too (9 % a cycle) but slowly; ours is already still, the same missing swing as at 12 m/s","steady wind, blade that can twist, wake with memory, published gains, pitch drive at once in both",hunting,BeamDyn,,,1,1
+smallest_gap_m,10.66,16.4,17.06,4.0,,"extreme operating gust from rated wind, blade that can twist (blade 1 only for the moment)",eog_rated_twist,BeamDyn,,,1,3
+max_root_flap_moment_MNm,10.66,67.01,69.24,3.3,,"extreme operating gust from rated wind, blade that can twist (blade 1 only for the moment)",eog_rated_twist,BeamDyn,,,1,3
+time_of_smallest_gap_after_gust_start_s,10.66,6.75,5.62,-16.7,"the blades pass the tower every 2.7 s, and which one passes at the worst moment depends on where the rotor stood","extreme operating gust from rated wind, blade that can twist (blade 1 only for the moment)",eog_rated_twist,BeamDyn,,,1,3
+smallest_gap_m,10.66,14.83,16.23,9.4,,"extreme coherent gust with 67 deg direction change, blade that can twist (blade 1 only for the moment; OpenFAST stopped 10.9 s after the gust began)",ecd_10.66_twist,BeamDyn,,,1,6
+max_root_flap_moment_MNm,10.66,77.55,80.71,4.1,,"extreme coherent gust with 67 deg direction change, blade that can twist (blade 1 only for the moment; OpenFAST stopped 10.9 s after the gust began)",ecd_10.66_twist,BeamDyn,,,1,6
+time_of_smallest_gap_after_gust_start_s,10.66,4,4.15,3.8,,"extreme coherent gust with 67 deg direction change, blade that can twist (blade 1 only for the moment; OpenFAST stopped 10.9 s after the gust began)",ecd_10.66_twist,BeamDyn,,,1,6
+smallest_gap_m,10,15.85,17.6,11.1,"not found in full. Our wind is smoother over the rotor (0.65 against 0.90 m/s) and our blade twists and bends less in gusts; OpenFAST gap leaves the blade chord out, ours takes it off, which would make ours the smaller one","normal turbulence, class B",turb_10,ElastoDyn,,,1,4
+root_flap_swing_MNm,10,55.97,37.88,-32.3,"our wind is smoother once averaged over the rotor (0.65 against 0.90 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_10,ElastoDyn,,,1,4
+root_edge_swing_MNm,10,43.2,45.03,4.3,,"normal turbulence, class B",turb_10,ElastoDyn,,,1,4
+root_flap_std_MNm,10,8.38,6.106,-27.1,"our wind is smoother once averaged over the rotor (0.65 against 0.90 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_10,ElastoDyn,,,1,4
+mean_aero_thrust_MN,10,2.075,1.892,-8.8,,"normal turbulence, class B",turb_10,ElastoDyn,,,1,4
+max_tower_base_moment_MNm,10,328.5,253.9,-22.7,"our wind is smoother once averaged over the rotor (0.65 against 0.90 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_10,ElastoDyn,,,1,4
+max_rotor_speed_rpm,10,8.521,7.664,-10.1,"our wind is smoother once averaged over the rotor (0.65 against 0.90 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_10,ElastoDyn,,,1,4
+hub_wind_std_m_s,10,1.851,1.599,-13.6,inside our own spread over wind seeds (1.406 to 1.869),"normal turbulence, class B",turb_10,ElastoDyn,,,1,4
+rotor_average_wind_std_m_s,10,0.9004,0.652,-27.6,"our wind is smoother once averaged over the rotor (0.65 against 0.90 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_10,ElastoDyn,,,1,4
+tower_base_fore_aft_std_MNm,10,44.39,21.27,-52.1,"our wind is smoother once averaged over the rotor (0.65 against 0.90 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_10,ElastoDyn,,,1,4
+smallest_gap_m,12,15.71,20.34,29.4,"not found in full. Our wind is smoother over the rotor (0.72 against 1.22 m/s) and our blade twists and bends less in gusts; OpenFAST gap leaves the blade chord out, ours takes it off, which would make ours the smaller one","normal turbulence, class B",turb_12,ElastoDyn,,,1,4
+root_flap_swing_MNm,12,46.8,47.95,2.4,,"normal turbulence, class B",turb_12,ElastoDyn,,,1,4
+root_edge_swing_MNm,12,41.8,46.28,10.7,not found,"normal turbulence, class B",turb_12,ElastoDyn,,,1,4
+root_flap_std_MNm,12,10.52,7.388,-29.8,"our wind is smoother once averaged over the rotor (0.72 against 1.22 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_12,ElastoDyn,,,1,4
+mean_aero_thrust_MN,12,1.778,1.638,-7.9,,"normal turbulence, class B",turb_12,ElastoDyn,,,1,4
+max_tower_base_moment_MNm,12,314,236.6,-24.7,"our wind is smoother once averaged over the rotor (0.72 against 1.22 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_12,ElastoDyn,,,1,4
+max_rotor_speed_rpm,12,8.061,7.756,-3.8,,"normal turbulence, class B",turb_12,ElastoDyn,,,1,4
+hub_wind_std_m_s,12,2.146,1.819,-15.3,not found,"normal turbulence, class B",turb_12,ElastoDyn,,,1,4
+rotor_average_wind_std_m_s,12,1.224,0.7226,-41.0,"our wind is smoother once averaged over the rotor (0.72 against 1.22 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_12,ElastoDyn,,,1,4
+tower_base_fore_aft_std_MNm,12,49.75,23.21,-53.3,"our wind is smoother once averaged over the rotor (0.72 against 1.22 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_12,ElastoDyn,,,1,4
+smallest_gap_m,15,20.67,24.16,16.9,"not found in full. Our wind is smoother over the rotor (0.83 against 1.23 m/s) and our blade twists and bends less in gusts; OpenFAST gap leaves the blade chord out, ours takes it off, which would make ours the smaller one","normal turbulence, class B",turb_15,ElastoDyn,,,1,4
+root_flap_swing_MNm,15,51.35,50.38,-1.9,,"normal turbulence, class B",turb_15,ElastoDyn,,,1,4
+root_edge_swing_MNm,15,46.94,50.34,7.2,,"normal turbulence, class B",turb_15,ElastoDyn,,,1,4
+root_flap_std_MNm,15,8.318,7.957,-4.3,,"normal turbulence, class B",turb_15,ElastoDyn,,,1,4
+mean_aero_thrust_MN,15,1.233,1.213,-1.6,,"normal turbulence, class B",turb_15,ElastoDyn,,,1,4
+max_tower_base_moment_MNm,15,266.4,166.1,-37.7,"our wind is smoother once averaged over the rotor (0.83 against 1.23 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_15,ElastoDyn,,,1,4
+max_rotor_speed_rpm,15,8.389,7.893,-5.9,,"normal turbulence, class B",turb_15,ElastoDyn,,,1,4
+hub_wind_std_m_s,15,2.3,2.138,-7.1,,"normal turbulence, class B",turb_15,ElastoDyn,,,1,4
+rotor_average_wind_std_m_s,15,1.233,0.8317,-32.6,"our wind is smoother once averaged over the rotor (0.83 against 1.23 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_15,ElastoDyn,,,1,4
+tower_base_fore_aft_std_MNm,15,35.79,19.5,-45.5,"our wind is smoother once averaged over the rotor (0.83 against 1.23 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_15,ElastoDyn,,,1,4
+smallest_gap_m,18,25.7,26.28,2.3,,"normal turbulence, class B",turb_18,ElastoDyn,,,1,4
+root_flap_swing_MNm,18,66.99,56.48,-15.7,"our wind is smoother once averaged over the rotor (0.95 against 1.37 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_18,ElastoDyn,,,1,4
+root_edge_swing_MNm,18,47.7,54.73,14.7,not found,"normal turbulence, class B",turb_18,ElastoDyn,,,1,4
+root_flap_std_MNm,18,7.971,8.762,9.9,,"normal turbulence, class B",turb_18,ElastoDyn,,,1,4
+mean_aero_thrust_MN,18,0.9905,1.001,1.0,,"normal turbulence, class B",turb_18,ElastoDyn,,,1,4
+max_tower_base_moment_MNm,18,252.1,144.4,-42.7,"our wind is smoother once averaged over the rotor (0.95 against 1.37 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_18,ElastoDyn,,,1,4
+max_rotor_speed_rpm,18,8.606,8.073,-6.2,,"normal turbulence, class B",turb_18,ElastoDyn,,,1,4
+hub_wind_std_m_s,18,2.418,2.454,1.5,,"normal turbulence, class B",turb_18,ElastoDyn,,,1,4
+rotor_average_wind_std_m_s,18,1.373,0.9452,-31.2,"our wind is smoother once averaged over the rotor (0.95 against 1.37 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_18,ElastoDyn,,,1,4
+tower_base_fore_aft_std_MNm,18,33.31,20.96,-37.1,"our wind is smoother once averaged over the rotor (0.95 against 1.37 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_18,ElastoDyn,,,1,4
+smallest_gap_m,25,30.03,25.35,-15.6,not like with like: our model feathers and stops at cut-out wind (after 55 and 75 s in seeds 1 and 2); the published ROSCO file has its shutdown switched off and runs on,"normal turbulence, class B",turb_25,ElastoDyn,,,1,4
+root_flap_swing_MNm,25,54.23,45.6,-15.9,not like with like: our model feathers and stops at cut-out wind (after 55 and 75 s in seeds 1 and 2); the published ROSCO file has its shutdown switched off and runs on,"normal turbulence, class B",turb_25,ElastoDyn,,,1,4
+root_edge_swing_MNm,25,51.68,54.95,6.3,,"normal turbulence, class B",turb_25,ElastoDyn,,,1,4
+root_flap_std_MNm,25,7.992,4.555,-43.0,not like with like: our model feathers and stops at cut-out wind (after 55 and 75 s in seeds 1 and 2); the published ROSCO file has its shutdown switched off and runs on,"normal turbulence, class B",turb_25,ElastoDyn,,,1,4
+mean_aero_thrust_MN,25,0.7458,0.08388,-88.8,not like with like: our model feathers and stops at cut-out wind (after 55 and 75 s in seeds 1 and 2); the published ROSCO file has its shutdown switched off and runs on,"normal turbulence, class B",turb_25,ElastoDyn,,,1,4
+max_tower_base_moment_MNm,25,143.7,147.4,2.6,,"normal turbulence, class B",turb_25,ElastoDyn,,,1,4
+max_rotor_speed_rpm,25,8.665,7.523,-13.2,not like with like: our model feathers and stops at cut-out wind (after 55 and 75 s in seeds 1 and 2); the published ROSCO file has its shutdown switched off and runs on,"normal turbulence, class B",turb_25,ElastoDyn,,,1,4
+hub_wind_std_m_s,25,2.838,3.196,12.6,inside our own spread over wind seeds (2.748 to 3.511),"normal turbulence, class B",turb_25,ElastoDyn,,,1,4
+rotor_average_wind_std_m_s,25,1.843,1.112,-39.6,"our wind is smoother once averaged over the rotor (1.11 against 1.84 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_25,ElastoDyn,,,1,4
+tower_base_fore_aft_std_MNm,25,25.52,41.39,62.2,not like with like: our model feathers and stops at cut-out wind (after 55 and 75 s in seeds 1 and 2); the published ROSCO file has its shutdown switched off and runs on,"normal turbulence, class B",turb_25,ElastoDyn,,,1,4
+smallest_gap_m,8,18.31,20.83,13.8,"not found in full. Our wind is smoother over the rotor (0.56 against 0.96 m/s) and our blade twists and bends less in gusts; OpenFAST gap leaves the blade chord out, ours takes it off, which would make ours the smaller one","normal turbulence, class B",turb_8,ElastoDyn,,,1,4
+root_flap_swing_MNm,8,45.88,31.11,-32.2,"our wind is smoother once averaged over the rotor (0.56 against 0.96 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_8,ElastoDyn,,,1,4
+root_edge_swing_MNm,8,44.79,42.61,-4.9,,"normal turbulence, class B",turb_8,ElastoDyn,,,1,4
+root_flap_std_MNm,8,9.635,4.955,-48.6,"our wind is smoother once averaged over the rotor (0.56 against 0.96 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_8,ElastoDyn,,,1,4
+mean_aero_thrust_MN,8,1.383,1.284,-7.1,,"normal turbulence, class B",turb_8,ElastoDyn,,,1,4
+max_tower_base_moment_MNm,8,238.9,161.8,-32.3,"our wind is smoother once averaged over the rotor (0.56 against 0.96 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_8,ElastoDyn,,,1,4
+max_rotor_speed_rpm,8,7.235,6.369,-12.0,"our wind is smoother once averaged over the rotor (0.56 against 0.96 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_8,ElastoDyn,,,1,4
+hub_wind_std_m_s,8,1.569,1.353,-13.8,inside our own spread over wind seeds (1.202 to 1.644),"normal turbulence, class B",turb_8,ElastoDyn,,,1,4
+rotor_average_wind_std_m_s,8,0.9613,0.5595,-41.8,"our wind is smoother once averaged over the rotor (0.56 against 0.96 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_8,ElastoDyn,,,1,4
+tower_base_fore_aft_std_MNm,8,50.63,18.46,-63.5,"our wind is smoother once averaged over the rotor (0.56 against 0.96 m/s, standard deviation) at the same roughness at the hub; two wind models, both allowed by IEC. One OpenFAST seed: more seeds would settle how much is chance","normal turbulence, class B",turb_8,ElastoDyn,,,1,4
+smallest_gap_m,10.66,13.26,16.23,22.4,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -0.6 %; with a twisting blade OpenFAST's own gap opens from 13.4 to 16.4 m in the operating gust and from 13.9 to 14.8 m in the coherent one (twist_gust.csv)",extreme coherent gust with 67 deg direction change,ecd_10.66,ElastoDyn,13.18,-0.6,2,6
+time_of_smallest_gap_after_gust_start_s,10.66,5.2,4.15,-20.2,inside our own spread over rotor start positions (2.84 to 5.3),extreme coherent gust with 67 deg direction change,ecd_10.66,ElastoDyn,4.25,-18.3,2,6
+largest_tip_out_of_plane_m,10.66,22.35,18.71,-16.3,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +2.6 %; with a twisting blade OpenFAST's own gap opens from 13.4 to 16.4 m in the operating gust and from 13.9 to 14.8 m in the coherent one (twist_gust.csv)",extreme coherent gust with 67 deg direction change,ecd_10.66,ElastoDyn,22.93,2.6,2,6
+max_root_flap_moment_MNm,10.66,91.71,80.71,-12.0,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -0.7 %; with a twisting blade OpenFAST's own gap opens from 13.4 to 16.4 m in the operating gust and from 13.9 to 14.8 m in the coherent one (twist_gust.csv)",extreme coherent gust with 67 deg direction change,ecd_10.66,ElastoDyn,91.09,-0.7,2,6
+max_rotor_speed_rpm,10.66,10.01,9.139,-8.7,,extreme coherent gust with 67 deg direction change,ecd_10.66,ElastoDyn,9.582,-4.3,2,6
+max_tower_base_moment_MNm,10.66,455.9,422.4,-7.3,,extreme coherent gust with 67 deg direction change,ecd_10.66,ElastoDyn,453.5,-0.5,2,6
+smallest_gap_m,25,31.04,31.61,1.8,,extreme operating gust from cut-out wind,eog_cutout,ElastoDyn,30.31,-2.4,1,3
+time_of_smallest_gap_after_gust_start_s,25,5.1,4.44,-12.9,inside our own spread over rotor start positions (3.54 to 5.28),extreme operating gust from cut-out wind,eog_cutout,ElastoDyn,5.34,4.7,1,3
+largest_tip_out_of_plane_m,25,3.243,1.933,-40.4,not found (with our twist locked the gap is +31.9 %),extreme operating gust from cut-out wind,eog_cutout,ElastoDyn,4.279,31.9,1,3
+max_root_flap_moment_MNm,25,33.44,31.99,-4.4,,extreme operating gust from cut-out wind,eog_cutout,ElastoDyn,35.53,6.2,1,3
+max_rotor_speed_rpm,25,8.672,8.408,-3.1,,extreme operating gust from cut-out wind,eog_cutout,ElastoDyn,8.55,-1.4,1,3
+max_tower_base_moment_MNm,25,302.1,250.2,-17.2,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -10.0 %",extreme operating gust from cut-out wind,eog_cutout,ElastoDyn,271.9,-10.0,1,3
+smallest_gap_m,10.66,13.91,17.06,22.7,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -2.7 %; with a twisting blade OpenFAST's own gap opens from 13.4 to 16.4 m in the operating gust and from 13.9 to 14.8 m in the coherent one (twist_gust.csv)",extreme operating gust from rated wind,eog_rated,ElastoDyn,13.53,-2.7,1,3
+time_of_smallest_gap_after_gust_start_s,10.66,5.45,5.62,3.1,,extreme operating gust from rated wind,eog_rated,ElastoDyn,6.18,13.4,1,3
+largest_tip_out_of_plane_m,10.66,19.19,16.24,-15.4,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +6.8 %; with a twisting blade OpenFAST's own gap opens from 13.4 to 16.4 m in the operating gust and from 13.9 to 14.8 m in the coherent one (twist_gust.csv)",extreme operating gust from rated wind,eog_rated,ElastoDyn,20.5,6.8,1,3
+max_root_flap_moment_MNm,10.66,79.76,69.24,-13.2,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +2.7 %; with a twisting blade OpenFAST's own gap opens from 13.4 to 16.4 m in the operating gust and from 13.9 to 14.8 m in the coherent one (twist_gust.csv)",extreme operating gust from rated wind,eog_rated,ElastoDyn,81.91,2.7,1,3
+max_rotor_speed_rpm,10.66,8.176,7.83,-4.2,,extreme operating gust from rated wind,eog_rated,ElastoDyn,7.997,-2.2,1,3
+max_tower_base_moment_MNm,10.66,458.4,393.4,-14.2,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is -3.8 %; with a twisting blade OpenFAST's own gap opens from 13.4 to 16.4 m in the operating gust and from 13.9 to 14.8 m in the coherent one (twist_gust.csv)",extreme operating gust from rated wind,eog_rated,ElastoDyn,441.1,-3.8,1,3
+pitch_when_it_starts_deg,11,3.849,1.604,-58.3,our twisted blade needs less pitch at 11 m/s; with twist locked we start at 3.73 deg against 3.85,pitch driven to -5 deg at 2 deg/s,bite_u11,ElastoDyn,3.737,-2.9,1,3
+seconds_to_speed_above_9.07_rpm,11,never,never,,,pitch driven to -5 deg at 2 deg/s,bite_u11,ElastoDyn,14.4,,0 of 1,0 of 3
+seconds_to_tip_meets_tower,11,never,never,,,pitch driven to -5 deg at 2 deg/s,bite_u11,ElastoDyn,,,0 of 1,0 of 3
+smallest_gap_m,11,10.14,10.32,1.8,,pitch driven to -5 deg at 2 deg/s,bite_u11,ElastoDyn,3.034,-70.1,1,3
+seconds_to_smallest_gap,11,33.5,13.04,-61.1,"the gap shrinks to a flat minimum, so its moment is loosely defined",pitch driven to -5 deg at 2 deg/s,bite_u11,ElastoDyn,14.86,-55.6,1,3
+max_rotor_speed_rpm,11,7.562,8.824,16.7,not found. Not twist (locking it makes no odds) and not dynamic stall (OpenFAST without it gives the same). In OpenFAST the over-bitten blade loses torque and the rotor slows; ours speeds up,pitch driven to -5 deg at 2 deg/s,bite_u11,ElastoDyn,9.103,20.4,1,3
+pitch_when_it_starts_deg,10.66,1.92,0,-100.0,each code holds the pitch its own controller had settled at; our twisted blade needs less pitch at rated wind (twist.csv),"pitch held at own rated setting, wind climbs to 20 m/s",held_own_to20,ElastoDyn,2.05,6.7,1,3
+seconds_to_speed_above_9.07_rpm,10.66,7.9,7.62,-3.5,,"pitch held at own rated setting, wind climbs to 20 m/s",held_own_to20,ElastoDyn,7.5,-5.1,1,3
+seconds_to_tip_meets_tower,10.66,15.78,never,,our model stops itself at 12 rpm (1.6 times rated) before the blade gets there; OpenFAST has no such stop,"pitch held at own rated setting, wind climbs to 20 m/s",held_own_to20,ElastoDyn,,,1,0 of 3
+smallest_gap_m,10.66,0,11.97,,our model stops at 12 rpm before the strike; OpenFAST runs on into the tower,"pitch held at own rated setting, wind climbs to 20 m/s",held_own_to20,ElastoDyn,2.739,,1,3
+seconds_to_smallest_gap,10.66,15.78,11.1,-29.7,"our model stops at 12 rpm, before the strike","pitch held at own rated setting, wind climbs to 20 m/s",held_own_to20,ElastoDyn,11.66,-26.1,1,3
+max_rotor_speed_rpm,10.66,13.58,12.04,-11.3,"different stopping rules: ours stops at 12 rpm, OpenFAST at the tower strike","pitch held at own rated setting, wind climbs to 20 m/s",held_own_to20,ElastoDyn,12,-11.6,1,3
+seconds_to_speed_above_9.07_rpm,10.66,7.4,7.64,3.2,,"pitch held at 0 deg, wind climbs to 20 m/s",held_zero_to20,ElastoDyn,6.78,-8.4,1,3
+seconds_to_tip_meets_tower,10.66,13.72,never,,our model stops itself at 12 rpm (1.6 times rated) before the blade gets there; OpenFAST has no such stop,"pitch held at 0 deg, wind climbs to 20 m/s",held_zero_to20,ElastoDyn,11.46,-16.5,1,0 of 3
+smallest_gap_m,10.66,0,12,,our model stops at 12 rpm before the strike; OpenFAST runs on into the tower,"pitch held at 0 deg, wind climbs to 20 m/s",held_zero_to20,ElastoDyn,-0.03051,,1,3
+seconds_to_smallest_gap,10.66,13.72,10.4,-24.2,"our model stops at 12 rpm, before the strike","pitch held at 0 deg, wind climbs to 20 m/s",held_zero_to20,ElastoDyn,11.18,-18.5,1,3
+max_rotor_speed_rpm,10.66,12.27,12.13,-1.1,,"pitch held at 0 deg, wind climbs to 20 m/s",held_zero_to20,ElastoDyn,11.94,-2.7,1,3
+max_root_flap_moment_MNm,50,54.78,53.66,-2.0,,"parked, 50 m/s, blades at 0 deg, yaw error 0 deg",flat_yaw0,ElastoDyn,52.96,-3.3,1,1
+max_root_edge_moment_MNm,50,18.26,28.12,54.0,"OpenFAST's ElastoDyn blade cannot twist, ours can; with our twist locked the gap is +8.2 %","parked, 50 m/s, blades at 0 deg, yaw error 0 deg",flat_yaw0,ElastoDyn,19.75,8.2,1,1
+max_root_bending_resultant_MNm,50,54.79,54.99,0.4,,"parked, 50 m/s, blades at 0 deg, yaw error 0 deg",flat_yaw0,ElastoDyn,53.04,-3.2,1,1
+max_tower_base_moment_MNm,50,371.9,297,-20.1,not found (with our twist locked the gap is -20.0 %),"parked, 50 m/s, blades at 0 deg, yaw error 0 deg",flat_yaw0,ElastoDyn,297.5,-20.0,1,1
+tip_in_plane_swing_first_third_m,50,0.1782,2.683,1405.4,not found (with our twist locked the gap is +395.8 %),"parked, 50 m/s, blades at 0 deg, yaw error 0 deg",flat_yaw0,ElastoDyn,0.8837,395.8,1,1
+tip_in_plane_swing_last_third_m,50,0.02921,1.503,5044.5,not found (with our twist locked the gap is +217.5 %),"parked, 50 m/s, blades at 0 deg, yaw error 0 deg",flat_yaw0,ElastoDyn,0.09274,217.5,1,1
+max_root_flap_moment_MNm,50,47.86,49.8,4.1,,"parked, 50 m/s, blades at 0 deg, yaw error 30 deg",flat_yaw30,ElastoDyn,37.13,-22.4,1,1
+max_root_edge_moment_MNm,50,44.19,27.35,-38.1,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, blades at 0 deg, yaw error 30 deg",flat_yaw30,ElastoDyn,17.88,-59.5,1,1
+max_root_bending_resultant_MNm,50,60.4,52.79,-12.6,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, blades at 0 deg, yaw error 30 deg",flat_yaw30,ElastoDyn,40.74,-32.5,1,1
+max_tower_base_moment_MNm,50,302.9,259.6,-14.3,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, blades at 0 deg, yaw error 30 deg",flat_yaw30,ElastoDyn,196.9,-35.0,1,1
+tip_in_plane_swing_first_third_m,50,4.702,3.55,-24.5,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, blades at 0 deg, yaw error 30 deg",flat_yaw30,ElastoDyn,1.198,-74.5,1,1
+tip_in_plane_swing_last_third_m,50,5.819,3.918,-32.7,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, blades at 0 deg, yaw error 30 deg",flat_yaw30,ElastoDyn,1.778,-69.4,1,1
+max_root_flap_moment_MNm,50,17.61,4.995,-71.6,"OpenFAST keeps shaking edgewise here (4.6 m from side to side at the end), ours dies down (0.03 m). Ours is on the unsafe side; why is not found","parked, 50 m/s, blades at 0 deg, yaw error 90 deg",flat_yaw90,ElastoDyn,6.944,-60.6,1,1
+max_root_edge_moment_MNm,50,38.36,16.62,-56.7,"OpenFAST keeps shaking edgewise here (4.6 m from side to side at the end), ours dies down (0.03 m). Ours is on the unsafe side; why is not found","parked, 50 m/s, blades at 0 deg, yaw error 90 deg",flat_yaw90,ElastoDyn,16.57,-56.8,1,1
+max_root_bending_resultant_MNm,50,40.88,16.62,-59.3,"OpenFAST keeps shaking edgewise here (4.6 m from side to side at the end), ours dies down (0.03 m). Ours is on the unsafe side; why is not found","parked, 50 m/s, blades at 0 deg, yaw error 90 deg",flat_yaw90,ElastoDyn,16.59,-59.4,1,1
+max_tower_base_moment_MNm,50,136,78.75,-42.1,"OpenFAST keeps shaking edgewise here (4.6 m from side to side at the end), ours dies down (0.03 m). Ours is on the unsafe side; why is not found","parked, 50 m/s, blades at 0 deg, yaw error 90 deg",flat_yaw90,ElastoDyn,73,-46.3,1,1
+tip_in_plane_swing_first_third_m,50,4.246,0.04694,-98.9,"OpenFAST keeps shaking edgewise here (4.6 m from side to side at the end), ours dies down (0.03 m). Ours is on the unsafe side; why is not found","parked, 50 m/s, blades at 0 deg, yaw error 90 deg",flat_yaw90,ElastoDyn,0.06075,-98.6,1,1
+tip_in_plane_swing_last_third_m,50,4.612,0.02631,-99.4,"OpenFAST keeps shaking edgewise here (4.6 m from side to side at the end), ours dies down (0.03 m). Ours is on the unsafe side; why is not found","parked, 50 m/s, blades at 0 deg, yaw error 90 deg",flat_yaw90,ElastoDyn,0.02976,-99.4,1,1
+pitch_deg,50,90,90,0.0,,"parked, 50 m/s, feathered, yaw error 0 deg",feather_yaw0,ElastoDyn,90,0.0,1,1
+max_root_flap_moment_MNm,50,2.891,2.268,-21.6,not found (with our twist locked the gap is -15.0 %),"parked, 50 m/s, feathered, yaw error 0 deg",feather_yaw0,ElastoDyn,2.458,-15.0,1,1
+max_root_edge_moment_MNm,50,10.57,5.35,-49.4,not found (with our twist locked the gap is -67.1 %),"parked, 50 m/s, feathered, yaw error 0 deg",feather_yaw0,ElastoDyn,3.473,-67.1,1,1
+max_root_bending_resultant_MNm,50,10.59,5.471,-48.3,not found (with our twist locked the gap is -60.9 %),"parked, 50 m/s, feathered, yaw error 0 deg",feather_yaw0,ElastoDyn,4.143,-60.9,1,1
+max_tower_base_moment_MNm,50,29.6,73.98,149.9,not found (with our twist locked the gap is +154.2 %),"parked, 50 m/s, feathered, yaw error 0 deg",feather_yaw0,ElastoDyn,75.25,154.2,1,1
+tip_in_plane_swing_first_third_m,50,0.1243,0.1915,54.1,not found (with our twist locked the gap is +65.4 %),"parked, 50 m/s, feathered, yaw error 0 deg",feather_yaw0,ElastoDyn,0.2056,65.4,1,1
+tip_in_plane_swing_last_third_m,50,0.08281,0.1154,39.4,not found (with our twist locked the gap is +48.6 %),"parked, 50 m/s, feathered, yaw error 0 deg",feather_yaw0,ElastoDyn,0.1231,48.6,1,1
+pitch_deg,50,90,90,0.0,,"parked, 50 m/s, feathered, yaw error 15 deg",feather_yaw15,ElastoDyn,90,0.0,1,1
+max_root_flap_moment_MNm,50,32.21,7.941,-75.3,"OpenFAST keeps shaking edgewise here (8.1 m from side to side at the end), ours dies down (0.29 m). Ours is on the unsafe side; why is not found","parked, 50 m/s, feathered, yaw error 15 deg",feather_yaw15,ElastoDyn,7.865,-75.6,1,1
+max_root_edge_moment_MNm,50,74.52,47.23,-36.6,"OpenFAST keeps shaking edgewise here (8.1 m from side to side at the end), ours dies down (0.29 m). Ours is on the unsafe side; why is not found","parked, 50 m/s, feathered, yaw error 15 deg",feather_yaw15,ElastoDyn,49.08,-34.1,1,1
+max_root_bending_resultant_MNm,50,80.85,47.82,-40.9,"OpenFAST keeps shaking edgewise here (8.1 m from side to side at the end), ours dies down (0.29 m). Ours is on the unsafe side; why is not found","parked, 50 m/s, feathered, yaw error 15 deg",feather_yaw15,ElastoDyn,49.68,-38.6,1,1
+max_tower_base_moment_MNm,50,320.2,252.1,-21.3,"OpenFAST keeps shaking edgewise here (8.1 m from side to side at the end), ours dies down (0.29 m). Ours is on the unsafe side; why is not found","parked, 50 m/s, feathered, yaw error 15 deg",feather_yaw15,ElastoDyn,258.3,-19.3,1,1
+tip_in_plane_swing_first_third_m,50,7.58,0.6166,-91.9,"OpenFAST keeps shaking edgewise here (8.1 m from side to side at the end), ours dies down (0.29 m). Ours is on the unsafe side; why is not found","parked, 50 m/s, feathered, yaw error 15 deg",feather_yaw15,ElastoDyn,0.6722,-91.1,1,1
+tip_in_plane_swing_last_third_m,50,8.105,0.2926,-96.4,"OpenFAST keeps shaking edgewise here (8.1 m from side to side at the end), ours dies down (0.29 m). Ours is on the unsafe side; why is not found","parked, 50 m/s, feathered, yaw error 15 deg",feather_yaw15,ElastoDyn,0.3111,-96.2,1,1
+pitch_deg,50,90,90,0.0,,"parked, 50 m/s, feathered, yaw error 20 deg",feather_yaw20,ElastoDyn,90,0.0,1,1
+max_root_flap_moment_MNm,50,39.25,11.47,-70.8,"OpenFAST keeps shaking edgewise here (15.6 m from side to side at the end), ours dies down (0.44 m). Ours is on the unsafe side; why is not found","parked, 50 m/s, feathered, yaw error 20 deg",feather_yaw20,ElastoDyn,11.4,-70.9,1,1
+max_root_edge_moment_MNm,50,89.22,54.38,-39.0,"OpenFAST keeps shaking edgewise here (15.6 m from side to side at the end), ours dies down (0.44 m). Ours is on the unsafe side; why is not found","parked, 50 m/s, feathered, yaw error 20 deg",feather_yaw20,ElastoDyn,55.78,-37.5,1,1
+max_root_bending_resultant_MNm,50,94.39,55.49,-41.2,"OpenFAST keeps shaking edgewise here (15.6 m from side to side at the end), ours dies down (0.44 m). Ours is on the unsafe side; why is not found","parked, 50 m/s, feathered, yaw error 20 deg",feather_yaw20,ElastoDyn,56.77,-39.9,1,1
+max_tower_base_moment_MNm,50,576.5,314.9,-45.4,"OpenFAST keeps shaking edgewise here (15.6 m from side to side at the end), ours dies down (0.44 m). Ours is on the unsafe side; why is not found","parked, 50 m/s, feathered, yaw error 20 deg",feather_yaw20,ElastoDyn,329.8,-42.8,1,1
+tip_in_plane_swing_first_third_m,50,13.56,0.7449,-94.5,"OpenFAST keeps shaking edgewise here (15.6 m from side to side at the end), ours dies down (0.44 m). Ours is on the unsafe side; why is not found","parked, 50 m/s, feathered, yaw error 20 deg",feather_yaw20,ElastoDyn,0.8345,-93.8,1,1
+tip_in_plane_swing_last_third_m,50,15.65,0.4414,-97.2,"OpenFAST keeps shaking edgewise here (15.6 m from side to side at the end), ours dies down (0.44 m). Ours is on the unsafe side; why is not found","parked, 50 m/s, feathered, yaw error 20 deg",feather_yaw20,ElastoDyn,0.513,-96.7,1,1
+pitch_deg,50,90,90,0.0,,"parked, 50 m/s, feathered, yaw error 30 deg",feather_yaw30,ElastoDyn,90,0.0,1,1
+max_root_flap_moment_MNm,50,84.5,117.4,38.9,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, feathered, yaw error 30 deg",feather_yaw30,ElastoDyn,183.9,117.6,1,1
+max_root_edge_moment_MNm,50,80.88,75.55,-6.6,,"parked, 50 m/s, feathered, yaw error 30 deg",feather_yaw30,ElastoDyn,75.14,-7.1,1,1
+max_root_bending_resultant_MNm,50,85.69,135,57.6,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, feathered, yaw error 30 deg",feather_yaw30,ElastoDyn,192.8,124.9,1,1
+max_tower_base_moment_MNm,50,953.8,529.8,-44.4,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, feathered, yaw error 30 deg",feather_yaw30,ElastoDyn,559.6,-41.3,1,1
+tip_in_plane_swing_first_third_m,50,6.028,12.67,110.1,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, feathered, yaw error 30 deg",feather_yaw30,ElastoDyn,88.96,1375.7,1,1
+tip_in_plane_swing_last_third_m,50,9.065,13.73,51.5,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, feathered, yaw error 30 deg",feather_yaw30,ElastoDyn,1.532,-83.1,1,1
+pitch_deg,50,90,90,0.0,,"parked, 50 m/s, feathered, yaw error 45 deg",feather_yaw45,ElastoDyn,90,0.0,1,1
+max_root_flap_moment_MNm,50,346.9,203.8,-41.3,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, feathered, yaw error 45 deg",feather_yaw45,ElastoDyn,214.2,-38.2,1,1
+max_root_edge_moment_MNm,50,123.8,77.07,-37.7,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, feathered, yaw error 45 deg",feather_yaw45,ElastoDyn,76.31,-38.3,1,1
+max_root_bending_resultant_MNm,50,350.7,208.8,-40.5,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, feathered, yaw error 45 deg",feather_yaw45,ElastoDyn,215.1,-38.7,1,1
+max_tower_base_moment_MNm,50,686.7,441.9,-35.7,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, feathered, yaw error 45 deg",feather_yaw45,ElastoDyn,408.1,-40.6,1,1
+tip_in_plane_swing_first_third_m,50,5.111,50.91,896.0,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, feathered, yaw error 45 deg",feather_yaw45,ElastoDyn,65.14,1174.5,1,1
+tip_in_plane_swing_last_third_m,50,17.08,13.87,-18.8,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, feathered, yaw error 45 deg",feather_yaw45,ElastoDyn,47.49,178.0,1,1
+pitch_deg,50,90,90,0.0,,"parked, 50 m/s, feathered, yaw error 60 deg",feather_yaw60,ElastoDyn,90,0.0,1,1
+max_root_flap_moment_MNm,50,57.61,240.2,316.9,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, feathered, yaw error 60 deg",feather_yaw60,ElastoDyn,205.3,256.3,1,1
+max_root_edge_moment_MNm,50,60.52,77.76,28.5,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, feathered, yaw error 60 deg",feather_yaw60,ElastoDyn,64.84,7.1,1,1
+max_root_bending_resultant_MNm,50,81.01,243.9,201.1,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, feathered, yaw error 60 deg",feather_yaw60,ElastoDyn,205.3,153.5,1,1
+max_tower_base_moment_MNm,50,414.2,322.1,-22.2,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, feathered, yaw error 60 deg",feather_yaw60,ElastoDyn,359.8,-13.1,1,1
+tip_in_plane_swing_first_third_m,50,1.921,9.396,389.0,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, feathered, yaw error 60 deg",feather_yaw60,ElastoDyn,8.098,321.4,1,1
+tip_in_plane_swing_last_third_m,50,3.266,57.37,1656.5,"both codes keep shaking edgewise, so the size only says when each run stopped; the finding is that both shake","parked, 50 m/s, feathered, yaw error 60 deg",feather_yaw60,ElastoDyn,72.9,2131.9,1,1
+pitch_deg,50,90,90,0.0,,"parked, 50 m/s, feathered, yaw error 8 deg",feather_yaw8,ElastoDyn,90,0.0,1,1
+max_root_flap_moment_MNm,50,5.263,3.206,-39.1,not found (with our twist locked the gap is -33.9 %),"parked, 50 m/s, feathered, yaw error 8 deg",feather_yaw8,ElastoDyn,3.478,-33.9,1,1
+max_root_edge_moment_MNm,50,45.44,29.43,-35.2,not found (with our twist locked the gap is -34.4 %),"parked, 50 m/s, feathered, yaw error 8 deg",feather_yaw8,ElastoDyn,29.79,-34.4,1,1
+max_root_bending_resultant_MNm,50,45.73,29.52,-35.4,not found (with our twist locked the gap is -34.8 %),"parked, 50 m/s, feathered, yaw error 8 deg",feather_yaw8,ElastoDyn,29.82,-34.8,1,1
+max_tower_base_moment_MNm,50,175.8,151.5,-13.8,not found (with our twist locked the gap is -14.4 %),"parked, 50 m/s, feathered, yaw error 8 deg",feather_yaw8,ElastoDyn,150.5,-14.4,1,1
+tip_in_plane_swing_first_third_m,50,0.04209,0.2872,582.4,not found (with our twist locked the gap is +601.9 %),"parked, 50 m/s, feathered, yaw error 8 deg",feather_yaw8,ElastoDyn,0.2954,601.9,1,1
+tip_in_plane_swing_last_third_m,50,0.01939,0.07548,289.3,not found (with our twist locked the gap is +248.5 %),"parked, 50 m/s, feathered, yaw error 8 deg",feather_yaw8,ElastoDyn,0.06756,248.5,1,1
+pitch_deg,50,90,90,0.0,,"parked, 50 m/s, feathered, yaw error 90 deg",feather_yaw90,ElastoDyn,90,0.0,1,1
+max_root_flap_moment_MNm,50,3.756,3.111,-17.2,not found (with our twist locked the gap is -25.4 %),"parked, 50 m/s, feathered, yaw error 90 deg",feather_yaw90,ElastoDyn,2.802,-25.4,1,1
+max_root_edge_moment_MNm,50,54.97,26.44,-51.9,not found (with our twist locked the gap is -53.1 %),"parked, 50 m/s, feathered, yaw error 90 deg",feather_yaw90,ElastoDyn,25.78,-53.1,1,1
+max_root_bending_resultant_MNm,50,55.01,26.48,-51.9,not found (with our twist locked the gap is -53.0 %),"parked, 50 m/s, feathered, yaw error 90 deg",feather_yaw90,ElastoDyn,25.83,-53.0,1,1
+max_tower_base_moment_MNm,50,316.2,176,-44.3,not found (with our twist locked the gap is -45.1 %),"parked, 50 m/s, feathered, yaw error 90 deg",feather_yaw90,ElastoDyn,173.6,-45.1,1,1
+tip_in_plane_swing_first_third_m,50,0.2,0.2198,9.9,,"parked, 50 m/s, feathered, yaw error 90 deg",feather_yaw90,ElastoDyn,0.2205,10.3,1,1
+tip_in_plane_swing_last_third_m,50,0.07006,0.08791,25.5,not found (with our twist locked the gap is +36.6 %),"parked, 50 m/s, feathered, yaw error 90 deg",feather_yaw90,ElastoDyn,0.09573,36.6,1,1

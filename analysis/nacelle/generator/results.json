@@ -1,0 +1,982 @@
+{
+ "poles": {
+  "value": 200,
+  "unit": "-",
+  "kind": "published",
+  "from": "NREL/TP-5000-75698 table 5-4",
+  "why": "kept"
+ },
+ "slots": {
+  "value": 240,
+  "unit": "-",
+  "kind": "published",
+  "from": "NREL/TP-5000-75698 table 5-4",
+  "why": "kept"
+ },
+ "segments": {
+  "value": 20,
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "12 slots and 10 poles each, 18 degrees, split at mid slot so each carries 12 whole coils"
+ },
+ "stack_length_mm": {
+  "value": 2170.0,
+  "unit": "mm",
+  "kind": "published",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "kept, scaled with s"
+ },
+ "air_gap_mm": {
+  "value": 10.16,
+  "unit": "mm",
+  "kind": "published",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "rule: 1/1000 of the gap diameter"
+ },
+ "stator_outer_radius_mm": {
+  "value": 5068.726,
+  "unit": "mm",
+  "kind": "published",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "radius in the published STEP file"
+ },
+ "slot_bottom_radius_mm": {
+  "value": 4927.426,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "stator outer radius minus slot depth"
+ },
+ "stator_yoke_inner_radius_mm": {
+  "value": 4880.906,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "laminated yoke only; the welded rim sits inside it"
+ },
+ "magnet_inner_radius_mm": {
+  "value": 5078.886,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "stator outer radius plus gap"
+ },
+ "magnet_outer_radius_mm": {
+  "value": 5137.276,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "plus magnet height"
+ },
+ "rotor_outer_radius_mm": {
+  "value": 5264.586,
+  "unit": "mm",
+  "kind": "published",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "yoke 63.62 plus rim 63.69 mm"
+ },
+ "slot_depth_mm": {
+  "value": 141.3,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "coil 12 strips high plus insulation, wedge and recess; published depth is 400.03"
+ },
+ "slot_width_mm": {
+  "value": 60.699,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "at the air gap; the tooth is parallel, so the slot narrows inwards"
+ },
+ "slot_width_bottom_mm": {
+  "value": 57.0,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "at the slot bottom"
+ },
+ "tooth_width_mm": {
+  "value": 72.0,
+  "unit": "mm",
+  "kind": "published",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "kept, but now constant over the height so a finished coil slides on"
+ },
+ "stator_yoke_mm": {
+  "value": 46.52,
+  "unit": "mm",
+  "kind": "published",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "kept"
+ },
+ "rotor_yoke_plus_rim_mm": {
+  "value": 127.31,
+  "unit": "mm",
+  "kind": "published",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "kept, one steel ring in the field model"
+ },
+ "magnet_height_mm": {
+  "value": 58.39,
+  "unit": "mm",
+  "kind": "published",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "kept"
+ },
+ "magnet_width_mm": {
+  "value": 127.64,
+  "unit": "mm",
+  "kind": "published",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "kept"
+ },
+ "magnet_grade": {
+  "value": "N40SH",
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "same Br as the published N40, coercivity for heat and short circuit"
+ },
+ "turns_per_coil": {
+  "value": 13,
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/hand.py",
+  "why": "line voltage stays inside the 3.3 kV converter class"
+ },
+ "strips_per_turn": {
+  "value": 2,
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "two strips on each other, swapped in the link between paired coils"
+ },
+ "layers_per_coil": {
+  "value": 26,
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "strips on edge, one on the other in the radial direction"
+ },
+ "strip_width_mm": {
+  "value": 22.0,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "across the slot"
+ },
+ "strip_height_mm": {
+  "value": 4.0,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "radial; kept low against eddy loss"
+ },
+ "strip_corner_radius_mm": {
+  "value": 1.0,
+  "unit": "mm",
+  "kind": "assumed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "usual for drawn strip; the strip maker settles it"
+ },
+ "strip_enamel_between_pair_mm": {
+  "value": 0.1,
+  "unit": "mm",
+  "kind": "assumed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "coating between the two strips of a turn"
+ },
+ "turn_insulation_mm": {
+  "value": 0.4,
+  "unit": "mm",
+  "kind": "assumed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "aramid paper and resin between strips; a surge test settles it"
+ },
+ "ground_wall_insulation_mm": {
+  "value": 2.0,
+  "unit": "mm",
+  "kind": "assumed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "mica tape for 3.3 kV converter supply; a partial discharge test settles it"
+ },
+ "slot_liner_mm": {
+  "value": 0.5,
+  "unit": "mm",
+  "kind": "assumed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "also the sliding clearance over the tooth, per side"
+ },
+ "slot_bottom_pad_mm": {
+  "value": 1.5,
+  "unit": "mm",
+  "kind": "assumed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "glass laminate"
+ },
+ "channel_under_wedge_mm": {
+  "value": 14.0,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "air channel; keeps the wide strips out of the magnet field in the open slot"
+ },
+ "wedge_foot_width_mm": {
+  "value": 5.0,
+  "unit": "mm",
+  "kind": "assumed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "two feet of the wedge stand on the coil sides and hold them down"
+ },
+ "wedge_height_mm": {
+  "value": 8.0,
+  "unit": "mm",
+  "kind": "assumed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "glass laminate wedge in tooth grooves"
+ },
+ "wedge_groove_depth_mm": {
+  "value": 4.0,
+  "unit": "mm",
+  "kind": "assumed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "into each tooth side"
+ },
+ "wedge_recess_mm": {
+  "value": 2.0,
+  "unit": "mm",
+  "kind": "assumed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "tooth top to wedge top"
+ },
+ "coil_side_height_mm": {
+  "value": 111.8,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "strips plus turn insulation"
+ },
+ "coil_side_width_mm": {
+  "value": 26.0,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "strip plus ground wall"
+ },
+ "mid_slot_gap_bottom_mm": {
+  "value": 4.0,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "between neighbouring coils at the slot bottom"
+ },
+ "mid_slot_gap_top_mm": {
+  "value": 7.699,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "between neighbouring coils at the slot top"
+ },
+ "end_winding_overhang_mm": {
+  "value": 74.5,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "each end, past the stack: 12 mm straight, then a half circle about the tooth"
+ },
+ "end_turn_inner_radius_mm": {
+  "value": 38.5,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "copper inside radius of the half circle"
+ },
+ "coil_mean_turn_length_m": {
+  "value": 4.69902,
+  "unit": "m",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "two sides and two half circles"
+ },
+ "radial_ducts": {
+  "value": 36,
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/thermal.py",
+  "why": "equal packets between them"
+ },
+ "radial_duct_width_mm": {
+  "value": 5.0,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/thermal.py",
+  "why": "spacer height"
+ },
+ "three_phase_systems": {
+  "value": 4,
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "each feeds every fourth segment, so losing one leaves the pull balanced"
+ },
+ "parallel_paths_per_system": {
+  "value": 2,
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "two half units per segment have equal voltage; more paths would not"
+ },
+ "coils_in_series_per_path": {
+  "value": 10,
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "two coils from each of five segments"
+ },
+ "copper_mass_t": {
+  "value": 22.83,
+  "unit": "t",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "from geometry"
+ },
+ "stator_teeth_mass_t": {
+  "value": 36.24,
+  "unit": "t",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "from geometry"
+ },
+ "stator_yoke_mass_t": {
+  "value": 21.28,
+  "unit": "t",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "from geometry"
+ },
+ "rotor_yoke_and_rim_mass_t": {
+  "value": 70.87,
+  "unit": "t",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "from geometry"
+ },
+ "magnet_mass_t": {
+  "value": 24.58,
+  "unit": "t",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "from geometry"
+ },
+ "iron_mass_t": {
+  "value": 92.94,
+  "unit": "t",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "teeth, stator yoke and 63.62 mm rotor yoke, the same scope as the published 180.95 t"
+ },
+ "active_mass_t": {
+  "value": 140.34,
+  "unit": "t",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "iron, copper, magnets, same scope as the published 214.16 t"
+ },
+ "magnet_blocks_per_pole": {
+  "value": 200,
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "4 across and 50 along, insulated from each other"
+ },
+ "magnet_block_width_mm": {
+  "value": 31.91,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "tangential"
+ },
+ "magnet_block_length_mm": {
+  "value": 43.4,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "axial"
+ },
+ "mass_one_coil_kg": {
+  "value": 95.1,
+  "unit": "kg",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "copper only, 240 coils"
+ },
+ "packet_length_mm": {
+  "value": 53.78,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "lamination packet between ducts"
+ },
+ "phase_current_per_system_A": {
+  "value": 924.76395,
+  "unit": "A rms",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "gives rated torque with all current in the q axis"
+ },
+ "path_current_A": {
+  "value": 462.38198,
+  "unit": "A rms",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "two paths per phase"
+ },
+ "line_voltage_V": {
+  "value": 2896.71189,
+  "unit": "V rms",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "terminals of one system at rated"
+ },
+ "phase_emf_V": {
+  "value": 1450.31293,
+  "unit": "V rms",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "one system at rated speed, magnets at 85 C"
+ },
+ "power_factor": {
+  "value": 0.82216,
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "at rated, current in q axis"
+ },
+ "current_density_A_mm2": {
+  "value": 2.65305,
+  "unit": "A/mm2",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "over both strips of a turn"
+ },
+ "loss_copper_dc_kW": {
+  "value": 430.67182,
+  "unit": "kW",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/losses.py",
+  "why": "resistance at the computed copper temperature"
+ },
+ "loss_iron_kW": {
+  "value": 73.60796,
+  "unit": "kW",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/losses.py",
+  "why": "sheet curve times building factor 1.5"
+ },
+ "efficiency": {
+  "value": 0.95659,
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/losses.py",
+  "why": "shaft to generator terminals, fans included"
+ },
+ "gap_field_fundamental_T": {
+  "value": 1.00296,
+  "unit": "T",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "middle of the gap, no load"
+ },
+ "tooth_field_T": {
+  "value": 1.69453,
+  "unit": "T",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "peak in the tooth body at rated, inside the sheet"
+ },
+ "rated_torque_MNm": {
+  "value": 19.94708,
+  "unit": "MNm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/design.py",
+  "why": "shaft torque from build/derived.json"
+ },
+ "gap_torque_at_rated_MNm": {
+  "value": 19.94842,
+  "unit": "MNm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "field solution, mean over one electrical period, Arkkio"
+ },
+ "gap_torque_flux_times_current_MNm": {
+  "value": 19.94879,
+  "unit": "MNm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "second route: d q linkage times current"
+ },
+ "torque_ripple_pct": {
+  "value": 1.13589,
+  "unit": "% peak to peak",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "sinusoidal current"
+ },
+ "electric_loading_kA_m": {
+  "value": 90.50483,
+  "unit": "kA/m rms",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "published 92.46 is a peak value, 65.3 rms"
+ },
+ "shear_stress_kPa": {
+  "value": 56.83307,
+  "unit": "kPa",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "mean tangential stress in the gap"
+ },
+ "converter_rating_MVA": {
+  "value": 18.5591,
+  "unit": "MVA",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "all four systems, generator side, current in q axis"
+ },
+ "converter_class_kV": {
+  "value": 3.3,
+  "unit": "kV",
+  "kind": "published",
+  "from": "analysis/nacelle/generator/ABB PCS6000 catalogue 3BHS351272: 3.3 kV nominal, up to 3.4 kV at the generator side",
+  "why": "line voltage the winding is laid out for"
+ },
+ "tooth_corner_field_T": {
+  "value": 2.07787,
+  "unit": "T",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "99 percent of tooth area lies below"
+ },
+ "stator_yoke_field_T": {
+  "value": 1.71109,
+  "unit": "T",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "95 percent of yoke area lies below"
+ },
+ "radial_stress_kPa": {
+  "value": 194.14411,
+  "unit": "kPa",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "mean pull between rotor and stator at rated"
+ },
+ "pull_per_pole_kN": {
+  "value": 67.15335,
+  "unit": "kN",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "mean stress times pole area"
+ },
+ "pull_per_segment_kN": {
+  "value": 668.77534,
+  "unit": "kN",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "outward resultant on one 18 degree stator segment"
+ },
+ "tangential_force_per_segment_kN": {
+  "value": 196.56921,
+  "unit": "kN",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "rated torque"
+ },
+ "gap_field_flat_T": {
+  "value": 0.96083,
+  "unit": "T",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "over the magnet, no load"
+ },
+ "radial_stress_no_load_kPa": {
+  "value": 196.10582,
+  "unit": "kPa",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "pull while the segments are being closed is of this order"
+ },
+ "power_factor_at_15deg_weakening": {
+  "value": 0.9137,
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "torque there 19.64 MNm at the same current"
+ },
+ "inductance_d_mH": {
+  "value": 11.35384,
+  "unit": "mH",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "one system, at rated current, end winding included by hand"
+ },
+ "inductance_q_mH": {
+  "value": 13.10929,
+  "unit": "mH",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "one system, at rated current, end winding included by hand"
+ },
+ "best_current_angle_deg": {
+  "value": 0,
+  "unit": "deg",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "towards weakening; torque there 19.95 MNm"
+ },
+ "current_factor_at_controller_maximum": {
+  "value": 1.10945,
+  "unit": "x rated",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "published controller limit is 1.1 x rated torque"
+ },
+ "torque_at_1p5_current_MNm": {
+  "value": 28.49652,
+  "unit": "MNm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "margin before saturation bites"
+ },
+ "line_voltage_worst_V": {
+  "value": 3281.42815,
+  "unit": "V rms",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "1.1 x speed and 1.12 x current"
+ },
+ "cogging_peak_kNm": {
+  "value": 78.63519,
+  "unit": "kNm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "0.39 percent of rated, 0.3 degree period, perfect geometry"
+ },
+ "ump_stiffness_MN_per_mm": {
+  "value": 0.29244,
+  "unit": "MN/mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "field at gap minus and plus 10 percent, whole machine, rated"
+ },
+ "ump_stiffness_no_load_MN_per_mm": {
+  "value": 0.30242,
+  "unit": "MN/mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "same, no load"
+ },
+ "ump_stiffness_analytic_MN_per_mm": {
+  "value": 0.29573,
+  "unit": "MN/mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/em2d.py",
+  "why": "2 p k coth(k G) x pi r L, fringing included; the flat form gives 0.203"
+ },
+ "rotor_yoke_magnetic_minimum_mm": {
+  "value": 63.62,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/checks.py",
+  "why": "torque 19.946 MNm at this thickness, 19.947 at the published 127.31; stiffness decides the rest"
+ },
+ "loss_copper_eddy_kW": {
+  "value": 45.15622,
+  "unit": "kW",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/losses.py",
+  "why": "strip eddies and circulating current"
+ },
+ "loss_fans_kW": {
+  "value": 36.31469,
+  "unit": "kW",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/losses.py",
+  "why": "thermal.py"
+ },
+ "loss_magnets_kW": {
+  "value": 36.70984,
+  "unit": "kW",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/losses.py",
+  "why": "blocks 4 across x 50 along"
+ },
+ "loss_rotor_yoke_kW": {
+  "value": 57.58698,
+  "unit": "kW",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/losses.py",
+  "why": "surface impedance estimate, solid steel"
+ },
+ "loss_windage_kW": {
+  "value": 0.03636,
+  "unit": "kW",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/losses.py",
+  "why": "skin friction"
+ },
+ "loss_total_kW": {
+  "value": 680.08387,
+  "unit": "kW",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/losses.py",
+  "why": "at the terminals, fans included, converter not"
+ },
+ "electrical_power_MW": {
+  "value": 14.98473,
+  "unit": "MW",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/losses.py",
+  "why": "at the terminals"
+ },
+ "efficiency_at_25_pct_power": {
+  "value": 0.96659,
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/losses.py",
+  "why": "on the turbine speed line"
+ },
+ "efficiency_at_50_pct_power": {
+  "value": 0.96484,
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/losses.py",
+  "why": "on the turbine speed line"
+ },
+ "temperature_copper_mean_C": {
+  "value": 113.73799,
+  "unit": "C",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/thermal.py",
+  "why": "class F limit by resistance is 145 C"
+ },
+ "temperature_winding_hot_spot_C": {
+  "value": 135.83263,
+  "unit": "C",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/thermal.py",
+  "why": "class F insulation is rated 155 C"
+ },
+ "temperature_tooth_C": {
+  "value": 89.64599,
+  "unit": "C",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/thermal.py",
+  "why": "lumped network"
+ },
+ "temperature_stator_yoke_C": {
+  "value": 81.47852,
+  "unit": "C",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/thermal.py",
+  "why": "lumped network"
+ },
+ "temperature_magnet_C": {
+  "value": 85.49234,
+  "unit": "C",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/thermal.py",
+  "why": "rotor back taken as insulated, so high side"
+ },
+ "air_flow_m3_s": {
+  "value": 30.0,
+  "unit": "m3/s",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/thermal.py",
+  "why": "total, both paths"
+ },
+ "air_rise_K": {
+  "value": 19.80926,
+  "unit": "K",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/thermal.py",
+  "why": "cooler must take it out"
+ },
+ "air_inlet_C": {
+  "value": 40.0,
+  "unit": "C",
+  "kind": "assumed",
+  "from": "analysis/nacelle/generator/thermal.py",
+  "why": "IEC 60034-1 reference coolant"
+ },
+ "pressure_drop_stator_Pa": {
+  "value": 426.29385,
+  "unit": "Pa",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/thermal.py",
+  "why": "ducts, gap and slits"
+ },
+ "pressure_drop_total_Pa": {
+  "value": 726.29385,
+  "unit": "Pa",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/thermal.py",
+  "why": "with 300 Pa assumed for cooler, filter and trunking"
+ },
+ "heat_to_cooler_kW": {
+  "value": 680.04751,
+  "unit": "kW",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/thermal.py",
+  "why": "losses and fans"
+ },
+ "magnet_min_field_rated_80C_T": {
+  "value": 0.58308,
+  "unit": "T",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "lowest point of ten magnets, 1 mm inside the surface"
+ },
+ "demag_margin_rated_80C_T": {
+  "value": 0.79245,
+  "unit": "T",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "above the N40SH knee; area below the knee 0.00 percent"
+ },
+ "n40_area_below_knee_rated_80C_pct": {
+  "value": 0.0,
+  "unit": "%",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "plain N40 in the same field"
+ },
+ "magnet_min_field_short_circuit_80C_T": {
+  "value": 0.197,
+  "unit": "T",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "lowest point of ten magnets, 1 mm inside the surface"
+ },
+ "demag_margin_short_circuit_80C_T": {
+  "value": 0.40638,
+  "unit": "T",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "above the N40SH knee; area below the knee 0.00 percent"
+ },
+ "n40_area_below_knee_short_circuit_80C_pct": {
+  "value": 2.03646,
+  "unit": "%",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "plain N40 in the same field"
+ },
+ "magnet_min_field_rated_100C_T": {
+  "value": 0.56519,
+  "unit": "T",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "lowest point of ten magnets, 1 mm inside the surface"
+ },
+ "demag_margin_rated_100C_T": {
+  "value": 0.58688,
+  "unit": "T",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "above the N40SH knee; area below the knee 0.00 percent"
+ },
+ "n40_area_below_knee_rated_100C_pct": {
+  "value": 0.0,
+  "unit": "%",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "plain N40 in the same field"
+ },
+ "magnet_min_field_short_circuit_100C_T": {
+  "value": 0.18632,
+  "unit": "T",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "lowest point of ten magnets, 1 mm inside the surface"
+ },
+ "demag_margin_short_circuit_100C_T": {
+  "value": 0.20801,
+  "unit": "T",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "above the N40SH knee; area below the knee 0.00 percent"
+ },
+ "n40_area_below_knee_short_circuit_100C_pct": {
+  "value": 13.24479,
+  "unit": "%",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "plain N40 in the same field"
+ },
+ "magnet_min_field_rated_120C_T": {
+  "value": 0.54723,
+  "unit": "T",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "lowest point of ten magnets, 1 mm inside the surface"
+ },
+ "demag_margin_rated_120C_T": {
+  "value": 0.38092,
+  "unit": "T",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "above the N40SH knee; area below the knee 0.00 percent"
+ },
+ "n40_area_below_knee_rated_120C_pct": {
+  "value": 0.86979,
+  "unit": "%",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "plain N40 in the same field"
+ },
+ "magnet_min_field_short_circuit_120C_T": {
+  "value": 0.1759,
+  "unit": "T",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "lowest point of ten magnets, 1 mm inside the surface"
+ },
+ "demag_margin_short_circuit_120C_T": {
+  "value": 0.00959,
+  "unit": "T",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "above the N40SH knee; area below the knee 0.00 percent"
+ },
+ "n40_area_below_knee_short_circuit_120C_pct": {
+  "value": 42.74479,
+  "unit": "%",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "plain N40 in the same field"
+ },
+ "short_circuit_peak_current_kA": {
+  "value": 4.06486,
+  "unit": "kA peak",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "one system, three phase, from rated load at 1.1 x speed"
+ },
+ "short_circuit_peak_torque_per_system_MNm": {
+  "value": 8.84537,
+  "unit": "MNm",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/demag.py",
+  "why": "one of four systems, constant speed"
+ },
+ "status": {
+  "value": "field values",
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/nacelle/generator/results_io.py",
+  "why": "see the from field of each entry"
+ }
+}

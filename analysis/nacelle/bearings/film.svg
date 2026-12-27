@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" font-family="Helvetica,Arial,sans-serif" font-size="12"><rect width="100%" height="100%" fill="#fff"/><text x="16" y="24" font-size="15" font-weight="600" fill="#191919">Least oil film at the inner race against shaft speed, 45 C, fully fed</text>
+<text x="16" y="54" fill="#666666">film, micrometres</text>
+<line x1="56.0" x2="602" y1="306.0" y2="306.0" stroke="#e4e4e4"/><text x="48.0" y="310.0" text-anchor="end" fill="#666666">0</text>
+<line x1="56.0" x2="602" y1="248.0" y2="248.0" stroke="#e4e4e4"/><text x="48.0" y="252.0" text-anchor="end" fill="#666666">0.5</text>
+<line x1="56.0" x2="602" y1="190.0" y2="190.0" stroke="#e4e4e4"/><text x="48.0" y="194.0" text-anchor="end" fill="#666666">1</text>
+<line x1="56.0" x2="602" y1="132.0" y2="132.0" stroke="#e4e4e4"/><text x="48.0" y="136.0" text-anchor="end" fill="#666666">1.5</text>
+<line x1="56.0" x2="602" y1="74.0" y2="74.0" stroke="#e4e4e4"/><text x="48.0" y="78.0" text-anchor="end" fill="#666666">2</text>
+<text x="56.0" y="324" text-anchor="middle" fill="#666666">1</text>
+<text x="128.8" y="324" text-anchor="middle" fill="#666666">2</text>
+<text x="201.6" y="324" text-anchor="middle" fill="#666666">3</text>
+<text x="274.4" y="324" text-anchor="middle" fill="#666666">4</text>
+<text x="347.2" y="324" text-anchor="middle" fill="#666666">5</text>
+<text x="420.0" y="324" text-anchor="middle" fill="#666666">6</text>
+<text x="492.8" y="324" text-anchor="middle" fill="#666666">7</text>
+<text x="565.6" y="324" text-anchor="middle" fill="#666666">8</text>
+<text x="329" y="342" text-anchor="middle" fill="#666666">shaft speed, turns per minute</text>
+<line x1="56.0" x2="602" y1="241.2" y2="241.2" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="56.0" x2="602" y1="111.5" y2="111.5" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="611" y="245.2" fill="#666666">lambda 1</text>
+<text x="611" y="115.5" fill="#666666">lambda 3</text>
+<polyline points="56.0,267.9 74.2,261.4 92.4,255.3 110.6,249.6 128.8,244.0 147.0,238.7 165.2,233.6 183.4,228.6 201.6,223.7 219.8,218.9 238.0,214.3 256.2,209.8 274.4,205.3 292.6,201.0 310.8,196.7 329.0,192.5 347.2,188.3 365.4,184.2 383.6,180.2 401.8,176.2 420.0,172.3 438.2,168.4 456.4,164.6 474.6,160.8 492.8,157.1 511.0,153.4 529.2,149.7 547.4,146.1 565.6,142.5 583.8,138.9 602.0,135.4" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="602.0" cy="135.4" r="4" fill="#257de0" stroke="#fff" stroke-width="2"/><text x="611.0" y="139.4" fill="#191919">grease 460</text>
+<polyline points="56.0,275.1 74.2,269.9 92.4,265.0 110.6,260.3 128.8,255.8 147.0,251.5 165.2,247.3 183.4,243.3 201.6,239.3 219.8,235.5 238.0,231.7 256.2,228.1 274.4,224.5 292.6,220.9 310.8,217.5 329.0,214.0 347.2,210.7 365.4,207.4 383.6,204.1 401.8,200.9 420.0,197.7 438.2,194.6 456.4,191.5 474.6,188.4 492.8,185.4 511.0,182.4 529.2,179.4 547.4,176.5 565.6,173.5 583.8,170.7 602.0,167.8" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="602.0" cy="167.8" r="4" fill="#f47230" stroke="#fff" stroke-width="2"/><text x="611.0" y="171.8" fill="#191919">oil VG 320</text>
+</svg>

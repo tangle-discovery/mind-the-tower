@@ -1,0 +1,148 @@
+{
+ "note": "Rotor numbers for machine/layout.py under its own names, at this dial, mm. Computed ones; why: analysis/rotor/hub_mass.md, pitch_bearing.json, root_joint.json. \"new\" names have no place in the layout yet. Written by cad/rotor/design.py.",
+ "H": {
+  "centre_ball_r": 4558,
+  "wall": 52,
+  "wall_behind_pads_new": 102,
+  "thick_belt_within_deg_of_shaft_axis_new": 46,
+  "opening_r": 2630,
+  "bearing_face_z": 3480.0,
+  "pad_depth_new": 170,
+  "pad_fillet_new": 250,
+  "shaft_face_x": 3970.0,
+  "shaft_bcd": 4200,
+  "shaft_n": 84,
+  "shaft_d": 64,
+  "shaft_flange_od": 4460,
+  "shaft_flange_t": 480,
+  "shaft_opening_d": 3920,
+  "front_x": -4400,
+  "front_opening_r": 850,
+  "front_collar_new": {
+   "width": 180,
+   "depth": 240
+  },
+  "spinner_r": 5070,
+  "spinner_front_x": -5370,
+  "spinner_back_x": 3150
+ },
+ "PB": {
+  "outer_od": 5866.0,
+  "outer_id": 5240.0,
+  "outer_z": [
+   3480.0,
+   3930.0
+  ],
+  "outer_bcd": 5636.0,
+  "outer_n": 140,
+  "outer_d": 64,
+  "inner_od": 5416.0,
+  "inner_z": [
+   3500.0,
+   3940.0
+  ],
+  "race_d": 5318.0,
+  "roller": 70,
+  "axial_n": 216,
+  "radial_n": 264,
+  "radial_roller_new": 40,
+  "gear_m": 20,
+  "gear_z": 240,
+  "gear_pd": 4800,
+  "pinion_z": 17,
+  "pinion_n": 4,
+  "pinion_r": 2230.0,
+  "drive_angles": [
+   52,
+   128,
+   232,
+   308
+  ],
+  "plate_z": [
+   3940.0,
+   3970.0
+  ],
+  "plate_t": 30,
+  "plate_hole_d_new": 840,
+  "nut_ring_new": {
+   "z": [
+    3200,
+    3500.0
+   ],
+   "replaces": "loose sleeves under the blade nuts"
+  }
+ },
+ "BR": {
+  "root_od": 5200.0,
+  "root_wall": 100.0,
+  "stud_n": 156,
+  "stud_d": 48,
+  "stud_bcd": 5100.0,
+  "sleeve_len": 300,
+  "insert_od": 78,
+  "insert_len": 624,
+  "thread_start": 53
+ },
+ "gone": [
+  "cast drive floor across each blade opening with its bosses: it weighed 18 t",
+  "necks between ball and pads"
+ ],
+ "instead": {
+  "drive_bracket": {
+   "per_blade": 4,
+   "what": "welded steel bracket under the pad ring: flange as a piece of a ring, two side plates, a back plate, a shelf with the gearbox hole",
+   "flange_r": [
+    2640,
+    2950
+   ],
+   "flange_half_width": 450,
+   "flange_t": 50,
+   "bolts": "10 M42",
+   "bolt_places_r_y": [
+    [
+     2665,
+     -400
+    ],
+    [
+     2687,
+     -205
+    ],
+    [
+     2695,
+     0
+    ],
+    [
+     2687,
+     205
+    ],
+    [
+     2665,
+     400
+    ],
+    [
+     2872,
+     -400
+    ],
+    [
+     2893,
+     -205
+    ],
+    [
+     2900,
+     0
+    ],
+    [
+     2893,
+     205
+    ],
+    [
+     2872,
+     400
+    ]
+   ],
+   "shelf_top_z": 3090,
+   "shelf_t": 60,
+   "step": "cad/rotor/step/pitch_drive_bracket.step"
+  }
+ }
+}

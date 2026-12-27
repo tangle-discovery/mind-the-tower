@@ -1,0 +1,40 @@
+{
+ "published": {
+  "wall_mm": 55.341,
+  "section_modulus_m3": 4.275,
+  "thickness_factor": 1.172,
+  "wind_22MW_report_MNm": 183.5,
+  "ours_wind_and_waves_MNm": 225.4,
+  "years_ahead_ours": 5.06,
+  "years_ahead_by_seed": [
+   5.17,
+   4.37,
+   5.86
+  ],
+  "years_ahead_support_designer": 7.47,
+  "years_side_ours": 2.93,
+  "years_side_support_designer": 3.88,
+  "years_ahead_with_openfast_load": 2.0,
+  "quote": "5 years ahead (4 to 6 by wind seed), 3 years from the side"
+ },
+ "corrected": {
+  "wall_mm": 83.5,
+  "section_modulus_m3": 6.396,
+  "thickness_factor": 1.273,
+  "wind_22MW_report_MNm": 183.5,
+  "ours_wind_and_waves_MNm": 216.5,
+  "years_ahead_ours": 30,
+  "years_ahead_by_seed": [
+   28.5,
+   34.9,
+   27.6
+  ],
+  "years_ahead_support_designer": 34.2,
+  "years_side_ours": 599,
+  "years_side_support_designer": 263.0,
+  "years_ahead_with_openfast_load": 10.8,
+  "quote": "30 years ahead (28 to 35 by wind seed), 599 years from the side"
+ },
+ "openfast_MNm": 273.5,
+ "why_they_differ": "Curve (DNV-RP-C203 D in sea water), thickness rule and factor 3 are the same in both. The load is not: the support designer takes wind alone from the 22 MW report and adds the damage of the waves, we run wind and waves together."
+}

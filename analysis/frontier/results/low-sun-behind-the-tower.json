@@ -1,0 +1,84 @@
+{
+ "id": "low-sun-behind-the-tower",
+ "verdict": "agrees",
+ "number": 17.213,
+ "unit": "times less glare after an hour",
+ "says": "From a boat 60 m off, our pile covers 10 degrees of sky. While the sun is right behind it the skipper is in its shadow and sees. The bad moment is when the sun comes out beside the edge, 5 degrees from the ladder: the glare in his eye is then 17 times what it is an hour later, and the bright path on the water by the ladder 215 times. So waiting an hour is right. Waiting ten minutes may be worse than going at once.",
+ "why_this_test": "How much does an hour buy?",
+ "inputs": {
+  "distance_m": 60.0,
+  "sun_height_deg": 8.0,
+  "eye_height_m": 4.5,
+  "wind_m_s": 7.0
+ },
+ "assumed": [
+  "sun moves 15 degrees sideways in an hour",
+  "veil in the eye falls with the square of the angle",
+  "wave slopes as wind makes them on open water"
+ ],
+ "would_change_it": "A dirty windscreen: then the glare is worse at every angle.",
+ "numbers": {
+  "by_sun_beside_tower_deg": {
+   "0": {
+    "sun_hidden": true,
+    "veil_cd_m2": 0.0,
+    "path_on_water_relative": 0.0084474
+   },
+   "3": {
+    "sun_hidden": true,
+    "veil_cd_m2": 0.0,
+    "path_on_water_relative": 0.18134
+   },
+   "5": {
+    "sun_hidden": false,
+    "veil_cd_m2": 12000.0,
+    "path_on_water_relative": 0.79703
+   },
+   "6": {
+    "sun_hidden": false,
+    "veil_cd_m2": 8333.3,
+    "path_on_water_relative": 1.0
+   },
+   "8": {
+    "sun_hidden": false,
+    "veil_cd_m2": 4687.5,
+    "path_on_water_relative": 0.76905
+   },
+   "10": {
+    "sun_hidden": false,
+    "veil_cd_m2": 3000.0,
+    "path_on_water_relative": 0.40315
+   },
+   "15": {
+    "sun_hidden": false,
+    "veil_cd_m2": 1333.3,
+    "path_on_water_relative": 0.060267
+   },
+   "20": {
+    "sun_hidden": false,
+    "veil_cd_m2": 750.0,
+    "path_on_water_relative": 0.002936
+   },
+   "30": {
+    "sun_hidden": false,
+    "veil_cd_m2": 333.33,
+    "path_on_water_relative": 7.0121e-09
+   }
+  },
+  "half_width_of_pile_deg": 4.7636,
+  "veil_at_the_edge_cd_m2": 13220.0,
+  "path_at_edge_and_after_an_hour": [
+   0.75791,
+   0.0035323
+  ]
+ },
+ "file": "analysis/frontier/foot.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "599574ac8792"
+}

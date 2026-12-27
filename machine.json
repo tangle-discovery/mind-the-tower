@@ -1,0 +1,24 @@
+{
+  "note": "The main dials. Change a number, run ./rebuild.sh, and everything downstream moves with it: physics, CAD, page, checks.",
+  "dial": {
+    "rotor_diameter_m": 241.94,
+    "rated_power_MW": 15,
+    "tip_speed_m_s": 95,
+    "hub_height_m": 150,
+    "water_depth_m": 30
+  },
+  "support_design": "corrected",
+  "site": {
+    "name": "Generic US East Coast site of the reference report",
+    "weibull_A_m_s": 9.767,
+    "weibull_k": 2.12,
+    "air_density_kg_m3": 1.225,
+    "turbulence_Iref": 0.14,
+    "shear_exponent": 0.11,
+    "Vref_m_s": 50,
+    "source": "NREL/TP-5000-75698 page 7: Weibull [9.767, 2.12], mean 8.65 m/s, Hs 1.4 m and Tp 7.9 s at the mean wind",
+    "Hs_at_mean_m": 1.4,
+    "Tp_at_mean_s": 7.9
+  },
+  "life_years": 25
+}

@@ -1,0 +1,179 @@
+{
+ "_about": "Every number chosen by the support designer. Kinds: published, measured, computed, assumed. An assumption says what would settle it. Lengths in metres unless the unit says otherwise. Human-sized things (door, ladder, lift, handrail) do not scale with the rotor.",
+ "support_design": {
+  "value": "corrected",
+  "unit": "reference | corrected",
+  "kind": "assumed",
+  "why": "reference: the published walls, no damper, joints as first drawn, with every fault that comes with them. corrected: what we would build, sized by cad/support/size.py until every check passes or says it cannot. machine.json may name it too (key support_design) and then wins."
+ },
+ "tower_section_stations": {
+  "value": [
+   0,
+   2,
+   4,
+   7,
+   10
+  ],
+  "unit": "station index",
+  "kind": "computed",
+  "from": "cad/support/layout.py masses()",
+  "why": "The published wall changes at 11 heights, 13 m apart. Cutting at stations 2, 4 and 7 gives four sections of similar weight, and every flange pair costs steel, bolts and a fatigue detail, so four and not five."
+ },
+ "can_height_max_tower": {
+  "value": 3.3,
+  "unit": "m",
+  "kind": "assumed",
+  "why": "Plate width that a coastal yard rolls and turns without a special mill order. A quote from the plate mill would settle it."
+ },
+ "can_height_max_pile": {
+  "value": 4.0,
+  "unit": "m",
+  "kind": "assumed",
+  "why": "Common width for heavy pile cans, fewer circumferential welds. A quote from the plate mill would settle it."
+ },
+ "plate_length_max": {
+  "value": 18.0,
+  "unit": "m",
+  "kind": "assumed",
+  "why": "A 10 m can needs 31 m of plate, more than one plate: two half shells, two longitudinal welds. Mill and transport limits would settle it."
+ },
+ "plate_thickness_step_mm": {
+  "value": 0.5,
+  "unit": "mm",
+  "kind": "assumed",
+  "why": "The reference walls (39.496 mm) are optimiser output. Plate is ordered in half millimetres."
+ },
+ "bolt_grade": {
+  "value": "10.9",
+  "unit": "-",
+  "kind": "assumed",
+  "why": "Standard for tower flanges. 12.9 is avoided offshore because hard bolts crack from hydrogen."
+ },
+ "tool_clearance_mm": {
+  "value": 8,
+  "unit": "mm",
+  "kind": "assumed",
+  "why": "Gap between the tensioner body and the shell. A trial fit on a flange segment would settle it."
+ },
+ "flange_thickness_factor": {
+  "value": 2.5,
+  "unit": "x bolt diameter",
+  "kind": "computed",
+  "from": "analysis/support/flange.py",
+  "why": "Thickness of each ring at the base joint."
+ },
+ "pile_flange_fraction": {
+  "value": 0.3333,
+  "unit": "of tower base height",
+  "kind": "assumed",
+  "why": "Pile top flange at +5 m: above daily waves, low enough for the hammer, with a skirt over the joint. The site tide and crest study would settle it."
+ },
+ "door": {
+  "value": {
+   "width": 1.0,
+   "height": 2.3,
+   "sill_above_flange": 2.0,
+   "azimuth_deg": -90
+  },
+  "unit": "m, deg",
+  "kind": "assumed",
+  "why": "Room for a stretcher and a person in a survival suit. Placed crosswind, on the neutral axis of fore-aft bending."
+ },
+ "boat_landing_azimuth_deg": {
+  "value": -45,
+  "unit": "deg",
+  "kind": "assumed",
+  "why": "Lee quarter for the prevailing wind. Current direction at the site would settle it."
+ },
+ "crane_azimuth_deg": {
+  "value": -20,
+  "unit": "deg",
+  "kind": "assumed",
+  "why": "Reaches the deck of a boat lying at the landing without passing over the ladder."
+ },
+ "ladder_azimuth_deg": {
+  "value": 90,
+  "unit": "deg",
+  "kind": "assumed",
+  "why": "Opposite the door, so the door frame zone stays free of brackets."
+ },
+ "scour_rock_d50": {
+  "value": 0.75,
+  "unit": "m at scale 1",
+  "kind": "computed",
+  "from": "analysis/support/scour_rock.py",
+  "why": "About 600 kg a stone. It rocks but mostly stays in the 50 year sea; stone that never moves would be 1.6 m, too big to drop beside a cable. A model test would settle it."
+ },
+ "bolts_by_joint": {
+  "value": [
+   80,
+   80,
+   72,
+   64,
+   56,
+   48
+  ],
+  "unit": "mm, metric size at scale 1, from pile flange to tower top",
+  "kind": "computed",
+  "from": "analysis/support/flange.py",
+  "why": "Smallest standard size that carries the extreme load and 25 years of load ranges at each joint, with as many bolts as the tensioner lets us place."
+ },
+ "top_ring": {
+  "value": {
+   "inside_diameter": 6.08,
+   "thickness": 0.14
+  },
+  "unit": "m at scale 1",
+  "kind": "computed",
+  "from": "cad/nacelle/interface.json and analysis/support/top_joint.py",
+  "why": "Inside diameter and thickness are the nacelle designer's, my side moved. Bolt circle 6300 and 172 M48 stay mine: their 120 on 6210 carries 60 MNm and the overhanging weight alone asks 68."
+ },
+ "flange_flatness_mm_per_m": {
+  "value": 0.7,
+  "unit": "mm per metre of ring, each ring",
+  "kind": "computed",
+  "from": "analysis/support/flange.py",
+  "why": "Half of the 1.4 the IEC draft allows with hand methods. The ring joints are sized to live 25 years with the gaps this lets through (95 joints in 100). A ring maker's offer would settle whether it can be held on 10 m after welding."
+ },
+ "sizing": {
+  "value": {
+   "use_max": 0.98,
+   "bolt_use_max": 0.95,
+   "weld_life_max": 0.9,
+   "joint_life_max": 0.8,
+   "pile_D_over_t": 120,
+   "over_once_per_turn": 1.1,
+   "under_three_per_turn": 0.9,
+   "damper_mass_fraction": 0.02,
+   "widest_pile_m": 12.0,
+   "widest_step": 0.02,
+   "grind_ring_welds": true,
+   "no_catalogue_tool_costs": 1.1
+  },
+  "unit": "-",
+  "kind": "assumed",
+  "why": "The targets the corrected design is sized to. use_max: share of buckling strength. pile_D_over_t: 120 is the edge of the offshore rules and of the stockiest measured big pile, analysis/support/rules.json 8.3. over_once_per_turn and under_three_per_turn: 10% clear of the rotor, with a scour hole of 1.3 diameters. damper: starts at 2% of the moving mass; size.py raises own damping and weight until the block stays off its stops in the roughest sea the turbine runs in. grind_ring_welds: a pile weld that would need thicker plate is first ground flush inside and out, which lifts it from curve D to C1; false buys the same life with steel. widest_pile_m: a rolling mill and a pile gripper that take more are not on file. no_catalogue_tool_costs: tensioners for 10.9 studs are in the catalogue up to M72; every size above counts as 10% heavier when the lightest joint is picked."
+ },
+ "driving_shoe": {
+  "value": {
+   "wall_factor": 1.5,
+   "length_over_width": 0.27
+  },
+  "unit": "-",
+  "kind": "computed",
+  "why": "Thicker foot so that a dent cannot grow while the pile is hammered in. 1.5 times the wall and 0.27 of the width high: a dent made by a boulder reaches that high before it grows (analysis/support/pile_foot.py). All extra steel on the inside and no bevel on the outer edge: an outer bevel is suspected in the piles that closed up at Valhall (Randolph 2018, page 7)."
+ },
+ "ring_weld_offset_mm": {
+  "value": 3,
+  "unit": "mm",
+  "kind": "assumed",
+  "why": "How far two cans may miss each other edge to edge at a ring weld. Drawing S-104 asks for it, and the fatigue sum pays for it (DNVGL-RP-C203 eq. 3.3.5). Offsets measured at a pile yard's fit-up station would settle it."
+ },
+ "yaw_disc_clamped_mm": {
+  "value": 40,
+  "unit": "mm at scale 1",
+  "kind": "computed",
+  "from": "cad/nacelle/interface.json, tower_top_joint studs",
+  "why": "The yaw brake disc lies between tower ring and yaw bearing, so the studs of the tower top joint clamp it too."
+ }
+}

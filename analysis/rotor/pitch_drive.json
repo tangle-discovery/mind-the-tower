@@ -1,0 +1,230 @@
+{
+ "inertia_about_pitch_axis": {
+  "value": 298.2784,
+  "unit": "t m2",
+  "kind": "computed",
+  "how": "published section inertia plus prebend, blade stiff"
+ },
+ "pitch_rate": {
+  "value": 2,
+  "unit": "deg/s",
+  "kind": "published",
+  "how": "reference/iea15.json"
+ },
+ "time_to_full_rate": {
+  "value": 0.5,
+  "unit": "s",
+  "kind": "assumed",
+  "how": "ordinary servo ramp"
+ },
+ "friction_worst": {
+  "value": 0.9179,
+  "unit": "MNm",
+  "kind": "computed",
+  "how": "bearing, characteristic ultimate moment, coefficient 0.004"
+ },
+ "friction_running": {
+  "value": 0.4568,
+  "unit": "MNm",
+  "kind": "computed",
+  "how": "bearing, running load"
+ },
+ "tip_deflection": {
+  "value": 16.0,
+  "unit": "m",
+  "kind": "assumed",
+  "how": "near rated wind; ordinary for this blade, analysis/loads settles it"
+ },
+ "gravity_moment_bent_blade": {
+  "value": 1.0256,
+  "unit": "MNm",
+  "kind": "computed",
+  "how": "blade level, the bent mass hangs beside the pitch axis"
+ },
+ "section_pitching_moment": {
+  "value": -0.1,
+  "unit": "-",
+  "kind": "assumed",
+  "how": "about the quarter chord, FFA airfoils near design lift"
+ },
+ "air_moment": {
+  "value": 0.0925,
+  "unit": "MNm",
+  "kind": "computed",
+  "how": "lift beside the pitch axis and section moment at rated speed"
+ },
+ "acceleration_moment": {
+  "value": 0.0208,
+  "unit": "MNm",
+  "kind": "computed",
+  "how": "inertia over the ramp"
+ },
+ "moment_running": {
+  "value": 1.0518,
+  "unit": "MNm",
+  "kind": "computed",
+  "how": "friction, weight and air together at running load"
+ },
+ "moment_without_friction_by_hand": {
+  "value": 0.8312,
+  "unit": "MNm",
+  "kind": "computed",
+  "how": "weight, air and inertia"
+ },
+ "moment_without_friction_simulated": {
+  "value": 1.633,
+  "unit": "MNm",
+  "kind": "computed",
+  "how": "largest blade root pitching moment, analysis/loads/design_loads.json, 2026-12-24T03:23Z; its blades do not twist, so a rough value"
+ },
+ "moment_worst": {
+  "value": 3.4436,
+  "unit": "MNm",
+  "kind": "computed",
+  "how": "friction and the larger of the two at once, times 1.35; the blade must still feather"
+ },
+ "drives_per_blade": {
+  "value": 4,
+  "unit": "-",
+  "kind": "computed",
+  "how": "three must do it if one is dead"
+ },
+ "pinion_torque_one_dead": {
+  "value": 83.8231,
+  "unit": "kNm",
+  "kind": "computed",
+  "how": "worst moment over three pinions"
+ },
+ "gearbox_ratio": {
+  "value": 372,
+  "unit": "-",
+  "kind": "computed",
+  "how": "three planetary stages, 7.2 each"
+ },
+ "motor_speed": {
+  "value": 1750.5882,
+  "unit": "rpm",
+  "kind": "computed",
+  "how": "at the rated pitch rate"
+ },
+ "motor_power_peak": {
+  "value": 47.1396,
+  "unit": "kW",
+  "kind": "computed",
+  "how": "worst moment, three motors, 85% through the gears"
+ },
+ "motor_power_running": {
+  "value": 10.7987,
+  "unit": "kW",
+  "kind": "computed",
+  "how": "each of four"
+ },
+ "motor_torque_peak": {
+  "value": 257.1423,
+  "unit": "Nm",
+  "kind": "computed",
+  "how": ""
+ },
+ "energy_to_feather_once": {
+  "value": 2121.2834,
+  "unit": "kJ",
+  "kind": "computed",
+  "how": "per capacitor cabinet if the grid is gone, 90 degrees, three working"
+ },
+ "tooth_load_factor": {
+  "value": 1.6,
+  "unit": "-",
+  "kind": "assumed",
+  "how": "face load 1.3 and share between pinions 1.2"
+ },
+ "tooth_root_stress_pinion": {
+  "value": 828.3694,
+  "unit": "MPa",
+  "kind": "computed",
+  "how": "Y_F Y_S 4.2 for 17 teeth"
+ },
+ "flank_pressure": {
+  "value": 1551.6912,
+  "unit": "MPa",
+  "kind": "computed",
+  "how": "pinion inside the ring, contact ratio taken as one"
+ },
+ "flank_allowable_static": {
+  "value": 1760.0,
+  "unit": "MPa",
+  "kind": "assumed",
+  "how": "ring teeth induction hardened, sigma_Hlim 1100 static factor 1.6"
+ },
+ "backlash": {
+  "value": 0.8,
+  "unit": "mm",
+  "kind": "computed",
+  "how": "0.04 of the module, set by the eccentric spigot of each gearbox"
+ },
+ "backlash_at_blade": {
+  "value": 0.0191,
+  "unit": "deg",
+  "kind": "computed",
+  "how": "what the blade can rattle"
+ },
+ "bracket_bolt_preload": {
+  "value": 741.8375,
+  "unit": "kN",
+  "kind": "computed",
+  "how": "M42 10.9, 0.7 of tensile strength over 1.1, tensioned by hand pump tool"
+ },
+ "pinion_push_along_ring": {
+  "value": 493.077,
+  "unit": "kN",
+  "kind": "computed",
+  "how": "worst moment, one drive dead"
+ },
+ "pinion_push_inwards": {
+  "value": 179.4654,
+  "unit": "kN",
+  "kind": "computed",
+  "how": "20 degree flank"
+ },
+ "pinion_above_bolted_face": {
+  "value": 300.0,
+  "unit": "mm",
+  "kind": "computed",
+  "how": "drawing"
+ },
+ "bracket_bolt_pull": {
+  "value": 132.176,
+  "unit": "kN",
+  "kind": "computed",
+  "how": "worst of the ten, from the tilting moment"
+ },
+ "bracket_bolt_shear": {
+  "value": 160.9862,
+  "unit": "kN",
+  "kind": "computed",
+  "how": "worst of the ten, push and twist together"
+ },
+ "bracket_bolt_pull_reserve": {
+  "value": 4.939,
+  "unit": "-",
+  "kind": "computed",
+  "how": "preload after 12 percent loss over pull"
+ },
+ "bracket_slip_reserve": {
+  "value": 1.2165,
+  "unit": "-",
+  "kind": "computed",
+  "how": "friction 0.3 on blasted faces (assumed, a slip test settles it) over the worst bolt share; the tilting moment takes clamp from one side and gives it to the other"
+ },
+ "bracket_thread_in_iron": {
+  "value": 63.0,
+  "unit": "mm",
+  "kind": "assumed",
+  "how": "1.5 diameters into EN-GJS-400-18-LT"
+ },
+ "checks": {
+  "tooth root, case hardened 18CrNiMo7-6": true,
+  "flank at the worst moment": true,
+  "bracket face stays shut": true,
+  "bracket does not slip on the iron": true
+ }
+}

@@ -1,0 +1,7 @@
+// Does the running model stay quiet in perfectly steady wind? Prints the span of torsion, speed and power over windows of 20 s.
+import { readFileSync } from 'node:fs'; import { fileURLToPath } from 'node:url'; import { dirname, join } from 'node:path';
+const root = process.env.REPO || join(dirname(fileURLToPath(import.meta.url)), '../..'); const { createSim } = await import(join(root, 'model/sim.js'));
+const d = JSON.parse(readFileSync(join(root, 'build/derived.json')));
+const V = +process.argv[2] || 25, o = JSON.parse(process.argv[3] || '{}'), site = { V, shear: 0, Hs: 0.01, ...(o.site || {}) }; delete o.site; const T = +process.argv[4] || 160;
+const sim = createSim(d, { turbulence: false, ...o, site }); console.log('V', V, JSON.stringify(site), JSON.stringify(o), 'dt', sim.dt);
+for (let w = 0; w < T / 20; w++) { const r = { tw: [1e9, -1e9], oop: [1e9, -1e9], rpm: [1e9, -1e9], P: [1e9, -1e9], pitch: [1e9, -1e9], use: [1e9, -1e9] }; for (let i = 0; i < 20 / sim.dt; i++) { sim.step(); sim.publish(); const s = sim.s, b = s.blade[0], v = { tw: b.tipTwist, oop: b.tipOOP, rpm: s.rpm, P: s.power / 1e6, pitch: s.pitch[0], use: b.utilisation }; for (const k in v) r[k] = [Math.min(r[k][0], v[k]), Math.max(r[k][1], v[k])]; } console.log(`t ${String(20 * w + 20).padStart(4)}`, Object.entries(r).map(([k, v]) => `${k} ${v[0].toFixed(2)}..${v[1].toFixed(2)}`).join('  '), sim.s.mode, sim.s.broken ? sim.s.broken.why + ' at ' + sim.s.broken.t.toFixed(1) : ''); if (sim.s.broken) break; }

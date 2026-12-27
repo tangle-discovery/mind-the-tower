@@ -1,0 +1,117 @@
+{
+ "note": "Years to first trouble, computed for the machine as drawn: our parts, their weights, the tower made for them. with_published_weights is the same sum with the weights and the tower of the 2020 report. range runs over the uncertain inputs one at a time, not over luck. Written by analysis/life/page_life.mjs, not by hand.",
+ "places": [
+  {
+   "place": "tip",
+   "years": 3.1,
+   "range": [
+    1.8,
+    4.4
+   ],
+   "first": "Rain breaks through the paint. A drop meets the tip at 95 metres a second.",
+   "people": "Technicians on ropes sand it down and coat it again, or stick on tape. Slowing the tip to 70 metres a second in heavy rain makes it 7 years and costs half a percent of the energy.",
+   "file": "analysis/life/erosion/README.md",
+   "kind": "computed"
+  },
+  {
+   "place": "leading-edge",
+   "years": 16,
+   "range": [
+    9,
+    22
+   ],
+   "first": "The same rain, 18 metres in from the tip. Fifteen percent less speed buys 5 times the years.",
+   "people": "The tough coating or tape goes on the outer part only, where the speed is.",
+   "file": "analysis/life/erosion/erosion_span.csv",
+   "kind": "computed"
+  },
+  {
+   "place": "root",
+   "years": 530,
+   "range": [
+    170,
+    3100
+   ],
+   "with_published_weights": 710,
+   "first": "One of the 160 steel studs. The glass around them has used a few millionths of its life in 25 years.",
+   "people": "Studs are stretched, checked again after the first months, and changed one at a time when one cracks. The steel sleeve under each nut makes the stud longer and takes load off its thread.",
+   "file": "analysis/life/fatigue/lives.csv",
+   "kind": "computed",
+   "doubt": "Counts on 160 studs with sleeves; the tool that stretches them still has to fit between them (fault F25). Thread stress from one solid model of one stud, not from a test."
+  },
+  {
+   "place": "pitch-bearing",
+   "years": null,
+   "range": null,
+   "why_no_number": "Nobody has printed years to wear for a bearing this size.",
+   "first": "Its track wears where the blade only rocks. 85 percent of its moves are shorter than the space between two rollers.",
+   "people": "Fresh grease, and now and then one long sweep of the blade to spread it. By rig tests one in fifty is enough; ours makes one in 33. Rolling wear alone would allow 111 years.",
+   "file": "analysis/life/fatigue/summary.json",
+   "kind": "computed"
+  },
+  {
+   "place": "main-bearing",
+   "years": 9.8,
+   "range": [
+    6.1,
+    16
+   ],
+   "with_published_weights": 24,
+   "first": "The front row of rollers, 300 tonnes of hub hanging in front of it. With the 190 tonnes of the 2020 report it would be 24 years, with the bearings that report draws 0.3.",
+   "people": "Oil samples and vibration sensors give warning. Changing one means taking the rotor down with a crane ship.",
+   "file": "analysis/life/main_bearing.json",
+   "kind": "computed",
+   "doubt": "3 different winds give 9.9, 9.6, 9.9 years. Shortest: rating 23.2 MN. Longest: rating 31.1 MN, lamina model."
+  },
+  {
+   "place": "tower",
+   "years": 81,
+   "range": [
+    54,
+    150
+   ],
+   "with_published_weights": 41,
+   "first": "The ring weld just above the lowest flange.",
+   "people": "Look for cracks with a magnet and dye. Grinding the weld flush when it is made buys more life.",
+   "file": "analysis/life/fatigue/lives.csv",
+   "kind": "computed",
+   "doubt": "3 different winds give 97, 88, 64 years. Shortest: loads 10 % higher. Longest: steel factor 1.0."
+  },
+  {
+   "place": "flange",
+   "years": 130,
+   "range": [
+    29,
+    130
+   ],
+   "first": "The bolts at the pile joint, 5 metres above the sea. A gap of one millimetre between the rings cuts them to 30 years.",
+   "people": "Stretch every bolt with a hydraulic tensioner and do it again later. A wrench finds a loose bolt but not a cracked one.",
+   "file": "analysis/support/gap_fatigue.csv",
+   "kind": "computed"
+  },
+  {
+   "place": "waterline",
+   "years": null,
+   "range": null,
+   "why_no_number": "How long the paint holds here is not on file.",
+   "first": "Rust, once the paint goes. Bare steel lost 0.8 millimetres a year at low tide in a North Sea test; the wall is 46 millimetres.",
+   "people": "Thick paint, aluminium blocks under water that rust in place of the pile, and spare steel in the splash zone.",
+   "file": "https://www.mdpi.com/1996-1073/13/10/2518",
+   "kind": "measured"
+  },
+  {
+   "place": "seabed",
+   "years": 30,
+   "range": [
+    19,
+    90
+   ],
+   "with_published_weights": 2.9,
+   "first": "The ring weld where the pile enters the sand, bent by wind and waves from ahead.",
+   "people": "Nobody can get to it, so only a third of its life may be used, and that is counted here. A pendulum in the tower top and a thicker wall keep it there.",
+   "file": "analysis/life/fatigue/lives.csv",
+   "kind": "computed",
+   "doubt": "The range runs across 25 years, so this sum alone cannot say pass or fail. 3 different winds give 29, 35, 28 years. Shortest: loads 10 % higher. Longest: whole damage allowed."
+  }
+ ]
+}

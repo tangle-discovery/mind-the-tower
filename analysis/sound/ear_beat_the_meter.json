@@ -1,0 +1,185 @@
+{
+ "what": "main bearing place, 14 m/s smooth wind, 46 s; levels in dB at the ear, beat = depth of the loudness swing at the knock rate as a share of the mean, floor = the same at neighbouring rates",
+ "good": {
+  "inner_ring_spall": {
+   "dBA": 56.03,
+   "dB": 69.4,
+   "crest": 3.926,
+   "kurtosis": 2.766,
+   "f0": 3.946,
+   "beat": 0.007346,
+   "floor": 0.005728,
+   "rpm": 7.505
+  },
+  "outer_ring_spall": {
+   "dBA": 56.03,
+   "dB": 69.4,
+   "crest": 3.926,
+   "kurtosis": 2.766,
+   "f0": 3.684,
+   "beat": 0.004444,
+   "floor": 0.006401,
+   "rpm": 7.505
+  }
+ },
+ "damaged": {
+  "inner_ring_spall": [
+   {
+    "severity": 0.02,
+    "pit_mm": 11,
+    "dBA_more": 3.711,
+    "dB_more": 3.582,
+    "crest": 4.456,
+    "kurtosis": 3.352,
+    "beat": 0.4384,
+    "floor": 0.005766,
+    "beat_over_floor_dB": 37.62
+   },
+   {
+    "severity": 0.05,
+    "pit_mm": 12.5,
+    "dBA_more": 5.005,
+    "dB_more": 4.86,
+    "crest": 3.925,
+    "kurtosis": 3.83,
+    "beat": 0.5356,
+    "floor": 0.005998,
+    "beat_over_floor_dB": 39.02
+   },
+   {
+    "severity": 0.1,
+    "pit_mm": 15,
+    "dBA_more": 6.542,
+    "dB_more": 4.661,
+    "crest": 4.016,
+    "kurtosis": 3.814,
+    "beat": 0.6847,
+    "floor": 0.006847,
+    "beat_over_floor_dB": 40
+   },
+   {
+    "severity": 0.2,
+    "pit_mm": 20,
+    "dBA_more": 6.197,
+    "dB_more": 5.612,
+    "crest": 3.617,
+    "kurtosis": 3.416,
+    "beat": 0.6215,
+    "floor": 0.003911,
+    "beat_over_floor_dB": 44.02
+   },
+   {
+    "severity": 0.4,
+    "pit_mm": 30,
+    "dBA_more": 7.368,
+    "dB_more": 6.798,
+    "crest": 3.156,
+    "kurtosis": 3.254,
+    "beat": 0.7121,
+    "floor": 0.00691,
+    "beat_over_floor_dB": 40.26
+   },
+   {
+    "severity": 0.7,
+    "pit_mm": 45,
+    "dBA_more": 8.726,
+    "dB_more": 6.663,
+    "crest": 3.205,
+    "kurtosis": 3.411,
+    "beat": 0.6916,
+    "floor": 0.00599,
+    "beat_over_floor_dB": 41.25
+   },
+   {
+    "severity": 1,
+    "pit_mm": 60,
+    "dBA_more": 8.083,
+    "dB_more": 6.982,
+    "crest": 3.09,
+    "kurtosis": 3.084,
+    "beat": 0.4237,
+    "floor": 0.002491,
+    "beat_over_floor_dB": 44.61
+   }
+  ],
+  "outer_ring_spall": [
+   {
+    "severity": 0.02,
+    "pit_mm": 11,
+    "dBA_more": 0.8527,
+    "dB_more": 0.8085,
+    "crest": 5.54,
+    "kurtosis": 3.33,
+    "beat": 0.1166,
+    "floor": 0.005854,
+    "beat_over_floor_dB": 25.98
+   },
+   {
+    "severity": 0.05,
+    "pit_mm": 12.5,
+    "dBA_more": 1.362,
+    "dB_more": 1.312,
+    "crest": 5.743,
+    "kurtosis": 4.208,
+    "beat": 0.1676,
+    "floor": 0.006959,
+    "beat_over_floor_dB": 27.63
+   },
+   {
+    "severity": 0.1,
+    "pit_mm": 15,
+    "dBA_more": 1.965,
+    "dB_more": 1.196,
+    "crest": 5.614,
+    "kurtosis": 3.948,
+    "beat": 0.2235,
+    "floor": 0.008173,
+    "beat_over_floor_dB": 28.74
+   },
+   {
+    "severity": 0.2,
+    "pit_mm": 20,
+    "dBA_more": 1.861,
+    "dB_more": 1.578,
+    "crest": 5.744,
+    "kurtosis": 4.205,
+    "beat": 0.2091,
+    "floor": 0.00906,
+    "beat_over_floor_dB": 27.26
+   },
+   {
+    "severity": 0.4,
+    "pit_mm": 30,
+    "dBA_more": 3.052,
+    "dB_more": 2.803,
+    "crest": 4.993,
+    "kurtosis": 5.204,
+    "beat": 0.3078,
+    "floor": 0.009574,
+    "beat_over_floor_dB": 30.14
+   },
+   {
+    "severity": 0.7,
+    "pit_mm": 45,
+    "dBA_more": 3.991,
+    "dB_more": 2.808,
+    "crest": 4.995,
+    "kurtosis": 5.245,
+    "beat": 0.3384,
+    "floor": 0.0123,
+    "beat_over_floor_dB": 28.79
+   },
+   {
+    "severity": 1,
+    "pit_mm": 60,
+    "dBA_more": 3.836,
+    "dB_more": 3.192,
+    "crest": 4.78,
+    "kurtosis": 5.019,
+    "beat": 0.243,
+    "floor": 0.007833,
+    "beat_over_floor_dB": 29.83
+   }
+  ]
+ }
+}

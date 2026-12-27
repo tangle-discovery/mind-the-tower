@@ -1,0 +1,42 @@
+{
+ "noise bands at speed 1, dB off": {
+  "bands": 24,
+  "mean": -0.47,
+  "worst": -1.55
+ },
+ "noise bands at speed 0.1, dB off": {
+  "bands": 24,
+  "mean": -0.45,
+  "worst": -1.22
+ },
+ "tone at speed 1, Hz": {
+  "told": 299.85,
+  "heard": 299.85,
+  "peak": 0.989
+ },
+ "tone at speed 0.2, Hz": {
+  "told": 59.97,
+  "heard": 59.97,
+  "peak": 0.839
+ },
+ "knocks at speed 1, s": {
+  "told": 0.2915,
+  "heard": 0.2915,
+  "decay_told": 0.05,
+  "decay_heard": 0.05
+ },
+ "knocks at speed 0.25, s": {
+  "told": 1.166,
+  "heard": 1.166,
+  "decay_told": 0.2,
+  "decay_heard": 0.2
+ },
+ "echo at speed 1, ms": {
+  "told": 58.8,
+  "heard": 60.2
+ },
+ "echo at speed 0.1, ms": {
+  "told": 588.2,
+  "heard": 589.6
+ }
+}

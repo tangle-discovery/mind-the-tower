@@ -1,0 +1,57 @@
+wind_m_s,load,openfast,team_model,model_over_openfast,team_model_twist_locked,locked_over_openfast
+10,"root flap moment, mean MNm",59.443,52.020,0.875,59.613,1.003
+10,"root edge moment, swing per turn MNm",36.634,37.110,1.013,37.116,1.013
+10,"root flap moment, swing per turn MNm",3.263,2.839,0.870,4.733,1.451
+10,"thrust along the shaft, mean MN",2.531,2.260,0.893,2.525,0.998
+10,"hub tilt moment at the rotor centre, mean MNm",-4.248,-4.068,0.958,-4.899,1.153
+10,"main bearing 1 radial, mean MN",17.919,17.923,1.000,18.661,1.041
+10,"main bearing 2 radial, mean MN",13.826,13.830,1.000,14.591,1.055
+10.66,"root flap moment, mean MNm",58.848,57.313,0.974,58.579,0.995
+10.66,"root edge moment, swing per turn MNm",36.954,37.095,1.004,37.203,1.007
+10.66,"root flap moment, swing per turn MNm",3.384,3.167,0.936,4.548,1.344
+10.66,"thrust along the shaft, mean MN",2.511,2.491,0.992,2.489,0.991
+10.66,"hub tilt moment at the rotor centre, mean MNm",-4.069,-4.001,0.983,-4.904,1.205
+10.66,"main bearing 1 radial, mean MN",17.776,17.870,1.005,18.627,1.048
+10.66,"main bearing 2 radial, mean MN",13.683,13.784,1.007,14.549,1.063
+11,"root flap moment, mean MNm",52.920,52.066,0.984,52.864,0.999
+11,"root edge moment, swing per turn MNm",37.065,37.110,1.001,37.218,1.004
+11,"root flap moment, swing per turn MNm",3.829,3.681,0.961,4.810,1.256
+11,"thrust along the shaft, mean MN",2.276,2.294,1.008,2.268,0.997
+11,"hub tilt moment at the rotor centre, mean MNm",-3.898,-3.860,0.990,-4.645,1.192
+11,"main bearing 1 radial, mean MN",17.645,17.760,1.007,18.403,1.043
+11,"main bearing 2 radial, mean MN",13.549,13.673,1.009,14.317,1.057
+12,"root flap moment, mean MNm",44.418,43.498,0.979,44.453,1.001
+12,"root edge moment, swing per turn MNm",36.983,37.259,1.007,37.157,1.005
+12,"root flap moment, swing per turn MNm",4.556,12.374,2.716,3.250,0.713
+12,"thrust along the shaft, mean MN",1.954,1.983,1.015,1.956,1.001
+12,"hub tilt moment at the rotor centre, mean MNm",-3.714,-3.715,1.000,-4.299,1.158
+12,"main bearing 1 radial, mean MN",17.499,17.641,1.008,18.108,1.035
+12,"main bearing 2 radial, mean MN",13.403,13.551,1.011,14.015,1.046
+14,"root flap moment, mean MNm",35.128,33.886,0.965,35.180,1.001
+14,"root edge moment, swing per turn MNm",37.471,37.072,0.989,36.939,0.986
+14,"root flap moment, swing per turn MNm",6.046,2.584,0.427,2.749,0.455
+14,"thrust along the shaft, mean MN",1.627,1.657,1.019,1.634,1.004
+14,"hub tilt moment at the rotor centre, mean MNm",-3.485,-3.514,1.008,-3.860,1.108
+14,"main bearing 1 radial, mean MN",17.309,17.470,1.009,17.745,1.025
+14,"main bearing 2 radial, mean MN",13.218,13.378,1.012,13.656,1.033
+18,"root flap moment, mean MNm",24.722,23.275,0.941,24.725,1.000
+18,"root edge moment, swing per turn MNm",36.613,36.786,1.005,36.218,0.989
+18,"root flap moment, swing per turn MNm",7.692,2.205,0.287,3.609,0.469
+18,"thrust along the shaft, mean MN",1.305,1.340,1.027,1.312,1.006
+18,"hub tilt moment at the rotor centre, mean MNm",-2.897,-2.922,1.009,-2.983,1.030
+18,"main bearing 1 radial, mean MN",16.835,16.974,1.008,17.076,1.014
+18,"main bearing 2 radial, mean MN",12.770,12.888,1.009,13.028,1.020
+21,"root flap moment, mean MNm",19.706,18.125,0.920,19.570,0.993
+21,"root edge moment, swing per turn MNm",38.271,36.372,0.950,35.467,0.927
+21,"root flap moment, swing per turn MNm",8.482,2.676,0.316,4.858,0.573
+21,"thrust along the shaft, mean MN",1.172,1.206,1.029,1.177,1.004
+21,"hub tilt moment at the rotor centre, mean MNm",-2.231,-2.339,1.048,-2.178,0.976
+21,"main bearing 1 radial, mean MN",16.334,16.497,1.010,16.517,1.011
+21,"main bearing 2 radial, mean MN",12.310,12.426,1.009,12.533,1.018
+8,"root flap moment, mean MNm",39.994,36.628,0.916,39.980,1.000
+8,"root edge moment, swing per turn MNm",37.063,37.354,1.008,37.415,1.009
+8,"root flap moment, swing per turn MNm",2.838,2.956,1.042,3.295,1.161
+8,"thrust along the shaft, mean MN",1.733,1.605,0.926,1.719,0.992
+8,"hub tilt moment at the rotor centre, mean MNm",-4.065,-4.031,0.992,-4.147,1.020
+8,"main bearing 1 radial, mean MN",17.805,17.940,1.008,18.047,1.014
+8,"main bearing 2 radial, mean MN",13.706,13.844,1.010,13.958,1.018

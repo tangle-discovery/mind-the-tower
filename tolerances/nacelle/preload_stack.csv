@@ -1,0 +1,11 @@
+item,squeeze_mm,preload_MN,kind,note
+shim ground to size,0.010,0.25,assumed,"surface grinder, micrometer at eight places"
+distance measured with the rows just closed,0.030,0.75,assumed,four depth gauges on the clamp ring; a pull gauge on the shaft settles it
+"ring faces out of parallel, both rings",0.020,0.50,assumed,P5 class of the maker
+clamp ring settles on its seats,0.020,0.50,assumed,"measured again after 24 hours, shim changed once if needed"
+"all of it, worst case",0.080,2.00,computed,preload lands between 1.0 and 5.0 MN
+"all of it, root of squares",0.042,1.06,computed,"between 1.9 and 4.1 MN; life hardly moves between 0.5 and 8 MN (33 to 50 years, README of the bearings)"
+nose 1 K warmer than the shaft,0.017,0.41,computed,11.5e-6 x (3400 / tan 45 - 1965): the rows close by the growth in radius and open by the growth in length
+nose 20 K warmer,0.330,8.3,computed,straight line sum; preload 11 MN. The bearing model gives 49 years there
+nose 7 K colder: the preload is gone,-0.120,-3.0,computed,"below this the rows have play; at 20 K colder the bearing model still gives 24 years, limit 20"
+nose 20 K colder,-0.330,-3.0,computed,0.21 mm of play in all

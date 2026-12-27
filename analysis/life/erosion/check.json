@@ -1,0 +1,10 @@
+{
+ "tip_years_softsign": 2.816,
+ "tip_years_softsign_coarser": 2.816,
+ "tip_years_one_law": 2.657,
+ "tip_years_2.38mm_law": 1.676,
+ "springer_gelcoat_H95_m_b8": 172.9,
+ "springer_gelcoat_H95_m_b12": 2273.9,
+ "springer_gelcoat_H95_m_b20.9": 66725.9,
+ "springer_note": "metres of collected water at 95 m/s, 2 mm drops. The rig sample was worn through after about 0.7 m at 123 m/s. Springer from handbook strength is wrong by two to five powers of ten for gelcoat, so it is not used."
+}

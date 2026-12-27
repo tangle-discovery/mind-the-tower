@@ -1,0 +1,38 @@
+{
+ "id": "proof-pull-then-pop",
+ "verdict": "disagrees",
+ "number": 97.544,
+ "unit": "% of the bond gone before a seventh breaks it",
+ "says": "Our glue sum cannot make this happen: load enters a bonded socket over its first 103 mm, so the bond keeps 95 percent of its strength with nine tenths of its length gone. To pass a full pull and then let go at a seventh, 98 percent of the glue would have to fail in the first pull and stop there. It did happen, so what held the second time was friction and not glue, and our sum has no word for that.",
+ "inputs": {
+  "socket": "78 mm by 624 mm, analysis/rotor/root_joint.json",
+  "strength": "26.7 MPa shear, lowest of ten tests on root laminate"
+ },
+ "assumed": [
+  "elastic shear lag with a 6 mm soft layer, no taper",
+  "no friction behind the crack"
+ ],
+ "would_change_it": "a pull test of a full size socket to failure, then again",
+ "numbers": {
+  "strength_left_by_share_of_length": {
+   "1": 1.0,
+   "0.5": 1.0,
+   "0.25": 0.99978,
+   "0.1": 0.94899,
+   "0.05": 0.7215,
+   "0.025": 0.42631
+  },
+  "load_length_mm": 34.257,
+  "first_crack_at_kN": 224.13,
+  "design_pull_kN": 658.51
+ },
+ "file": "analysis/frontier/bolts.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "5ce3bcdb46e1"
+}

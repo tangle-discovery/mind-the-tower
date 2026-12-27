@@ -1,0 +1,78 @@
+{
+ "tag": "deep80",
+ "nodes": 28677,
+ "size_mm": 11.0,
+ "table": [
+  {
+   "pull_share": 0.0,
+   "pull_kN": 0.0,
+   "stud_kN": 930.951,
+   "bending_Nm": -128.071,
+   "bending_MPa": -17.913,
+   "axial_MPa": 679.698
+  },
+  {
+   "pull_share": 0.25,
+   "pull_kN": 167.048,
+   "stud_kN": 956.645,
+   "bending_Nm": -125.065,
+   "bending_MPa": -17.493,
+   "axial_MPa": 698.458
+  },
+  {
+   "pull_share": 0.5,
+   "pull_kN": 334.096,
+   "stud_kN": 982.339,
+   "bending_Nm": 125.142,
+   "bending_MPa": 17.503,
+   "axial_MPa": 717.217
+  },
+  {
+   "pull_share": 1.0,
+   "pull_kN": 668.191,
+   "stud_kN": 1033.727,
+   "bending_Nm": 249.507,
+   "bending_MPa": 34.898,
+   "axial_MPa": 754.736
+  },
+  {
+   "pull_share": 1.3,
+   "pull_kN": 868.649,
+   "stud_kN": 1064.56,
+   "bending_Nm": 324.126,
+   "bending_MPa": 45.335,
+   "axial_MPa": 777.248
+  }
+ ],
+ "load_factor": 0.1538,
+ "bending_MPa_per_kN": 0.05206,
+ "axial_MPa_per_kN": 0.1123,
+ "bending_along_shank_MPa_per_kN": [
+  0.00252,
+  0.01345,
+  0.02443,
+  0.03223,
+  0.04148,
+  0.05206
+ ],
+ "thread_stress_MPa_per_kN": 0.15585,
+ "plate_mm": null,
+ "sleeve_mm": null,
+ "thread_start_mm": 264,
+ "insert_mm": null,
+ "insert_shear_peak_MPa": {
+  "0": [
+   7.014435280383055,
+   298.69565217391306
+  ],
+  "90": [
+   11.386507935524575,
+   298.69565217391306
+  ],
+  "180": [
+   10.977935171575691,
+   6.0
+  ]
+ },
+ "insert_shear_mean_MPa": 2.182126078884226
+}

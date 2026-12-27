@@ -1,0 +1,9 @@
+// node page/back/build.mjs -> page/back/dist/index.html, the back alone in one file. Numbers come from page/assets-src/record.json (tools/pagedata.py).
+import { build } from '../node_modules/esbuild/lib/main.js'; import { readFileSync as rd, writeFileSync, mkdirSync } from 'node:fs'; import { dirname, join } from 'node:path'; import { fileURLToPath } from 'node:url';
+const here = dirname(fileURLToPath(import.meta.url)), b64 = f => rd(join(here, f)).toString('base64');
+const face = (n, f, x = '') => `@font-face{font-family:${n};${x}src:url(data:font/woff2;base64,${b64(f)}) format("woff2")}`;
+export const faces = () => ''; // the back writes with the plate's own type, which the page embeds once
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const r = await build({ entryPoints: [join(here, 'src/dev.js')], bundle: true, minify: true, write: false, format: 'iife', target: 'es2022', loader: { '.css': 'text' }, plugins: [{ name: 'r', setup(b) { b.onResolve({ filter: /^#record$/ }, () => ({ path: join(here, '../assets-src/record.json') })); } }], logLevel: 'warning' });
+  let h = rd(join(here, 'src/index.html'), 'utf8'); const put = (k, v) => { h = h.split(k).join(v); }, pic = f => `data:image/webp;base64,${b64('../plate/src/' + f)}`; put('/*FONTS*/', face('Plate', '../plate/fonts/plate-roman.woff2') + face('Plate', '../plate/fonts/plate-italic.woff2', 'font-style:italic;') + faces()); put('/*TALL*/', pic('still-tall.webp')); put('/*WIDE*/', pic('still-wide.webp')); put('/*JS*/', r.outputFiles[0].text.replace(/<\/script/g, '<\\/script')); mkdirSync(join(here, 'dist'), { recursive: true }); writeFileSync(join(here, 'dist/index.html'), h); console.log('page/back/dist/index.html', (h.length / 1024).toFixed(0), 'kB, script and record', (r.outputFiles[0].text.length / 1024).toFixed(0), 'kB');
+}

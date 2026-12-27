@@ -1,0 +1,7 @@
+definition,region,points,mean_P_diff_pct,worst_P_diff_pct,at_m_s,mean_T_diff_pct,worst_T_diff_pct,at_m_s,worst_pitch_diff_deg,worst_T_diff_at_own_pitch_pct
+table,below 5 m/s,4,-8.15,-34.04,3.00,0.88,1.00,3.00,,
+table,5 m/s to rated,25,1.54,2.38,5.42,0.36,0.68,5.01,,
+table,above rated,21,-1.92,-5.60,25.00,-1.72,-4.44,25.00,0.75,-4.67
+aligned,below 5 m/s,4,5.26,7.35,4.55,3.38,3.71,3.00,,
+aligned,5 m/s to rated,25,6.01,7.32,5.01,2.18,2.88,5.01,,
+aligned,above rated,21,3.80,5.42,10.67,3.49,5.92,25.00,1.81,-10.49

@@ -1,0 +1,2201 @@
+{
+ "about": {
+  "made_by": "analysis/loads/loads.py",
+  "date": "2026-12-24T04:47Z",
+  "status": "turbulence at 8, 10, 12, 15, 18, 25 m/s, 1 to 1 seed(s) each, five minutes counted per seed (ten asked for by IEC with six seeds); ultimates cover only the cases in case_extremes.csv",
+  "code": "OpenFAST 3.5.3 (single precision build), ROSCO 2.10.6, IEA-15-240-RWT monopile decks, ElastoDyn blades",
+  "life_years": 25,
+  "wind_distribution": "site Weibull A 9.767 m/s, k 2.12, 3 to 25 m/s; class I column uses a Rayleigh mean of 10 m/s",
+  "turbulence": "IEC normal turbulence, Iref 0.14, Kaimal",
+  "seeds_per_wind_speed": {
+   "8": 1,
+   "10": 1,
+   "12": 1,
+   "15": 1,
+   "18": 1,
+   "25": 1
+  },
+  "minutes_counted_per_seed": {
+   "8": 5.0,
+   "10": 5.0,
+   "12": 5.0,
+   "15": 5.0,
+   "18": 5.0,
+   "25": 5.0
+  },
+  "winds_with_no_run_are": "every 2 m/s from 3 to 25 is interpolated between the winds that ran, in range, not in damage; below the lowest wind its value is held, which is on the high side",
+  "equivalent_cycles": "1 Hz equivalent means 7.889e+08 cycles in 25 years; 1e7 column is the same damage in 1e7 cycles",
+  "partial_safety_factors": {
+   "source": "IEC 61400-1 ed.3 table 3",
+   "load_normal": 1.35,
+   "load_abnormal_fault": 1.1,
+   "load_fatigue": 1.0,
+   "load_favourable_gravity": 0.9,
+   "applied_in_this_file": false,
+   "material_and_consequence_factors": "belong to each part, not here"
+  },
+  "runs_cut_short_at_the_first_false_force_spike": {
+   "gust/ecd_10.66_n_az0": "used up to 87 s",
+   "gust/ecd_10.66_p_az0": "used up to 85 s",
+   "storm/u50_yaw+20_steady": "used up to 22 s",
+   "storm/u50_yaw+30_steady": "used up to 19 s",
+   "storm/u50_yaw+40_steady": "used up to 20 s"
+  },
+  "cases_with_nothing_usable_left_out": {
+   "storm/u50_yaw+20_steady": "false one step forces from 22.4 s on, before the counted part begins",
+   "storm/u50_yaw+30_steady": "false one step forces from 19.2 s on, before the counted part begins",
+   "storm/u50_yaw+40_steady": "false one step forces from 20.1 s on, before the counted part begins"
+  },
+  "unstable_cases_left_out_of_the_maxima": {
+   "why": "the edgewise shaking of the parked blades is still growing when the run ends, so the load depends on when it was stopped. It is not a load to size for; the case has to be made stable (yaw kept into the wind, blade damping) or ruled out",
+   "cases": {
+    "storm/flat_u50_yaw+30_ua": {
+     "tip_edge_swing_first_third_m": 4.68,
+     "tip_edge_swing_last_third_m": 5.82,
+     "seconds_run": 80,
+     "blade_root_bending_when_the_run_ended_MNm": 60.4,
+     "tower_base_bending_when_the_run_ended_MNm": 302.9,
+     "case": "parked in 50 m/s, blades not feathered (fault)"
+    },
+    "storm/u50_yaw+20_ua": {
+     "tip_edge_swing_first_third_m": 13.56,
+     "tip_edge_swing_last_third_m": 15.65,
+     "seconds_run": 80,
+     "blade_root_bending_when_the_run_ended_MNm": 94.38,
+     "tower_base_bending_when_the_run_ended_MNm": 576.5,
+     "case": "parked and feathered in 50 m/s"
+    },
+    "storm/u50_yaw+30_ua": {
+     "tip_edge_swing_first_third_m": 6.03,
+     "tip_edge_swing_last_third_m": 9.06,
+     "seconds_run": 80,
+     "blade_root_bending_when_the_run_ended_MNm": 85.69,
+     "tower_base_bending_when_the_run_ended_MNm": 953.8,
+     "case": "parked and feathered in 50 m/s"
+    }
+   }
+  },
+  "not_included": [
+   "start, stop and idling cycles in fatigue",
+   "soil under the monopile",
+   "magnetic pull of the generator",
+   "wake of neighbouring turbines",
+   "yaw misalignment in normal turbulence"
+  ],
+  "main_bearing_model": "statically determinate shaft on two bearings; generator rotor and shaft weight 1.43 MN at 5.61 m from the apex added by hand"
+ },
+ "loads": {
+  "blade_root_flap_moment": {
+   "unit": "MNm",
+   "what": "about the blade chord axis at the root, turns with pitch; positive bends the tip downwind at zero pitch",
+   "ultimate_max": {
+    "value": 94.96,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 65.6,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -64.18,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_p_az0)",
+    "time_s": 72.45,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": 94.96,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 10.54,
+     "value_at_1e7_cycles": 45.19,
+     "value_at_1Hz_if_class_I_wind": 11.32,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 14.07,
+     "value_at_1e7_cycles": 41.94,
+     "value_at_1Hz_if_class_I_wind": 15.01,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 29.21,
+     "value_at_1e7_cycles": 45.21,
+     "value_at_1Hz_if_class_I_wind": 30.61,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "blade_root_edge_moment": {
+   "unit": "MNm",
+   "what": "about the axis normal to flap, turns with pitch",
+   "ultimate_max": {
+    "value": 41.61,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 72.25,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -37.78,
+    "kind": "computed",
+    "case": "parked in 50 m/s, blades not feathered (fault) (storm/flat_u50_yaw+90_ua)",
+    "time_s": 76.05,
+    "partial_safety_factor_not_applied": 1.1,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": 41.61,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 17.98,
+     "value_at_1e7_cycles": 77.11,
+     "value_at_1Hz_if_class_I_wind": 18.11,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 21.84,
+     "value_at_1e7_cycles": 65.1,
+     "value_at_1Hz_if_class_I_wind": 21.95,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 31.23,
+     "value_at_1e7_cycles": 48.33,
+     "value_at_1Hz_if_class_I_wind": 31.23,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "blade_root_bending_resultant": {
+   "unit": "MNm",
+   "what": "pitch bearing overturning moment",
+   "ultimate_max": {
+    "value": 97.02,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 65.65,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": 0.2041,
+    "kind": "computed",
+    "case": "DLC 1.2 normal turbulence (ntm/u25_s1)",
+    "time_s": 100.85,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": 97.02,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 10.71,
+     "value_at_1e7_cycles": 45.93,
+     "value_at_1Hz_if_class_I_wind": 11.26,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 14.08,
+     "value_at_1e7_cycles": 41.96,
+     "value_at_1Hz_if_class_I_wind": 14.68,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 28.07,
+     "value_at_1e7_cycles": 43.44,
+     "value_at_1Hz_if_class_I_wind": 28.69,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "blade_root_out_of_plane_moment": {
+   "unit": "MNm",
+   "what": "does not turn with pitch",
+   "ultimate_max": {
+    "value": 93.23,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 65.35,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -69.9,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 71.95,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": 93.23,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 10.04,
+     "value_at_1e7_cycles": 43.06,
+     "value_at_1Hz_if_class_I_wind": 10.54,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 13.43,
+     "value_at_1e7_cycles": 40.02,
+     "value_at_1Hz_if_class_I_wind": 14.0,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 27.84,
+     "value_at_1e7_cycles": 43.09,
+     "value_at_1Hz_if_class_I_wind": 28.78,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "blade_root_in_plane_moment": {
+   "unit": "MNm",
+   "what": "does not turn with pitch",
+   "ultimate_max": {
+    "value": 54.97,
+    "kind": "computed",
+    "case": "parked and feathered in 50 m/s (storm/u50_yaw+90_ua)",
+    "time_s": 44.1,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -37.78,
+    "kind": "computed",
+    "case": "parked in 50 m/s, blades not feathered (fault) (storm/flat_u50_yaw+90_ua)",
+    "time_s": 76.05,
+    "partial_safety_factor_not_applied": 1.1,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "storm/u50_yaw+90_ua",
+    "characteristic_value": 54.97,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 18.19,
+     "value_at_1e7_cycles": 78.02,
+     "value_at_1Hz_if_class_I_wind": 18.47,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 22.1,
+     "value_at_1e7_cycles": 65.87,
+     "value_at_1Hz_if_class_I_wind": 22.39,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 31.62,
+     "value_at_1e7_cycles": 48.94,
+     "value_at_1Hz_if_class_I_wind": 31.94,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "blade_root_flap_shear": {
+   "unit": "MN",
+   "what": "",
+   "ultimate_max": {
+    "value": 1.527,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 65.7,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -0.9307,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_p_az0)",
+    "time_s": 72.2,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": 1.527,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 0.1917,
+     "value_at_1e7_cycles": 0.8221,
+     "value_at_1Hz_if_class_I_wind": 0.2136,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 0.2503,
+     "value_at_1e7_cycles": 0.7461,
+     "value_at_1Hz_if_class_I_wind": 0.2773,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 0.4853,
+     "value_at_1e7_cycles": 0.7512,
+     "value_at_1Hz_if_class_I_wind": 0.5171,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "blade_root_edge_shear": {
+   "unit": "MN",
+   "what": "",
+   "ultimate_max": {
+    "value": 0.903,
+    "kind": "computed",
+    "case": "parked in 50 m/s, blades not feathered (fault) (storm/flat_u50_yaw+90_ua)",
+    "time_s": 77.4,
+    "partial_safety_factor_not_applied": 1.1,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -1.007,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 72.35,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": -1.007,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 0.6376,
+     "value_at_1e7_cycles": 2.735,
+     "value_at_1Hz_if_class_I_wind": 0.6431,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 0.7737,
+     "value_at_1e7_cycles": 2.306,
+     "value_at_1Hz_if_class_I_wind": 0.7783,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 1.098,
+     "value_at_1e7_cycles": 1.7,
+     "value_at_1Hz_if_class_I_wind": 1.1,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "blade_root_axial_force": {
+   "unit": "MN",
+   "what": "positive is tension",
+   "ultimate_max": {
+    "value": 2.927,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_p_az0)",
+    "time_s": 67.55,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -0.7221,
+    "kind": "computed",
+    "case": "parked in 50 m/s, blades not feathered (fault) (storm/flat_u50_yaw+0_ua)",
+    "time_s": 40.1,
+    "partial_safety_factor_not_applied": 1.1,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_p_az0",
+    "characteristic_value": 2.927,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 0.633,
+     "value_at_1e7_cycles": 2.715,
+     "value_at_1Hz_if_class_I_wind": 0.6402,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 0.7738,
+     "value_at_1e7_cycles": 2.306,
+     "value_at_1Hz_if_class_I_wind": 0.7809,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 1.177,
+     "value_at_1e7_cycles": 1.822,
+     "value_at_1Hz_if_class_I_wind": 1.185,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "blade_root_pitching_moment": {
+   "unit": "MNm",
+   "what": "about the pitch axis; ElastoDyn blades have no twist freedom and no prebend in the structure, so this one is a rough value",
+   "ultimate_max": {
+    "value": 1.633,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 72.1,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -0.9616,
+    "kind": "computed",
+    "case": "parked and feathered in 50 m/s (storm/u50_yaw+90_ua)",
+    "time_s": 43.4,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": 1.633,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 0.2316,
+     "value_at_1e7_cycles": 0.9933,
+     "value_at_1Hz_if_class_I_wind": 0.2263,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 0.2896,
+     "value_at_1e7_cycles": 0.863,
+     "value_at_1Hz_if_class_I_wind": 0.2842,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 0.4626,
+     "value_at_1e7_cycles": 0.716,
+     "value_at_1Hz_if_class_I_wind": 0.4598,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "hub_thrust": {
+   "unit": "MN",
+   "what": "along the shaft, includes the weight component from 6 deg tilt",
+   "ultimate_max": {
+    "value": 3.714,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_p_az0)",
+    "time_s": 64.9,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -1.337,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_p_az0)",
+    "time_s": 71.55,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_p_az0",
+    "characteristic_value": 3.714,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 0.2727,
+     "value_at_1e7_cycles": 1.17,
+     "value_at_1Hz_if_class_I_wind": 0.2797,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 0.3895,
+     "value_at_1e7_cycles": 1.161,
+     "value_at_1Hz_if_class_I_wind": 0.3942,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 0.8677,
+     "value_at_1e7_cycles": 1.343,
+     "value_at_1Hz_if_class_I_wind": 0.8688,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "rotor_torque": {
+   "unit": "MNm",
+   "what": "",
+   "ultimate_max": {
+    "value": 33.98,
+    "kind": "computed",
+    "case": "parked and feathered in 50 m/s (storm/u50_yaw+90_ua)",
+    "time_s": 44.15,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -0.3583,
+    "kind": "computed",
+    "case": "fault: pitch held or slow feather during a gust (stuck/u25_feather2)",
+    "time_s": 41.25,
+    "partial_safety_factor_not_applied": 1.1,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "storm/u50_yaw+90_ua",
+    "characteristic_value": 33.98,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 1.134,
+     "value_at_1e7_cycles": 4.863,
+     "value_at_1Hz_if_class_I_wind": 1.068,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 1.829,
+     "value_at_1e7_cycles": 5.451,
+     "value_at_1Hz_if_class_I_wind": 1.746,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 4.509,
+     "value_at_1e7_cycles": 6.979,
+     "value_at_1Hz_if_class_I_wind": 4.421,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "hub_fixed_tilt_moment": {
+   "unit": "MNm",
+   "what": "at the rotor apex, does not turn",
+   "ultimate_max": {
+    "value": 59.51,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_p_az0)",
+    "time_s": 72.4,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -57.52,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 73.3,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_p_az0",
+    "characteristic_value": 59.51,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 9.534,
+     "value_at_1e7_cycles": 40.89,
+     "value_at_1Hz_if_class_I_wind": 10.01,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 11.69,
+     "value_at_1e7_cycles": 34.84,
+     "value_at_1Hz_if_class_I_wind": 12.41,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 25.38,
+     "value_at_1e7_cycles": 39.27,
+     "value_at_1Hz_if_class_I_wind": 26.79,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "hub_fixed_yaw_moment": {
+   "unit": "MNm",
+   "what": "at the rotor apex, does not turn",
+   "ultimate_max": {
+    "value": 56.74,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_p_az0)",
+    "time_s": 73.2,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -58.47,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 72.25,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": -58.47,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 8.712,
+     "value_at_1e7_cycles": 37.37,
+     "value_at_1Hz_if_class_I_wind": 9.17,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 10.61,
+     "value_at_1e7_cycles": 31.62,
+     "value_at_1Hz_if_class_I_wind": 11.23,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 20.91,
+     "value_at_1e7_cycles": 32.37,
+     "value_at_1Hz_if_class_I_wind": 22.07,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "hub_rotating_bending_y": {
+   "unit": "MNm",
+   "what": "at the rotor apex, turns with the shaft",
+   "ultimate_max": {
+    "value": 55.83,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_p_az0)",
+    "time_s": 71.55,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -63.65,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 71.85,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": -63.65,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 11.52,
+     "value_at_1e7_cycles": 49.42,
+     "value_at_1Hz_if_class_I_wind": 12.26,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 14.39,
+     "value_at_1e7_cycles": 42.88,
+     "value_at_1Hz_if_class_I_wind": 15.39,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 26.52,
+     "value_at_1e7_cycles": 41.04,
+     "value_at_1Hz_if_class_I_wind": 28.7,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "hub_rotating_bending_z": {
+   "unit": "MNm",
+   "what": "at the rotor apex, turns with the shaft",
+   "ultimate_max": {
+    "value": 48.05,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_p_az0)",
+    "time_s": 84.35,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -63.64,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_p_az0)",
+    "time_s": 72.45,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_p_az0",
+    "characteristic_value": -63.64,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 11.59,
+     "value_at_1e7_cycles": 49.69,
+     "value_at_1Hz_if_class_I_wind": 12.35,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 14.52,
+     "value_at_1e7_cycles": 43.28,
+     "value_at_1Hz_if_class_I_wind": 15.58,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 28.13,
+     "value_at_1e7_cycles": 43.54,
+     "value_at_1Hz_if_class_I_wind": 29.83,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "hub_bending_resultant": {
+   "unit": "MNm",
+   "what": "at the rotor apex",
+   "ultimate_max": {
+    "value": 68.69,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_p_az0)",
+    "time_s": 72.45,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": 0.0953,
+    "kind": "computed",
+    "case": "DLC 1.2 normal turbulence (ntm/u12_s1)",
+    "time_s": 66.15,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_p_az0",
+    "characteristic_value": 68.69,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 7.748,
+     "value_at_1e7_cycles": 33.23,
+     "value_at_1Hz_if_class_I_wind": 8.165,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 9.088,
+     "value_at_1e7_cycles": 27.08,
+     "value_at_1Hz_if_class_I_wind": 9.657,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 16.93,
+     "value_at_1e7_cycles": 26.21,
+     "value_at_1Hz_if_class_I_wind": 18.18,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "hub_fixed_side_force": {
+   "unit": "MN",
+   "what": "",
+   "ultimate_max": {
+    "value": 0.458,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 72.4,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -1.271,
+    "kind": "computed",
+    "case": "parked and feathered in 50 m/s (storm/u50_yaw+90_ua)",
+    "time_s": 43.4,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "storm/u50_yaw+90_ua",
+    "characteristic_value": -1.271,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 0.1794,
+     "value_at_1e7_cycles": 0.7695,
+     "value_at_1Hz_if_class_I_wind": 0.1901,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 0.1925,
+     "value_at_1e7_cycles": 0.5737,
+     "value_at_1Hz_if_class_I_wind": 0.205,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 0.2886,
+     "value_at_1e7_cycles": 0.4467,
+     "value_at_1Hz_if_class_I_wind": 0.3117,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "hub_fixed_vertical_force": {
+   "unit": "MN",
+   "what": "mostly rotor weight",
+   "ultimate_max": {
+    "value": -2.019,
+    "kind": "computed",
+    "case": "parked and feathered in 50 m/s (storm/u50_yaw+0_ua)",
+    "time_s": 40.75,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -3.179,
+    "kind": "computed",
+    "case": "parked in 50 m/s, blades not feathered (fault) (storm/flat_u50_yaw+90_ua)",
+    "time_s": 54.45,
+    "partial_safety_factor_not_applied": 1.1,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "ntm/u25_s1",
+    "characteristic_value": -3.037,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 0.1695,
+     "value_at_1e7_cycles": 0.7269,
+     "value_at_1Hz_if_class_I_wind": 0.1801,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 0.1833,
+     "value_at_1e7_cycles": 0.5462,
+     "value_at_1Hz_if_class_I_wind": 0.196,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 0.2804,
+     "value_at_1e7_cycles": 0.434,
+     "value_at_1Hz_if_class_I_wind": 0.306,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "hub_rotating_shear_y": {
+   "unit": "MN",
+   "what": "",
+   "ultimate_max": {
+    "value": 2.874,
+    "kind": "computed",
+    "case": "DLC 1.2 normal turbulence (ntm/u10_s1)",
+    "time_s": 106.35,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -2.928,
+    "kind": "computed",
+    "case": "DLC 1.2 normal turbulence (ntm/u18_s1)",
+    "time_s": 65.7,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "ntm/u18_s1",
+    "characteristic_value": -2.928,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 2.518,
+     "value_at_1e7_cycles": 10.8,
+     "value_at_1Hz_if_class_I_wind": 2.546,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 3.055,
+     "value_at_1e7_cycles": 9.106,
+     "value_at_1Hz_if_class_I_wind": 3.081,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 4.33,
+     "value_at_1e7_cycles": 6.702,
+     "value_at_1Hz_if_class_I_wind": 4.345,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "hub_rotating_shear_z": {
+   "unit": "MN",
+   "what": "",
+   "ultimate_max": {
+    "value": 2.985,
+    "kind": "computed",
+    "case": "DLC 1.2 normal turbulence (ntm/u25_s1)",
+    "time_s": 67.85,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -3.179,
+    "kind": "computed",
+    "case": "parked in 50 m/s, blades not feathered (fault) (storm/flat_u50_yaw+90_ua)",
+    "time_s": 54.45,
+    "partial_safety_factor_not_applied": 1.1,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "ntm/u25_s1",
+    "characteristic_value": 2.985,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 2.515,
+     "value_at_1e7_cycles": 10.79,
+     "value_at_1Hz_if_class_I_wind": 2.543,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 3.05,
+     "value_at_1e7_cycles": 9.091,
+     "value_at_1Hz_if_class_I_wind": 3.076,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 4.323,
+     "value_at_1e7_cycles": 6.691,
+     "value_at_1Hz_if_class_I_wind": 4.338,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "main_bearing_1_radial": {
+   "unit": "MN",
+   "what": "upwind bearing, 4.97 m from the apex (published spacing), with generator rotor and shaft weight",
+   "ultimate_max": {
+    "value": 66.17,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 72.1,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": 0.112,
+    "kind": "computed",
+    "case": "fault: pitch held or slow feather during a gust (stuck/u25_feather2)",
+    "time_s": 44.0,
+    "partial_safety_factor_not_applied": 1.1,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": 66.17,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 7.797,
+     "value_at_1e7_cycles": 33.44,
+     "value_at_1Hz_if_class_I_wind": 8.052,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 9.267,
+     "value_at_1e7_cycles": 27.62,
+     "value_at_1Hz_if_class_I_wind": 9.593,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 16.58,
+     "value_at_1e7_cycles": 25.66,
+     "value_at_1Hz_if_class_I_wind": 17.15,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "main_bearing_2_radial": {
+   "unit": "MN",
+   "what": "downwind bearing, 6.17 m from the apex",
+   "ultimate_max": {
+    "value": 63.21,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 72.15,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": 0.07994,
+    "kind": "computed",
+    "case": "DLC 1.2 normal turbulence (ntm/u25_s1)",
+    "time_s": 250.55,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": 63.21,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 7.569,
+     "value_at_1e7_cycles": 32.46,
+     "value_at_1Hz_if_class_I_wind": 7.759,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 8.921,
+     "value_at_1e7_cycles": 26.59,
+     "value_at_1Hz_if_class_I_wind": 9.154,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 15.14,
+     "value_at_1e7_cycles": 23.44,
+     "value_at_1Hz_if_class_I_wind": 15.54,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "generator_torque": {
+   "unit": "MNm",
+   "what": "",
+   "ultimate_max": {
+    "value": 19.79,
+    "kind": "computed",
+    "case": "DLC 1.2 normal turbulence (ntm/u12_s1)",
+    "time_s": 60.0,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": 0.0,
+    "kind": "computed",
+    "case": "fault: pitch held or slow feather during a gust (stuck/u14_feather2)",
+    "time_s": 41.0,
+    "partial_safety_factor_not_applied": 1.1,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "ntm/u12_s1",
+    "characteristic_value": 19.79,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 1.125,
+     "value_at_1e7_cycles": 4.826,
+     "value_at_1Hz_if_class_I_wind": 1.059,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 1.818,
+     "value_at_1e7_cycles": 5.417,
+     "value_at_1Hz_if_class_I_wind": 1.735,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 4.487,
+     "value_at_1e7_cycles": 6.945,
+     "value_at_1Hz_if_class_I_wind": 4.399,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "yaw_bearing_Fx": {
+   "unit": "MN",
+   "what": "force downwind at the tower top (z = 144.386 m)",
+   "ultimate_max": {
+    "value": 3.827,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 65.7,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -2.775,
+    "kind": "computed",
+    "case": "fault: pitch held or slow feather during a gust (stuck/u14_feather5)",
+    "time_s": 45.2,
+    "partial_safety_factor_not_applied": 1.1,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": 3.827,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 0.3377,
+     "value_at_1e7_cycles": 1.448,
+     "value_at_1Hz_if_class_I_wind": 0.3472,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 0.4616,
+     "value_at_1e7_cycles": 1.376,
+     "value_at_1Hz_if_class_I_wind": 0.4695,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 1.01,
+     "value_at_1e7_cycles": 1.564,
+     "value_at_1Hz_if_class_I_wind": 1.017,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "tower_base_Fx": {
+   "unit": "MN",
+   "what": "force downwind at the tower base (z = 15 m)",
+   "ultimate_max": {
+    "value": 3.999,
+    "kind": "computed",
+    "case": "extreme operating gust (gust/eog_rated_az0)",
+    "time_s": 67.1,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -3.005,
+    "kind": "computed",
+    "case": "fault: pitch held or slow feather during a gust (stuck/u14_feather5)",
+    "time_s": 45.25,
+    "partial_safety_factor_not_applied": 1.1,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/eog_rated_az0",
+    "characteristic_value": 3.999,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 0.5344,
+     "value_at_1e7_cycles": 2.292,
+     "value_at_1Hz_if_class_I_wind": 0.5549,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 0.6373,
+     "value_at_1e7_cycles": 1.899,
+     "value_at_1Hz_if_class_I_wind": 0.6576,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 1.21,
+     "value_at_1e7_cycles": 1.872,
+     "value_at_1Hz_if_class_I_wind": 1.223,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "mudline_Fx": {
+   "unit": "MN",
+   "what": "force downwind at the seabed (z = -30 m), monopile clamped there, no soil",
+   "ultimate_max": {
+    "value": 6.591,
+    "kind": "computed",
+    "case": "DLC 1.2 normal turbulence (ntm/u25_s1)",
+    "time_s": 193.15,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -5.874,
+    "kind": "computed",
+    "case": "DLC 1.2 normal turbulence (ntm/u25_s1)",
+    "time_s": 196.85,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "ntm/u25_s1",
+    "characteristic_value": 6.591,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 1.691,
+     "value_at_1e7_cycles": 7.254,
+     "value_at_1Hz_if_class_I_wind": 1.832,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 2.058,
+     "value_at_1e7_cycles": 6.135,
+     "value_at_1Hz_if_class_I_wind": 2.258,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 4.011,
+     "value_at_1e7_cycles": 6.208,
+     "value_at_1Hz_if_class_I_wind": 4.534,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "yaw_bearing_Fy": {
+   "unit": "MN",
+   "what": "force sideways at the tower top (z = 144.386 m)",
+   "ultimate_max": {
+    "value": 0.7641,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 72.75,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -1.453,
+    "kind": "computed",
+    "case": "parked and feathered in 50 m/s (storm/u50_yaw+90_ua)",
+    "time_s": 43.25,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "storm/u50_yaw+90_ua",
+    "characteristic_value": -1.453,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 0.2303,
+     "value_at_1e7_cycles": 0.9877,
+     "value_at_1Hz_if_class_I_wind": 0.2405,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 0.2581,
+     "value_at_1e7_cycles": 0.7692,
+     "value_at_1Hz_if_class_I_wind": 0.2717,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 0.41,
+     "value_at_1e7_cycles": 0.6345,
+     "value_at_1Hz_if_class_I_wind": 0.4391,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "tower_base_Fy": {
+   "unit": "MN",
+   "what": "force sideways at the tower base (z = 15 m)",
+   "ultimate_max": {
+    "value": 1.372,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 73.15,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -2.067,
+    "kind": "computed",
+    "case": "parked and feathered in 50 m/s (storm/u50_yaw+90_ua)",
+    "time_s": 43.2,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "storm/u50_yaw+90_ua",
+    "characteristic_value": -2.067,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 0.3938,
+     "value_at_1e7_cycles": 1.689,
+     "value_at_1Hz_if_class_I_wind": 0.4109,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 0.4357,
+     "value_at_1e7_cycles": 1.298,
+     "value_at_1Hz_if_class_I_wind": 0.4585,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 0.6819,
+     "value_at_1e7_cycles": 1.055,
+     "value_at_1Hz_if_class_I_wind": 0.7308,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "mudline_Fy": {
+   "unit": "MN",
+   "what": "force sideways at the seabed (z = -30 m), monopile clamped there, no soil",
+   "ultimate_max": {
+    "value": 2.556,
+    "kind": "computed",
+    "case": "fault: pitch held or slow feather during a gust (stuck/u14_feather2)",
+    "time_s": 41.75,
+    "partial_safety_factor_not_applied": 1.1,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -3.919,
+    "kind": "computed",
+    "case": "fault: pitch held or slow feather during a gust (stuck/u25_feather2)",
+    "time_s": 41.3,
+    "partial_safety_factor_not_applied": 1.1,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "stuck/u25_feather2",
+    "characteristic_value": -3.919,
+    "partial_safety_factor_not_applied": 1.1
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 0.9035,
+     "value_at_1e7_cycles": 3.875,
+     "value_at_1Hz_if_class_I_wind": 0.945,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 0.9661,
+     "value_at_1e7_cycles": 2.879,
+     "value_at_1Hz_if_class_I_wind": 1.016,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 1.423,
+     "value_at_1e7_cycles": 2.202,
+     "value_at_1Hz_if_class_I_wind": 1.523,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "yaw_bearing_Fz": {
+   "unit": "MN",
+   "what": "force up at the tower top (z = 144.386 m)",
+   "ultimate_max": {
+    "value": -8.36,
+    "kind": "computed",
+    "case": "parked and feathered in 50 m/s (storm/u50_yaw+0_ua)",
+    "time_s": 40.7,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -9.642,
+    "kind": "computed",
+    "case": "DLC 1.2 normal turbulence (ntm/u10_s1)",
+    "time_s": 106.35,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "ntm/u10_s1",
+    "characteristic_value": -9.642,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 0.3284,
+     "value_at_1e7_cycles": 1.409,
+     "value_at_1Hz_if_class_I_wind": 0.3458,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 0.3496,
+     "value_at_1e7_cycles": 1.042,
+     "value_at_1Hz_if_class_I_wind": 0.3687,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 0.4835,
+     "value_at_1e7_cycles": 0.7483,
+     "value_at_1Hz_if_class_I_wind": 0.5112,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "tower_base_Fz": {
+   "unit": "MN",
+   "what": "force up at the tower base (z = 15 m)",
+   "ultimate_max": {
+    "value": -17.0,
+    "kind": "computed",
+    "case": "parked and feathered in 50 m/s (storm/u50_yaw+0_ua)",
+    "time_s": 40.7,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -18.31,
+    "kind": "computed",
+    "case": "DLC 1.2 normal turbulence (ntm/u10_s1)",
+    "time_s": 106.35,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "ntm/u10_s1",
+    "characteristic_value": -18.31,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 0.3346,
+     "value_at_1e7_cycles": 1.435,
+     "value_at_1Hz_if_class_I_wind": 0.3525,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 0.3558,
+     "value_at_1e7_cycles": 1.06,
+     "value_at_1Hz_if_class_I_wind": 0.3754,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 0.4927,
+     "value_at_1e7_cycles": 0.7626,
+     "value_at_1Hz_if_class_I_wind": 0.5205,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "mudline_Fz": {
+   "unit": "MN",
+   "what": "force up at the seabed (z = -30 m), monopile clamped there, no soil",
+   "ultimate_max": {
+    "value": -23.12,
+    "kind": "computed",
+    "case": "parked and feathered in 50 m/s (storm/u50_yaw+0_ua)",
+    "time_s": 40.7,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -24.45,
+    "kind": "computed",
+    "case": "DLC 1.2 normal turbulence (ntm/u10_s1)",
+    "time_s": 106.35,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "ntm/u10_s1",
+    "characteristic_value": -24.45,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 0.3435,
+     "value_at_1e7_cycles": 1.473,
+     "value_at_1Hz_if_class_I_wind": 0.3618,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 0.3648,
+     "value_at_1e7_cycles": 1.087,
+     "value_at_1Hz_if_class_I_wind": 0.3848,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 0.5043,
+     "value_at_1e7_cycles": 0.7805,
+     "value_at_1Hz_if_class_I_wind": 0.5321,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "yaw_bearing_Mx": {
+   "unit": "MNm",
+   "what": "roll moment at the tower top (z = 144.386 m)",
+   "ultimate_max": {
+    "value": 42.07,
+    "kind": "computed",
+    "case": "parked and feathered in 50 m/s (storm/u50_yaw+90_ua)",
+    "time_s": 43.8,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -3.216,
+    "kind": "computed",
+    "case": "fault: pitch held or slow feather during a gust (stuck/u25_feather5)",
+    "time_s": 44.55,
+    "partial_safety_factor_not_applied": 1.1,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "storm/u50_yaw+90_ua",
+    "characteristic_value": 42.07,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 1.859,
+     "value_at_1e7_cycles": 7.974,
+     "value_at_1Hz_if_class_I_wind": 1.88,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 2.496,
+     "value_at_1e7_cycles": 7.44,
+     "value_at_1Hz_if_class_I_wind": 2.47,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 5.682,
+     "value_at_1e7_cycles": 8.795,
+     "value_at_1Hz_if_class_I_wind": 5.577,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "tower_base_Mx": {
+   "unit": "MNm",
+   "what": "roll moment at the tower base (z = 15 m)",
+   "ultimate_max": {
+    "value": 269.4,
+    "kind": "computed",
+    "case": "parked and feathered in 50 m/s (storm/u50_yaw+90_ua)",
+    "time_s": 43.25,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -113.4,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 73.1,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "storm/u50_yaw+90_ua",
+    "characteristic_value": 269.4,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 18.87,
+     "value_at_1e7_cycles": 80.94,
+     "value_at_1Hz_if_class_I_wind": 19.72,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 22.97,
+     "value_at_1e7_cycles": 68.45,
+     "value_at_1Hz_if_class_I_wind": 24.15,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 38.52,
+     "value_at_1e7_cycles": 59.61,
+     "value_at_1Hz_if_class_I_wind": 41.55,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "mudline_Mx": {
+   "unit": "MNm",
+   "what": "roll moment at the seabed (z = -30 m), monopile clamped there, no soil",
+   "ultimate_max": {
+    "value": 359.6,
+    "kind": "computed",
+    "case": "parked and feathered in 50 m/s (storm/u50_yaw+90_ua)",
+    "time_s": 43.25,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -180.5,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 73.15,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "storm/u50_yaw+90_ua",
+    "characteristic_value": 359.6,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 40.7,
+     "value_at_1e7_cycles": 174.6,
+     "value_at_1Hz_if_class_I_wind": 42.52,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 46.6,
+     "value_at_1e7_cycles": 138.9,
+     "value_at_1Hz_if_class_I_wind": 49.01,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 75.7,
+     "value_at_1e7_cycles": 117.2,
+     "value_at_1Hz_if_class_I_wind": 81.04,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "yaw_bearing_My": {
+   "unit": "MNm",
+   "what": "fore-aft moment at the tower top (z = 144.386 m)",
+   "ultimate_max": {
+    "value": -11.09,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_p_az0)",
+    "time_s": 72.4,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -129.6,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 73.3,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": -129.6,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 10.11,
+     "value_at_1e7_cycles": 43.38,
+     "value_at_1Hz_if_class_I_wind": 10.65,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 12.29,
+     "value_at_1e7_cycles": 36.62,
+     "value_at_1Hz_if_class_I_wind": 13.08,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 26.45,
+     "value_at_1e7_cycles": 40.94,
+     "value_at_1Hz_if_class_I_wind": 28.0,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "tower_base_My": {
+   "unit": "MNm",
+   "what": "fore-aft moment at the tower base (z = 15 m)",
+   "ultimate_max": {
+    "value": 461.3,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 65.45,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -465.6,
+    "kind": "computed",
+    "case": "fault: pitch held or slow feather during a gust (stuck/u14_feather5)",
+    "time_s": 45.3,
+    "partial_safety_factor_not_applied": 1.1,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": 461.3,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 39.0,
+     "value_at_1e7_cycles": 167.3,
+     "value_at_1Hz_if_class_I_wind": 39.85,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 56.34,
+     "value_at_1e7_cycles": 167.9,
+     "value_at_1Hz_if_class_I_wind": 57.31,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 126.5,
+     "value_at_1e7_cycles": 195.8,
+     "value_at_1Hz_if_class_I_wind": 128.0,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "mudline_My": {
+   "unit": "MNm",
+   "what": "fore-aft moment at the seabed (z = -30 m), monopile clamped there, no soil",
+   "ultimate_max": {
+    "value": 634.6,
+    "kind": "computed",
+    "case": "extreme operating gust (gust/eog_rated_az0)",
+    "time_s": 67.05,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -598.3,
+    "kind": "computed",
+    "case": "fault: pitch held or slow feather during a gust (stuck/u14_feather5)",
+    "time_s": 45.25,
+    "partial_safety_factor_not_applied": 1.1,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/eog_rated_az0",
+    "characteristic_value": 634.6,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 69.39,
+     "value_at_1e7_cycles": 297.6,
+     "value_at_1Hz_if_class_I_wind": 72.39,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 91.78,
+     "value_at_1e7_cycles": 273.5,
+     "value_at_1Hz_if_class_I_wind": 95.12,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 191.6,
+     "value_at_1e7_cycles": 296.6,
+     "value_at_1Hz_if_class_I_wind": 195.7,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "yaw_bearing_Mz": {
+   "unit": "MNm",
+   "what": "yaw moment at the tower top (z = 144.386 m)",
+   "ultimate_max": {
+    "value": 59.39,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_p_az0)",
+    "time_s": 73.15,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -66.09,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 72.3,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": -66.09,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 9.989,
+     "value_at_1e7_cycles": 42.84,
+     "value_at_1Hz_if_class_I_wind": 10.52,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 11.92,
+     "value_at_1e7_cycles": 35.53,
+     "value_at_1Hz_if_class_I_wind": 12.61,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 22.38,
+     "value_at_1e7_cycles": 34.64,
+     "value_at_1Hz_if_class_I_wind": 23.84,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "tower_base_Mz": {
+   "unit": "MNm",
+   "what": "yaw moment at the tower base (z = 15 m)",
+   "ultimate_max": {
+    "value": 59.39,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_p_az0)",
+    "time_s": 73.15,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -66.11,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 72.3,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": -66.11,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 9.989,
+     "value_at_1e7_cycles": 42.84,
+     "value_at_1Hz_if_class_I_wind": 10.51,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 11.92,
+     "value_at_1e7_cycles": 35.53,
+     "value_at_1Hz_if_class_I_wind": 12.61,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 22.38,
+     "value_at_1e7_cycles": 34.64,
+     "value_at_1Hz_if_class_I_wind": 23.84,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "mudline_Mz": {
+   "unit": "MNm",
+   "what": "yaw moment at the seabed (z = -30 m), monopile clamped there, no soil",
+   "ultimate_max": {
+    "value": 59.78,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_p_az0)",
+    "time_s": 73.15,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": -66.58,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 72.35,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": -66.58,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 10.81,
+     "value_at_1e7_cycles": 46.38,
+     "value_at_1Hz_if_class_I_wind": 11.39,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 12.72,
+     "value_at_1e7_cycles": 37.91,
+     "value_at_1Hz_if_class_I_wind": 13.44,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 23.1,
+     "value_at_1e7_cycles": 35.75,
+     "value_at_1Hz_if_class_I_wind": 24.57,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "yaw_bearing_bending_resultant": {
+   "unit": "MNm",
+   "what": "",
+   "ultimate_max": {
+    "value": 130.6,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 73.3,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": 17.71,
+    "kind": "computed",
+    "case": "DLC 1.4 extreme coherent gust with direction change (gust/ecd_10.66_n_az0)",
+    "time_s": 81.75,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": 130.6,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 9.665,
+     "value_at_1e7_cycles": 41.45,
+     "value_at_1Hz_if_class_I_wind": 10.11,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 11.65,
+     "value_at_1e7_cycles": 34.72,
+     "value_at_1Hz_if_class_I_wind": 12.3,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 24.43,
+     "value_at_1e7_cycles": 37.81,
+     "value_at_1Hz_if_class_I_wind": 25.73,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "tower_base_bending_resultant": {
+   "unit": "MNm",
+   "what": "",
+   "ultimate_max": {
+    "value": 465.7,
+    "kind": "computed",
+    "case": "fault: pitch held or slow feather during a gust (stuck/u14_feather5)",
+    "time_s": 45.3,
+    "partial_safety_factor_not_applied": 1.1,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": 1.465,
+    "kind": "computed",
+    "case": "fault: pitch held or slow feather during a gust (stuck/u25_feather2)",
+    "time_s": 80.55,
+    "partial_safety_factor_not_applied": 1.1,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/ecd_10.66_n_az0",
+    "characteristic_value": 461.6,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 38.4,
+     "value_at_1e7_cycles": 164.7,
+     "value_at_1Hz_if_class_I_wind": 39.14,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 55.4,
+     "value_at_1e7_cycles": 165.1,
+     "value_at_1Hz_if_class_I_wind": 56.19,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 123.9,
+     "value_at_1e7_cycles": 191.7,
+     "value_at_1Hz_if_class_I_wind": 124.9,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  },
+  "mudline_bending_resultant": {
+   "unit": "MNm",
+   "what": "",
+   "ultimate_max": {
+    "value": 634.6,
+    "kind": "computed",
+    "case": "extreme operating gust (gust/eog_rated_az0)",
+    "time_s": 67.05,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "ultimate_min": {
+    "value": 0.3282,
+    "kind": "computed",
+    "case": "DLC 1.2 normal turbulence (ntm/u25_s1)",
+    "time_s": 245.0,
+    "partial_safety_factor_not_applied": 1.35,
+    "file": "analysis/loads/case_extremes.csv"
+   },
+   "governing_once_factored": {
+    "case": "gust/eog_rated_az0",
+    "characteristic_value": 634.6,
+    "partial_safety_factor_not_applied": 1.35
+   },
+   "damage_equivalent_range": {
+    "m3": {
+     "value_at_1Hz_equivalent": 68.38,
+     "value_at_1e7_cycles": 293.3,
+     "value_at_1Hz_if_class_I_wind": 71.01,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m4": {
+     "value_at_1Hz_equivalent": 90.37,
+     "value_at_1e7_cycles": 269.3,
+     "value_at_1Hz_if_class_I_wind": 93.11,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    },
+    "m10": {
+     "value_at_1Hz_equivalent": 188.0,
+     "value_at_1e7_cycles": 291.0,
+     "value_at_1Hz_if_class_I_wind": 190.5,
+     "kind": "computed",
+     "file": "analysis/loads/fatigue_bins.csv"
+    }
+   }
+  }
+ }
+}

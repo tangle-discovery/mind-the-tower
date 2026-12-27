@@ -1,0 +1,718 @@
+{
+ "note": "The nacelle in the hall, before the ship. Made by cad/nacelle/build_order.py. Hours are assumed.",
+ "hours_on_the_longest_path": 516.0,
+ "steps": [
+  {
+   "id": "n_bed_measure",
+   "what": "Lay the bedplate on its yaw face and measure both machined faces",
+   "waits_for": [],
+   "duration_h": {
+    "value": 6,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "hall crane 200 t",
+   "lift": {
+    "mass_t": 163.9,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "laser tracker"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "If the two faces are not at 84 degrees to each other within 0.1 mm per metre the tilt of the whole rotor is wrong, and nothing later can correct it.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "n_nose",
+   "what": "Stand the nose on its big flange, bearing seats up, and clean the seats",
+   "waits_for": [],
+   "duration_h": {
+    "value": 4,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 43.1,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "climate tent at 20 C"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "A chip under a ring that weighs 4 t is found again as a noise at sea.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "n_rear_seal",
+   "what": "Drop the rear seal carrier over the nose, down to the flange",
+   "waits_for": [
+    "n_nose"
+   ],
+   "duration_h": {
+    "value": 2,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 2.0,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "rope sling with cloth"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Forget it here and the rear bearing has to come off again: the carrier cannot pass the ring once the ring is on.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 4
+  },
+  {
+   "id": "n_cups",
+   "what": "Heat the shaft 62 K above the outer rings and drop both rings in, one from each end",
+   "waits_for": [],
+   "duration_h": {
+    "value": 16,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "hall crane with three point lift",
+   "lift": {
+    "mass_t": 7.7,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "heating mats",
+    "thermometers",
+    "two hook turning gear for the second end"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The fit is 1.88 to 2.319 mm tight. If a ring stops half way it stays there: practise with a gauge ring first.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "n_bearing_rear",
+   "what": "Warm the rear inner ring, slide it on the nose and lay in 61 rollers with their cage pieces",
+   "waits_for": [
+    "n_rear_seal"
+   ],
+   "duration_h": {
+    "value": 10,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 12.5,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "induction heater",
+    "roller lifter",
+    "band round the row"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Every roller weighs 78 kg. The big end must touch the guide rib or it will skew.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 6
+  },
+  {
+   "id": "n_shaft_over",
+   "what": "Lower the shaft with its outer rings over the nose, hub flange up",
+   "waits_for": [
+    "n_bearing_rear",
+    "n_cups"
+   ],
+   "duration_h": {
+    "value": 8,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "hall crane 60 t, 0.1 m a minute",
+   "lift": {
+    "mass_t": 56.0,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "three guide rods"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The rollers of the rear row meet the outer ring blind. Touch, stop, turn the shaft by hand, lower again.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 16
+  },
+  {
+   "id": "n_bearing_front",
+   "what": "Lay in the front rollers, press on the front inner ring, measure the gap and grind the spacer to it",
+   "waits_for": [
+    "n_shaft_over"
+   ],
+   "duration_h": {
+    "value": 24,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 12.5,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "depth gauge",
+    "surface grinder"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "This one length sets the preload for 25 years. 0.05 mm too long and the rows run loose in the gust.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 24
+  },
+  {
+   "id": "n_clamp",
+   "what": "Tension the clamp ring while the shaft turns, then close the front seal",
+   "waits_for": [
+    "n_bearing_front"
+   ],
+   "duration_h": {
+    "value": 6,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 3.2,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "tensioner M48",
+    "turning motor",
+    "torque meter"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Turn it or the rollers do not seat. Check the friction: about 77 kNm warm by our sum. This is the last time anybody can feel the bearing alone.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 48
+  },
+  {
+   "id": "n_turn_over",
+   "what": "Turn the bearing unit upside down and stand it on its hub flange in the pit",
+   "waits_for": [
+    "n_clamp"
+   ],
+   "duration_h": {
+    "value": 8,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "two hooks, 120 t each",
+   "lift": {
+    "mass_t": 133.3,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "turning frame bolted to the nose flange",
+    "locks between shaft and nose",
+    "stand with 24 studs in the hub bolt holes",
+    "pit about 3 m deep, assumed, so that people can reach the hub end from below"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Lock shaft and nose together first. During the turn the preload carries the weight sideways; a jerk of the crane lands on a few rollers.",
+   "who_says": "our own reasoning, the shaft flange is wider than stator and rotor bores (faults.md F23), so both must come from the nose end",
+   "earliest_start_h": 54
+  },
+  {
+   "id": "n_rotor",
+   "what": "Weld the rotor drum, relieve it, turn the bore round, screw in the keys",
+   "waits_for": [],
+   "duration_h": {
+    "value": 200,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 111.7,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "welders and turners 6, assumed",
+   "tools": [
+    "vertical lathe 11 m"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Turn the bore after the heat treatment, never before.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "n_stator_ring",
+   "what": "Hang 20 stator segments on the stator frame, connect the four winding systems, test each for insulation",
+   "waits_for": [],
+   "duration_h": {
+    "value": 120,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "hall crane 200 t",
+   "lift": {
+    "mass_t": 166.2,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "winding crew 8, assumed",
+   "tools": [
+    "surge tester",
+    "partial discharge tester",
+    "laser tracker for roundness"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Outside must be round to 0.6 mm: every tenth of a millimetre here is taken from the air gap.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "n_rotor_on",
+   "what": "Lower the empty rotor drum, open end up, over the nose flange onto the back of the shaft flange, and bolt it",
+   "waits_for": [
+    "n_turn_over",
+    "n_rotor"
+   ],
+   "duration_h": {
+    "value": 12,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "hall crane 200 t",
+   "lift": {
+    "mass_t": 111.7,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "four guide rods in the bolt holes",
+    "soft slings"
+   ],
+   "bolts_to_tension": {
+    "joint": "generator rotor to shaft",
+    "size": "90 x M42 grade 10.9",
+    "preload_kN": 706,
+    "rounds": 2,
+    "kind": "computed",
+    "source": "analysis/nacelle/joints.py"
+   },
+   "what_goes_wrong": "The bore clears the nose flange by about 300 mm all round and the drum swings on a long rope. Three people hold it with ropes, none stands under it.",
+   "who_says": "Siemens patent JP6242589B2, How to assemble a wind turbine generator vertically (2013): shaft upright, the outer rotor stands first, the stator is lowered into it along guide blocks, magnets go in after that",
+   "earliest_start_h": 200
+  },
+  {
+   "id": "n_stator_in",
+   "what": "Lower the stator into the drum until it sits on twelve dogs on the rim of the nose flange",
+   "waits_for": [
+    "n_rotor_on",
+    "n_stator_ring"
+   ],
+   "duration_h": {
+    "value": 16,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "hall crane 200 t, 0.1 m a minute",
+   "lift": {
+    "mass_t": 166.2,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "twenty 8 mm plastic strips hung in the gap",
+    "guide blocks on the stator frame",
+    "twelve steel dogs screwed into the nose flange rim, 136 kN each",
+    "laser tracker"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "10 mm of air on a ring ten metres across. Without magnets nothing pulls, so the strips are enough. With magnets already in, the drum would suck the stator in with about 407 kN and sideways with 290 kN for every millimetre off centre. That is why the magnets come later. The dogs stay in, backed off, once the bedplate carries the stator.",
+   "who_says": "Siemens patent JP6242589B2, How to assemble a wind turbine generator vertically (2013): shaft upright, the outer rotor stands first, the stator is lowered into it along guide blocks, magnets go in after that",
+   "earliest_start_h": 212
+  },
+  {
+   "id": "n_bed_on",
+   "what": "Turn the bedplate nose face down, lower it on nose and stator, set the stator off centre on purpose, tension both joints",
+   "waits_for": [
+    "n_stator_in",
+    "n_bed_measure"
+   ],
+   "duration_h": {
+    "value": 30,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "hall crane 200 t with a second hook to turn it",
+   "lift": {
+    "mass_t": 163.9,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "three long guide studs",
+    "tensioner M56",
+    "laser tracker",
+    "eccentric setting pins"
+   ],
+   "bolts_to_tension": {
+    "joint": "nose to bedplate",
+    "size": "144 x M56 grade 10.9",
+    "preload_kN": 1279,
+    "rounds": 2,
+    "kind": "computed",
+    "source": "analysis/nacelle/joints.py"
+   },
+   "what_goes_wrong": "Tension inner and outer row in turn; one row alone tilts the flange and bends the wall. Then the stator joint: 72 studs. Set the stator towards the later underside by 1.34 mm at the front and 1.02 mm at the rear (analysis/nacelle/airgap/results.json), so that the gap is even once rotor and hub hang on the nose.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 228
+  },
+  {
+   "id": "n_magnets",
+   "what": "Lower 200 magnet rows into the drum from above, north and south in turn, always two opposite each other",
+   "waits_for": [
+    "n_bed_on"
+   ],
+   "duration_h": {
+    "value": 50.0,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "two small hoists on a ring rail over the drum",
+   "lift": {
+    "mass_t": 0.1,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "magnet crew 4, no steel on them, assumed",
+   "tools": [
+    "guide rails into the keyways",
+    "plastic plate in the gap",
+    "screw jack for the last half metre",
+    "brass wedges",
+    "field meter",
+    "exclusion line 3 m"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "A row in its slot is pulled towards the stator with 67 kN, the weight of 7 t. One row alone bends the drum out of round; its twin on the other side cancels it. A wrong pole is felt at once: the row will not go in.",
+   "who_says": "Siemens patent JP6242589B2, How to assemble a wind turbine generator vertically (2013): shaft upright, the outer rotor stands first, the stator is lowered into it along guide blocks, magnets go in after that. patent US7750522B2, Slow-speed direct-drive generator (2007): magnets partitioned and put in piece by piece after rotor and stator are joined, along guide poles, with a Teflon plate in the gap",
+   "force": {
+    "pull_to_stator_per_row_kN": 67,
+    "push_needed_kN": 17,
+    "kind": "computed",
+    "source": "field pressure on one row of 128 x 2170 mm; push with friction 0.25, assumed"
+   },
+   "earliest_start_h": 258
+  },
+  {
+   "id": "n_brake",
+   "what": "Close the open end: disc sectors, calipers, lock pins",
+   "waits_for": [
+    "n_magnets"
+   ],
+   "duration_h": {
+    "value": 12,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 8.1,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "torque wrench"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "From here the machine is a live generator: any turning makes voltage. Short the three phases of each system first.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 308.0
+  },
+  {
+   "id": "n_gap_upright",
+   "what": "Turn the rotor by its drive and measure the gap at 24 places, shaft still upright",
+   "waits_for": [
+    "n_brake"
+   ],
+   "duration_h": {
+    "value": 8,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": null,
+   "lift": null,
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "gap gauge through the wedge slots",
+    "turning gear"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Upright, gravity cannot hide anything: what is uneven now is a bad ring, not a sagging one. This is the last cheap moment to pull a segment.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 320.0
+  },
+  {
+   "id": "n_yaw_ring",
+   "what": "Bolt the yaw bearing and the brake disc on the stand that will carry the nacelle",
+   "waits_for": [],
+   "duration_h": {
+    "value": 24,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 33.7,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "stand as stiff as a tower top",
+    "dial gauge"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "A soft stand makes the ring wavy and the balls remember it.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 0
+  },
+  {
+   "id": "n_tilt",
+   "what": "Tip the whole stack through 84 degrees and set the bedplate down on the yaw bearing",
+   "waits_for": [
+    "n_gap_upright",
+    "n_yaw_ring"
+   ],
+   "duration_h": {
+    "value": 16,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "no crane: hinged cradle with two hydraulic cylinders",
+   "lift": {
+    "mass_t": 613.0,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "hinged cradle",
+    "two cylinders of 1503 kN each at the start of the turn",
+    "rotor locked to stator at the open end",
+    "three guide pins in the yaw ring"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The only heavy move of the build, and the only one in which the air gap carries a side load. Lock the drum to the stator before the first degree and count the strips out afterwards.",
+   "who_says": "our own reasoning; how makers turn a finished machine of this size is not on file",
+   "force": {
+    "cradle_push_kN": 3007,
+    "kind": "computed",
+    "source": "by hand: hinge at the edge of the drum, cylinders on the far edge, so half the weight at the start"
+   },
+   "earliest_start_h": 328.0
+  },
+  {
+   "id": "n_yaw_drives",
+   "what": "Tension the upper yaw studs, drop in drives and pinions, set the backlash",
+   "waits_for": [
+    "n_tilt"
+   ],
+   "duration_h": {
+    "value": 24,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 1.6,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "hydraulic tensioner",
+    "feeler gauges"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Set the backlash at the high spot of the gear, marked by the ring maker, or one drive will carry the load of ten.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 344.0
+  },
+  {
+   "id": "n_gap_check",
+   "what": "Measure the gap again, lying down, front and rear",
+   "waits_for": [
+    "n_tilt"
+   ],
+   "duration_h": {
+    "value": 8,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": null,
+   "lift": null,
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "gap gauge through the wedge slots",
+    "turning gear"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Nominal 10.16 mm. Below 8 mm anywhere at rest, stand it up again: tolerances/nacelle/air_gap_stack.csv says why.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 344.0
+  },
+  {
+   "id": "n_rear_frame",
+   "what": "Bolt the rear frame, floor, converter, transformer and cooler",
+   "waits_for": [
+    "n_yaw_drives"
+   ],
+   "duration_h": {
+    "value": 60,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 30.6,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "electricians and fitters 8, assumed",
+   "tools": [
+    "hall crane"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "The transformer is the last heavy piece behind the tower. Until it stands, the nacelle leans forward on its stand and the yaw bolts hold it.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 368.0
+  },
+  {
+   "id": "n_oil",
+   "what": "Flush the oil loop, fill it, run the pump",
+   "waits_for": [
+    "n_rear_frame"
+   ],
+   "duration_h": {
+    "value": 24,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": null,
+   "lift": null,
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "flushing skid 10 micrometre",
+    "particle counter"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Most early bearing damage is dirt from the build. Flush until the counter agrees, not until the shift ends.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 428.0
+  },
+  {
+   "id": "n_cover",
+   "what": "Close the cover, helihoist deck, rails and lightning rods",
+   "waits_for": [
+    "n_rear_frame",
+    "n_gap_check"
+   ],
+   "duration_h": {
+    "value": 40,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": "hall crane",
+   "lift": {
+    "mass_t": 17.2,
+    "kind": "computed",
+    "source": "cad/nacelle/parts.csv"
+   },
+   "crew": "hall crew 4, assumed",
+   "tools": [
+    "sealant"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Connect every lightning rod down to the yaw ring and measure it before the panels hide the cable.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 428.0
+  },
+  {
+   "id": "n_run",
+   "what": "Run it at full speed without load for a day, then with load if the hall has a grid",
+   "waits_for": [
+    "n_cover",
+    "n_oil"
+   ],
+   "duration_h": {
+    "value": 48,
+    "kind": "assumed",
+    "source": "no source on file; a trial assembly settles it"
+   },
+   "place": "assembly hall",
+   "crane": null,
+   "lift": null,
+   "crew": "test crew 4, assumed",
+   "tools": [
+    "drive motor",
+    "thermometers in the winding and both bearing rows"
+   ],
+   "bolts_to_tension": null,
+   "what_goes_wrong": "Not on file: no test of this machine exists.",
+   "who_says": "our own reasoning",
+   "earliest_start_h": 468.0
+  }
+ ]
+}

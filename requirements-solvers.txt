@@ -1,0 +1,6 @@
+# Only for running the finite element studies in analysis/ again. ./rebuild.sh and ./check.sh do not need these.
+# CalculiX (ccx) is a separate program: install it from your system or conda-forge.
+gmsh>=4.13
+ngsolve>=6.2
+pypardiso>=0.4
+pyvista>=0.44

@@ -1,0 +1,41 @@
+diff --git a/page/ride/src/iron.js b/page/ride/src/iron.js
+index 1ced9de..d0791ef 100644
+--- a/page/ride/src/iron.js
++++ b/page/ride/src/iron.js
+@@ -12,6 +12,12 @@ export function makeTower(U, machine) {
+   const R = od(base) / 2, zp = base; lathe([[R, zp - .55, 0, -1], [R + 2.6, zp - .3, 0, -1], [R + 2.6, zp, 1, 0], [R + 2.6, zp, 0, 1], [R, zp, 0, 1]], 2, 48); // work platform
+   for (let i = 0; i < 40; i++) { const t = i / 40 * 6.2832; box(Math.cos(t) * (R + 2.55), Math.sin(t) * (R + 2.55), zp + .6, [Math.cos(t), Math.sin(t), 0], [-Math.sin(t), Math.cos(t), 0], [0, 0, 1], .06, .06, 1.2, 1); }
+   for (const h of [.55, 1.15]) lathe([[R + 2.52, zp + h - .03], [R + 2.52, zp + h + .03, 0, 1], [R + 2.6, zp + h + .03, 1, 0], [R + 2.6, zp + h - .03]], 1, 48);
++  // somebody is out here: 1.85 m from boots to helmet, in yellow oilskins, one hand on the rail. The only thing on the page that has your size.
++  { const t = 2.66, o = [Math.cos(t), Math.sin(t), 0], e = [-Math.sin(t), Math.cos(t), 0], up = [0, 0, 1], r = R + 2.12, put = (a, b, z, sx, sy, sz, k) => box(o[0] * (r + a) + e[0] * b, o[1] * (r + a) + e[1] * b, zp + z, o, e, up, sx, sy, sz, k);
++    put(-.02, -.12, .16, .28, .13, .32, 4); put(.03, .12, .16, .28, .13, .32, 4); put(-.02, -.11, .57, .19, .17, .60, 3); put(.02, .11, .57, .19, .17, .60, 3); put(0, 0, 1.14, .27, .46, .62, 3); put(-.04, 0, 1.47, .22, .30, .14, 3); put(.02, 0, 1.62, .20, .17, .20, 4); put(.01, 0, 1.76, .29, .25, .14, 5);
++    const arm = (b, dz, k) => { const l = Math.hypot(.40, dz), a = [o[0] * .40 / l, o[1] * .40 / l, dz / l], n = [-o[0] * dz / l, -o[1] * dz / l, .40 / l]; box(o[0] * (r + .24) + e[0] * b, o[1] * (r + .24) + e[1] * b, zp + 1.38 + dz / 2, a, e, n, l + .10, .12, .12, k); }; arm(-.27, -.22, 3); arm(.27, -.22, 3); }
++  // the ladder up from the boat: a rung every 30 centimetres
++  { const t = -.86, o = [Math.cos(t), Math.sin(t), 0], e = [-Math.sin(t), Math.cos(t), 0], r = 5.62; for (const b of [-.27, .27]) box(o[0] * r + e[0] * b, o[1] * r + e[1] * b, 6.5, o, e, [0, 0, 1], .07, .05, 16, 1); for (let z = -1.2; z < 14.4; z += .30) box(o[0] * r, o[1] * r, z, o, e, [0, 0, 1], .035, .52, .035, 1); }
+   // boat landing: two fender tubes and a ladder on the lee quarter, and three cable tubes
+   for (const [an, w, r] of [[-1.02, 0, .32], [-.70, 0, .32], [2.6, 0, .22], [2.78, 0, .22], [2.96, 0, .22]]) { const cx = Math.cos(an), cy = Math.sin(an), rr = 5 + (r > .3 ? 1.25 : .4), o = pos.length / 3; for (let j = 0; j < 2; j++) for (let i = 0; i <= 10; i++) { const t = i / 10 * 6.2832; pos.push(cx * rr + Math.cos(t) * r, cy * rr + Math.sin(t) * r, j ? (r > .3 ? 9 : 14.4) : -9); nor.push(Math.cos(t), Math.sin(t), 0); kind.push(1); } for (let i = 0; i < 10; i++) idx.push(o + i, o + i + 1, o + i + 11, o + i + 1, o + i + 12, o + i + 11); void w; }
+   const g = new BufferGeometry(); g.setAttribute('position', new BufferAttribute(new Float32Array(pos), 3)); g.setAttribute('normal', new BufferAttribute(new Float32Array(nor), 3)); g.setAttribute('kind', new BufferAttribute(new Float32Array(kind), 1)); g.setAttribute('turn', new BufferAttribute(Float32Array.from(kind, (_, i) => turn[i] || 0), 1)); g.setIndex(idx);
+@@ -30,9 +36,9 @@ export function makeTower(U, machine) {
+     varying vec3 vP,vN,vL; varying float vK; uniform vec3 uBl[15]; uniform sampler2D uPaint; uniform vec4 uPaintZ; uniform float uHs;
+ #ifdef LOW
+     uniform vec3 uFoot; centroid varying vec3 vLo,vSp; varying float vA;
+-    void main(){ float z=vL.z, an=vA; if((vK>.5&&vK<1.5&&z>${base.toFixed(2)})||vP.z<uFoot.x+dot(vP.xy,uFoot.yz)) discard; float arc=an*5., d=mod(${base.toFixed(2)}-z,32.35), gr=step(${base.toFixed(2)}-.02,z); vec4 n=texture2D(uNoise,vec2(arc*.31,z*.021)); vec3 alb=mix(vec3(.98,.55,.012),vec3(.52,.545,.545),gr); if(vK>1.5) alb=vec3(.17); else if(vK<.5){ alb*=.9+.18*n.b; alb=mix(alb,vec3(.17,.065,.02),clamp((n.a-.5)*3.,0.,1.)*max(1.-d/9.,0.)*gr*.5); alb*=1.-.4*clamp((.14-min(d,32.35-d))/.09,0.,1.)*gr; alb=mix(alb,vec3(.028,.040,.016),clamp((7.-z)/6.5,0.,1.)*.9);
++    void main(){ float z=vL.z, an=vA; if(vP.z<uFoot.x+dot(vP.xy,uFoot.yz)) discard; float arc=an*5., d=mod(${base.toFixed(2)}-z,32.35), gr=step(${base.toFixed(2)}-.02,z); vec4 n=texture2D(uNoise,vec2(arc*.31,z*.021)); vec3 alb=mix(vec3(.98,.55,.012),vec3(.52,.545,.545),gr); if(vK>2.5) alb=vK<3.5?vec3(.98,.60,.02):vK<4.5?vec3(.03):vec3(.8); else if(vK>.5&&vK<1.5) alb=vec3(.98,.55,.012); else if(vK>1.5) alb=vec3(.17); else if(vK<.5){ alb*=.9+.18*n.b; alb=mix(alb,vec3(.17,.065,.02),clamp((n.a-.5)*3.,0.,1.)*max(1.-d/9.,0.)*gr*.5); alb*=1.-.4*clamp((.14-min(d,32.35-d))/.09,0.,1.)*gr; alb=mix(alb,vec3(.028,.040,.016),clamp((7.-z)/6.5,0.,1.)*.9);
+         float ak=an-uPaintZ.z, py=(z-uPaintZ.x)/uPaintZ.y; if(py>-1.&&py<0.&&ak>0.&&ak<3.66519){ float px=(mod(ak,1.2217305)-.05236)/uPaintZ.w; vec4 pt=texture2D(uPaint,vec2(px,1.+py)); alb=mix(alb,pt.rgb/max(pt.a,.01),pt.a*.95*step(0.,px)*step(px,1.)); } }
+-      gl_FragColor=vec4(OUT(alb*.60*vLo+vSp+vec3(.095,.056,.002)*(1.-gr)*step(vK,1.5)*(.35+.65*clamp((z-1.)/8.,0.,1.))),1.); }
++      gl_FragColor=vec4(OUT(alb*.60*vLo+vSp+vec3(.095,.056,.002)*(1.-gr)*step(vK,1.5)*(.35+.65*clamp((z-1.)/8.,0.,1.))+(vK>2.5?(vK<3.5?vec3(.20,.125,.004):vK<4.5?vec3(0.):vec3(.30)):vK>.5&&vK<1.5?vec3(.05,.03,.001)*gr:vec3(0.))),1.); }
+ #else
+     float shade(vec3 P){ float s=1.;
+ for(int b=0;b<3;b++) for(int i=0;i<4;i++){ vec3 A=uBl[b*5+i],B=uBl[b*5+i+1]; vec3 u=B-A, w=A-P; float a=dot(u,u),bb=dot(u,uSun),d=dot(u,w),e=dot(uSun,w); float den=a-bb*bb; float t=clamp((bb*e-d)/den,0.,1.); float k=dot(A+u*t-P,uSun); if(k<=0.) continue; float r=length(A+u*t-P-uSun*k); float hw=mix(2.1,.75,(float(i)+t)/4.); s*=1.-(1.-smoothstep(hw*.55,hw*.75+k*.02,r)); } return s; }
+@@ -53,9 +59,9 @@ for(int b=0;b<3;b++) for(int i=0;i<4;i++){ vec3 A=uBl[b*5+i],B=uBl[b*5+i+1]; vec
+         float wt=smoothstep(6.5+n3.a*3.,.5,z); alb=mix(alb,vec3(.028,.040,.016)*(.5+n3.b),wt*.93); rough=mix(rough,.7,wt); float salt=smoothstep(.46,.74,n3.a*.7+n2.a*.4)*smoothstep(46.,10.,z); alb=mix(alb,vec3(.66,.66,.62),salt*.34); rough=mix(rough,.7,salt*.6);
+         // paint: strokes and numbers left where the tip went by
+         float a2=mod(an+6.28318,6.28318); float ak=a2-uPaintZ.z; vec2 pu=vec2((ak<0.||ak>3.66519?-1.:mod(ak,1.2217305)-.05236)/uPaintZ.w,1.+(z-uPaintZ.x)/uPaintZ.y); if(pu.x>0.&&pu.x<1.&&pu.y>0.&&pu.y<1.){ vec4 pt=texture2D(uPaint,pu); float wr=smoothstep(.0,.35,pt.a-(.22*n3.b+.1*n2.a)); alb=mix(alb,pt.rgb/max(pt.a,.01),wr*pt.a); rough=mix(rough,.2,wr); }
+-      } else if(vK<1.5){ alb=yel*vec3(.95,.9,1.); alb=mix(alb,vec3(.15,.06,.02),smoothstep(.55,.75,n3.a)*.6); float wt=smoothstep(4.5+n3.a*2.,.5,z); alb=mix(alb,vec3(.03,.04,.02),wt*.9);} else { alb=vec3(.20,.21,.21); rough=.6; float gr=step(.5,fract(vL.x*3.))*.4; alb*=.7+gr; }
++      } else if(vK<1.5){ alb=yel*vec3(.95,.9,1.); alb=mix(alb,vec3(.15,.06,.02),smoothstep(.55,.75,n3.a)*.6); float wt=smoothstep(4.5+n3.a*2.,.5,z); alb=mix(alb,vec3(.03,.04,.02),wt*.9);} else if(vK>2.5){ alb=vK<3.5?vec3(.98,.60,.02):vK<4.5?vec3(.03):vec3(.8); rough=.5; } else { alb=vec3(.20,.21,.21); rough=.6; float gr=step(.5,fract(vL.x*3.))*.4; alb*=.7+gr; }
+       vec4 rv=texture2D(uNoise,vec2(arc*.9+n4.a*.3,z*.045+uT*.33)), r2=texture2D(uNoise,vec2(arc*3.1,z*.21+uT*.8)); float riv=smoothstep(.4,.8,rv.b+r2.b*.3); float nk=1./(1.+length(uCam-vP)*.02); vec3 T=vec3(-sin(an),cos(an),0.); vec3 Nw=normalize(N+(T*((rv.r-.5)*.5+(r2.r-.5)*.6)+vec3(0,0,1)*(r2.g-.5)*.2)*nk*(.22+riv*.7)); alb*=.78;
+-      float sh=dot(N,uSun)>0.?shade(vP):1.; vec3 c=lit(vP,Nw,V,alb,rough,0.,.5+.5*riv,sh,1.); c+=alb*max(ye,step(.5,vK)*step(vK,1.5))*vec3(.075,.078,.03);
++      float sh=dot(N,uSun)>0.?shade(vP):1.; vec3 c=lit(vP,Nw,V,alb,rough,0.,.5+.5*riv,sh,1.); c+=alb*max(ye,step(.5,vK)*step(vK,1.5))*vec3(.075,.078,.03)+(vK>2.5?alb*(vK<3.5?.20:.34):vec3(0.));
+       gl_FragColor=vec4(OUT(haze(c,vP)),1.); }
+ #endif
+ ` });

@@ -1,0 +1,32 @@
+{
+ "id": "grooves-without-dirt",
+ "verdict": "cannot say",
+ "number": 22.351,
+ "unit": "minutes for each layer of atoms",
+ "says": "Our lips slide 32 thousand km a year on the same line of steel. For a groove of a tenth of a millimetre in 25 years the steel need lose only one layer of atoms every 22 minutes. No sum of ours can say whether it does: that small a loss is chemistry, and nobody has the numbers.",
+ "inputs": {
+  "sleeve": "3014 mm across, front_seal_sleeve in the model",
+  "turns": "84 million in 25 years, analysis/rotor/root_joint.json"
+ },
+ "assumed": [
+  "groove as deep as the deepest the paper calls abnormal, 0.1 mm",
+  "a layer of iron atoms 0.2 nm thick"
+ ],
+ "missing": "How fast this rubber (HNBR), with this oil and grease, wears hardened steel at 1.2 m/s. The paper tested another rubber with a thinner oil of the same family.",
+ "would_change_it": "A cast of the track under the lip at every yearly visit, read under a microscope: five casts give the slope.",
+ "numbers": {
+  "km_a_year": 31745.0,
+  "km_25_years": 793640.0,
+  "speed_m_s": 1.1836,
+  "depth_per_turn_m": 1.1931e-12
+ },
+ "file": "analysis/frontier/parts.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "72e3239fb740"
+}

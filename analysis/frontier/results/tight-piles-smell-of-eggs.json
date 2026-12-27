@@ -1,0 +1,43 @@
+{
+ "id": "tight-piles-smell-of-eggs",
+ "verdict": "agrees",
+ "number": 42.824,
+ "unit": "days at most until the oxygen in a tight pile is gone",
+ "says": "Close our pile with 2310 cubic metres of sea in it. That water holds 18 kg of oxygen. The bare wall rusts it away in 11 to 43 days, and then the other life takes over: the same water carries 6.2 tonnes of sulphate, enough for 2.2 tonnes of the gas. To keep oxygen in it, a leak would have to change all the water in about that same time. A pile that leaks does so by itself; a tight one never does. So the better the seal, the worse the air, just as they found.",
+ "why_this_test": "How long can a sealed pile breathe?",
+ "inputs": {
+  "water_m3": 2309.7,
+  "wall_m2": 933.14,
+  "oxygen_mg_l": 8,
+  "steel_lost_mm_a_year": [
+   0.05,
+   0.1,
+   0.2
+  ]
+ },
+ "assumed": [
+  "bare steel; paint slows it",
+  "rust takes 0.43 kg of oxygen for each kg of iron",
+  "2.7 kg of sulphate in a cubic metre of sea water"
+ ],
+ "would_change_it": "A measurement of oxygen in the pile water, week by week after closing.",
+ "numbers": {
+  "oxygen_kg": 18.478,
+  "days_by_rust_rate": {
+   "0.05": 42.824,
+   "0.1": 21.412,
+   "0.2": 10.706
+  },
+  "sulphate_kg": 6236.3,
+  "gas_at_most_kg": 2208.7
+ },
+ "file": "analysis/frontier/foot.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "599574ac8792"
+}

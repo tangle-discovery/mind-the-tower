@@ -1,0 +1,41 @@
+{
+ "id": "bolt-in-the-grass",
+ "verdict": "agrees",
+ "number": 30.718,
+ "unit": "% more pull on the next stud",
+ "says": "The joint gives no sign of its own. With one root stud gone the next one along takes 31 percent more pull, yet the joint stays shut in the worst gust until 5 neighbours are missing, so nothing moves and nothing knocks. The lost stud weighs 10 kg and lands at 45 m/s, and out here it lands in the sea.",
+ "inputs": {
+  "ring": "156 studs on 5.1 m, moment 97 MNm, analysis/rotor/root_joint.json",
+  "fall": "150 m, drag 1.1 broadside"
+ },
+ "assumed": [
+  "blade wall as an elastic sheet of 28 GPa, 100 mm thick",
+  "plate and ring 280 mm high"
+ ],
+ "numbers": {
+  "pull_ratio_by_missing": {
+   "1": 1.3072,
+   "2": 1.6527,
+   "3": 1.7873,
+   "4": 1.8318,
+   "5": 1.885,
+   "6": 1.9337,
+   "7": 1.9813,
+   "8": 2.0306
+  },
+  "pull_all_in_kN": 487.78,
+  "joint_opens_at_kN": 897.64,
+  "landing_m_s": 44.6,
+  "without_air_m_s": 54.24,
+  "energy_kJ": 9.4964
+ },
+ "file": "analysis/frontier/bolts.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "5ce3bcdb46e1"
+}

@@ -1,0 +1,47 @@
+{
+ "life_years": 12.4,
+ "by_wind_seed": [
+  12.4
+ ],
+ "range_over_inputs": [
+  7.69,
+  20.4
+ ],
+ "range_from": [
+  "rating 23.2 MN",
+  "rating 31.1 MN, lamina model"
+ ],
+ "kind": "computed",
+ "what": "basic rating life (ISO 281, 90 of 100 bearings reach it) of the two tapered rows together, 26.75 MN each, 2.15 m apart, hub as drawn, team model in turbulent wind at the site",
+ "why_this_one": "the hand rule, because no maker has rated a ring with 160 mm rollers and the kinder lamina model has not been checked against a test of one; both rows, because either one stops the machine; the hub as drawn, because that is what the shaft carries",
+ "with_a_190_t_hub_years": 23.1,
+ "hub_mass_for_25_years_t": 176,
+ "lamina_model_over_hand": 1.64,
+ "steps": [
+  {
+   "change": "the number in the nacelle note of 02:30: first rollers 150 x 300 mm, 69 t hub of the simulation deck, lamina model",
+   "life_years": 53.0,
+   "file": "working notes, not included; rebuilt here from tables.json as 53.6"
+  },
+  {
+   "change": "rollers 160 x 360 mm and the 190 t hub of the report",
+   "life_years": 38.0,
+   "file": "analysis/nacelle/bearings/results.json, lamina model, both rows"
+  },
+  {
+   "change": "hand rule of ISO 281 in place of the lamina model",
+   "life_years": 23.1,
+   "file": "the same file. The lamina model credits line contact and preload; the hand rule does not"
+  },
+  {
+   "change": "loads of the team model in turbulent wind in place of the strip model",
+   "life_years": 23.1,
+   "file": "analysis/life/fatigue/lives.csv, 1 wind seeds"
+  },
+  {
+   "change": "the hub as drawn, 298 t, in place of 190 t",
+   "life_years": 12.4,
+   "file": "cad/rotor/masses.json: casting 186 t, pitch bearings, drives, plates and studs 108 t"
+  }
+ ]
+}

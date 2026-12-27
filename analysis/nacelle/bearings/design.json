@@ -1,0 +1,96 @@
+{
+ "note": "Choices at scale 1, millimetres unless said. bearings.py multiplies every length by the machine scale.",
+ "pitch_diameter": {
+  "value": 3400,
+  "unit": "mm",
+  "kind": "computed",
+  "why": "with rollers of 160 x 500 mm the smallest circle that gives 25 years by hand with the rotor as drawn (hub system 297 t); outside diameter 3980 mm, just under the 4 m that SKF names for its largest wind bearing"
+ },
+ "roller_diameter": {
+  "value": 160,
+  "unit": "mm",
+  "kind": "assumed",
+  "why": "largest size a roller maker lists for wind main shafts: Tedin, 50 to 160 mm; 60 to 100 mm is what one bearing maker names for large wind bearings"
+ },
+ "roller_length": {
+  "value": 500,
+  "unit": "mm",
+  "kind": "assumed",
+  "why": "3.1 times the diameter, needed for life with the drawn rotor. More length is the cheapest rating, but over 2.5 times the diameter a roller skews and loads its ends sooner; no maker is on file for this length"
+ },
+ "contact_angle": {
+  "value": 45,
+  "unit": "deg",
+  "kind": "computed",
+  "why": "life of the upwind row hardly moves with the angle, but the harm from a warm nose is least near this angle"
+ },
+ "roller_count": {
+  "value": 61,
+  "unit": "-",
+  "kind": "computed",
+  "why": "leaves 13.6 mm between rollers at the small end for the cage bar"
+ },
+ "station_mb1": {
+  "value": -7685,
+  "unit": "mm",
+  "kind": "computed",
+  "why": "160 mm from the hub face to the upwind face of the inner ring, room for clamp ring, seal and cover"
+ },
+ "station_mb2": {
+  "value": -5720,
+  "unit": "mm",
+  "kind": "computed",
+  "why": "260 mm from the downwind ring face to the front of the nose flange at -5178: scavenge pipe 51, seal carrier 44, air 20 and the flare of the casting 145. With 160 mm the inner ring cut into the flare and the seals had no room"
+ },
+ "nose_wall": {
+  "value": 140,
+  "unit": "mm",
+  "kind": "assumed",
+  "why": "only used if cad/nacelle/design.json is missing; the drawn wall is read from there"
+ },
+ "shaft_wall": {
+  "value": 120,
+  "unit": "mm",
+  "kind": "assumed",
+  "why": "only used if cad/nacelle/design.json is missing; the drawn wall is read from there"
+ },
+ "preload": {
+  "value": 3000000,
+  "unit": "N",
+  "kind": "computed",
+  "why": "keeps the downwind row loaded all round in nearly all cases; costs little life"
+ },
+ "oil": {
+  "value": "PAO circulating oil ISO VG 320",
+  "unit": "-",
+  "kind": "assumed",
+  "why": "carries the heat away; the nose stands still, so pipes need no rotary joint"
+ },
+ "running_temperature": {
+  "value": 45,
+  "unit": "C",
+  "kind": "assumed",
+  "why": "oil film and ratings use it; a thermal model of nose and generator would settle it"
+ },
+ "cleanliness_factor": {
+  "value": 0.6,
+  "unit": "-",
+  "kind": "assumed",
+  "why": "eC of ISO 281 for normal cleanliness in a large bearing; a filter class and an oil sample would settle it"
+ },
+ "roughness_Ra": {
+  "value": [
+   0.4,
+   0.2
+  ],
+  "unit": "um",
+  "kind": "assumed",
+  "why": "ground ring, ground roller, before running in"
+ },
+ "friction_factor": {
+  "value": 0.0022,
+  "unit": "-",
+  "kind": "published",
+  "why": "NSK technical report E728, section 9.1, table 1: tapered roller bearings 0.0022, called approximate"
+ }
+}

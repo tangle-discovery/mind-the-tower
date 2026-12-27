@@ -1,0 +1,26 @@
+#!/usr/bin/env node
+// Second method for the pile weld: no time simulation. Wave spectrum times wave force on the pile times the answer of the tower's first two shapes, added to
+// the wind part scaled by hand. Shows why a small machine in the same sea does worse. used by evaluate.mjs and pile_check.mjs
+import { makeMachine } from './machine.mjs'; import { buildTower } from '../../model/tower.js'; import { jonswap, dispersion } from '../../model/sea.js';
+export const SEA = [[4, 1.102, 8.515], [6, 1.179, 8.31], [8, 1.316, 8.006], [10, 1.537, 7.651], [12, 1.836, 7.441], [14, 2.188, 7.461], [16, 2.598, 7.643], [18, 3.061, 8.047], [20, 3.617, 8.521], [22, 4.027, 8.987], [24, 4.516, 9.452]], RHO = 1025;
+/** The tower and pile standing in sand: clamped fix pile diameters below the seabed. 1.6 gives the rotation of the support designer's soil stiffness exactly, its sway within 8 percent, the cross term within 30
+ * (analysis/support/results.json, frequency.mudline_K). fix 0 is a clamped foot. A machine that brings its own ground springs (tower.soil) stands on those, times firm. */
+export function standing(m, fix = 1.6, firm = 1) { if (m.tower.soil) { const q = m.tower.soil, T = buildTower(m, { foundation: { kx: q.kx * firm, kxr: q.kxr * firm, kr: q.kr * firm } }); return T; } const g = m.geometry, d = g.water_depth_m + fix * m.tower.sections[0].od_m, T = buildTower(fix ? { ...m, geometry: { ...g, water_depth_m: d }, tower: { ...m.tower, sections: m.tower.sections.map((q, i) => i ? q : { ...q, z_m: Math.min(q.z_m, -d - 0.01) }) } } : m); T.wet = T.wet.filter(w => w.z > -g.water_depth_m); return T; }
+// MacCamy and Fuchs over Morison with Cm 2: how much a wide pile takes off the short waves
+const J1Y1 = x => { let j = 0, y = 0; const n = 400; for (let i = 0; i < n; i++) { const t = (i + 0.5) / n * Math.PI; j += Math.cos(t - x * Math.sin(t)) / n; y += Math.sin(x * Math.sin(t) - t) / n; } let q = 0; for (let i = 0; i < 4000; i++) { const t = (i + 0.5) / 4000 * 8; q += (Math.exp(t) - Math.exp(-t)) * Math.exp(-x * Math.sinh(t)) * 8 / 4000; } return [j, y - q / Math.PI]; };
+const dH1 = x => { const h = 1e-3, a = J1Y1(x + h), b = J1Y1(x - h); return Math.hypot((a[0] - b[0]) / 2 / h, (a[1] - b[1]) / 2 / h); };
+const TAB = Array.from({ length: 60 }, (_, i) => { const x = 0.05 + i * 0.1; return 4 / (Math.PI * x * x * dH1(x)) / 2; }); // once, then read off
+const mf = (k, D) => { const q = Math.max(0, Math.min(58.999, (k * D / 2 - 0.05) / 0.1)), i = q | 0; return TAB[i] + (q - i) * (TAB[i + 1] - TAB[i]); };
+export function wave(D, V, Hs, Tp, { zeta = 0.05, design = {}, wide = true, fix = 1.6, machine = null, tower = null } = {}) {
+  const m = machine || makeMachine(D, design), T = tower || standing(m, fix), nm = T.nModes, od = T.od(-m.geometry.water_depth_m), t = m.tower.sections[0].wall_mm / 1000, W = Math.PI / 32 * (od ** 4 - (od - 2 * t) ** 4) / od, h = m.geometry.water_depth_m, w2 = T.freqGuess.map(f => (2 * Math.PI * f) ** 2);
+  const mk = T.phi.map((_, k) => T.k[k * nm + k] / w2[k]), e0 = Math.max(0, T.z.findIndex(z => z > -h - 0.01)), Le = T.z[e0 + 1] - T.z[e0], curv = T.phi.map((p, k) => T.EI[e0] * (6 / Le ** 2 * (p[e0 + 1] - p[e0]) - 2 / Le * (2 * T.slope[k][e0] + T.slope[k][e0 + 1])));
+  let m0 = 0, m2 = 0, s0 = 0; const dw = 0.01; for (let w = 0.3; w < 3; w += dw) { const k = dispersion(w, h), c = wide ? mf(k, od) : 1; let Mst = 0; const F = Array(nm).fill(0); for (const s of T.wet) { const f = 2 * RHO * Math.PI / 4 * s.D ** 2 * w * w * Math.cosh(k * (s.z + h)) / Math.sinh(k * h) * s.L * c; Mst += f * (s.z + h); for (let q = 0; q < nm; q++) F[q] += f * (T.phi[q][s.e] + T.phi[q][s.e + 1]) / 2; }
+    let re = Mst, im = 0; for (let q = 0; q < nm; q++) { const a = F[q] / mk[q], d1 = w2[q] - w * w, d2 = 2 * zeta * Math.sqrt(w2[q]) * w, n = d1 * d1 + d2 * d2; re += curv[q] * a * (d1 / n - 1 / w2[q]); im -= curv[q] * a * d2 / n; } const S = jonswap(w, Hs, Tp); m0 += (re * re + im * im) * S * dw; m2 += (re * re + im * im) * S * w * w * dw; s0 += Mst * Mst * S * dw; }
+  return { D, f1: T.freqGuess[0], od, sigma: Math.sqrt(m0) / W / 1e6, still: Math.sqrt(s0) / W / 1e6, f0: Math.sqrt(m2 / m0) / 2 / Math.PI, t, W };
+}
+
+/** Waves from the side: the wind gives no damping there. Rayleigh ranges against DNV curve D in sea water, directions weighted. Returns damage at load factor f. */
+export function sideDamage(m, { zeta, fix = 1.6, firm = 1, curve, directions, D = 0 }) {
+  const T = standing(m, fix, firm), life = m.life_years * 8766 * 3600, A = m.site.weibull_A_m_s, K = m.site.weibull_k, P = v => Math.exp(-(((v - 1) / A) ** K)) - Math.exp(-(((v + 1) / A) ** K)), st = SEA.map(([V, Hs, Tp]) => ({ ...wave(D, V, Hs, Tp, { zeta, machine: m, tower: T }), p: P(V) })), th = Math.max(1, (st[0].t * 1000 / curve.tref_mm) ** curve.k);
+  return f => { let d = 0; for (const r of st) for (const [a, w] of directions) { const sg = r.sigma * f * th * Math.sin(a * Math.PI / 180); if (sg <= 0) continue; const n = life * r.p * w * r.f0; for (let i = 0; i < 60; i++) { const x = (i + 0.5) / 60 * 12, S = x * sg, N = 10 ** (S > 10 ** ((curve.a1 - Math.log10(curve.knee)) / curve.m1) ? curve.a1 - curve.m1 * Math.log10(S) : curve.a2 - curve.m2 * Math.log10(S)); d += n * x / 4 * Math.exp(-x * x / 8) * 0.2 / N; } } return d; };
+}

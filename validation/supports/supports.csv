@@ -1,0 +1,5 @@
+tower,tower_top_t,fore_aft_Hz,side_Hz,damping_fore_aft_pct,damping_side_pct,rough_sway_fore_aft_std_m,rough_sway_side_std_m,rough_foot_moment_std_MNm,rough_steel_use,rough_smallest_gap_m,damper_swing_m,buffer_hits
+"published",948,0.1719,0.1746,1.1,1.1,0.154,0.026,29.7,0.331,17.31,0.00,0
+"as_drawn",1246,0.1369,0.1385,1.2,1.2,0.199,0.025,32.8,0.428,17.18,0.00,0
+"corrected",1246,0.1514,0.1569,2.2,3.9,0.132,0.018,29.3,0.289,17.24,0.31,0
+"corrected, damper held",1246,0.1547,0.1561,1.1,1.2,0.133,0.023,29.5,0.287,17.23,0.00,0

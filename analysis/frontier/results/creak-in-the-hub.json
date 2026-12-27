@@ -1,0 +1,40 @@
+{
+ "id": "creak-in-the-hub",
+ "verdict": "agrees",
+ "number": 85.916,
+ "unit": "% of the clamp where it first slips",
+ "says": "Our hub joint slips a hair once every turn, 8 seconds apart, when its bolts hold less than 86 percent of their pull at rated power; at full pull it sits still. A gust that bends the shaft by another 30 MNm asks for 101 percent, so on dry clean steel there is little to spare. A hub that creaks in every turn has lost pull.",
+ "inputs": {
+  "joint": "84 M64 on 4.2 m, cad/nacelle/interface.json",
+  "loads": "rated torque, 4.7 MN of rotor weight as drawn, 24 MNm from its overhang, 2.4 MN thrust"
+ },
+ "assumed": [
+  "friction 0.15 on the faces, dry and clean",
+  "weight and torque shared as in a thin ring, bending linear across it",
+  "no shear pins"
+ ],
+ "would_change_it": "friction: at 0.30 with zinc silicate paint, as our joint sheet takes it, half the pull is enough",
+ "numbers": {
+  "clamp_needed_kN": 1521.6,
+  "clamp_there_kN": 1771.0,
+  "with_extra_bending_10_30_60_MNm": [
+   0.93533,
+   1.0057,
+   1.1434
+  ],
+  "share_at_friction_0.10_0.20_0.30": [
+   1.2887,
+   0.64437,
+   0.42958
+  ]
+ },
+ "file": "analysis/frontier/bolts.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "29feadad932a"
+}

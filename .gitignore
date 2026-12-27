@@ -1,0 +1,11 @@
+build/
+node_modules/
+__pycache__/
+*.log
+/look/
+page/look/
+.venv/
+*.outb
+*.out
+page/assets/
+lifted/

@@ -1,0 +1,149 @@
+{
+ "id": "yaw-twist-comes-early",
+ "verdict": "agrees",
+ "number": 2.8,
+ "unit": "times the smooth 30 m/s twist, already at 20 m/s",
+ "says": "At 20 m/s our turbulent wind twists the tower top with 35 MNm; smooth sheared wind at 30 m/s, 8 degrees off the nose, gives 13. The gale's twist is there in an ordinary blow, in fact already at 10 m/s, as Juul's steel ring showed.",
+ "inputs": {
+  "smooth": "shear 0.11, 8 degrees of yaw error both ways, no turbulence",
+  "rough": "normal turbulence, no yaw error, three seeds of 300 s, largest value of each, averaged"
+ },
+ "assumed": [
+  "kept running at 30 m/s, above its cut out, so that the comparison is Juul's"
+ ],
+ "numbers": {
+  "smooth": [
+   {
+    "V": 10,
+    "TI": 0,
+    "yaw": 8,
+    "peak": 2.24,
+    "mean": 1.67,
+    "thrust": 1.9
+   },
+   {
+    "V": 10,
+    "TI": 0,
+    "yaw": -8,
+    "peak": 2.75,
+    "mean": -1.94,
+    "thrust": 1.89
+   },
+   {
+    "V": 15,
+    "TI": 0,
+    "yaw": 8,
+    "peak": 1.76,
+    "mean": -0.579,
+    "thrust": 1.29
+   },
+   {
+    "V": 15,
+    "TI": 0,
+    "yaw": -8,
+    "peak": 4.01,
+    "mean": 3.04,
+    "thrust": 1.28
+   },
+   {
+    "V": 20,
+    "TI": 0,
+    "yaw": 8,
+    "peak": 4.81,
+    "mean": -3.38,
+    "thrust": 0.977
+   },
+   {
+    "V": 20,
+    "TI": 0,
+    "yaw": -8,
+    "peak": 6.89,
+    "mean": 5.82,
+    "thrust": 0.957
+   },
+   {
+    "V": 25,
+    "TI": 0,
+    "yaw": 8,
+    "peak": 8.53,
+    "mean": -6.83,
+    "thrust": 0.82
+   },
+   {
+    "V": 25,
+    "TI": 0,
+    "yaw": -8,
+    "peak": 7.68,
+    "mean": 6.83,
+    "thrust": 0.792
+   },
+   {
+    "V": 30,
+    "TI": 0,
+    "yaw": 8,
+    "peak": 12.6,
+    "mean": -10.6,
+    "thrust": 0.728
+   },
+   {
+    "V": 30,
+    "TI": 0,
+    "yaw": -8,
+    "peak": 7.74,
+    "mean": 6.84,
+    "thrust": 0.692
+   }
+  ],
+  "rough": [
+   {
+    "V": 10,
+    "peak": 23.5,
+    "seeds": [
+     23.4,
+     26.3,
+     20.8
+    ],
+    "thrust": 1.8767
+   },
+   {
+    "V": 15,
+    "peak": 30.5,
+    "seeds": [
+     29.1,
+     34.3,
+     28.1
+    ],
+    "thrust": 1.2133
+   },
+   {
+    "V": 20,
+    "peak": 34.9,
+    "seeds": [
+     31.9,
+     40.6,
+     32.2
+    ],
+    "thrust": 0.90433
+   },
+   {
+    "V": 25,
+    "peak": 40.667,
+    "seeds": [
+     39.2,
+     46.4,
+     36.4
+    ],
+    "thrust": 0.74767
+   }
+  ]
+ },
+ "file": "analysis/frontier/shaken.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "0ceac9a04204"
+}

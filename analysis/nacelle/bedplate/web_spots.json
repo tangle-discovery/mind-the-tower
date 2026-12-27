@@ -1,0 +1,1255 @@
+{
+"source": "analysis/nacelle/bedplate/web_spots.py",
+"kind": "computed, solid model h 300, own foot; notch 2.5 assumed",
+"clock": "0 at the outer bend, 90 at +y, 180 at the inner bend",
+"rows": [
+{
+"face": "upper",
+"ring_mm": [
+430,
+480
+],
+"clock_deg": -180,
+"nodes": 9,
+"gust_MPa": 163.7,
+"rest_MPa": 0.0,
+"damage_smooth": 0.00048,
+"damage_with_a_tapped_hole": 99.0
+},
+{
+"face": "lower",
+"ring_mm": [
+430,
+480
+],
+"clock_deg": -180,
+"nodes": 9,
+"gust_MPa": 169.4,
+"rest_MPa": 0.0,
+"damage_smooth": 0.0011,
+"damage_with_a_tapped_hole": 170.0
+},
+{
+"face": "upper",
+"ring_mm": [
+430,
+480
+],
+"clock_deg": -135,
+"nodes": 11,
+"gust_MPa": 136.6,
+"rest_MPa": 0.0,
+"damage_smooth": 0.00036,
+"damage_with_a_tapped_hole": 18.0
+},
+{
+"face": "lower",
+"ring_mm": [
+430,
+480
+],
+"clock_deg": -135,
+"nodes": 11,
+"gust_MPa": 133.1,
+"rest_MPa": 0.0,
+"damage_smooth": 0.00041,
+"damage_with_a_tapped_hole": 19.0
+},
+{
+"face": "upper",
+"ring_mm": [
+430,
+480
+],
+"clock_deg": -90,
+"nodes": 10,
+"gust_MPa": 209.0,
+"rest_MPa": 0.0,
+"damage_smooth": 0.0032,
+"damage_with_a_tapped_hole": 69.0
+},
+{
+"face": "lower",
+"ring_mm": [
+430,
+480
+],
+"clock_deg": -90,
+"nodes": 11,
+"gust_MPa": 214.8,
+"rest_MPa": 0.0,
+"damage_smooth": 0.0051,
+"damage_with_a_tapped_hole": 93.0
+},
+{
+"face": "upper",
+"ring_mm": [
+430,
+480
+],
+"clock_deg": -45,
+"nodes": 8,
+"gust_MPa": 157.7,
+"rest_MPa": 0.0,
+"damage_smooth": 8.6e-05,
+"damage_with_a_tapped_hole": 7.7
+},
+{
+"face": "lower",
+"ring_mm": [
+430,
+480
+],
+"clock_deg": -45,
+"nodes": 9,
+"gust_MPa": 159.8,
+"rest_MPa": 0.0,
+"damage_smooth": 7.4e-05,
+"damage_with_a_tapped_hole": 7.0
+},
+{
+"face": "upper",
+"ring_mm": [
+430,
+480
+],
+"clock_deg": 0,
+"nodes": 9,
+"gust_MPa": 158.8,
+"rest_MPa": 0.0,
+"damage_smooth": 0.00028,
+"damage_with_a_tapped_hole": 67.0
+},
+{
+"face": "lower",
+"ring_mm": [
+430,
+480
+],
+"clock_deg": 0,
+"nodes": 11,
+"gust_MPa": 186.9,
+"rest_MPa": 0.0,
+"damage_smooth": 0.0029,
+"damage_with_a_tapped_hole": 370.0
+},
+{
+"face": "upper",
+"ring_mm": [
+430,
+480
+],
+"clock_deg": 45,
+"nodes": 10,
+"gust_MPa": 129.9,
+"rest_MPa": 0.0,
+"damage_smooth": 5.7e-05,
+"damage_with_a_tapped_hole": 6.4
+},
+{
+"face": "lower",
+"ring_mm": [
+430,
+480
+],
+"clock_deg": 45,
+"nodes": 8,
+"gust_MPa": 133.5,
+"rest_MPa": 0.0,
+"damage_smooth": 8.7e-05,
+"damage_with_a_tapped_hole": 7.8
+},
+{
+"face": "upper",
+"ring_mm": [
+430,
+480
+],
+"clock_deg": 90,
+"nodes": 11,
+"gust_MPa": 207.8,
+"rest_MPa": 0.0,
+"damage_smooth": 0.0025,
+"damage_with_a_tapped_hole": 59.0
+},
+{
+"face": "lower",
+"ring_mm": [
+430,
+480
+],
+"clock_deg": 90,
+"nodes": 11,
+"gust_MPa": 206.0,
+"rest_MPa": 0.0,
+"damage_smooth": 0.0033,
+"damage_with_a_tapped_hole": 71.0
+},
+{
+"face": "upper",
+"ring_mm": [
+430,
+480
+],
+"clock_deg": 135,
+"nodes": 10,
+"gust_MPa": 175.3,
+"rest_MPa": 0.0,
+"damage_smooth": 0.00029,
+"damage_with_a_tapped_hole": 16.0
+},
+{
+"face": "lower",
+"ring_mm": [
+430,
+480
+],
+"clock_deg": 135,
+"nodes": 8,
+"gust_MPa": 166.5,
+"rest_MPa": 0.0,
+"damage_smooth": 0.00014,
+"damage_with_a_tapped_hole": 10.0
+},
+{
+"face": "upper",
+"ring_mm": [
+480,
+620
+],
+"clock_deg": -180,
+"nodes": 17,
+"gust_MPa": 108.1,
+"rest_MPa": 0.0,
+"damage_smooth": 2.4e-07,
+"damage_with_a_tapped_hole": 0.63
+},
+{
+"face": "lower",
+"ring_mm": [
+480,
+620
+],
+"clock_deg": -180,
+"nodes": 19,
+"gust_MPa": 112.4,
+"rest_MPa": 0.0,
+"damage_smooth": 6.3e-07,
+"damage_with_a_tapped_hole": 1.2
+},
+{
+"face": "upper",
+"ring_mm": [
+480,
+620
+],
+"clock_deg": -135,
+"nodes": 14,
+"gust_MPa": 130.3,
+"rest_MPa": 0.0,
+"damage_smooth": 9.8e-08,
+"damage_with_a_tapped_hole": 0.12
+},
+{
+"face": "lower",
+"ring_mm": [
+480,
+620
+],
+"clock_deg": -135,
+"nodes": 15,
+"gust_MPa": 129.1,
+"rest_MPa": 0.0,
+"damage_smooth": 1.6e-07,
+"damage_with_a_tapped_hole": 0.16
+},
+{
+"face": "upper",
+"ring_mm": [
+480,
+620
+],
+"clock_deg": -90,
+"nodes": 18,
+"gust_MPa": 143.8,
+"rest_MPa": 0.0,
+"damage_smooth": 8.7e-06,
+"damage_with_a_tapped_hole": 2.0
+},
+{
+"face": "lower",
+"ring_mm": [
+480,
+620
+],
+"clock_deg": -90,
+"nodes": 16,
+"gust_MPa": 142.1,
+"rest_MPa": 0.0,
+"damage_smooth": 1.3e-05,
+"damage_with_a_tapped_hole": 2.5
+},
+{
+"face": "upper",
+"ring_mm": [
+480,
+620
+],
+"clock_deg": -45,
+"nodes": 19,
+"gust_MPa": 129.1,
+"rest_MPa": 0.0,
+"damage_smooth": 7.9e-07,
+"damage_with_a_tapped_hole": 0.46
+},
+{
+"face": "lower",
+"ring_mm": [
+480,
+620
+],
+"clock_deg": -45,
+"nodes": 18,
+"gust_MPa": 131.9,
+"rest_MPa": 0.0,
+"damage_smooth": 1.5e-06,
+"damage_with_a_tapped_hole": 0.68
+},
+{
+"face": "upper",
+"ring_mm": [
+480,
+620
+],
+"clock_deg": 0,
+"nodes": 17,
+"gust_MPa": 107.3,
+"rest_MPa": 0.0,
+"damage_smooth": 2.8e-07,
+"damage_with_a_tapped_hole": 0.72
+},
+{
+"face": "lower",
+"ring_mm": [
+480,
+620
+],
+"clock_deg": 0,
+"nodes": 15,
+"gust_MPa": 107.3,
+"rest_MPa": 0.0,
+"damage_smooth": 2.4e-07,
+"damage_with_a_tapped_hole": 0.67
+},
+{
+"face": "upper",
+"ring_mm": [
+480,
+620
+],
+"clock_deg": 45,
+"nodes": 17,
+"gust_MPa": 121.1,
+"rest_MPa": 0.0,
+"damage_smooth": 8.2e-07,
+"damage_with_a_tapped_hole": 0.48
+},
+{
+"face": "lower",
+"ring_mm": [
+480,
+620
+],
+"clock_deg": 45,
+"nodes": 19,
+"gust_MPa": 126.2,
+"rest_MPa": 0.0,
+"damage_smooth": 1.4e-06,
+"damage_with_a_tapped_hole": 0.65
+},
+{
+"face": "upper",
+"ring_mm": [
+480,
+620
+],
+"clock_deg": 90,
+"nodes": 16,
+"gust_MPa": 144.0,
+"rest_MPa": 0.0,
+"damage_smooth": 5.4e-06,
+"damage_with_a_tapped_hole": 1.5
+},
+{
+"face": "lower",
+"ring_mm": [
+480,
+620
+],
+"clock_deg": 90,
+"nodes": 18,
+"gust_MPa": 147.5,
+"rest_MPa": 0.0,
+"damage_smooth": 1.1e-05,
+"damage_with_a_tapped_hole": 2.3
+},
+{
+"face": "upper",
+"ring_mm": [
+480,
+620
+],
+"clock_deg": 135,
+"nodes": 16,
+"gust_MPa": 131.4,
+"rest_MPa": 0.0,
+"damage_smooth": 1e-07,
+"damage_with_a_tapped_hole": 0.12
+},
+{
+"face": "lower",
+"ring_mm": [
+480,
+620
+],
+"clock_deg": 135,
+"nodes": 18,
+"gust_MPa": 129.0,
+"rest_MPa": 0.0,
+"damage_smooth": 3.1e-07,
+"damage_with_a_tapped_hole": 0.26
+},
+{
+"face": "upper",
+"ring_mm": [
+620,
+800
+],
+"clock_deg": -180,
+"nodes": 5,
+"gust_MPa": 87.6,
+"rest_MPa": 0.0,
+"damage_smooth": 1.1e-11,
+"damage_with_a_tapped_hole": 0.00015
+},
+{
+"face": "lower",
+"ring_mm": [
+620,
+800
+],
+"clock_deg": -180,
+"nodes": 5,
+"gust_MPa": 107.7,
+"rest_MPa": 0.0,
+"damage_smooth": 3.5e-11,
+"damage_with_a_tapped_hole": 0.00044
+},
+{
+"face": "upper",
+"ring_mm": [
+620,
+800
+],
+"clock_deg": -135,
+"nodes": 6,
+"gust_MPa": 143.5,
+"rest_MPa": 0.0,
+"damage_smooth": 3e-08,
+"damage_with_a_tapped_hole": 0.052
+},
+{
+"face": "lower",
+"ring_mm": [
+620,
+800
+],
+"clock_deg": -135,
+"nodes": 6,
+"gust_MPa": 135.5,
+"rest_MPa": 0.0,
+"damage_smooth": 1.7e-08,
+"damage_with_a_tapped_hole": 0.034
+},
+{
+"face": "upper",
+"ring_mm": [
+620,
+800
+],
+"clock_deg": -90,
+"nodes": 7,
+"gust_MPa": 109.9,
+"rest_MPa": 0.0,
+"damage_smooth": 3.3e-08,
+"damage_with_a_tapped_hole": 0.056
+},
+{
+"face": "lower",
+"ring_mm": [
+620,
+800
+],
+"clock_deg": -90,
+"nodes": 7,
+"gust_MPa": 109.7,
+"rest_MPa": 0.0,
+"damage_smooth": 4.6e-08,
+"damage_with_a_tapped_hole": 0.07
+},
+{
+"face": "upper",
+"ring_mm": [
+620,
+800
+],
+"clock_deg": -45,
+"nodes": 6,
+"gust_MPa": 127.6,
+"rest_MPa": 0.0,
+"damage_smooth": 6.5e-09,
+"damage_with_a_tapped_hole": 0.017
+},
+{
+"face": "lower",
+"ring_mm": [
+620,
+800
+],
+"clock_deg": -45,
+"nodes": 6,
+"gust_MPa": 135.1,
+"rest_MPa": 0.0,
+"damage_smooth": 1.2e-08,
+"damage_with_a_tapped_hole": 0.027
+},
+{
+"face": "upper",
+"ring_mm": [
+620,
+800
+],
+"clock_deg": 0,
+"nodes": 6,
+"gust_MPa": 96.5,
+"rest_MPa": 0.0,
+"damage_smooth": 1.3e-11,
+"damage_with_a_tapped_hole": 0.00018
+},
+{
+"face": "lower",
+"ring_mm": [
+620,
+800
+],
+"clock_deg": 0,
+"nodes": 5,
+"gust_MPa": 98.9,
+"rest_MPa": 0.0,
+"damage_smooth": 1.7e-11,
+"damage_with_a_tapped_hole": 0.00018
+},
+{
+"face": "upper",
+"ring_mm": [
+620,
+800
+],
+"clock_deg": 45,
+"nodes": 6,
+"gust_MPa": 128.7,
+"rest_MPa": 0.0,
+"damage_smooth": 4.8e-09,
+"damage_with_a_tapped_hole": 0.013
+},
+{
+"face": "lower",
+"ring_mm": [
+620,
+800
+],
+"clock_deg": 45,
+"nodes": 7,
+"gust_MPa": 132.7,
+"rest_MPa": 0.0,
+"damage_smooth": 1.4e-08,
+"damage_with_a_tapped_hole": 0.029
+},
+{
+"face": "upper",
+"ring_mm": [
+620,
+800
+],
+"clock_deg": 90,
+"nodes": 6,
+"gust_MPa": 110.1,
+"rest_MPa": 0.0,
+"damage_smooth": 1.5e-08,
+"damage_with_a_tapped_hole": 0.031
+},
+{
+"face": "lower",
+"ring_mm": [
+620,
+800
+],
+"clock_deg": 90,
+"nodes": 6,
+"gust_MPa": 113.0,
+"rest_MPa": 0.0,
+"damage_smooth": 2.2e-08,
+"damage_with_a_tapped_hole": 0.041
+},
+{
+"face": "upper",
+"ring_mm": [
+620,
+800
+],
+"clock_deg": 135,
+"nodes": 7,
+"gust_MPa": 132.0,
+"rest_MPa": 0.0,
+"damage_smooth": 1.4e-08,
+"damage_with_a_tapped_hole": 0.03
+},
+{
+"face": "lower",
+"ring_mm": [
+620,
+800
+],
+"clock_deg": 135,
+"nodes": 5,
+"gust_MPa": 132.6,
+"rest_MPa": 0.0,
+"damage_smooth": 2e-08,
+"damage_with_a_tapped_hole": 0.038
+},
+{
+"face": "upper",
+"ring_mm": [
+800,
+1000
+],
+"clock_deg": -180,
+"nodes": 8,
+"gust_MPa": 106.7,
+"rest_MPa": 0.0,
+"damage_smooth": 6.5e-12,
+"damage_with_a_tapped_hole": 3.8e-05
+},
+{
+"face": "lower",
+"ring_mm": [
+800,
+1000
+],
+"clock_deg": -180,
+"nodes": 9,
+"gust_MPa": 100.8,
+"rest_MPa": 0.0,
+"damage_smooth": 4.4e-12,
+"damage_with_a_tapped_hole": 5.5e-05
+},
+{
+"face": "upper",
+"ring_mm": [
+800,
+1000
+],
+"clock_deg": -135,
+"nodes": 7,
+"gust_MPa": 127.0,
+"rest_MPa": 0.0,
+"damage_smooth": 1.5e-09,
+"damage_with_a_tapped_hole": 0.0052
+},
+{
+"face": "lower",
+"ring_mm": [
+800,
+1000
+],
+"clock_deg": -135,
+"nodes": 9,
+"gust_MPa": 127.4,
+"rest_MPa": 0.0,
+"damage_smooth": 1.3e-09,
+"damage_with_a_tapped_hole": 0.0047
+},
+{
+"face": "upper",
+"ring_mm": [
+800,
+1000
+],
+"clock_deg": -90,
+"nodes": 11,
+"gust_MPa": 104.5,
+"rest_MPa": 0.0,
+"damage_smooth": 4.8e-10,
+"damage_with_a_tapped_hole": 0.002
+},
+{
+"face": "lower",
+"ring_mm": [
+800,
+1000
+],
+"clock_deg": -90,
+"nodes": 11,
+"gust_MPa": 105.2,
+"rest_MPa": 0.0,
+"damage_smooth": 7.9e-10,
+"damage_with_a_tapped_hole": 0.0031
+},
+{
+"face": "upper",
+"ring_mm": [
+800,
+1000
+],
+"clock_deg": -45,
+"nodes": 7,
+"gust_MPa": 122.8,
+"rest_MPa": 0.0,
+"damage_smooth": 7.1e-10,
+"damage_with_a_tapped_hole": 0.0028
+},
+{
+"face": "lower",
+"ring_mm": [
+800,
+1000
+],
+"clock_deg": -45,
+"nodes": 7,
+"gust_MPa": 124.2,
+"rest_MPa": 0.0,
+"damage_smooth": 1.4e-09,
+"damage_with_a_tapped_hole": 0.0049
+},
+{
+"face": "upper",
+"ring_mm": [
+800,
+1000
+],
+"clock_deg": 0,
+"nodes": 10,
+"gust_MPa": 94.3,
+"rest_MPa": 0.0,
+"damage_smooth": 1.7e-12,
+"damage_with_a_tapped_hole": 2.2e-05
+},
+{
+"face": "lower",
+"ring_mm": [
+800,
+1000
+],
+"clock_deg": 0,
+"nodes": 10,
+"gust_MPa": 98.0,
+"rest_MPa": 0.0,
+"damage_smooth": 1.4e-12,
+"damage_with_a_tapped_hole": 1.8e-05
+},
+{
+"face": "upper",
+"ring_mm": [
+800,
+1000
+],
+"clock_deg": 45,
+"nodes": 9,
+"gust_MPa": 120.5,
+"rest_MPa": 0.0,
+"damage_smooth": 6.1e-10,
+"damage_with_a_tapped_hole": 0.0025
+},
+{
+"face": "lower",
+"ring_mm": [
+800,
+1000
+],
+"clock_deg": 45,
+"nodes": 9,
+"gust_MPa": 120.0,
+"rest_MPa": 0.0,
+"damage_smooth": 1.2e-09,
+"damage_with_a_tapped_hole": 0.0043
+},
+{
+"face": "upper",
+"ring_mm": [
+800,
+1000
+],
+"clock_deg": 90,
+"nodes": 9,
+"gust_MPa": 104.2,
+"rest_MPa": 0.0,
+"damage_smooth": 3.2e-10,
+"damage_with_a_tapped_hole": 0.0014
+},
+{
+"face": "lower",
+"ring_mm": [
+800,
+1000
+],
+"clock_deg": 90,
+"nodes": 10,
+"gust_MPa": 111.4,
+"rest_MPa": 0.0,
+"damage_smooth": 1.9e-09,
+"damage_with_a_tapped_hole": 0.0062
+},
+{
+"face": "upper",
+"ring_mm": [
+800,
+1000
+],
+"clock_deg": 135,
+"nodes": 10,
+"gust_MPa": 126.5,
+"rest_MPa": 0.0,
+"damage_smooth": 1.6e-09,
+"damage_with_a_tapped_hole": 0.0055
+},
+{
+"face": "lower",
+"ring_mm": [
+800,
+1000
+],
+"clock_deg": 135,
+"nodes": 9,
+"gust_MPa": 128.6,
+"rest_MPa": 0.0,
+"damage_smooth": 1.3e-09,
+"damage_with_a_tapped_hole": 0.0046
+},
+{
+"face": "upper",
+"ring_mm": [
+1000,
+1200
+],
+"clock_deg": -180,
+"nodes": 10,
+"gust_MPa": 99.5,
+"rest_MPa": 0.0,
+"damage_smooth": 5.3e-12,
+"damage_with_a_tapped_hole": 3.2e-05
+},
+{
+"face": "lower",
+"ring_mm": [
+1000,
+1200
+],
+"clock_deg": -180,
+"nodes": 9,
+"gust_MPa": 94.6,
+"rest_MPa": 0.0,
+"damage_smooth": 2.3e-12,
+"damage_with_a_tapped_hole": 1.4e-05
+},
+{
+"face": "upper",
+"ring_mm": [
+1000,
+1200
+],
+"clock_deg": -135,
+"nodes": 10,
+"gust_MPa": 118.5,
+"rest_MPa": 0.0,
+"damage_smooth": 5.3e-10,
+"damage_with_a_tapped_hole": 0.0022
+},
+{
+"face": "lower",
+"ring_mm": [
+1000,
+1200
+],
+"clock_deg": -135,
+"nodes": 10,
+"gust_MPa": 119.3,
+"rest_MPa": 0.0,
+"damage_smooth": 5.2e-10,
+"damage_with_a_tapped_hole": 0.0022
+},
+{
+"face": "upper",
+"ring_mm": [
+1000,
+1200
+],
+"clock_deg": -90,
+"nodes": 12,
+"gust_MPa": 95.4,
+"rest_MPa": 0.0,
+"damage_smooth": 1.3e-10,
+"damage_with_a_tapped_hole": 0.00066
+},
+{
+"face": "lower",
+"ring_mm": [
+1000,
+1200
+],
+"clock_deg": -90,
+"nodes": 12,
+"gust_MPa": 96.1,
+"rest_MPa": 0.0,
+"damage_smooth": 2.7e-10,
+"damage_with_a_tapped_hole": 0.0012
+},
+{
+"face": "upper",
+"ring_mm": [
+1000,
+1200
+],
+"clock_deg": -45,
+"nodes": 11,
+"gust_MPa": 113.4,
+"rest_MPa": 0.0,
+"damage_smooth": 6.1e-11,
+"damage_with_a_tapped_hole": 0.00032
+},
+{
+"face": "lower",
+"ring_mm": [
+1000,
+1200
+],
+"clock_deg": -45,
+"nodes": 11,
+"gust_MPa": 115.7,
+"rest_MPa": 0.0,
+"damage_smooth": 1.5e-10,
+"damage_with_a_tapped_hole": 0.00073
+},
+{
+"face": "upper",
+"ring_mm": [
+1000,
+1200
+],
+"clock_deg": 0,
+"nodes": 10,
+"gust_MPa": 85.6,
+"rest_MPa": 0.0,
+"damage_smooth": 1.5e-13,
+"damage_with_a_tapped_hole": 1.8e-06
+},
+{
+"face": "lower",
+"ring_mm": [
+1000,
+1200
+],
+"clock_deg": 0,
+"nodes": 9,
+"gust_MPa": 88.0,
+"rest_MPa": 0.0,
+"damage_smooth": 1.6e-13,
+"damage_with_a_tapped_hole": 9.6e-07
+},
+{
+"face": "upper",
+"ring_mm": [
+1000,
+1200
+],
+"clock_deg": 45,
+"nodes": 9,
+"gust_MPa": 110.7,
+"rest_MPa": 0.0,
+"damage_smooth": 1.4e-10,
+"damage_with_a_tapped_hole": 0.00067
+},
+{
+"face": "lower",
+"ring_mm": [
+1000,
+1200
+],
+"clock_deg": 45,
+"nodes": 9,
+"gust_MPa": 114.4,
+"rest_MPa": 0.0,
+"damage_smooth": 2.4e-10,
+"damage_with_a_tapped_hole": 0.0011
+},
+{
+"face": "upper",
+"ring_mm": [
+1000,
+1200
+],
+"clock_deg": 90,
+"nodes": 9,
+"gust_MPa": 99.6,
+"rest_MPa": 0.0,
+"damage_smooth": 9.5e-11,
+"damage_with_a_tapped_hole": 0.00048
+},
+{
+"face": "lower",
+"ring_mm": [
+1000,
+1200
+],
+"clock_deg": 90,
+"nodes": 8,
+"gust_MPa": 95.3,
+"rest_MPa": 0.0,
+"damage_smooth": 5.1e-11,
+"damage_with_a_tapped_hole": 0.00027
+},
+{
+"face": "upper",
+"ring_mm": [
+1000,
+1200
+],
+"clock_deg": 135,
+"nodes": 9,
+"gust_MPa": 115.7,
+"rest_MPa": 0.0,
+"damage_smooth": 4.8e-10,
+"damage_with_a_tapped_hole": 0.002
+},
+{
+"face": "lower",
+"ring_mm": [
+1000,
+1200
+],
+"clock_deg": 135,
+"nodes": 9,
+"gust_MPa": 114.1,
+"rest_MPa": 0.0,
+"damage_smooth": 2.7e-10,
+"damage_with_a_tapped_hole": 0.0012
+},
+{
+"face": "upper",
+"ring_mm": [
+1200,
+1500
+],
+"clock_deg": -180,
+"nodes": 22,
+"gust_MPa": 90.2,
+"rest_MPa": 0.0,
+"damage_smooth": 1.3e-11,
+"damage_with_a_tapped_hole": 7.3e-05
+},
+{
+"face": "lower",
+"ring_mm": [
+1200,
+1500
+],
+"clock_deg": -180,
+"nodes": 21,
+"gust_MPa": 91.0,
+"rest_MPa": 0.0,
+"damage_smooth": 3.8e-12,
+"damage_with_a_tapped_hole": 2.3e-05
+},
+{
+"face": "upper",
+"ring_mm": [
+1200,
+1500
+],
+"clock_deg": -135,
+"nodes": 22,
+"gust_MPa": 111.4,
+"rest_MPa": 0.0,
+"damage_smooth": 1.8e-10,
+"damage_with_a_tapped_hole": 0.00084
+},
+{
+"face": "lower",
+"ring_mm": [
+1200,
+1500
+],
+"clock_deg": -135,
+"nodes": 23,
+"gust_MPa": 110.3,
+"rest_MPa": 0.0,
+"damage_smooth": 1.1e-10,
+"damage_with_a_tapped_hole": 0.00056
+},
+{
+"face": "upper",
+"ring_mm": [
+1200,
+1500
+],
+"clock_deg": -90,
+"nodes": 21,
+"gust_MPa": 97.0,
+"rest_MPa": 0.0,
+"damage_smooth": 3.3e-11,
+"damage_with_a_tapped_hole": 0.00018
+},
+{
+"face": "lower",
+"ring_mm": [
+1200,
+1500
+],
+"clock_deg": -90,
+"nodes": 20,
+"gust_MPa": 92.0,
+"rest_MPa": 0.0,
+"damage_smooth": 2.9e-11,
+"damage_with_a_tapped_hole": 0.00016
+},
+{
+"face": "upper",
+"ring_mm": [
+1200,
+1500
+],
+"clock_deg": -45,
+"nodes": 19,
+"gust_MPa": 101.8,
+"rest_MPa": 0.0,
+"damage_smooth": 2.7e-11,
+"damage_with_a_tapped_hole": 0.00015
+},
+{
+"face": "lower",
+"ring_mm": [
+1200,
+1500
+],
+"clock_deg": -45,
+"nodes": 19,
+"gust_MPa": 103.3,
+"rest_MPa": 0.0,
+"damage_smooth": 6.3e-11,
+"damage_with_a_tapped_hole": 0.00033
+},
+{
+"face": "upper",
+"ring_mm": [
+1200,
+1500
+],
+"clock_deg": 0,
+"nodes": 22,
+"gust_MPa": 83.4,
+"rest_MPa": 0.0,
+"damage_smooth": 1.2e-13,
+"damage_with_a_tapped_hole": 7.4e-07
+},
+{
+"face": "lower",
+"ring_mm": [
+1200,
+1500
+],
+"clock_deg": 0,
+"nodes": 22,
+"gust_MPa": 85.1,
+"rest_MPa": 0.0,
+"damage_smooth": 2.7e-13,
+"damage_with_a_tapped_hole": 1.7e-06
+},
+{
+"face": "upper",
+"ring_mm": [
+1200,
+1500
+],
+"clock_deg": 45,
+"nodes": 20,
+"gust_MPa": 102.7,
+"rest_MPa": 0.0,
+"damage_smooth": 1.5e-11,
+"damage_with_a_tapped_hole": 8.8e-05
+},
+{
+"face": "lower",
+"ring_mm": [
+1200,
+1500
+],
+"clock_deg": 45,
+"nodes": 24,
+"gust_MPa": 104.4,
+"rest_MPa": 0.0,
+"damage_smooth": 7.2e-11,
+"damage_with_a_tapped_hole": 0.00038
+},
+{
+"face": "upper",
+"ring_mm": [
+1200,
+1500
+],
+"clock_deg": 90,
+"nodes": 18,
+"gust_MPa": 96.2,
+"rest_MPa": 0.0,
+"damage_smooth": 1.9e-11,
+"damage_with_a_tapped_hole": 0.00011
+},
+{
+"face": "lower",
+"ring_mm": [
+1200,
+1500
+],
+"clock_deg": 90,
+"nodes": 19,
+"gust_MPa": 96.4,
+"rest_MPa": 0.0,
+"damage_smooth": 3.7e-11,
+"damage_with_a_tapped_hole": 0.0002
+},
+{
+"face": "upper",
+"ring_mm": [
+1200,
+1500
+],
+"clock_deg": 135,
+"nodes": 19,
+"gust_MPa": 108.8,
+"rest_MPa": 0.0,
+"damage_smooth": 1.4e-10,
+"damage_with_a_tapped_hole": 0.00071
+},
+{
+"face": "lower",
+"ring_mm": [
+1200,
+1500
+],
+"clock_deg": 135,
+"nodes": 21,
+"gust_MPa": 108.6,
+"rest_MPa": 0.0,
+"damage_smooth": 1.1e-10,
+"damage_with_a_tapped_hole": 0.00055
+}
+]
+}

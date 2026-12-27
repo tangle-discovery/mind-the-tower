@@ -1,0 +1,169 @@
+section_data,rotation_correction,elements,root_drag,quantity,wind_m_s,measured_kNm,ours_kNm,error_pct,alpha_at_30pct_deg,alpha_at_63pct_deg,alpha_at_95pct_deg,residual
+"measured, 3 tunnels",none,40,1.2,shaft_torque,6,0.596,0.521,-12.6,4.9,5.1,3.2,9.8e-8
+"measured, 3 tunnels",none,40,1.2,shaft_torque,7,0.801,0.797,-0.4,7.9,7.1,4.3,9.3e-8
+"measured, 3 tunnels",none,40,1.2,shaft_torque,8,1.091,1.007,-7.7,11.8,9.5,5.5,9.4e-8
+"measured, 3 tunnels",none,40,1.2,shaft_torque,9,1.303,1.197,-8.1,15.0,11.9,6.7,7.9e-8
+"measured, 3 tunnels",none,40,1.2,shaft_torque,10,1.34,1.191,-11.1,19.7,14.1,8.2,9.9e-8
+"measured, 3 tunnels",none,40,1.2,shaft_torque,11,1.305,1.133,-13.2,22.4,16.3,10.0,9.5e-8
+"measured, 3 tunnels",none,40,1.2,shaft_torque,12.1,1.318,1.030,-21.9,24.8,19.5,11.7,8.1e-8
+"measured, 3 tunnels",none,40,1.2,shaft_torque,13.1,1.309,0.877,-33.0,27.4,21.4,13.1,8.6e-8
+"measured, 3 tunnels",none,40,1.2,shaft_torque,14.1,1.259,0.648,-48.6,29.5,23.1,14.6,8.7e-8
+"measured, 3 tunnels",none,40,1.2,shaft_torque,15.1,1.171,0.439,-62.5,31.2,24.7,16.2,9.5e-8
+"measured, 3 tunnels",none,40,1.2,shaft_torque,16.1,1.12,0.277,-75.2,32.8,26.5,18.3,8.9e-8
+"measured, 3 tunnels",none,40,1.2,shaft_torque,17.1,1.109,0.250,-77.4,34.3,28.3,20.1,8.8e-8
+"measured, 3 tunnels",none,40,1.2,shaft_torque,18.1,1.125,0.291,-74.1,35.7,29.8,21.4,9.5e-8
+"measured, 3 tunnels",none,40,1.2,shaft_torque,20.1,1.109,0.354,-68.1,38.3,32.6,23.8,8.5e-8
+"measured, 3 tunnels",none,40,1.2,shaft_torque,25.1,1.481,0.838,-43.4,43.3,38.8,29.6,8.6e-8
+"measured, 3 tunnels",none,40,1.2,root_flap,7,1.455,1.842,26.6,7.9,7.1,4.3,9.3e-8
+"measured, 3 tunnels",none,40,1.2,root_flap,10,2.122,2.391,12.7,19.7,14.1,8.2,9.9e-8
+"measured, 3 tunnels",none,40,1.2,root_flap,13.1,2.496,2.582,3.4,27.4,21.4,13.1,8.6e-8
+"measured, 3 tunnels",none,40,1.2,root_flap,15.1,2.749,2.611,-5.0,31.2,24.7,16.2,9.5e-8
+"measured, 3 tunnels",none,40,1.2,root_flap,20.1,3.658,3.620,-1.0,38.3,32.6,23.8,8.5e-8
+"measured, 3 tunnels",none,40,1.2,root_flap,25.1,4.754,5.266,10.8,43.3,38.8,29.6,8.6e-8
+"Ohio only",none,40,1.2,shaft_torque,6,0.596,0.505,-15.3,5.1,5.3,3.5,8.4e-8
+"Ohio only",none,40,1.2,shaft_torque,7,0.801,0.768,-4.2,8.2,7.3,4.6,9.9e-8
+"Ohio only",none,40,1.2,shaft_torque,8,1.091,0.990,-9.3,11.9,9.7,5.7,5.3e-8
+"Ohio only",none,40,1.2,shaft_torque,9,1.303,1.200,-7.9,15.1,12.0,7.0,7.6e-8
+"Ohio only",none,40,1.2,shaft_torque,10,1.34,1.282,-4.3,19.5,14.2,8.5,9.2e-8
+"Ohio only",none,40,1.2,shaft_torque,11,1.305,1.253,-4.0,22.4,16.4,10.1,8.5e-8
+"Ohio only",none,40,1.2,shaft_torque,12.1,1.318,1.175,-10.8,24.9,19.3,11.8,8.5e-8
+"Ohio only",none,40,1.2,shaft_torque,13.1,1.309,1.036,-20.9,27.3,21.4,13.2,8.2e-8
+"Ohio only",none,40,1.2,shaft_torque,14.1,1.259,0.829,-34.2,29.5,23.2,14.7,9.3e-8
+"Ohio only",none,40,1.2,shaft_torque,15.1,1.171,0.598,-49.0,31.2,24.8,16.3,8.4e-8
+"Ohio only",none,40,1.2,shaft_torque,16.1,1.12,0.398,-64.5,32.8,26.4,18.1,9.8e-8
+"Ohio only",none,40,1.2,shaft_torque,17.1,1.109,0.296,-73.3,34.3,28.3,20.1,9.8e-8
+"Ohio only",none,40,1.2,shaft_torque,18.1,1.125,0.344,-69.4,35.7,29.8,21.5,8.9e-8
+"Ohio only",none,40,1.2,shaft_torque,20.1,1.109,0.374,-66.2,38.3,32.6,23.8,8.1e-8
+"Ohio only",none,40,1.2,shaft_torque,25.1,1.481,0.840,-43.3,43.3,38.8,29.6,8.0e-8
+"Ohio only",none,40,1.2,root_flap,7,1.455,1.743,19.8,8.2,7.3,4.6,9.9e-8
+"Ohio only",none,40,1.2,root_flap,10,2.122,2.322,9.4,19.5,14.2,8.5,9.2e-8
+"Ohio only",none,40,1.2,root_flap,13.1,2.496,2.532,1.4,27.3,21.4,13.2,8.2e-8
+"Ohio only",none,40,1.2,root_flap,15.1,2.749,2.601,-5.4,31.2,24.8,16.3,8.4e-8
+"Ohio only",none,40,1.2,root_flap,20.1,3.658,3.603,-1.5,38.3,32.6,23.8,8.1e-8
+"Ohio only",none,40,1.2,root_flap,25.1,4.754,5.273,10.9,43.3,38.8,29.6,8.0e-8
+"Colorado only",none,40,1.2,shaft_torque,6,0.596,0.516,-13.4,5.0,5.3,3.3,7.6e-8
+"Colorado only",none,40,1.2,shaft_torque,7,0.801,0.754,-5.8,8.3,7.4,4.5,9.0e-8
+"Colorado only",none,40,1.2,shaft_torque,8,1.091,0.946,-13.3,12.1,9.9,5.7,9.7e-8
+"Colorado only",none,40,1.2,shaft_torque,9,1.303,1.104,-15.3,15.6,12.2,7.1,8.4e-8
+"Colorado only",none,40,1.2,shaft_torque,10,1.34,1.008,-24.7,20.0,14.4,8.6,9.4e-8
+"Colorado only",none,40,1.2,shaft_torque,11,1.305,0.914,-29.9,22.8,17.3,10.3,9.2e-8
+"Colorado only",none,40,1.2,shaft_torque,12.1,1.318,0.761,-42.3,25.4,19.7,12.0,1.0e-7
+"Colorado only",none,40,1.2,shaft_torque,13.1,1.309,0.546,-58.3,27.6,21.6,13.5,9.1e-8
+"Colorado only",none,40,1.2,shaft_torque,14.1,1.259,0.336,-73.3,29.5,23.4,15.1,9.6e-8
+"Colorado only",none,40,1.2,shaft_torque,15.1,1.171,0.220,-81.2,31.2,25.1,17.3,9.3e-8
+"Colorado only",none,40,1.2,shaft_torque,16.1,1.12,0.176,-84.3,32.8,26.8,19.1,9.4e-8
+"Colorado only",none,40,1.2,shaft_torque,17.1,1.109,0.138,-87.6,34.3,28.3,20.4,8.7e-8
+"Colorado only",none,40,1.2,shaft_torque,18.1,1.125,0.204,-81.9,35.7,29.8,21.7,9.4e-8
+"Colorado only",none,40,1.2,shaft_torque,20.1,1.109,0.353,-68.2,38.3,32.6,24.1,7.2e-8
+"Colorado only",none,40,1.2,shaft_torque,25.1,1.481,0.837,-43.5,43.3,38.8,29.6,9.8e-8
+"Colorado only",none,40,1.2,root_flap,7,1.455,1.732,19.1,8.3,7.4,4.5,9.0e-8
+"Colorado only",none,40,1.2,root_flap,10,2.122,2.131,0.4,20.0,14.4,8.6,9.4e-8
+"Colorado only",none,40,1.2,root_flap,13.1,2.496,2.148,-13.9,27.6,21.6,13.5,9.1e-8
+"Colorado only",none,40,1.2,root_flap,15.1,2.749,2.220,-19.3,31.2,25.1,17.3,9.3e-8
+"Colorado only",none,40,1.2,root_flap,20.1,3.658,3.379,-7.6,38.3,32.6,24.1,7.2e-8
+"Colorado only",none,40,1.2,root_flap,25.1,4.754,5.245,10.3,43.3,38.8,29.6,9.8e-8
+"Delft and Ohio, then Viterna",none,40,1.2,shaft_torque,6,0.596,0.521,-12.6,4.9,5.1,3.2,9.8e-8
+"Delft and Ohio, then Viterna",none,40,1.2,shaft_torque,7,0.801,0.797,-0.4,7.9,7.1,4.3,9.3e-8
+"Delft and Ohio, then Viterna",none,40,1.2,shaft_torque,8,1.091,1.007,-7.7,11.8,9.5,5.5,9.4e-8
+"Delft and Ohio, then Viterna",none,40,1.2,shaft_torque,9,1.303,1.197,-8.2,15.0,11.9,6.7,8.0e-8
+"Delft and Ohio, then Viterna",none,40,1.2,shaft_torque,10,1.34,1.191,-11.2,19.7,14.1,8.2,9.9e-8
+"Delft and Ohio, then Viterna",none,40,1.2,shaft_torque,11,1.305,1.132,-13.2,22.4,16.3,10.0,9.5e-8
+"Delft and Ohio, then Viterna",none,40,1.2,shaft_torque,12.1,1.318,1.028,-22.0,24.8,19.5,11.7,8.1e-8
+"Delft and Ohio, then Viterna",none,40,1.2,shaft_torque,13.1,1.309,0.883,-32.5,27.0,21.4,13.1,8.5e-8
+"Delft and Ohio, then Viterna",none,40,1.2,shaft_torque,14.1,1.259,0.658,-47.8,29.2,23.1,14.6,8.6e-8
+"Delft and Ohio, then Viterna",none,40,1.2,shaft_torque,15.1,1.171,0.440,-62.4,31.2,24.7,16.2,9.5e-8
+"Delft and Ohio, then Viterna",none,40,1.2,shaft_torque,16.1,1.12,0.263,-76.5,33.0,26.4,18.3,9.4e-8
+"Delft and Ohio, then Viterna",none,40,1.2,shaft_torque,17.1,1.109,0.213,-80.8,34.7,28.1,20.1,9.8e-8
+"Delft and Ohio, then Viterna",none,40,1.2,shaft_torque,18.1,1.125,0.225,-80.0,36.2,29.7,21.4,9.7e-8
+"Delft and Ohio, then Viterna",none,40,1.2,shaft_torque,20.1,1.109,0.227,-79.6,39.0,32.7,23.8,9.4e-8
+"Delft and Ohio, then Viterna",none,40,1.2,shaft_torque,25.1,1.481,0.485,-67.2,44.3,39.2,29.4,7.9e-8
+"Delft and Ohio, then Viterna",none,40,1.2,root_flap,7,1.455,1.842,26.6,7.9,7.1,4.3,9.3e-8
+"Delft and Ohio, then Viterna",none,40,1.2,root_flap,10,2.122,2.391,12.7,19.7,14.1,8.2,9.9e-8
+"Delft and Ohio, then Viterna",none,40,1.2,root_flap,13.1,2.496,2.593,3.9,27.0,21.4,13.1,8.5e-8
+"Delft and Ohio, then Viterna",none,40,1.2,root_flap,15.1,2.749,2.650,-3.6,31.2,24.7,16.2,9.5e-8
+"Delft and Ohio, then Viterna",none,40,1.2,root_flap,20.1,3.658,3.512,-4.0,39.0,32.7,23.8,9.4e-8
+"Delft and Ohio, then Viterna",none,40,1.2,root_flap,25.1,4.754,4.529,-4.7,44.3,39.2,29.4,7.9e-8
+"measured, 3 tunnels",Snel,40,1.2,shaft_torque,6,0.596,0.523,-12.2,4.9,5.1,3.2,9.9e-8
+"measured, 3 tunnels",Snel,40,1.2,shaft_torque,7,0.801,0.813,1.5,7.6,7.1,4.3,9.2e-8
+"measured, 3 tunnels",Snel,40,1.2,shaft_torque,8,1.091,1.060,-2.8,10.5,9.4,5.5,7.3e-8
+"measured, 3 tunnels",Snel,40,1.2,shaft_torque,9,1.303,1.299,-0.3,13.2,11.8,6.7,5.3e-8
+"measured, 3 tunnels",Snel,40,1.2,shaft_torque,10,1.34,1.489,11.1,15.7,13.9,8.2,8.5e-8
+"measured, 3 tunnels",Snel,40,1.2,shaft_torque,11,1.305,1.508,15.6,18.4,16.1,9.9,8.3e-8
+"measured, 3 tunnels",Snel,40,1.2,shaft_torque,12.1,1.318,1.501,13.9,20.9,19.0,11.7,8.9e-8
+"measured, 3 tunnels",Snel,40,1.2,shaft_torque,13.1,1.309,1.459,11.5,22.8,21.0,13.1,9.3e-8
+"measured, 3 tunnels",Snel,40,1.2,shaft_torque,14.1,1.259,1.356,7.7,24.6,22.8,14.5,8.0e-8
+"measured, 3 tunnels",Snel,40,1.2,shaft_torque,15.1,1.171,1.282,9.5,26.3,24.4,16.1,2.8e-8
+"measured, 3 tunnels",Snel,40,1.2,shaft_torque,16.1,1.12,1.259,12.4,27.8,26.0,18.1,9.1e-8
+"measured, 3 tunnels",Snel,40,1.2,shaft_torque,17.1,1.109,1.332,20.1,29.3,27.9,20.0,3.3e-8
+"measured, 3 tunnels",Snel,40,1.2,shaft_torque,18.1,1.125,1.471,30.8,30.7,29.4,21.3,9.3e-8
+"measured, 3 tunnels",Snel,40,1.2,shaft_torque,20.1,1.109,1.688,52.2,33.7,32.2,23.7,9.7e-8
+"measured, 3 tunnels",Snel,40,1.2,shaft_torque,25.1,1.481,2.275,53.6,40.1,38.5,29.5,8.6e-8
+"measured, 3 tunnels",Snel,40,1.2,root_flap,7,1.455,1.855,27.5,7.6,7.1,4.3,9.2e-8
+"measured, 3 tunnels",Snel,40,1.2,root_flap,10,2.122,2.567,21.0,15.7,13.9,8.2,8.5e-8
+"measured, 3 tunnels",Snel,40,1.2,root_flap,13.1,2.496,2.911,16.6,22.8,21.0,13.1,9.3e-8
+"measured, 3 tunnels",Snel,40,1.2,root_flap,15.1,2.749,3.048,10.9,26.3,24.4,16.1,2.8e-8
+"measured, 3 tunnels",Snel,40,1.2,root_flap,20.1,3.658,4.141,13.2,33.7,32.2,23.7,9.7e-8
+"measured, 3 tunnels",Snel,40,1.2,root_flap,25.1,4.754,5.734,20.6,40.1,38.5,29.5,8.6e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,shaft_torque,6,0.596,0.523,-12.2,4.9,5.1,3.2,1.0e-7
+"Delft and Ohio, then Viterna",Snel,40,1.2,shaft_torque,7,0.801,0.813,1.5,7.6,7.1,4.3,9.1e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,shaft_torque,8,1.091,1.060,-2.8,10.5,9.4,5.5,7.3e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,shaft_torque,9,1.303,1.299,-0.3,13.2,11.8,6.7,4.2e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,shaft_torque,10,1.34,1.489,11.1,15.7,13.9,8.2,8.5e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,shaft_torque,11,1.305,1.508,15.5,18.4,16.1,9.9,8.3e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,shaft_torque,12.1,1.318,1.500,13.8,20.9,19.0,11.7,8.9e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,shaft_torque,13.1,1.309,1.458,11.4,22.8,21.0,13.1,9.3e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,shaft_torque,14.1,1.259,1.351,7.3,24.6,22.8,14.5,8.1e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,shaft_torque,15.1,1.171,1.266,8.1,26.2,24.4,16.1,7.5e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,shaft_torque,16.1,1.12,1.240,10.7,27.8,26.0,18.1,9.2e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,shaft_torque,17.1,1.109,1.314,18.4,29.2,27.7,20.0,9.9e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,shaft_torque,18.1,1.125,1.446,28.6,30.7,29.3,21.3,9.4e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,shaft_torque,20.1,1.109,1.632,47.1,33.9,32.3,23.7,9.7e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,shaft_torque,25.1,1.481,2.027,36.8,40.8,38.9,29.3,8.9e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,root_flap,7,1.455,1.855,27.5,7.6,7.1,4.3,9.1e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,root_flap,10,2.122,2.567,21.0,15.7,13.9,8.2,8.5e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,root_flap,13.1,2.496,2.910,16.6,22.8,21.0,13.1,9.3e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,root_flap,15.1,2.749,3.086,12.3,26.2,24.4,16.1,7.5e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,root_flap,20.1,3.658,4.093,11.9,33.9,32.3,23.7,9.7e-8
+"Delft and Ohio, then Viterna",Snel,40,1.2,root_flap,25.1,4.754,5.061,6.5,40.8,38.9,29.3,8.9e-8
+"measured, 3 tunnels",none,80,1.2,shaft_torque,6,0.596,0.520,-12.7,4.9,5.1,3.2,9.4e-8
+"measured, 3 tunnels",none,80,1.2,shaft_torque,7,0.801,0.798,-0.4,8.0,7.1,4.4,9.1e-8
+"measured, 3 tunnels",none,80,1.2,shaft_torque,8,1.091,1.006,-7.8,11.8,9.5,5.5,1.3e-8
+"measured, 3 tunnels",none,80,1.2,shaft_torque,9,1.303,1.192,-8.5,15.1,11.9,6.8,9.3e-8
+"measured, 3 tunnels",none,80,1.2,shaft_torque,10,1.34,1.192,-11.0,19.8,14.1,8.3,8.8e-8
+"measured, 3 tunnels",none,80,1.2,shaft_torque,11,1.305,1.130,-13.4,22.5,16.3,10.0,8.3e-8
+"measured, 3 tunnels",none,80,1.2,shaft_torque,12.1,1.318,1.032,-21.7,24.9,19.5,11.8,9.8e-8
+"measured, 3 tunnels",none,80,1.2,shaft_torque,13.1,1.309,0.872,-33.4,27.5,21.4,13.2,9.0e-8
+"measured, 3 tunnels",none,80,1.2,shaft_torque,14.1,1.259,0.651,-48.3,29.5,23.1,14.6,8.2e-8
+"measured, 3 tunnels",none,80,1.2,shaft_torque,15.1,1.171,0.431,-63.2,31.3,24.7,16.2,9.0e-8
+"measured, 3 tunnels",none,80,1.2,shaft_torque,16.1,1.12,0.278,-75.1,32.9,26.5,18.4,9.6e-8
+"measured, 3 tunnels",none,80,1.2,shaft_torque,17.1,1.109,0.235,-78.8,34.3,28.3,20.2,3.6e-8
+"measured, 3 tunnels",none,80,1.2,shaft_torque,18.1,1.125,0.258,-77.1,35.8,29.8,21.5,9.3e-8
+"measured, 3 tunnels",none,80,1.2,shaft_torque,20.1,1.109,0.353,-68.1,38.4,32.6,23.8,8.5e-8
+"measured, 3 tunnels",none,80,1.2,shaft_torque,25.1,1.481,0.836,-43.6,43.4,38.8,29.6,9.5e-8
+"measured, 3 tunnels",none,80,1.2,root_flap,7,1.455,1.841,26.5,8.0,7.1,4.4,9.1e-8
+"measured, 3 tunnels",none,80,1.2,root_flap,10,2.122,2.390,12.7,19.8,14.1,8.3,8.8e-8
+"measured, 3 tunnels",none,80,1.2,root_flap,13.1,2.496,2.575,3.2,27.5,21.4,13.2,9.0e-8
+"measured, 3 tunnels",none,80,1.2,root_flap,15.1,2.749,2.614,-4.9,31.3,24.7,16.2,9.0e-8
+"measured, 3 tunnels",none,80,1.2,root_flap,20.1,3.658,3.619,-1.1,38.4,32.6,23.8,8.5e-8
+"measured, 3 tunnels",none,80,1.2,root_flap,25.1,4.754,5.260,10.6,43.4,38.8,29.6,9.5e-8
+"measured, 3 tunnels",none,40,0.6,shaft_torque,6,0.596,0.524,-12.1,4.9,5.1,3.2,1.0e-7
+"measured, 3 tunnels",none,40,0.6,shaft_torque,7,0.801,0.801,-0.0,7.9,7.1,4.3,9.9e-8
+"measured, 3 tunnels",none,40,0.6,shaft_torque,8,1.091,1.010,-7.4,11.8,9.5,5.5,9.5e-8
+"measured, 3 tunnels",none,40,0.6,shaft_torque,9,1.303,1.201,-7.8,15.0,11.9,6.7,7.9e-8
+"measured, 3 tunnels",none,40,0.6,shaft_torque,10,1.34,1.195,-10.8,19.7,14.1,8.2,9.9e-8
+"measured, 3 tunnels",none,40,0.6,shaft_torque,11,1.305,1.138,-12.8,22.4,16.3,10.0,9.5e-8
+"measured, 3 tunnels",none,40,0.6,shaft_torque,12.1,1.318,1.035,-21.5,24.8,19.5,11.7,8.0e-8
+"measured, 3 tunnels",none,40,0.6,shaft_torque,13.1,1.309,0.883,-32.6,27.4,21.4,13.1,8.5e-8
+"measured, 3 tunnels",none,40,0.6,shaft_torque,14.1,1.259,0.653,-48.1,29.5,23.1,14.6,8.6e-8
+"measured, 3 tunnels",none,40,0.6,shaft_torque,15.1,1.171,0.445,-62.0,31.2,24.7,16.2,9.4e-8
+"measured, 3 tunnels",none,40,0.6,shaft_torque,16.1,1.12,0.284,-74.7,32.8,26.5,18.3,8.7e-8
+"measured, 3 tunnels",none,40,0.6,shaft_torque,17.1,1.109,0.257,-76.8,34.3,28.3,20.1,8.6e-8
+"measured, 3 tunnels",none,40,0.6,shaft_torque,18.1,1.125,0.298,-73.5,35.7,29.8,21.4,9.3e-8
+"measured, 3 tunnels",none,40,0.6,shaft_torque,20.1,1.109,0.361,-67.4,38.3,32.6,23.8,8.3e-8
+"measured, 3 tunnels",none,40,0.6,shaft_torque,25.1,1.481,0.848,-42.8,43.3,38.8,29.6,8.6e-8
+"measured, 3 tunnels",none,40,0.6,root_flap,7,1.455,1.841,26.6,7.9,7.1,4.3,9.9e-8
+"measured, 3 tunnels",none,40,0.6,root_flap,10,2.122,2.390,12.6,19.7,14.1,8.2,9.9e-8
+"measured, 3 tunnels",none,40,0.6,root_flap,13.1,2.496,2.579,3.3,27.4,21.4,13.1,8.5e-8
+"measured, 3 tunnels",none,40,0.6,root_flap,15.1,2.749,2.608,-5.1,31.2,24.7,16.2,9.4e-8
+"measured, 3 tunnels",none,40,0.6,root_flap,20.1,3.658,3.616,-1.2,38.3,32.6,23.8,8.3e-8
+"measured, 3 tunnels",none,40,0.6,root_flap,25.1,4.754,5.259,10.6,43.3,38.8,29.6,8.6e-8

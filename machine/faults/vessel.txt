@@ -1,0 +1,17 @@
+# vessel: from commit 09d999a2, checked 07:50 UTC. 15 overlaps, 1 loose, 0 islands
+overlap     1883.3 cm3, 6.7 mm deep: vessel.helideck_rim  x  vessel.safety_net   at [41002, -1344, 21620]
+overlap      431.6 cm3, 16.1 mm deep: vessel.mast_leg  x  vessel.mast_platform   at [29195, -13213, 24530]
+overlap       84.3 cm3, 2.9 mm deep: vessel.boom_grating  x  vessel.boom_hinge_pin   at [18130, -17488, 16636]
+overlap       51.8 cm3, 5.0 mm deep: vessel.helideck_stair  x  vessel.safety_net   at [33342, -18295, 21654]
+overlap       51.2 cm3, 2.3 mm deep: vessel.forecastle_front_bulkhead  x  vessel.gangway_tower_landing   at [18427, -18962, 7165]
+overlap       43.6 cm3, 2.2 mm deep: vessel.deck_beam  x  vessel.gangway_tower_landing   at [19821, -18766, 7165]
+overlap       39.1 cm3, 3.1 mm deep: vessel.boom_grating  x  vessel.slew_drive   at [18305, -16785, 16611]
+overlap       25.6 cm3, 1.5 mm deep: vessel.deck_girder  x  vessel.gangway_tower_landing   at [20089, -18880, 7165]
+overlap       12.2 cm3, 4.7 mm deep: vessel.slewing_deck_rail_post  x  vessel.slewing_deck_rail_wire   at [17454, -18932, 16498]
+overlap       10.8 cm3, 4.3 mm deep: vessel.house_rail_post  x  vessel.house_rail_wire   at [40574, -9077, 13862]
+overlap        7.6 cm3, 1.0 mm deep: vessel.boom_grating  x  vessel.boom_lacing   at [11151, -10860, 15788]
+overlap        6.1 cm3, 2.0 mm deep: vessel.gangway_tower_landing  x  vessel.gangway_tower_leg   at [20378, -19319, 7165]
+overlap        4.0 cm3, 2.6 mm deep: vessel.slewing_deck_rail_post  x  vessel.slewing_deck_rail_top   at [17454, -18932, 16838]
+overlap        3.6 cm3, 2.4 mm deep: vessel.house_rail_post  x  vessel.house_rail_top   at [41191, -13468, 14202]
+overlap        3.2 cm3, 1.4 mm deep: vessel.gangway_tower_landing  x  vessel.tower_cable_tray   at [17670, -19699, 12565]
+loose    davit_winch

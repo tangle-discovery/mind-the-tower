@@ -1,0 +1,31 @@
+source,wind_m_s,off_the_bow_deg,tip_swing_edgewise_m,largest_twist_deg,largest_root_bending_MNm,largest_foot_moment_MNm,ends,at_s
+"OpenFAST, no twist, dynamic stall off",50,0,0.11,,10.7,30,settles,80
+"OpenFAST, no twist, dynamic stall off",50,20,6.10,,108.7,503,grows or sustained,80
+"OpenFAST, no twist, dynamic stall off",50,30,23.56,,273.9,689,grows or sustained,80
+"OpenFAST, no twist, dynamic stall off",50,40,28.26,,287.4,988,grows or sustained,80
+"OpenFAST, no twist, dynamic stall on",50,0,0.13,,10.6,30,settles,80
+"OpenFAST, no twist, dynamic stall on",50,20,2.30,,94.4,577,grows or sustained,80
+"OpenFAST, no twist, dynamic stall on",50,30,7.53,,85.7,954,grows or sustained,80
+"OpenFAST, no twist, dynamic stall on",50,90,0.14,,55.0,316,settles,80
+"ours",50,0,0.02,2.3,8.8,45,whole,80
+"ours",50,20,0.00,0.9,50.9,234,whole,80
+"ours",50,30,14.59,33.0,129.2,407,whole,80
+"ours",50,40,0.57,3.0,38.4,182,whole,80
+"ours",50,90,0.00,5.0,30.8,128,whole,80
+"ours",35,0,0.00,1.6,6.5,60,whole,80
+"ours",35,20,0.00,0.6,26.2,136,whole,80
+"ours",35,30,11.65,16.4,119.3,322,whole,80
+"ours",35,40,0.02,1.6,21.0,111,whole,80
+"ours",35,90,0.00,2.7,23.1,91,whole,80
+"ours, twist locked",50,20,0.01,0.0,50.5,233,whole,80
+"ours, twist locked, no dynamic stall",50,20,9.03,0.1,112.5,300,whole,80
+"ours, 24 blade shapes",50,20,0.00,0.9,51.0,234,whole,80
+"ours, half the time step",50,20,0.00,0.9,51.0,234,whole,80
+"ours, twist locked",50,30,14.54,0.2,162.7,339,blade,34
+"ours, twist locked, no dynamic stall",50,30,15.20,0.2,148.7,266,blade,19
+"ours, 24 blade shapes",50,30,14.50,33.7,128.8,407,whole,80
+"ours, half the time step",50,30,14.71,34.7,130.7,412,whole,80
+"ours, twist locked",50,40,0.38,0.0,38.2,180,whole,80
+"ours, twist locked, no dynamic stall",50,40,0.36,0.0,38.2,179,whole,80
+"ours, 24 blade shapes",50,40,0.57,3.1,38.4,182,whole,80
+"ours, half the time step",50,40,0.64,3.0,38.6,183,whole,80

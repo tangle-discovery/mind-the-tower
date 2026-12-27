@@ -1,0 +1,225 @@
+{
+ "id": "gedser-gravity-wires",
+ "verdict": "agrees",
+ "number": 80.678,
+ "unit": "% of the gravity moment gone from the root",
+ "says": "Ties of steel rope 40 m out, 56 mm thick, would take 81 percent of the weight's bending off our blade roots, for 67 kW of drag; at 60 m it is 70 percent. The blades do carry each other. The catch today is that our whole blade turns to steer the power, and a tie has to let it.",
+ "why_this_test": "Blade as an edgewise beam under its own weight, three ties, each sized for 200 MPa of swing; drag on the rope from its own speed and the wind.",
+ "inputs": {
+  "gravity_moment_MNm": 18.53,
+  "drag_coefficient": 1.2,
+  "wind_through_rotor_m_s": 7,
+  "stress_swing_MPa": 200
+ },
+ "assumed": [
+  "ties tight enough never to go slack",
+  "swivels on the blade: Gedser turned only its tips",
+  "no singing or galloping of a rope this long"
+ ],
+ "would_change_it": "A tie that shakes itself in the wind; we have not looked.",
+ "numbers": {
+  "ties": [
+   {
+    "tie_at_m": 30,
+    "rope": "steel rope",
+    "root_moment_left": 0.22622,
+    "worst_left_anywhere_inboard": 0.37084,
+    "blade_pull_swing_kN": 955.89,
+    "tie_swing_kN": 637.26,
+    "diameter_mm": 63.694,
+    "mass_t": 4.415,
+    "power_lost_kW": 27.637,
+    "share_of_rated": 0.0018424
+   },
+   {
+    "tie_at_m": 30,
+    "rope": "carbon rod",
+    "root_moment_left": 0.36271,
+    "worst_left_anywhere_inboard": 0.37106,
+    "blade_pull_swing_kN": 787.27,
+    "tie_swing_kN": 524.85,
+    "diameter_mm": 57.804,
+    "mass_t": 0.74114,
+    "power_lost_kW": 25.081,
+    "share_of_rated": 0.0016721
+   },
+   {
+    "tie_at_m": 40,
+    "rope": "steel rope",
+    "root_moment_left": 0.19322,
+    "worst_left_anywhere_inboard": 0.25541,
+    "blade_pull_swing_kN": 747.5,
+    "tie_swing_kN": 498.33,
+    "diameter_mm": 56.325,
+    "mass_t": 4.4688,
+    "power_lost_kW": 66.521,
+    "share_of_rated": 0.0044347
+   },
+   {
+    "tie_at_m": 40,
+    "rope": "carbon rod",
+    "root_moment_left": 0.27578,
+    "worst_left_anywhere_inboard": 0.27578,
+    "blade_pull_swing_kN": 671.0,
+    "tie_swing_kN": 447.33,
+    "diameter_mm": 53.365,
+    "mass_t": 0.81764,
+    "power_lost_kW": 63.026,
+    "share_of_rated": 0.0042017
+   },
+   {
+    "tie_at_m": 50,
+    "rope": "steel rope",
+    "root_moment_left": 0.23673,
+    "worst_left_anywhere_inboard": 0.23673,
+    "blade_pull_swing_kN": 565.74,
+    "tie_swing_kN": 377.16,
+    "diameter_mm": 49.001,
+    "mass_t": 4.1515,
+    "power_lost_kW": 129.24,
+    "share_of_rated": 0.0086159
+   },
+   {
+    "tie_at_m": 50,
+    "rope": "carbon rod",
+    "root_moment_left": 0.29187,
+    "worst_left_anywhere_inboard": 0.29187,
+    "blade_pull_swing_kN": 524.88,
+    "tie_swing_kN": 349.92,
+    "diameter_mm": 47.198,
+    "mass_t": 0.78504,
+    "power_lost_kW": 124.48,
+    "share_of_rated": 0.0082989
+   },
+   {
+    "tie_at_m": 60,
+    "rope": "steel rope",
+    "root_moment_left": 0.30457,
+    "worst_left_anywhere_inboard": 0.30457,
+    "blade_pull_swing_kN": 429.55,
+    "tie_swing_kN": 286.37,
+    "diameter_mm": 42.698,
+    "mass_t": 3.7362,
+    "power_lost_kW": 220.16,
+    "share_of_rated": 0.014677
+   },
+   {
+    "tie_at_m": 60,
+    "rope": "carbon rod",
+    "root_moment_left": 0.34391,
+    "worst_left_anywhere_inboard": 0.34391,
+    "blade_pull_swing_kN": 405.25,
+    "tie_swing_kN": 270.17,
+    "diameter_mm": 41.472,
+    "mass_t": 0.71842,
+    "power_lost_kW": 213.84,
+    "share_of_rated": 0.014256
+   },
+   {
+    "tie_at_m": 70,
+    "rope": "steel rope",
+    "root_moment_left": 0.37843,
+    "worst_left_anywhere_inboard": 0.37843,
+    "blade_pull_swing_kN": 329.08,
+    "tie_swing_kN": 219.39,
+    "diameter_mm": 37.372,
+    "mass_t": 3.3097,
+    "power_lost_kW": 342.42,
+    "share_of_rated": 0.022828
+   },
+   {
+    "tie_at_m": 70,
+    "rope": "carbon rod",
+    "root_moment_left": 0.40781,
+    "worst_left_anywhere_inboard": 0.40781,
+    "blade_pull_swing_kN": 313.53,
+    "tie_swing_kN": 209.02,
+    "diameter_mm": 36.478,
+    "mass_t": 0.64271,
+    "power_lost_kW": 334.23,
+    "share_of_rated": 0.022282
+   },
+   {
+    "tie_at_m": 80,
+    "rope": "steel rope",
+    "root_moment_left": 0.452,
+    "worst_left_anywhere_inboard": 0.452,
+    "blade_pull_swing_kN": 253.87,
+    "tie_swing_kN": 169.24,
+    "diameter_mm": 32.824,
+    "mass_t": 2.8984,
+    "power_lost_kW": 497.39,
+    "share_of_rated": 0.033159
+   },
+   {
+    "tie_at_m": 80,
+    "rope": "carbon rod",
+    "root_moment_left": 0.47448,
+    "worst_left_anywhere_inboard": 0.47448,
+    "blade_pull_swing_kN": 243.45,
+    "tie_swing_kN": 162.3,
+    "diameter_mm": 32.144,
+    "mass_t": 0.56652,
+    "power_lost_kW": 487.08,
+    "share_of_rated": 0.032472
+   },
+   {
+    "tie_at_m": 90,
+    "rope": "steel rope",
+    "root_moment_left": 0.53298,
+    "worst_left_anywhere_inboard": 0.53298,
+    "blade_pull_swing_kN": 192.31,
+    "tie_swing_kN": 128.21,
+    "diameter_mm": 28.569,
+    "mass_t": 2.4571,
+    "power_lost_kW": 677.02,
+    "share_of_rated": 0.045135
+   },
+   {
+    "tie_at_m": 90,
+    "rope": "carbon rod",
+    "root_moment_left": 0.54998,
+    "worst_left_anywhere_inboard": 0.54998,
+    "blade_pull_swing_kN": 185.31,
+    "tie_swing_kN": 123.54,
+    "diameter_mm": 28.044,
+    "mass_t": 0.48258,
+    "power_lost_kW": 664.58,
+    "share_of_rated": 0.044305
+   },
+   {
+    "tie_at_m": 100,
+    "rope": "steel rope",
+    "root_moment_left": 0.62805,
+    "worst_left_anywhere_inboard": 0.62805,
+    "blade_pull_swing_kN": 137.85,
+    "tie_swing_kN": 91.899,
+    "diameter_mm": 24.188,
+    "mass_t": 1.9487,
+    "power_lost_kW": 857.15,
+    "share_of_rated": 0.057143
+   },
+   {
+    "tie_at_m": 100,
+    "rope": "carbon rod",
+    "root_moment_left": 0.64026,
+    "worst_left_anywhere_inboard": 0.64026,
+    "blade_pull_swing_kN": 133.32,
+    "tie_swing_kN": 88.882,
+    "diameter_mm": 23.787,
+    "mass_t": 0.38414,
+    "power_lost_kW": 842.96,
+    "share_of_rated": 0.056197
+   }
+  ]
+ },
+ "file": "analysis/frontier/hand.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "9d109ef6a165"
+}

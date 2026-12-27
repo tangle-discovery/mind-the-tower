@@ -1,0 +1,122 @@
+{
+ "id": "hum-at-six-times",
+ "verdict": "agrees",
+ "number": 74.992,
+ "unit": "Hz",
+ "says": "Our field solution has the hum: at rated load the pull all round the ring beats at 75.0 Hz with 412 Pa and at twice that with 152. Current that makes no torque takes 16 dB off it, at 75 percent of rated current on the field weakening side.",
+ "inputs": {
+  "generator": "analysis/nacelle/generator/fe.py, 240 step mesh, saturated iron, eight positions over 60 electrical degrees",
+  "idle_current": "-75 to 50 percent of rated, torque current held"
+ },
+ "assumed": [
+  "ring of yoke, teeth and copper, alone or with 30 percent of the stator frame moving with it",
+  "loss factor 0.04"
+ ],
+ "would_change_it": "a hammer test on the finished stator ring",
+ "numbers": {
+  "pull_and_torque_by_idle_current_share": {
+   "-0.75": {
+    "mean_kPa": 148.69,
+    "six": 63.163,
+    "twelve": 181.93,
+    "phase": -0.59105,
+    "torque_MNm": 20.409,
+    "torque_six_kNm": 18.676,
+    "torque_twelve_kNm": 85.424
+   },
+   "-0.5": {
+    "mean_kPa": 164.59,
+    "six": 102.41,
+    "twelve": 207.63,
+    "phase": -0.52152,
+    "torque_MNm": 20.418,
+    "torque_six_kNm": 23.155,
+    "torque_twelve_kNm": 76.335
+   },
+   "-0.25": {
+    "mean_kPa": 180.01,
+    "six": 190.63,
+    "twelve": 216.57,
+    "phase": 1.5171,
+    "torque_MNm": 20.293,
+    "torque_six_kNm": 55.843,
+    "torque_twelve_kNm": 67.566
+   },
+   "0": {
+    "mean_kPa": 194.3,
+    "six": 412.2,
+    "twelve": 151.7,
+    "phase": 2.7138,
+    "torque_MNm": 19.949,
+    "torque_six_kNm": 89.373,
+    "torque_twelve_kNm": 52.343
+   },
+   "0.25": {
+    "mean_kPa": 207.13,
+    "six": 521.19,
+    "twelve": 174.15,
+    "phase": -2.772,
+    "torque_MNm": 19.419,
+    "torque_six_kNm": 135.78,
+    "torque_twelve_kNm": 42.505
+   },
+   "0.5": {
+    "mean_kPa": 218.37,
+    "six": 499.66,
+    "twelve": 189.04,
+    "phase": -2.249,
+    "torque_MNm": 18.759,
+    "torque_six_kNm": 190.5,
+    "torque_twelve_kNm": 41.43
+   }
+  },
+  "no_load": {
+   "mean_kPa": 195.98,
+   "six": 3.1126,
+   "twelve": 124.9,
+   "phase": -2.1619,
+   "torque_MNm": 0.00015246,
+   "torque_six_kNm": 0.40968,
+   "torque_twelve_kNm": 74.542
+  },
+  "change_dB": {
+   "-0.75": -16.293,
+   "-0.5": -12.095,
+   "-0.25": -6.6981,
+   "0": 0.0,
+   "0.25": 2.0377,
+   "0.5": 1.6713
+  },
+  "breathing_note_Hz": [
+   85.395,
+   109.27
+  ],
+  "ring_speed_um_s": {
+   "6": [
+    2417.2,
+    646.46
+   ],
+   "12": [
+    198.18,
+    285.18
+   ]
+  },
+  "sixth_over_twelfth_dB": [
+   21.725,
+   7.1086
+  ],
+  "same_for_the_ear_dB": [
+   12.312,
+   -2.3042
+  ]
+ },
+ "file": "analysis/frontier/hum.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15.0,
+  "tip_speed_m_s": 95.0,
+  "hub_height_m": 150.0,
+  "water_depth_m": 30.0
+ },
+ "script_sha": "31e233072e7f"
+}

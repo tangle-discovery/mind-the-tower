@@ -1,0 +1,11 @@
+{
+ "tower_t": 1361.5615720950186,
+ "tower_reference_t": 853.463,
+ "tower_shell_t": 1198.1961925121434,
+ "tp_total_t": 297.6280998559901,
+ "tp_extras_t": 157.39901030600453,
+ "tp_reference_t": 100,
+ "pile_to_flange_t": 1652.9565132427804,
+ "pile_and_tp_t": 1950.5846130987704,
+ "pile_and_tp_reference_t": 1309.95
+}

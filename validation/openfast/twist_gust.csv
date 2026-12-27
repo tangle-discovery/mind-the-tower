@@ -1,0 +1,5 @@
+run,gust,blade,smallest_gap_m,seconds_after_gust_start,smallest_gap_in_8_s_before_gust_m,pitch_then_deg,rotor_speed_then_rpm,hub_wind_then_m_s,largest_aero_thrust_MN,largest_root_flap_moment_blade1_or_all_MNm,blade1_tip_twist_then_deg,seconds_run_after_gust_start,ran_to_the_end
+ed_eog,operating gust,cannot twist (ElastoDyn),13.42,5.9,16.73,0,7.803,13.03,3.006,78.78,0,16,yes
+bd_eog,operating gust,can twist (BeamDyn),16.4,6.75,18.4,0,7.876,11.19,2.657,67.01,-5.702,16,yes
+ed_ecd,coherent gust turning 67 deg,cannot twist (ElastoDyn),13.89,5.55,16.73,4.355,9.044,14.99,3.284,92.88,0,16,yes
+bd_ecd,coherent gust turning 67 deg,can twist (BeamDyn),14.83,4,18.4,0.3961,7.99,14.55,2.959,77.55,-7.167,10.9,"no, BeamDyn stopped converging"

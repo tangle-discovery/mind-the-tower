@@ -1,0 +1,78 @@
+{
+ "about": "written by paths.py from machine/layout.py, metres; do not edit",
+ "scale": 1.0,
+ "root": {
+  "n": 156,
+  "bcd": 5.1
+ },
+ "yaw": {
+  "balls": 276,
+  "circle": 5.912,
+  "drives": 10,
+  "calipers": 24
+ },
+ "gen": {
+  "poles": 200,
+  "slots": 240,
+  "gap_mm": 10.16
+ },
+ "flange": {
+  "F0_pile_tp": {
+   "z": 5.0,
+   "n": 156,
+   "d": 80,
+   "bcd": 9.607
+  },
+  "F1_tower_base": {
+   "z": 15.0,
+   "n": 176,
+   "d": 72,
+   "bcd": 9.651
+  },
+  "F2": {
+   "z": 41.0,
+   "n": 196,
+   "d": 64,
+   "bcd": 9.617
+  },
+  "F3": {
+   "z": 67.0,
+   "n": 172,
+   "d": 64,
+   "bcd": 8.537
+  },
+  "F4": {
+   "z": 106.0,
+   "n": 148,
+   "d": 64,
+   "bcd": 7.369
+  },
+  "F5_top": {
+   "z": 144.386,
+   "n": 112,
+   "d": 72,
+   "bcd": 6.197
+  }
+ },
+ "tower_cable_m": 135,
+ "hub": {
+  "shaft_n": 84
+ },
+ "bearing": {
+  "rollers": 61,
+  "torque_Nm": [
+   39960.0,
+   36940.0
+  ],
+  "load_N": [
+   12790130,
+   11764362
+  ],
+  "lean": 1.1359,
+  "heat_W": 60387,
+  "oil_l_min": 211
+ },
+ "embed_m": 45.0,
+ "water_m": 30.0,
+ "blade_t": 75
+}

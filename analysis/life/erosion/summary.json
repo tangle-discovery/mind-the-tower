@@ -1,0 +1,63 @@
+{
+ "gelcoat": {
+  "tip_years": 0.33,
+  "low": 0.2,
+  "high": 0.51,
+  "kind": "computed"
+ },
+ "topcoat": {
+  "tip_years": 3.14,
+  "low": 1.83,
+  "high": 3.14,
+  "kind": "published"
+ },
+ "oldtopcoat": {
+  "tip_years": 0.64,
+  "low": 0.29,
+  "high": 1.82,
+  "kind": "published"
+ },
+ "tape": {
+  "tip_years": 11.11,
+  "low": 2.92,
+  "high": 25.1,
+  "kind": "computed"
+ },
+ "effective_speed_exponent_of_life": 9,
+ "best_at_1_percent_AEP": {
+  "above": 0.75,
+  "tipSpeed": 73.3,
+  "times_longer": 5.94,
+  "percent": 0.99
+ },
+ "chosen": {
+  "above": 2,
+  "tipSpeed": 70,
+  "tip_years": 7.2,
+  "MWh_a_year": 322,
+  "percent_AEP": 0.47,
+  "hours": 88
+ },
+ "anholt": {
+  "observed_years_to_repair_campaign": 4.6,
+  "gelcoat": 1.9,
+  "topcoat": 24.8,
+  "oldtopcoat": 3.7,
+  "tape": 64.3
+ },
+ "bech_2022_sites": {
+  "published_years": {
+   "Skagen": 2.8,
+   "Aalborg": 5
+  },
+  "ours_windy_A_9_8": 3.14,
+  "ours_calm_A_8_2": 3.95,
+  "ratio_drop_size_law_over_2_38mm": 1.72,
+  "published_ratio": 2.35
+ },
+ "second_method": {
+  "live_function": 3.14,
+  "joint_table_python": 2.816,
+  "gap_percent": 11
+ }
+}

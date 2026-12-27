@@ -1,0 +1,161 @@
+{
+ "note": "computed: solids of cad/nacelle/drive.py, written by weigh.py; station of the centre of mass along the shaft from the tower axis, upwind negative",
+ "scale": 1,
+ "parts": {
+  "main_shaft": {
+   "qty": 1,
+   "mass_kg": 40660.67,
+   "station_mm": -6984.0
+  },
+  "nose": {
+   "qty": 1,
+   "mass_kg": 42029.67,
+   "station_mm": -6237.0
+  },
+  "mb1_cup": {
+   "qty": 1,
+   "mass_kg": 7687.28,
+   "station_mm": -7585.0
+  },
+  "mb1_cone": {
+   "qty": 1,
+   "mass_kg": 7639.17,
+   "station_mm": -7815.0
+  },
+  "mb1_cage": {
+   "qty": 61,
+   "mass_kg": 1.29,
+   "station_mm": -7685.0
+  },
+  "mb1_roller": {
+   "qty": 61,
+   "mass_kg": 78.4,
+   "station_mm": -7685.0
+  },
+  "mb2_cup": {
+   "qty": 1,
+   "mass_kg": 7687.28,
+   "station_mm": -5820.0
+  },
+  "mb2_cone": {
+   "qty": 1,
+   "mass_kg": 7639.17,
+   "station_mm": -5590.0
+  },
+  "mb2_cage": {
+   "qty": 61,
+   "mass_kg": 1.29,
+   "station_mm": -5720.0
+  },
+  "mb2_roller": {
+   "qty": 61,
+   "mass_kg": 78.4,
+   "station_mm": -5720.0
+  },
+  "cone_spacer": {
+   "qty": 1,
+   "mass_kg": 4442.49,
+   "station_mm": -6702.0
+  },
+  "clamp_ring": {
+   "qty": 1,
+   "mass_kg": 2384.59,
+   "station_mm": -8037.0
+  },
+  "clamp_studs": {
+   "qty": 72,
+   "mass_kg": 4.09,
+   "station_mm": null
+  },
+  "front_retainer": {
+   "qty": 1,
+   "mass_kg": 1013.46,
+   "station_mm": -7933.0
+  },
+  "front_cover": {
+   "qty": 1,
+   "mass_kg": 779.95,
+   "station_mm": -8092.0
+  },
+  "inspection_plug": {
+   "qty": 6,
+   "mass_kg": 2.29,
+   "station_mm": 6.0
+  },
+  "front_cover_screws": {
+   "qty": 60,
+   "mass_kg": 0.07,
+   "station_mm": null
+  },
+  "front_seal_1": {
+   "qty": 1,
+   "mass_kg": 5.84,
+   "station_mm": -8093.0
+  },
+  "front_seal_2": {
+   "qty": 1,
+   "mass_kg": 5.84,
+   "station_mm": -8071.0
+  },
+  "rear_seal_1": {
+   "qty": 1,
+   "mass_kg": 5.9,
+   "station_mm": -5376.0
+  },
+  "rear_seal_2": {
+   "qty": 1,
+   "mass_kg": 5.9,
+   "station_mm": -5354.0
+  },
+  "rear_retainer": {
+   "qty": 1,
+   "mass_kg": 1981.54,
+   "station_mm": -5438.0
+  },
+  "rear_retainer_screws": {
+   "qty": 60,
+   "mass_kg": 0.85,
+   "station_mm": null
+  },
+  "oil_feed": {
+   "qty": 1,
+   "mass_kg": 95,
+   "station_mm": null
+  },
+  "oil_jets": {
+   "qty": 1,
+   "mass_kg": 3.5,
+   "station_mm": null
+  },
+  "oil_scavenge": {
+   "qty": 1,
+   "mass_kg": 60,
+   "station_mm": null
+  },
+  "oil_pool": {
+   "qty": 1,
+   "mass_kg": 467.28,
+   "station_mm": null
+  },
+  "oil_pool_front": {
+   "qty": 1,
+   "mass_kg": 9.95,
+   "station_mm": null
+  },
+  "bearing_sensors": {
+   "qty": 1,
+   "mass_kg": 2.0,
+   "station_mm": null
+  },
+  "slipring_pipe": {
+   "qty": 1,
+   "mass_kg": 380,
+   "station_mm": null
+  },
+  "slipring": {
+   "qty": 1,
+   "mass_kg": 140,
+   "station_mm": -4668.0
+  }
+ }
+}

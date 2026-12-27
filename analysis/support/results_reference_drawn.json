@@ -1,0 +1,1045 @@
+{
+ "buckling": {
+  "loads": {
+   "base_MNm": 461.6,
+   "governs": "OpenFAST gust",
+   "note": "characteristic, load factor 1.35 taken off again",
+   "top_MNm": 155.15216033397468,
+   "torsion_MNm": 66.09
+  },
+  "pile_D_over_t": 180.18018018018017,
+  "pile_class_B": {
+   "D_t": 179.18018018018017,
+   "M_MNm": 815.6603622930265,
+   "bending_only": 1.138690112072043,
+   "can": "MP-09",
+   "chi": 0.7911938324613423,
+   "t_mm": 55.5,
+   "twist_only": 0.09426636565387725,
+   "utilisation": 1.1489187349096994,
+   "z": -45.0
+  },
+  "pile_class_B_no_twist": {
+   "D_t": 179.18018018018017,
+   "M_MNm": 815.6603622930265,
+   "bending_only": 1.138690112072043,
+   "can": "MP-09",
+   "chi": 0.7911938324613423,
+   "t_mm": 55.5,
+   "twist_only": 0.0,
+   "utilisation": 1.1386901120720498,
+   "z": -45.0
+  },
+  "pile_class_B_top25": {
+   "D_t": 179.18018018018017,
+   "M_MNm": 815.6603622930265,
+   "bending_only": 1.138690112072043,
+   "can": "MP-09",
+   "chi": 0.7911938324613423,
+   "t_mm": 55.5,
+   "twist_only": 0.0,
+   "utilisation": 1.1386901120720498,
+   "z": -45.0
+  },
+  "pile_class_B_top4": {
+   "D_t": 179.18018018018017,
+   "M_MNm": 815.6603622930265,
+   "bending_only": 1.138690112072043,
+   "can": "MP-09",
+   "chi": 0.7911938324613423,
+   "t_mm": 55.5,
+   "twist_only": 0.0,
+   "utilisation": 1.1386901120720498,
+   "z": -45.0
+  },
+  "pile_class_C": {
+   "D_t": 179.18018018018017,
+   "M_MNm": 815.6603622930265,
+   "bending_only": 1.193415386538386,
+   "can": "MP-09",
+   "chi": 0.7549128358143027,
+   "t_mm": 55.5,
+   "twist_only": 0.10851558201291829,
+   "utilisation": 1.2079999253456246,
+   "z": -45.0
+  },
+  "tower_class_B": {
+   "D_t": 318.23809523809524,
+   "M_MNm": 215.27833208178137,
+   "bending_only": 2.314026948820474,
+   "can": "T4-05",
+   "chi": 0.5854136983038127,
+   "t_mm": 21.0,
+   "twist_only": 1.2463918682644892,
+   "utilisation": 2.9246325479852997,
+   "z": 119.0
+  },
+  "tower_class_B_no_twist": {
+   "D_t": 318.23809523809524,
+   "M_MNm": 215.27833208178137,
+   "bending_only": 2.314026948820474,
+   "can": "T4-05",
+   "chi": 0.5854136983038127,
+   "t_mm": 21.0,
+   "twist_only": 0.0,
+   "utilisation": 2.314026948820481,
+   "z": 119.0
+  },
+  "tower_class_B_top25": {
+   "D_t": 318.23809523809524,
+   "M_MNm": 164.81837293061074,
+   "bending_only": 1.8153850643062979,
+   "can": "T4-05",
+   "chi": 0.5854136983038127,
+   "t_mm": 21.0,
+   "twist_only": 0.0,
+   "utilisation": 1.8153850643063065,
+   "z": 119.0
+  },
+  "tower_class_B_top4": {
+   "D_t": 285.11363247863244,
+   "M_MNm": 134.12600538955783,
+   "bending_only": 1.1236388318961614,
+   "can": "T4-01",
+   "chi": 0.663896136465743,
+   "t_mm": 24.0,
+   "twist_only": 0.0,
+   "utilisation": 1.1236388318961685,
+   "z": 106.21777777777778
+  },
+  "tower_class_C": {
+   "D_t": 318.23809523809524,
+   "M_MNm": 215.27833208178137,
+   "bending_only": 2.762591508015991,
+   "can": "T4-05",
+   "chi": 0.4903595302283973,
+   "t_mm": 21.0,
+   "twist_only": 1.6203094287438362,
+   "utilisation": 3.6459667028996643,
+   "z": 119.0
+  },
+  "tp_class_B": {
+   "D_t": 242.90243902439022,
+   "M_MNm": 480.8222222222222,
+   "bending_only": 1.0172195465397358,
+   "can": "TP-03",
+   "chi": 0.7214769661431057,
+   "t_mm": 41.0,
+   "twist_only": 0.1135156738146805,
+   "utilisation": 1.0316970613601262,
+   "z": 10.0
+  },
+  "tp_class_B_no_twist": {
+   "D_t": 242.90243902439022,
+   "M_MNm": 480.8222222222222,
+   "bending_only": 1.0172195465397358,
+   "can": "TP-03",
+   "chi": 0.7214769661431057,
+   "t_mm": 41.0,
+   "twist_only": 0.0,
+   "utilisation": 1.0172195465397396,
+   "z": 10.0
+  },
+  "tp_class_B_top25": {
+   "D_t": 242.90243902439022,
+   "M_MNm": 480.8222222222222,
+   "bending_only": 1.0172195465397358,
+   "can": "TP-03",
+   "chi": 0.7214769661431057,
+   "t_mm": 41.0,
+   "twist_only": 0.0,
+   "utilisation": 1.0172195465397396,
+   "z": 10.0
+  },
+  "tp_class_B_top4": {
+   "D_t": 242.90243902439022,
+   "M_MNm": 480.8222222222222,
+   "bending_only": 1.0172195465397358,
+   "can": "TP-03",
+   "chi": 0.7214769661431057,
+   "t_mm": 41.0,
+   "twist_only": 0.0,
+   "utilisation": 1.0172195465397396,
+   "z": 10.0
+  },
+  "tp_class_C": {
+   "D_t": 242.90243902439022,
+   "M_MNm": 480.8222222222222,
+   "bending_only": 1.1032463123487966,
+   "can": "TP-03",
+   "chi": 0.6652190577247342,
+   "t_mm": 41.0,
+   "twist_only": 0.12524090261459409,
+   "utilisation": 1.121977141446591,
+   "z": 10.0
+  },
+  "wall_API_driving_mm": 106.35,
+  "wall_for_D_over_t_120_mm": 83.33333333333333
+ },
+ "case": {
+  "stamp": "7d193a135fd6",
+  "support_design": "reference",
+  "tower_top_mass": "drawn"
+ },
+ "fatigue": {
+  "at_the_mud_line": {
+   "own_MNm": 273.53959178607056,
+   "report_22MW_straight_MNm": 235.18440317230016,
+   "scaled_MNm": 257.28619731094506,
+   "wave_part_MNm": 156.2,
+   "z_m": -25.0
+  },
+  "at_the_tower_base": {
+   "own_MNm": 167.9245500143364,
+   "report_22MW_straight_MNm": 140.46765615338222,
+   "scaled_MNm": 152.5541743572056,
+   "wave_part_MNm": 89.1
+  },
+  "pile": {
+   "ground": 0,
+   "line": "D",
+   "lives_own": 5.998,
+   "lives_scaled": 4.461,
+   "lives_wind_from_all_sides_alike": 2.124,
+   "lives_with_factor_3_and_driving": 18.093,
+   "offset_factor": 1.072,
+   "part": "pile",
+   "range_own_MNm": 261.7,
+   "range_scaled_MNm": 245.6,
+   "wall_beside_mm": 55.5,
+   "wall_mm": 53.5,
+   "weld": "MP-15",
+   "welds": 26,
+   "welds_over": 18,
+   "welds_over_without_any_factor": 17,
+   "z_m": -25.0
+  },
+  "tower": {
+   "line": "EN 1993-1-9 category 90, partial factor 1.15",
+   "lives": 11.79439627165116,
+   "wall_mm": 21.0,
+   "weld": "T4-05",
+   "welds": 44,
+   "welds_over": 44,
+   "z_m": 119.0
+  },
+  "transition_piece": {
+   "ground": 0,
+   "line": "D",
+   "lives_own": 3.856,
+   "lives_scaled": 2.453,
+   "lives_wind_from_all_sides_alike": 1.365,
+   "lives_with_factor_3_and_driving": 11.568,
+   "offset_factor": 1.121,
+   "part": "transition piece",
+   "range_own_MNm": 179.6,
+   "range_scaled_MNm": 164.2,
+   "wall_beside_mm": 42.5,
+   "wall_mm": 41.0,
+   "weld": "TP-03",
+   "welds": 5,
+   "welds_over": 5,
+   "welds_over_without_any_factor": 5,
+   "z_m": 10.0
+  },
+  "which_way_it_pushes": [
+   {
+    "assumption": "wind and waves always from one side",
+    "damage_times": 0.3541234716922654,
+    "meaning": "share of the damage left if they came from every side equally, the kindest wind rose there is",
+    "side": "harsh"
+   },
+   {
+    "assumption": "life factor 3, because nobody can look at the weld",
+    "damage_times": 0.3333333333333333,
+    "meaning": "without it",
+    "side": "harsh"
+   },
+   {
+    "assumption": "hammer damage 0.10",
+    "damage_times": null,
+    "meaning": "adds 0.10 of a life, 0.40 at the flange that is hit",
+    "side": "harsh"
+   },
+   {
+    "assumption": "our load for 3 to 7 m/s is the load at 8 m/s",
+    "damage_times": 0.7769146838264726,
+    "meaning": "if ranges below 8 m/s were 0.6 as big",
+    "side": "harsh"
+   },
+   {
+    "assumption": "five minutes of one random sea and wind per wind speed",
+    "damage_times": null,
+    "meaning": "the standard asks for six times ten minutes",
+    "side": "either way"
+   },
+   {
+    "assumption": "soil damping left out of the runs",
+    "damage_times": null,
+    "meaning": "the turning rotor damps this direction far more than the soil does",
+    "side": "harsh, small"
+   },
+   {
+    "assumption": "starts, stops and idling left out",
+    "damage_times": null,
+    "meaning": "nobody ran them",
+    "side": "kind"
+   },
+   {
+    "assumption": "zinc or aluminium keeps the steel from rusting for 25 years",
+    "damage_times": null,
+    "meaning": "bare steel in sea water has no kind part of the curve",
+    "side": "kind"
+   },
+   {
+    "assumption": "clean plates, offset at the ring welds as drawn",
+    "damage_times": null,
+    "meaning": "3 mm on the drawing",
+    "side": "kind"
+   }
+  ]
+ },
+ "flange": {
+  "DEL_tower_base_MNm": 167.9245500143364,
+  "F1_tower_base_solver_mesh4": {
+   "damage": {
+    "120": {
+     "0": 0.00013398862441965797,
+     "0.25": 0.00022849967685273722,
+     "0.5": 0.0003867125719680015,
+     "0.75": 0.0006506144247383257,
+     "1": 0.0010906204366663565,
+     "1.5": 0.003043189449431673,
+     "2": 0.008434336151531894,
+     "3": 0.06781123027166022
+    },
+    "30": {
+     "0": 0.00013398862441965797,
+     "0.25": 0.0005928052382711413,
+     "0.5": 0.0025326724241774533,
+     "0.75": 0.01066408304384868,
+     "1": 0.04543271844280074,
+     "1.5": 0.8638861337295873,
+     "2": 6.69420206857267,
+     "3": 64.66001135093414
+    },
+    "60": {
+     "0": 0.00013398862441965797,
+     "0.25": 0.00031896500558439405,
+     "0.5": 0.000746279190828998,
+     "0.75": 0.0017303618709130374,
+     "1": 0.003989239670181968,
+     "1.5": 0.020892194711762572,
+     "2": 0.12059800936118231,
+     "3": 2.6323297004295387
+    },
+    "90": {
+     "0": 0.00013398862441965797,
+     "0.25": 0.0002732852705640648,
+     "0.5": 0.0005503783893893506,
+     "0.75": 0.0010996773336556583,
+     "1": 0.002187459684659992,
+     "1.5": 0.008572999232687502,
+     "2": 0.03281833534168218,
+     "3": 0.5719581955480146
+    }
+   },
+   "damage_at_drawing_flatness": 0.018456672152504076,
+   "limit_mm": {
+    "120": 4.309736974537373,
+    "30": 1.5280083119869232,
+    "60": 2.6399276107549667,
+    "90": 3.21939205378294
+   },
+   "side_by_side": [
+    {
+     "bending_now_kNm": 0.0,
+     "bending_solver_kNm": -0.03,
+     "extra_2005_kN": 0.0,
+     "extra_now_kN": 0.0,
+     "extra_solver_kN": 0.0,
+     "pull_kN": 0.0
+    },
+    {
+     "bending_now_kNm": 0.09504825628055719,
+     "bending_solver_kNm": -0.04099984387197502,
+     "extra_2005_kN": 42.900299808988166,
+     "extra_now_kN": 15.524857293876353,
+     "extra_solver_kN": 4.6009523809524255,
+     "pull_kN": 256.14
+    },
+    {
+     "bending_now_kNm": 0.43290564700998896,
+     "bending_solver_kNm": -0.040000078064012484,
+     "extra_2005_kN": 85.80059961797679,
+     "extra_now_kN": 88.90563823518343,
+     "extra_solver_kN": 10.699523809523788,
+     "pull_kN": 512.28
+    },
+    {
+     "bending_now_kNm": 1.013572172188299,
+     "bending_solver_kNm": 0.06104106167056987,
+     "extra_2005_kN": 241.50871612850688,
+     "extra_now_kN": 220.14234282392218,
+     "extra_solver_kN": 31.40736924277898,
+     "pull_kN": 768.42
+    },
+    {
+     "bending_now_kNm": 1.8370478318154861,
+     "bending_solver_kNm": 0.5869178766588605,
+     "extra_2005_kN": 408.91540503183796,
+     "extra_now_kN": 409.2349710600921,
+     "extra_solver_kN": 125.78526151444204,
+     "pull_kN": 1024.56
+    },
+    {
+     "bending_now_kNm": 2.903332625891546,
+     "bending_solver_kNm": 2.034,
+     "extra_2005_kN": 810.4822518721112,
+     "extra_now_kN": 656.1835229436923,
+     "extra_solver_kN": 422.1,
+     "pull_kN": 1280.7
+    }
+   ]
+  },
+  "F1_tower_base_solver_mesh6": {
+   "damage": {
+    "120": {
+     "0": 0.0001386266613223462,
+     "0.25": 0.00023627723705837465,
+     "0.5": 0.00039969564384327447,
+     "0.75": 0.0006722315729490593,
+     "1": 0.001126600494850503,
+     "1.5": 0.0031425328414158796,
+     "2": 0.008706705613136795,
+     "3": 0.07014668871040342
+    },
+    "30": {
+     "0": 0.0001386266613223462,
+     "0.25": 0.0006125402359194456,
+     "0.5": 0.002615530376887501,
+     "0.75": 0.011007887746411676,
+     "1": 0.047203892908571445,
+     "1.5": 0.8754790522461138,
+     "2": 6.757409489686838,
+     "3": 65.29245158564322
+    },
+    "60": {
+     "0": 0.0001386266613223462,
+     "0.25": 0.00032972354386534206,
+     "0.5": 0.0007710123327489623,
+     "0.75": 0.0017871287125428086,
+     "1": 0.004118996007931379,
+     "1.5": 0.02154745349682127,
+     "2": 0.12395667105095654,
+     "3": 2.6586239050560114
+    },
+    "90": {
+     "0": 0.0001386266613223462,
+     "0.25": 0.0002825380194294797,
+     "0.5": 0.0005687097140413282,
+     "0.75": 0.0011359666486118628,
+     "1": 0.0022590832192925262,
+     "1.5": 0.008850048938209135,
+     "2": 0.034122611010780256,
+     "3": 0.5808068014609195
+    }
+   },
+   "damage_at_drawing_flatness": 0.0190404946969747,
+   "limit_mm": {
+    "120": 4.302774079144001,
+    "30": 1.5255396291613579,
+    "60": 2.6356624960899353,
+    "90": 3.2141907438635826
+   },
+   "side_by_side": [
+    {
+     "bending_now_kNm": 0.0,
+     "bending_solver_kNm": -0.027,
+     "extra_2005_kN": 0.0,
+     "extra_now_kN": 0.0,
+     "extra_solver_kN": 0.0,
+     "pull_kN": 0.0
+    },
+    {
+     "bending_now_kNm": 0.09504825628055719,
+     "bending_solver_kNm": -0.03699968774395004,
+     "extra_2005_kN": 42.900299808988166,
+     "extra_now_kN": 15.524857293876353,
+     "extra_solver_kN": 4.6009523809524255,
+     "pull_kN": 256.14
+    },
+    {
+     "bending_now_kNm": 0.43290564700998896,
+     "bending_solver_kNm": -0.035000156128024984,
+     "extra_2005_kN": 85.80059961797679,
+     "extra_now_kN": 88.90563823518343,
+     "extra_solver_kN": 10.699523809523788,
+     "pull_kN": 512.28
+    },
+    {
+     "bending_now_kNm": 1.013572172188299,
+     "bending_solver_kNm": 0.06804106167056986,
+     "extra_2005_kN": 241.50871612850688,
+     "extra_now_kN": 220.14234282392218,
+     "extra_solver_kN": 31.60736924277898,
+     "pull_kN": 768.42
+    },
+    {
+     "bending_now_kNm": 1.8370478318154861,
+     "bending_solver_kNm": 0.5939178766588605,
+     "extra_2005_kN": 408.91540503183796,
+     "extra_now_kN": 409.2349710600921,
+     "extra_solver_kN": 125.98526151444204,
+     "pull_kN": 1024.56
+    },
+    {
+     "bending_now_kNm": 2.903332625891546,
+     "bending_solver_kNm": 2.048,
+     "extra_2005_kN": 810.4822518721112,
+     "extra_now_kN": 656.1835229436923,
+     "extra_solver_kN": 423.2,
+     "pull_kN": 1280.7
+    }
+   ]
+  },
+  "base_butt_weld": {
+   "category": 82.13175293329056,
+   "damage": 1.8502043399226427,
+   "note": "category 90, slope 3 then 5, no cut-off, factor 1.15",
+   "range_MPa": 54.774316496379335
+  },
+  "base_gap_limit_2005_mm": {
+   "120": 1.1640875861048698,
+   "30": 0.4127248451113701,
+   "60": 0.7130613699555397,
+   "90": 0.8695784285664558
+  },
+  "base_gap_limit_from": "solver curve",
+  "base_gap_limit_hand_mm": {
+   "120": 1.8457501828670502,
+   "30": 1.179365411400795,
+   "60": 1.592079482972622,
+   "90": 1.68710295855999
+  },
+  "base_gap_limit_mm": {
+   "120": 4.302774079144001,
+   "30": 1.5255396291613579,
+   "60": 2.6356624960899353,
+   "90": 3.2141907438635826
+  },
+  "drawing_gap_mm": {
+   "120": 2.38683251942796,
+   "30": 0.48041628536930303,
+   "60": 0.9394679729711983,
+   "90": 1.5698768773888543
+  },
+  "gap_pull_kN_per_mm": {
+   "120": 102.76052130355436,
+   "30": 289.8353468857091,
+   "60": 167.75869770021853,
+   "90": 137.563493666632
+  },
+  "joints": {
+   "F0_pile_tp": {
+    "Mk_MNm": 500.0444444444444,
+    "R_kN": 1549.0662183632953,
+    "Zd_kN": 1533.3657298615733,
+    "bolt": "M80",
+    "damage_2005_no_gap": 0.9108855382612604,
+    "damage_36star_no_gap": 2.359054581885822,
+    "damage_at_drawing_flatness": 3.2812619280746818,
+    "damage_no_gap": 1.8346814065186403,
+    "damage_old_curve_new_line": 0.38492094527841714,
+    "embedding_loss_kN": 41.13962815685951,
+    "gap_limit_30_mm": 0.0,
+    "id": "F0_pile_tp",
+    "load_factor": 0.16748770129221638,
+    "mode": "B",
+    "n": 164,
+    "preload_kN": 2736.751325994979,
+    "preload_kept_bolt": 0.9441017504552051,
+    "preload_kept_flange": 0.5159282657955163,
+    "to_edge_mm": 129.9999999999999,
+    "to_shell_mm": 142.75,
+    "util": 0.9898645465793511,
+    "washer_pressure_MPa": 329.7807042182478,
+    "worst_gap_arc_deg": 120,
+    "z": 5.0
+   },
+   "F1_tower_base": {
+    "Mk_MNm": 461.6,
+    "R_kN": 1545.420852238648,
+    "Zd_kN": 1415.7157836713475,
+    "bolt": "M80",
+    "damage_2005_no_gap": 0.3478510686351016,
+    "damage_36star_no_gap": 1.066537465748876,
+    "damage_at_drawing_flatness": 1.3098036042347752,
+    "damage_no_gap": 0.7175785547692837,
+    "damage_old_curve_new_line": 0.1269537100354535,
+    "embedding_loss_kN": 41.13962815685951,
+    "gap_limit_30_mm": 1.179365411400795,
+    "id": "F1_tower_base",
+    "load_factor": 0.16748770129221638,
+    "mode": "B",
+    "n": 164,
+    "preload_kN": 2736.751325994979,
+    "preload_kept_bolt": 0.9252063468251669,
+    "preload_kept_flange": 0.47623012921822244,
+    "to_edge_mm": 129.9999999999999,
+    "to_shell_mm": 141.75,
+    "util": 0.9160713611574389,
+    "washer_pressure_MPa": 329.7807042182478,
+    "worst_gap_arc_deg": 120,
+    "z": 15
+   },
+   "F2_section": {
+    "Mk_MNm": 400.01958302044534,
+    "R_kN": 1213.2119525472742,
+    "Zd_kN": 1123.8404672345505,
+    "bolt": "M72",
+    "damage_2005_no_gap": 0.16709454094890475,
+    "damage_36star_no_gap": 0.6868862528216197,
+    "damage_at_drawing_flatness": 0.524661650465591,
+    "damage_no_gap": 0.24186550695050593,
+    "damage_old_curve_new_line": 0.05167049145509215,
+    "embedding_loss_kN": 36.778145955756536,
+    "gap_limit_30_mm": 1.901768907904625,
+    "id": "F2_section",
+    "load_factor": 0.1694937581112282,
+    "mode": "B",
+    "n": 180,
+    "preload_kN": 2179.638827460743,
+    "preload_kept_bolt": 0.9271873958697305,
+    "preload_kept_flange": 0.47656533517289873,
+    "to_edge_mm": 116.50000000000027,
+    "to_shell_mm": 130.0,
+    "util": 0.9263348130348713,
+    "washer_pressure_MPa": 335.9562637416934,
+    "worst_gap_arc_deg": 120,
+    "z": 41.0
+   },
+   "F3_section": {
+    "Mk_MNm": 338.4391660408907,
+    "R_kN": 952.9717847538471,
+    "Zd_kN": 1074.36867822587,
+    "bolt": "M64",
+    "damage_2005_no_gap": 0.19825976497739842,
+    "damage_36star_no_gap": 0.8415070302634649,
+    "damage_at_drawing_flatness": 0.43467502238506034,
+    "damage_no_gap": 0.20148466961958916,
+    "damage_old_curve_new_line": 0.06665968630824716,
+    "embedding_loss_kN": 32.57897528239148,
+    "gap_limit_30_mm": 1.7243446335196495,
+    "id": "F3_section",
+    "load_factor": 0.15906014718683043,
+    "mode": "B",
+    "n": 180,
+    "preload_kN": 1685.8608368228768,
+    "preload_kept_bolt": 0.9797483163394082,
+    "preload_kept_flange": 0.5755601873263102,
+    "to_edge_mm": 105.50000000000014,
+    "to_shell_mm": 114.99999999999909,
+    "util": 1.1273877101234215,
+    "washer_pressure_MPa": 297.8033526053449,
+    "worst_gap_arc_deg": 120,
+    "z": 67.0
+   },
+   "F4_section": {
+    "Mk_MNm": 246.06854057155869,
+    "R_kN": 714.3953844943502,
+    "Zd_kN": 1158.5539392406358,
+    "bolt": "M56",
+    "damage_2005_no_gap": 1.3301846689656054,
+    "damage_36star_no_gap": 3.0515306407589864,
+    "damage_at_drawing_flatness": 7.335150199408754,
+    "damage_no_gap": 5.064223338820094,
+    "damage_old_curve_new_line": 0.7257771385247362,
+    "embedding_loss_kN": 28.544819635199453,
+    "gap_limit_30_mm": 0.0,
+    "id": "F4_section",
+    "load_factor": 0.1479366297612955,
+    "mode": "B",
+    "n": 156,
+    "preload_kN": 1278.9094785027296,
+    "preload_kept_bolt": 1.1418860599441603,
+    "preload_kept_flange": 0.7961410570162238,
+    "to_edge_mm": 94.50000000000003,
+    "to_shell_mm": 103.5,
+    "util": 1.621726517817107,
+    "washer_pressure_MPa": 261.9069253728,
+    "worst_gap_arc_deg": 120,
+    "z": 106.0
+   },
+   "F5_tower_top": {
+    "Mk_MNm": 155.15216033397468,
+    "R_kN": 606.2908791808842,
+    "Zd_kN": 687.6285313597771,
+    "bolt": "M48",
+    "damage_2005_no_gap": 1.1854041636492805,
+    "damage_36star_no_gap": 2.6476007241979187,
+    "damage_at_drawing_flatness": 16.037380398573355,
+    "damage_no_gap": 10.822642447167176,
+    "damage_old_curve_new_line": 0.6609722688283847,
+    "embedding_loss_kN": 31.639403223286582,
+    "gap_limit_30_mm": 0.0,
+    "id": "F5_tower_top",
+    "load_factor": 0.15437275501181238,
+    "mode": "B",
+    "n": 172,
+    "preload_kN": 928.0828402763682,
+    "preload_kept_bolt": 0.9771551912267228,
+    "preload_kept_flange": 0.4850649765931018,
+    "to_edge_mm": 110.50000000000004,
+    "to_shell_mm": 87.5,
+    "util": 1.1341561533777027,
+    "washer_pressure_MPa": 236.94980865445314,
+    "worst_gap_arc_deg": 120,
+    "z": 144.386
+   }
+  },
+  "shim_above_mm": {
+   "120": 1.1,
+   "30": 0.4,
+   "60": 0.7,
+   "90": 0.8
+  }
+ },
+ "frequency": {
+  "api_dense": 0.13103051717877418,
+  "arany_closed_form": 0.1418841009086951,
+  "bare_tower_no_rna_on_pile": 0.39953031261770444,
+  "f1P_high_Hz": 0.1249873488776561,
+  "f3P_low_Hz": 0.2500005846087492,
+  "fixed": 0.1469771009411826,
+  "fixed_no_gravity": 0.1529359937297755,
+  "fixed_no_water": 0.14693032287708932,
+  "mesh_0.5": 0.1340838449076602,
+  "mesh_1": 0.13412471416897767,
+  "mesh_2": 0.1342175124760319,
+  "mesh_4": 0.1346432398280288,
+  "mode2_Hz": 0.8230477588456534,
+  "mudline_K": {
+   "KLR_GN": -30.259024529741897,
+   "KL_GN_m": 4.89496427698063,
+   "KR_GNm_rad": 454.4766018999336
+  },
+  "pisa_dense": 0.13412471416897767,
+  "pisa_dense_reference_top": 0.1563407505052047,
+  "pisa_dense_steel_210GPa_plate": 0.13778863626934051,
+  "pisa_medium_DR50": 0.13387008982771276,
+  "published_Hz": 0.17,
+  "rayleigh_fixed": 0.15346494251143986,
+  "report_soil": 0.14674257350124198,
+  "rna_t": 1311.4613929999527,
+  "scour_1p3D_Hz": 0.12389817963743557,
+  "scour_1p3D_drop_pct": 7.6246459087757295,
+  "scour_2D_Hz": 0.11822474105220358,
+  "tower_top_from": "build/masses.json"
+ },
+ "lift": {
+  "blade_hang": {
+   "edge_10": {
+    "force_kN": 14.46049527127017,
+    "offset_m": 0.2734221448385989,
+    "period_s": 10.030333403553236
+   },
+   "edge_12": {
+    "force_kN": 20.823113190629044,
+    "offset_m": 0.39372788856758234,
+    "period_s": 10.030333403553236
+   },
+   "edge_13": {
+    "force_kN": 24.438237008446585,
+    "offset_m": 0.46208342477723197,
+    "period_s": 10.030333403553236
+   },
+   "edge_8": {
+    "force_kN": 9.25471697361291,
+    "offset_m": 0.17499017269670328,
+    "period_s": 10.030333403553236
+   },
+   "flat_10": {
+    "force_kN": 68.40614657272535,
+    "offset_m": 1.2934380852928593,
+    "period_s": 10.030333403553236
+   },
+   "flat_12": {
+    "force_kN": 98.5048510647245,
+    "offset_m": 1.8625508428217172,
+    "period_s": 10.030333403553236
+   },
+   "flat_13": {
+    "force_kN": 115.60638770790584,
+    "offset_m": 2.1859103641449322,
+    "period_s": 10.030333403553236
+   },
+   "flat_8": {
+    "force_kN": 43.77993380654423,
+    "offset_m": 0.8278003745874298,
+    "period_s": 10.030333403553236
+   }
+  },
+  "crane": {
+   "hook_above_deck_m": 160,
+   "load_t": 1600,
+   "radius_m": 40,
+   "ship": "Wind Orca",
+   "source": "rules.json 19.2"
+  },
+  "deck_above_sea_m": 18.0,
+  "docking": {
+   "bare_Hs0.5_Tp6": {
+    "f_Hz": 0.1477,
+    "max15_mm": 231.5,
+    "speed_mm_s": 117.4,
+    "two_sigma_mm": 125.1
+   },
+   "bare_Hs1.0_Tp6": {
+    "f_Hz": 0.1477,
+    "max15_mm": 463.0,
+    "speed_mm_s": 234.9,
+    "two_sigma_mm": 250.3
+   },
+   "bare_Hs1.0_Tp7.9": {
+    "f_Hz": 0.1477,
+    "max15_mm": 500.4,
+    "speed_mm_s": 249.0,
+    "two_sigma_mm": 270.5
+   },
+   "bare_Hs1.4_Tp7.9": {
+    "f_Hz": 0.1477,
+    "max15_mm": 700.5,
+    "speed_mm_s": 348.7,
+    "two_sigma_mm": 378.7
+   },
+   "bare_Hs1.6_Tp6": {
+    "f_Hz": 0.1477,
+    "max15_mm": 740.8,
+    "speed_mm_s": 375.8,
+    "two_sigma_mm": 400.4
+   },
+   "bare_Hs1.6_Tp7.9": {
+    "f_Hz": 0.1477,
+    "max15_mm": 800.6,
+    "speed_mm_s": 398.5,
+    "two_sigma_mm": 432.8
+   },
+   "with damper_Hs0.5_Tp6": {
+    "f_Hz": 0.1477,
+    "max15_mm": 122.1,
+    "speed_mm_s": 63.4,
+    "two_sigma_mm": 66.0
+   },
+   "with damper_Hs1.0_Tp6": {
+    "f_Hz": 0.1477,
+    "max15_mm": 244.3,
+    "speed_mm_s": 126.7,
+    "two_sigma_mm": 132.0
+   },
+   "with damper_Hs1.0_Tp7.9": {
+    "f_Hz": 0.1477,
+    "max15_mm": 267.1,
+    "speed_mm_s": 130.9,
+    "two_sigma_mm": 144.4
+   },
+   "with damper_Hs1.4_Tp7.9": {
+    "f_Hz": 0.1477,
+    "max15_mm": 374.0,
+    "speed_mm_s": 183.2,
+    "two_sigma_mm": 202.1
+   },
+   "with damper_Hs1.6_Tp6": {
+    "f_Hz": 0.1477,
+    "max15_mm": 390.8,
+    "speed_mm_s": 202.8,
+    "two_sigma_mm": 211.3
+   },
+   "with damper_Hs1.6_Tp7.9": {
+    "f_Hz": 0.1477,
+    "max15_mm": 427.4,
+    "speed_mm_s": 209.4,
+    "two_sigma_mm": 231.0
+   }
+  },
+  "lifts": {
+   "blade": {
+    "hook_above_deck_m": 150.0,
+    "hook_above_sea_m": 168.0,
+    "mass_t": 134.77845799999997
+   },
+   "monopile, upending": {
+    "hook_above_deck_m": 42.5,
+    "hook_above_sea_m": 60.5,
+    "mass_t": 1048.0772032945065
+   },
+   "nacelle with hub": {
+    "hook_above_deck_m": 154.386,
+    "hook_above_sea_m": 172.386,
+    "mass_t": 1087.1260189999525
+   },
+   "tower lower half (sections 1 and 2)": {
+    "hook_above_deck_m": 58.5,
+    "hook_above_sea_m": 76.5,
+    "mass_t": 499.63360610316016
+   },
+   "tower upper half (sections 3 and 4)": {
+    "hook_above_deck_m": 135.886,
+    "hook_above_sea_m": 153.886,
+    "mass_t": 399.76845980490174
+   },
+   "transition piece": {
+    "hook_above_deck_m": 11.5,
+    "hook_above_sea_m": 29.5,
+    "mass_t": null
+   },
+   "whole tower": {
+    "hook_above_deck_m": 135.886,
+    "hook_above_sea_m": 153.886,
+    "mass_t": 896.9402883052937
+   }
+  },
+  "radius_m": 35.0,
+  "rna_no_blades_t": 1087.1260189999525,
+  "ship_hook_margin_m": 5.614000000000004,
+  "tower_mass_t": {
+   "bolts": 16.598525390034357,
+   "flanges": 64.29450235813407,
+   "shell": 792.278893744782
+  },
+  "viv": {
+   "on the pile, no nacelle": {
+    "U_crit_m_s": 14.920888009624372,
+    "amplitude_m": 0.6058471667524511,
+    "f_Hz": 0.39953031261770444,
+    "log_decrement": 0.041999999999999996,
+    "reynolds": 6686838.779377866,
+    "scruton": 6.462654715697274
+   },
+   "on the quay, clamped foot": {
+    "U_crit_m_s": 29.54130797472275,
+    "amplitude_m": 2.1034653679773543,
+    "f_Hz": 0.7910151193859133,
+    "log_decrement": 0.015,
+    "reynolds": 13239021.942360496,
+    "scruton": 2.3080909698918837
+   }
+  }
+ },
+ "turning_gear": {
+  "blade_mass_t": 74.778458,
+  "cg_from_root_m": 27.5343028538014,
+  "flat_no_tilt_no_cone_MNm": 23.11082167204595,
+  "one_blade_level_MNm": 22.928229772515124,
+  "rated_torque_MNm": 19.947080408318513,
+  "share_of_rated": 1.1494529175785237,
+  "wind_on_level_blade_12_m_s_MNm": 0.5090873617876347,
+  "worst_with_one_blade_MNm": 22.928229772515124,
+  "worst_with_two_blades_MNm": 22.92822977251513
+ },
+ "waves": {
+  "F50_wave_MN": 11.393666197248665,
+  "Hmax_m": 21.03102,
+  "M50_wave_MNm": 223.2572607446713,
+  "breaking_limit_m": 23.400000000000002,
+  "crest_airy_m": 10.51551,
+  "crest_steep_m": 13.670163000000002,
+  "damage": {
+   "all_crosswind": {
+    "damage": 40.371852131622624,
+    "weld_damage": 40.371852131622624,
+    "weld_z_m": 0.0,
+    "with_design_factor_3": 121.11555639486787,
+    "worst_weld": "MP-25",
+    "z_m": 0.0
+   },
+   "side_no_damper": {
+    "damage": 9.486388654351778,
+    "weld_damage": 9.486388654351778,
+    "weld_z_m": 0.0,
+    "with_design_factor_3": 28.459165963055334,
+    "worst_weld": "MP-25",
+    "z_m": 0.0
+   },
+   "side_no_damper_measured_damping": {
+    "damage": 3.958151932859723,
+    "damping": 0.0127,
+    "weld_damage": 3.958151932859723,
+    "weld_z_m": 0.0,
+    "with_design_factor_3": 11.87445579857917,
+    "worst_weld": "MP-25",
+    "z_m": 0.0
+   },
+   "side_point": {
+    "damage": 9.486388654351778,
+    "weld_damage": 9.486388654351778,
+    "weld_z_m": 0.0,
+    "with_design_factor_3": 28.459165963055334,
+    "worst_weld": "MP-25",
+    "z_m": 0.0
+   },
+   "side_point_at_our_welds": {
+    "all_welds": {
+     "MP-09": 0.378,
+     "MP-10": 1.575,
+     "MP-11": 4.045,
+     "MP-12": 6.555,
+     "MP-13": 6.897,
+     "MP-14": 6.441,
+     "MP-15": 8.272,
+     "MP-16": 6.416,
+     "MP-17": 8.346,
+     "MP-18": 6.456,
+     "MP-19": 8.508,
+     "MP-20": 6.56,
+     "MP-21": 8.76,
+     "MP-22": 6.727,
+     "MP-23": 9.096,
+     "MP-24": 6.941,
+     "MP-25": 9.486,
+     "MP-26": 7.177,
+     "MP-26 to flange": 7.211
+    },
+    "damage": 9.486388654351778,
+    "damage_without_damper": 9.486388654351778,
+    "under_can": "MP-25",
+    "with_design_factor_3": 28.459165963055334,
+    "z_m": 0.0
+   },
+   "waves_alone_fore_aft": {
+    "damage": 0.31268499128290345,
+    "weld_damage": 0.31268499128290345,
+    "weld_z_m": 0.0,
+    "with_design_factor_3": 0.9380549738487103,
+    "worst_weld": "MP-25",
+    "z_m": 0.0
+   },
+   "wind_and_waves_fore_aft": {
+    "driving": 0.1,
+    "life_factor": 3.0,
+    "line": "D",
+    "lives_without_factor": 5.9977858183855,
+    "use": 18.0933574551565,
+    "weld_under_the_hammered_flange": 9.968488193865447,
+    "welds": 31,
+    "welds_ground_flush": 0,
+    "worst_weld": "MP-15",
+    "z_m": -25.0
+   }
+  },
+  "deck_m": 14.7,
+  "side_damage_by_damping": {
+   "0.0082": 9.486388654351778,
+   "0.0127": 3.958151932859723,
+   "0.0150": 2.7661315956844503,
+   "0.0200": 1.4262040846234059,
+   "0.0218": 1.1560332178620882,
+   "0.0300": 0.5053989598618124,
+   "0.0400": 0.2247327013079288
+  },
+  "wave_only_range_MNm": {
+   "mud_line": 164.48268357918488,
+   "tower_base": 113.39706987656183
+  }
+ }
+}

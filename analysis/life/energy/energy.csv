@@ -1,0 +1,10 @@
+case,weibull_A_m_s,weibull_k,GWh_a_year_before_losses,capacity_factor,over_published_77_4
+"this site, our curve",9.767,2.12,67.9,0.516,0.877
+"this site, published curve",9.767,2.12,67.9,0.517,0.878
+"this site, published curve lifted to the report's rotor Cp 0.489",9.767,2.12,69.6,0.529,0.899
+"IEC class I wind (10 m/s mean, k = 2), published curve",11.284,2,77.8,0.592,1.005
+"IEC class I wind, our curve",11.284,2,77.8,0.592,1.005
+"calm coast, A 8",8.000,2.1,49.9,0.379,0.645
+"breezy, A 9",9.000,2.2,60.9,0.463,0.787
+"windy, A 10.5 (Dutch North Sea at 150 m, DOWA in Barfknecht 2025: k 2.24)",10.500,2.24,75.2,0.572,0.971
+"very windy, A 12",12.000,2.2,85.0,0.646,1.098

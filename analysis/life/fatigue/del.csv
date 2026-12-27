@@ -1,0 +1,289 @@
+machine,load,slope,wind_m_s,del_MNm_1Hz,over_seeds
+published weights,blade_root_flap_moment,4,4,6.212,5.8 to 6.65
+published weights,blade_root_flap_moment,4,6,7.816,7.61 to 8.1
+published weights,blade_root_flap_moment,4,8,9.773,9.22 to 10.5
+published weights,blade_root_flap_moment,4,10,12.7,12 to 13.5
+published weights,blade_root_flap_moment,4,12,17.54,16.2 to 19
+published weights,blade_root_flap_moment,4,14,18.05,17.5 to 18.9
+published weights,blade_root_flap_moment,4,16,19.3,18.8 to 19.8
+published weights,blade_root_flap_moment,4,18,20.87,20.2 to 21.8
+published weights,blade_root_flap_moment,4,20,22.21,21.6 to 22.9
+published weights,blade_root_flap_moment,4,22,23.73,23.4 to 24
+published weights,blade_root_flap_moment,4,24,24.82,24.3 to 25.2
+published weights,blade_root_flap_moment,4,life,14.49,14.1 to 15.3
+published weights,blade_root_flap_moment,10,4,9.948,9.23 to 10.6
+published weights,blade_root_flap_moment,10,6,13.65,13.3 to 13.9
+published weights,blade_root_flap_moment,10,8,16.94,16.1 to 17.5
+published weights,blade_root_flap_moment,10,10,20.84,19.6 to 22.3
+published weights,blade_root_flap_moment,10,12,30.13,27.4 to 32.2
+published weights,blade_root_flap_moment,10,14,29.05,27.4 to 30.5
+published weights,blade_root_flap_moment,10,16,30.69,29.9 to 31.8
+published weights,blade_root_flap_moment,10,18,33.37,31.9 to 35
+published weights,blade_root_flap_moment,10,20,35.22,34 to 36.7
+published weights,blade_root_flap_moment,10,22,37.1,36.2 to 37.7
+published weights,blade_root_flap_moment,10,24,38.45,38.1 to 39.2
+published weights,blade_root_flap_moment,10,life,27.7,26.3 to 29
+published weights,blade_root_edge_moment,4,4,19.98,19.8 to 20.3
+published weights,blade_root_edge_moment,4,6,20.07,20 to 20.2
+published weights,blade_root_edge_moment,4,8,20.89,20.6 to 21.3
+published weights,blade_root_edge_moment,4,10,22.16,21.9 to 22.5
+published weights,blade_root_edge_moment,4,12,23.08,22.8 to 23.3
+published weights,blade_root_edge_moment,4,14,23.88,23.5 to 24.1
+published weights,blade_root_edge_moment,4,16,24.61,24.4 to 24.8
+published weights,blade_root_edge_moment,4,18,25.59,24.9 to 26.8
+published weights,blade_root_edge_moment,4,20,26.26,25.6 to 27.3
+published weights,blade_root_edge_moment,4,22,27.19,26.8 to 27.8
+published weights,blade_root_edge_moment,4,24,27.69,27.4 to 27.9
+published weights,blade_root_edge_moment,4,life,21.94,21.7 to 22.2
+published weights,blade_root_edge_moment,10,4,29.09,28.8 to 29.5
+published weights,blade_root_edge_moment,10,6,29.29,29.1 to 29.4
+published weights,blade_root_edge_moment,10,8,30.07,29.7 to 30.5
+published weights,blade_root_edge_moment,10,10,31.04,30.6 to 31.5
+published weights,blade_root_edge_moment,10,12,32.01,31.5 to 32.5
+published weights,blade_root_edge_moment,10,14,33.37,33 to 33.9
+published weights,blade_root_edge_moment,10,16,34.7,34 to 35.2
+published weights,blade_root_edge_moment,10,18,36.14,34.9 to 37.8
+published weights,blade_root_edge_moment,10,20,37.29,36 to 39.1
+published weights,blade_root_edge_moment,10,22,38.91,38 to 40.3
+published weights,blade_root_edge_moment,10,24,40.13,39.7 to 40.8
+published weights,blade_root_edge_moment,10,life,31.71,31.4 to 32.3
+published weights,tower_base_fore_aft_moment,3,4,16.9,15.9 to 18.5
+published weights,tower_base_fore_aft_moment,3,6,21.19,18.2 to 24.2
+published weights,tower_base_fore_aft_moment,3,8,24,22.3 to 25.6
+published weights,tower_base_fore_aft_moment,3,10,26.56,22.5 to 28.8
+published weights,tower_base_fore_aft_moment,3,12,45.37,39.7 to 54.6
+published weights,tower_base_fore_aft_moment,3,14,33.71,30.6 to 36.5
+published weights,tower_base_fore_aft_moment,3,16,34.65,34.2 to 35.1
+published weights,tower_base_fore_aft_moment,3,18,37.21,34.3 to 39.5
+published weights,tower_base_fore_aft_moment,3,20,41.11,38.9 to 42.8
+published weights,tower_base_fore_aft_moment,3,22,43.37,41 to 45.1
+published weights,tower_base_fore_aft_moment,3,24,47.31,43.6 to 50.9
+published weights,tower_base_fore_aft_moment,3,life,30.64,29.5 to 32.8
+published weights,tower_base_fore_aft_moment,4,4,20.45,18.9 to 22.3
+published weights,tower_base_fore_aft_moment,4,6,26.15,22 to 30.1
+published weights,tower_base_fore_aft_moment,4,8,31.28,27.6 to 34.1
+published weights,tower_base_fore_aft_moment,4,10,35.1,29.1 to 38.4
+published weights,tower_base_fore_aft_moment,4,12,58.42,51.6 to 69.4
+published weights,tower_base_fore_aft_moment,4,14,42.1,38.1 to 45.6
+published weights,tower_base_fore_aft_moment,4,16,43.2,42.5 to 43.6
+published weights,tower_base_fore_aft_moment,4,18,46.09,41.1 to 50
+published weights,tower_base_fore_aft_moment,4,20,51.29,47.8 to 54.2
+published weights,tower_base_fore_aft_moment,4,22,53.28,49.6 to 56.2
+published weights,tower_base_fore_aft_moment,4,24,58.15,52.4 to 64.3
+published weights,tower_base_fore_aft_moment,4,life,41.08,39.1 to 44.9
+published weights,mudline_fore_aft_moment,3,4,33.48,30.4 to 37.1
+published weights,mudline_fore_aft_moment,3,6,38.4,35.5 to 40.1
+published weights,mudline_fore_aft_moment,3,8,44.9,44.2 to 45.7
+published weights,mudline_fore_aft_moment,3,10,56.5,52.7 to 61.8
+published weights,mudline_fore_aft_moment,3,12,79.37,73.5 to 86.8
+published weights,mudline_fore_aft_moment,3,14,74.34,71.2 to 76.5
+published weights,mudline_fore_aft_moment,3,16,79.39,76.3 to 83.2
+published weights,mudline_fore_aft_moment,3,18,86.76,83.7 to 90.9
+published weights,mudline_fore_aft_moment,3,20,94.91,93.5 to 97.2
+published weights,mudline_fore_aft_moment,3,22,102.8,102 to 104
+published weights,mudline_fore_aft_moment,3,24,107.5,106 to 108
+published weights,mudline_fore_aft_moment,3,life,60.35,59 to 61.1
+published weights,mudline_fore_aft_moment,4,4,40.97,36.3 to 45.3
+published weights,mudline_fore_aft_moment,4,6,46.42,42.5 to 48.8
+published weights,mudline_fore_aft_moment,4,8,55.65,53.1 to 57
+published weights,mudline_fore_aft_moment,4,10,68.54,62.2 to 75.6
+published weights,mudline_fore_aft_moment,4,12,97.04,90.2 to 107
+published weights,mudline_fore_aft_moment,4,14,86.96,82.2 to 91.3
+published weights,mudline_fore_aft_moment,4,16,92.47,88.4 to 97.4
+published weights,mudline_fore_aft_moment,4,18,101,98.4 to 106
+published weights,mudline_fore_aft_moment,4,20,112.2,109 to 116
+published weights,mudline_fore_aft_moment,4,22,121.4,119 to 123
+published weights,mudline_fore_aft_moment,4,24,127.6,126 to 129
+published weights,mudline_fore_aft_moment,4,life,75.63,73.6 to 77.5
+drawn weights on the published tower,blade_root_flap_moment,4,4,6.461,6.14 to 7.03
+drawn weights on the published tower,blade_root_flap_moment,4,6,8.213,7.73 to 8.64
+drawn weights on the published tower,blade_root_flap_moment,4,8,10.4,9.96 to 10.6
+drawn weights on the published tower,blade_root_flap_moment,4,10,13.75,13.4 to 14.1
+drawn weights on the published tower,blade_root_flap_moment,4,12,17.64,16.7 to 18.8
+drawn weights on the published tower,blade_root_flap_moment,4,14,17.99,17.4 to 18.6
+drawn weights on the published tower,blade_root_flap_moment,4,16,19.37,18.8 to 20.2
+drawn weights on the published tower,blade_root_flap_moment,4,18,20.84,20.3 to 21.6
+drawn weights on the published tower,blade_root_flap_moment,4,20,22.43,22.1 to 22.9
+drawn weights on the published tower,blade_root_flap_moment,4,22,23.6,23 to 24.1
+drawn weights on the published tower,blade_root_flap_moment,4,24,24.92,24.2 to 25.5
+drawn weights on the published tower,blade_root_flap_moment,4,life,14.7,14.3 to 15.3
+drawn weights on the published tower,blade_root_flap_moment,10,4,10.75,10 to 12
+drawn weights on the published tower,blade_root_flap_moment,10,6,14.47,13.3 to 16.2
+drawn weights on the published tower,blade_root_flap_moment,10,8,18.36,17 to 19.5
+drawn weights on the published tower,blade_root_flap_moment,10,10,23.67,21.8 to 25.9
+drawn weights on the published tower,blade_root_flap_moment,10,12,30.26,29.1 to 32.4
+drawn weights on the published tower,blade_root_flap_moment,10,14,29.12,28.4 to 29.6
+drawn weights on the published tower,blade_root_flap_moment,10,16,30.79,29.8 to 32.2
+drawn weights on the published tower,blade_root_flap_moment,10,18,33.31,32 to 34.6
+drawn weights on the published tower,blade_root_flap_moment,10,20,35.74,34.3 to 36.6
+drawn weights on the published tower,blade_root_flap_moment,10,22,37.28,36.3 to 38
+drawn weights on the published tower,blade_root_flap_moment,10,24,39.02,38.5 to 39.9
+drawn weights on the published tower,blade_root_flap_moment,10,life,27.92,26.9 to 29
+drawn weights on the published tower,blade_root_edge_moment,4,4,20.73,20.6 to 20.8
+drawn weights on the published tower,blade_root_edge_moment,4,6,20.8,20.8 to 20.8
+drawn weights on the published tower,blade_root_edge_moment,4,8,21.86,21.8 to 21.9
+drawn weights on the published tower,blade_root_edge_moment,4,10,23.17,22.9 to 23.5
+drawn weights on the published tower,blade_root_edge_moment,4,12,24.61,24.5 to 24.8
+drawn weights on the published tower,blade_root_edge_moment,4,14,25.29,25 to 25.6
+drawn weights on the published tower,blade_root_edge_moment,4,16,26.1,25.6 to 26.4
+drawn weights on the published tower,blade_root_edge_moment,4,18,26.43,26.1 to 26.9
+drawn weights on the published tower,blade_root_edge_moment,4,20,26.99,26.6 to 27.5
+drawn weights on the published tower,blade_root_edge_moment,4,22,27.55,27.3 to 27.8
+drawn weights on the published tower,blade_root_edge_moment,4,24,28.5,28 to 28.8
+drawn weights on the published tower,blade_root_edge_moment,4,life,23.01,22.9 to 23.2
+drawn weights on the published tower,blade_root_edge_moment,10,4,30.15,30 to 30.3
+drawn weights on the published tower,blade_root_edge_moment,10,6,30.3,30.3 to 30.3
+drawn weights on the published tower,blade_root_edge_moment,10,8,31.37,31.3 to 31.5
+drawn weights on the published tower,blade_root_edge_moment,10,10,32.42,32 to 32.9
+drawn weights on the published tower,blade_root_edge_moment,10,12,34.2,33.9 to 34.6
+drawn weights on the published tower,blade_root_edge_moment,10,14,35.44,34.7 to 36
+drawn weights on the published tower,blade_root_edge_moment,10,16,36.73,35.7 to 37.5
+drawn weights on the published tower,blade_root_edge_moment,10,18,37.3,36.5 to 38.3
+drawn weights on the published tower,blade_root_edge_moment,10,20,38.42,37.6 to 39.6
+drawn weights on the published tower,blade_root_edge_moment,10,22,39.53,38.9 to 40.4
+drawn weights on the published tower,blade_root_edge_moment,10,24,41.05,40.3 to 41.5
+drawn weights on the published tower,blade_root_edge_moment,10,life,33.23,32.8 to 33.6
+drawn weights on the published tower,tower_base_fore_aft_moment,3,4,13.13,13.1 to 13.2
+drawn weights on the published tower,tower_base_fore_aft_moment,3,6,18.3,17.1 to 20.1
+drawn weights on the published tower,tower_base_fore_aft_moment,3,8,22.2,20.9 to 24.5
+drawn weights on the published tower,tower_base_fore_aft_moment,3,10,29.91,23.9 to 37.7
+drawn weights on the published tower,tower_base_fore_aft_moment,3,12,44.4,39.5 to 50.1
+drawn weights on the published tower,tower_base_fore_aft_moment,3,14,34.75,33.8 to 35.7
+drawn weights on the published tower,tower_base_fore_aft_moment,3,16,36.07,35.1 to 36.8
+drawn weights on the published tower,tower_base_fore_aft_moment,3,18,39.45,38.6 to 41.2
+drawn weights on the published tower,tower_base_fore_aft_moment,3,20,41.47,40 to 42.7
+drawn weights on the published tower,tower_base_fore_aft_moment,3,22,45.7,44 to 46.9
+drawn weights on the published tower,tower_base_fore_aft_moment,3,24,47.81,46.1 to 49.9
+drawn weights on the published tower,tower_base_fore_aft_moment,3,life,30.62,29.7 to 31.1
+drawn weights on the published tower,tower_base_fore_aft_moment,4,4,15.89,15.8 to 16
+drawn weights on the published tower,tower_base_fore_aft_moment,4,6,24.35,22.1 to 27.9
+drawn weights on the published tower,tower_base_fore_aft_moment,4,8,29.54,26.8 to 34.3
+drawn weights on the published tower,tower_base_fore_aft_moment,4,10,40,30.5 to 52.6
+drawn weights on the published tower,tower_base_fore_aft_moment,4,12,56.81,50.8 to 63.6
+drawn weights on the published tower,tower_base_fore_aft_moment,4,14,43.59,42.1 to 45.7
+drawn weights on the published tower,tower_base_fore_aft_moment,4,16,44.65,43 to 45.6
+drawn weights on the published tower,tower_base_fore_aft_moment,4,18,48.9,47.4 to 51.5
+drawn weights on the published tower,tower_base_fore_aft_moment,4,20,51.47,49.2 to 53.8
+drawn weights on the published tower,tower_base_fore_aft_moment,4,22,56.48,53.9 to 58.1
+drawn weights on the published tower,tower_base_fore_aft_moment,4,24,58.59,55.9 to 60.5
+drawn weights on the published tower,tower_base_fore_aft_moment,4,life,41.53,39.9 to 42.5
+drawn weights on the published tower,mudline_fore_aft_moment,3,4,27.82,27.2 to 28.7
+drawn weights on the published tower,mudline_fore_aft_moment,3,6,34.86,34.2 to 35.2
+drawn weights on the published tower,mudline_fore_aft_moment,3,8,43.33,42.6 to 44.2
+drawn weights on the published tower,mudline_fore_aft_moment,3,10,60.72,52.6 to 67.1
+drawn weights on the published tower,mudline_fore_aft_moment,3,12,81.96,77.3 to 84.4
+drawn weights on the published tower,mudline_fore_aft_moment,3,14,77.06,74.9 to 78.8
+drawn weights on the published tower,mudline_fore_aft_moment,3,16,82.65,79.2 to 85.6
+drawn weights on the published tower,mudline_fore_aft_moment,3,18,89.05,86.8 to 91.7
+drawn weights on the published tower,mudline_fore_aft_moment,3,20,95.93,92.9 to 98.4
+drawn weights on the published tower,mudline_fore_aft_moment,3,22,103.6,102 to 105
+drawn weights on the published tower,mudline_fore_aft_moment,3,24,105.6,102 to 111
+drawn weights on the published tower,mudline_fore_aft_moment,3,life,61.71,60.1 to 62.9
+drawn weights on the published tower,mudline_fore_aft_moment,4,4,33.6,32.5 to 34.6
+drawn weights on the published tower,mudline_fore_aft_moment,4,6,43.74,43.4 to 44.2
+drawn weights on the published tower,mudline_fore_aft_moment,4,8,53.44,51.8 to 56.3
+drawn weights on the published tower,mudline_fore_aft_moment,4,10,74.61,61.9 to 86
+drawn weights on the published tower,mudline_fore_aft_moment,4,12,99.35,92.2 to 103
+drawn weights on the published tower,mudline_fore_aft_moment,4,14,89.95,87.6 to 92.5
+drawn weights on the published tower,mudline_fore_aft_moment,4,16,95.85,91 to 99.4
+drawn weights on the published tower,mudline_fore_aft_moment,4,18,103.7,102 to 107
+drawn weights on the published tower,mudline_fore_aft_moment,4,20,113.1,111 to 115
+drawn weights on the published tower,mudline_fore_aft_moment,4,22,121.9,121 to 123
+drawn weights on the published tower,mudline_fore_aft_moment,4,24,123.9,121 to 130
+drawn weights on the published tower,mudline_fore_aft_moment,4,life,77.61,75.7 to 78.9
+drawn weights on the corrected tower,blade_root_flap_moment,4,4,6.481,6.15 to 7.05
+drawn weights on the corrected tower,blade_root_flap_moment,4,6,8.229,7.74 to 8.64
+drawn weights on the corrected tower,blade_root_flap_moment,4,8,10.45,10 to 10.7
+drawn weights on the corrected tower,blade_root_flap_moment,4,10,13.73,13.3 to 14.1
+drawn weights on the corrected tower,blade_root_flap_moment,4,12,17.38,16.7 to 18.2
+drawn weights on the corrected tower,blade_root_flap_moment,4,14,18.09,17.5 to 18.8
+drawn weights on the corrected tower,blade_root_flap_moment,4,16,19.45,18.9 to 20.3
+drawn weights on the corrected tower,blade_root_flap_moment,4,18,20.94,20.4 to 21.7
+drawn weights on the corrected tower,blade_root_flap_moment,4,20,22.47,22.2 to 23.1
+drawn weights on the corrected tower,blade_root_flap_moment,4,22,23.72,23.2 to 24.3
+drawn weights on the corrected tower,blade_root_flap_moment,4,24,24.99,24.2 to 25.7
+drawn weights on the corrected tower,blade_root_flap_moment,4,life,14.68,14.3 to 15.2
+drawn weights on the corrected tower,blade_root_flap_moment,10,4,10.79,10.1 to 12
+drawn weights on the corrected tower,blade_root_flap_moment,10,6,14.48,13.2 to 16.2
+drawn weights on the corrected tower,blade_root_flap_moment,10,8,18.47,17.1 to 19.7
+drawn weights on the corrected tower,blade_root_flap_moment,10,10,23.48,21.6 to 25.4
+drawn weights on the corrected tower,blade_root_flap_moment,10,12,29.56,28.4 to 31.3
+drawn weights on the corrected tower,blade_root_flap_moment,10,14,29.24,28.4 to 30.1
+drawn weights on the corrected tower,blade_root_flap_moment,10,16,30.85,29.9 to 32.4
+drawn weights on the corrected tower,blade_root_flap_moment,10,18,33.34,32.3 to 34.9
+drawn weights on the corrected tower,blade_root_flap_moment,10,20,35.67,34.1 to 36.7
+drawn weights on the corrected tower,blade_root_flap_moment,10,22,37.41,36.4 to 38.3
+drawn weights on the corrected tower,blade_root_flap_moment,10,24,39.01,38.2 to 40.2
+drawn weights on the corrected tower,blade_root_flap_moment,10,life,27.74,26.8 to 28.8
+drawn weights on the corrected tower,blade_root_edge_moment,4,4,20.71,20.6 to 20.8
+drawn weights on the corrected tower,blade_root_edge_moment,4,6,20.75,20.7 to 20.8
+drawn weights on the corrected tower,blade_root_edge_moment,4,8,21.75,21.7 to 21.8
+drawn weights on the corrected tower,blade_root_edge_moment,4,10,23.18,22.9 to 23.5
+drawn weights on the corrected tower,blade_root_edge_moment,4,12,24.63,24.5 to 24.9
+drawn weights on the corrected tower,blade_root_edge_moment,4,14,25.38,25.1 to 25.7
+drawn weights on the corrected tower,blade_root_edge_moment,4,16,26.13,25.5 to 26.5
+drawn weights on the corrected tower,blade_root_edge_moment,4,18,26.53,26.1 to 27.1
+drawn weights on the corrected tower,blade_root_edge_moment,4,20,26.99,26.6 to 27.5
+drawn weights on the corrected tower,blade_root_edge_moment,4,22,27.51,27.2 to 27.8
+drawn weights on the corrected tower,blade_root_edge_moment,4,24,28.52,28.4 to 28.7
+drawn weights on the corrected tower,blade_root_edge_moment,4,life,23,22.9 to 23.2
+drawn weights on the corrected tower,blade_root_edge_moment,10,4,30.12,30 to 30.2
+drawn weights on the corrected tower,blade_root_edge_moment,10,6,30.23,30.2 to 30.3
+drawn weights on the corrected tower,blade_root_edge_moment,10,8,31.21,31.1 to 31.3
+drawn weights on the corrected tower,blade_root_edge_moment,10,10,32.41,32 to 32.9
+drawn weights on the corrected tower,blade_root_edge_moment,10,12,34.19,33.8 to 34.7
+drawn weights on the corrected tower,blade_root_edge_moment,10,14,35.58,34.8 to 36.2
+drawn weights on the corrected tower,blade_root_edge_moment,10,16,36.78,35.7 to 37.5
+drawn weights on the corrected tower,blade_root_edge_moment,10,18,37.43,36.6 to 38.4
+drawn weights on the corrected tower,blade_root_edge_moment,10,20,38.36,37.6 to 39.4
+drawn weights on the corrected tower,blade_root_edge_moment,10,22,39.42,38.7 to 40.3
+drawn weights on the corrected tower,blade_root_edge_moment,10,24,41.15,40.9 to 41.6
+drawn weights on the corrected tower,blade_root_edge_moment,10,life,33.23,32.8 to 33.6
+drawn weights on the corrected tower,tower_base_fore_aft_moment,3,4,13.77,13.5 to 13.9
+drawn weights on the corrected tower,tower_base_fore_aft_moment,3,6,19.07,17.3 to 21.5
+drawn weights on the corrected tower,tower_base_fore_aft_moment,3,8,22.7,20.8 to 26.1
+drawn weights on the corrected tower,tower_base_fore_aft_moment,3,10,27.52,21.8 to 35.1
+drawn weights on the corrected tower,tower_base_fore_aft_moment,3,12,38.3,35 to 41.1
+drawn weights on the corrected tower,tower_base_fore_aft_moment,3,14,31.41,30.5 to 32.1
+drawn weights on the corrected tower,tower_base_fore_aft_moment,3,16,32.64,32.2 to 33.4
+drawn weights on the corrected tower,tower_base_fore_aft_moment,3,18,36.29,34.4 to 38.6
+drawn weights on the corrected tower,tower_base_fore_aft_moment,3,20,40.28,39.5 to 41
+drawn weights on the corrected tower,tower_base_fore_aft_moment,3,22,43,40.9 to 44.8
+drawn weights on the corrected tower,tower_base_fore_aft_moment,3,24,46.91,44.1 to 48.8
+drawn weights on the corrected tower,tower_base_fore_aft_moment,3,life,27.96,27.2 to 29.3
+drawn weights on the corrected tower,tower_base_fore_aft_moment,4,4,16.68,16.3 to 16.9
+drawn weights on the corrected tower,tower_base_fore_aft_moment,4,6,24.97,22 to 29.1
+drawn weights on the corrected tower,tower_base_fore_aft_moment,4,8,30.5,26.8 to 36.9
+drawn weights on the corrected tower,tower_base_fore_aft_moment,4,10,37.19,28.2 to 49.2
+drawn weights on the corrected tower,tower_base_fore_aft_moment,4,12,49.7,45.5 to 53.2
+drawn weights on the corrected tower,tower_base_fore_aft_moment,4,14,39.98,38.5 to 40.8
+drawn weights on the corrected tower,tower_base_fore_aft_moment,4,16,40.81,40.2 to 41.5
+drawn weights on the corrected tower,tower_base_fore_aft_moment,4,18,45.36,42.8 to 48.5
+drawn weights on the corrected tower,tower_base_fore_aft_moment,4,20,50.83,48.8 to 52.4
+drawn weights on the corrected tower,tower_base_fore_aft_moment,4,22,53.83,50.5 to 56.7
+drawn weights on the corrected tower,tower_base_fore_aft_moment,4,24,58.07,53.7 to 60.6
+drawn weights on the corrected tower,tower_base_fore_aft_moment,4,life,37.96,36.5 to 40.2
+drawn weights on the corrected tower,mudline_fore_aft_moment,3,4,28.76,28.3 to 29.3
+drawn weights on the corrected tower,mudline_fore_aft_moment,3,6,35.8,34.5 to 36.6
+drawn weights on the corrected tower,mudline_fore_aft_moment,3,8,43.18,42.5 to 44.3
+drawn weights on the corrected tower,mudline_fore_aft_moment,3,10,56.39,49.9 to 61.8
+drawn weights on the corrected tower,mudline_fore_aft_moment,3,12,72.45,68.9 to 75.9
+drawn weights on the corrected tower,mudline_fore_aft_moment,3,14,72.24,71.5 to 73.5
+drawn weights on the corrected tower,mudline_fore_aft_moment,3,16,78.31,76.1 to 82.2
+drawn weights on the corrected tower,mudline_fore_aft_moment,3,18,86.64,85.2 to 87.8
+drawn weights on the corrected tower,mudline_fore_aft_moment,3,20,95.33,91.1 to 101
+drawn weights on the corrected tower,mudline_fore_aft_moment,3,22,102.3,101 to 103
+drawn weights on the corrected tower,mudline_fore_aft_moment,3,24,107,102 to 111
+drawn weights on the corrected tower,mudline_fore_aft_moment,3,life,57.87,56.2 to 59.4
+drawn weights on the corrected tower,mudline_fore_aft_moment,4,4,34.8,33.8 to 35.4
+drawn weights on the corrected tower,mudline_fore_aft_moment,4,6,44.78,42.3 to 46.8
+drawn weights on the corrected tower,mudline_fore_aft_moment,4,8,53.79,52.1 to 56.8
+drawn weights on the corrected tower,mudline_fore_aft_moment,4,10,69.75,58.7 to 80.1
+drawn weights on the corrected tower,mudline_fore_aft_moment,4,12,87.96,83.3 to 91.4
+drawn weights on the corrected tower,mudline_fore_aft_moment,4,14,84.78,83.9 to 85.8
+drawn weights on the corrected tower,mudline_fore_aft_moment,4,16,90.9,88.1 to 95.3
+drawn weights on the corrected tower,mudline_fore_aft_moment,4,18,100.9,100 to 101
+drawn weights on the corrected tower,mudline_fore_aft_moment,4,20,112.2,109 to 117
+drawn weights on the corrected tower,mudline_fore_aft_moment,4,22,121,120 to 121
+drawn weights on the corrected tower,mudline_fore_aft_moment,4,24,126.5,124 to 130
+drawn weights on the corrected tower,mudline_fore_aft_moment,4,life,72.66,70.6 to 73.9

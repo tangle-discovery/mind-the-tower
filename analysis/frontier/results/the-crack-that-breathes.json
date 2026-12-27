@@ -1,0 +1,83 @@
+{
+ "id": "the-crack-that-breathes",
+ "verdict": "agrees",
+ "number": 0.16,
+ "unit": "mm that a groove one metre long opens and shuts in the published steel frame, 12 m/s, rotor locked",
+ "says": "Cut a groove one metre long where the frame of this turbine is loaded hardest, lock the rotor and feather it. In the published frame, steel of 50 mm, the groove opens and shuts by 0.12 to 0.3 mm in 8 m/s and by 0.16 to 0.38 in 12. That is what they fought with. In the frame we drew, a casting with walls three times as thick, it is 0.051 at most. The weight alone holds that one 1.2 mm open. Up to 8 m/s ours moves less than a twentieth of a millimetre.",
+ "why_this_test": "How still does the wind have to be before a weld in the frame can set?",
+ "run": "short version",
+ "inputs": {
+  "groove_m": 1,
+  "stress_per_moment_MPa_per_MNm": 1.1693,
+  "winds_m_s": [
+   8,
+   12
+  ],
+  "seconds_each": 150,
+  "stood": "rotor locked, blades feathered, 20 degrees off the wind"
+ },
+ "assumed": [
+  "gap = 4 x stress x half length / stiffness, as in a flat plate, and with the bulge of a curved wall",
+  "the stress follows the bending of the frame, in step with the shell model of analysis/nacelle/bedplate"
+ ],
+ "missing": "The groove itself: the shell model was not cut, the gap is a hand sum on its stress.",
+ "would_change_it": "A distance gauge across a real groove for ten minutes.",
+ "numbers": {
+  "published_frame": {
+   "MPa_per_MNm": 6.58,
+   "bulge": 2.43,
+   "gap_mm": {
+    "8": [
+     0.125,
+     0.304
+    ],
+    "12": [
+     0.155,
+     0.378
+    ]
+   }
+  },
+  "by_wind": [
+   {
+    "V": 8,
+    "yaw": 20,
+    "swing_typical_MNm": 1.02,
+    "swing_largest_MNm": 1.9,
+    "stress_largest_MPa": 2.22,
+    "gap_typical_mm": [
+     0.0141,
+     0.0219
+    ],
+    "gap_largest_mm": [
+     0.0263,
+     0.0409
+    ]
+   },
+   {
+    "V": 12,
+    "yaw": 20,
+    "swing_typical_MNm": 1.3,
+    "swing_largest_MNm": 2.36,
+    "stress_largest_MPa": 2.76,
+    "gap_typical_mm": [
+     0.0179,
+     0.0279
+    ],
+    "gap_largest_mm": [
+     0.0326,
+     0.0508
+    ]
+   }
+  ],
+  "dead_weight_opens_it_mm": 1.2
+ },
+ "file": "analysis/frontier/still.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "0c96e75ee0cf"
+}

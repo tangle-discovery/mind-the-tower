@@ -1,0 +1,43 @@
+{
+ "id": "real-towers-stand-stiffer",
+ "verdict": "cannot say",
+ "leans": "neither",
+ "number": 0.12233,
+ "unit": "swings a second with 15 m of sea bed gone",
+ "says": "Our sum does fall onto the turn of the rotor: 0.134 swings a second with the sea bed whole, 0.122 with fifteen metres gone, and the rotor turns at 0.125. If it is as wrong as the makers' sums were, the real tower would then swing at 0.126 to 0.144, which is anything from right on the rotor to well clear of it. Stiffer sand does not explain the gap: ten times stiffer lifts ours by 3 percent. The pile we would build stays clear, 0.146.",
+ "inputs": {
+  "tower": "analysis/support/soil_stiffness.csv, published pile, tower top as drawn"
+ },
+ "assumed": [
+  "dense sand springs",
+  "the makers' error, 85 to 97 percent of the measured swing, carried over to this tower"
+ ],
+ "missing": "A standing tower. Every number here is a sum, and sums are what the row is about.",
+ "would_change_it": "One accelerometer in a nacelle that stands still for ten minutes, and a sounding of the sea bed on the same day.",
+ "numbers": {
+  "whole_Hz": 0.13412,
+  "gone_15_m_Hz": 0.12233,
+  "gone_20_m_Hz": 0.11822,
+  "rotor_Hz": 0.12499,
+  "limit_Hz": 0.13749,
+  "real_if_makers_error_Hz": [
+   0.12612,
+   0.14392
+  ],
+  "sum_too_low_by_to_be_clear": 0.11021,
+  "whole_sand_times_10_Hz": 0.13769,
+  "sand_needed_whole": 8.124,
+  "gone_15_m_sand_times_1000_Hz": 0.12827,
+  "our_pile_15_m_gone_Hz": 0.14599,
+  "our_pile_least_sand_15_m": 0.226
+ },
+ "file": "analysis/frontier/parts.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "dc04894fbeec"
+}

@@ -1,0 +1,201 @@
+{
+ "_note": "Design numbers chosen in the nacelle area. Values are for scale 1 (rotor 241.94 m); lengths scale with the dial, counts do not. Kinds: published, measured, computed, assumed. Bearing and generator sizes are not here: they come from analysis/nacelle/bearings/results.json and analysis/nacelle/generator/results.json.",
+ "hub_bolt_pcd": {
+  "value": 4200,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/joints.py",
+  "why": "smallest circle that clears the front bearing seat and the seal cover; offered to the rotor designer in cad/nacelle/interface.json"
+ },
+ "hub_bolt_d": {
+  "value": 64,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/joints.py",
+  "why": "torque by friction and overturning moment"
+ },
+ "hub_bolt_n": {
+  "value": 84,
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/nacelle/joints.py",
+  "why": "84 stand 157 mm apart on the 4200 circle, a tensioner for M64 needs 153; 108 stood 122 apart and could not be tightened. They use 0.61 of their pull instead of 0.49. The rotor reads this number"
+ },
+ "stator_rim": {
+  "value": 46.59,
+  "unit": "mm",
+  "kind": "published",
+  "from": "NREL/TP-5000-75698 table 5-4",
+  "why": ""
+ },
+ "bed_wall": {
+  "value": [
+   165,
+   165,
+   165
+  ],
+  "unit": "mm",
+  "kind": "computed",
+  "note": "analysis/nacelle/bedplate: with a foot that gives, the old 200/175/195 without a bulkhead tires out (damage 4.0); one bulkhead and an even wall are lighter and hold"
+ },
+ "bed_web": {
+  "value": [
+   120,
+   450,
+   0.5
+  ],
+  "unit": "mm, mm, place along the elbow",
+  "kind": "computed",
+  "note": "bulkhead at half length: thickness, radius of its hole. analysis/nacelle/bedplate/elbow.py --foot own"
+ },
+ "yaw_drives": {
+  "value": 10,
+  "unit": "-",
+  "kind": "computed",
+  "why": "ten brakes slipping at 140 kNm hold 21 MNm (analysis/nacelle/yaw/slip.json); twelve at 120 would hold the same and weigh 2.7 t more"
+ },
+ "shaft_flange_od": {
+  "value": 4780,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "hub flange plus the bolt circle of the generator rotor",
+  "why": "two joints on one flange: hub studs inside, rotor bolts outside"
+ },
+ "rotor_bolt_pcd": {
+  "value": 4620,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/joints.py",
+  "why": "outside the hub flange, so the rotor can be bolted with the hub in place"
+ },
+ "shaft_wall": {
+  "value": 120,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/airgap.py",
+  "why": "roundness of the outer ring seats"
+ },
+ "nose_wall": {
+  "value": 200,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/airgap/stack.py",
+  "why": "140 mm left 1.9 mm of the 10.16 mm air gap at the front edge in the strongest gust with a cold rotor; 200 mm leaves 2.4"
+ },
+ "nose_flange_id": {
+  "value": 2730,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "layout",
+  "why": "leaves 75 mm of iron inside the inner row of studs"
+ },
+ "tower_bolt_pcd": {
+  "value": 6197,
+  "unit": "mm",
+  "kind": "computed",
+  "why": "tower designer: 112 M72 x 6 on 6197, both rings 145 mm, bore 5864, for 1,246 t leaning 91.5 MNm forward; taken over here as it stands"
+ },
+ "tower_bolt_n": {
+  "value": 112,
+  "unit": "-",
+  "kind": "computed",
+  "why": "same source as tower_bolt_pcd"
+ },
+ "tower_flange_t": {
+  "value": 145,
+  "unit": "mm",
+  "kind": "computed",
+  "why": "same source as tower_bolt_pcd"
+ },
+ "tower_flange_ri": {
+  "value": 2932,
+  "unit": "mm",
+  "kind": "computed",
+  "why": "same source: bore 5864 mm"
+ },
+ "rotor_box_depth_in": {
+  "value": 430,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/airgap.py",
+  "why": "a flat 40 mm plate with ribs let the open end of the rotor sag 10.2 mm, as much as the whole gap; a closed box of this depth holds it"
+ },
+ "rotor_box_depth_out": {
+  "value": 150,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/airgap.py",
+  "why": "depth of the box where it meets the rim"
+ },
+ "rotor_plate_back": {
+  "value": 28,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/airgap.py",
+  "why": "plate next to the stator"
+ },
+ "rotor_plate_front": {
+  "value": 22,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/airgap.py",
+  "why": "plate in the wind"
+ },
+ "rotor_rib": {
+  "value": 16,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/nacelle/airgap.py",
+  "why": "20 webs between the plates, two at each hand hole"
+ },
+ "nose_E_GPa": {
+  "value": 169,
+  "unit": "GPa",
+  "kind": "published",
+  "from": "EN 1563, ductile iron",
+  "why": "stiffness of the nose material"
+ },
+ "tower_bolt_d": {
+  "value": 72,
+  "kind": "computed",
+  "why": "same source as tower_bolt_pcd",
+  "unit": "mm"
+ },
+ "yaw_ball_circle": {
+  "value": 5912,
+  "kind": "computed",
+  "why": "balls stand 142 mm inside the tower studs, so 43 mm of ring is left between groove and stud hole",
+  "unit": "mm"
+ },
+ "yaw_ball": {
+  "value": 120,
+  "kind": "computed",
+  "why": "90 mm balls drop under a static safety of 1 with 185 MNm on the ring; 120 mm gives 1.2 (analysis/nacelle/joints.json)",
+  "unit": "mm"
+ },
+ "yaw_ring_h": {
+  "value": 330,
+  "kind": "computed",
+  "why": "two rows of 120 mm balls with 24 mm of ring over and under and 30 mm between",
+  "unit": "mm"
+ },
+ "yaw_motor_brake_slip_kNm": {
+  "value": 140,
+  "kind": "assumed",
+  "why": "torque at the pinion at which the motor brake lets go. The tooth root reaches its 430 MPa at about 200. The drive maker sets it with the brake spring",
+  "unit": "kN m"
+ },
+ "yaw_calipers": {
+  "value": 24,
+  "kind": "published",
+  "why": "count computed; one caliper is Svendborg BSAB 120, catalogue P-7575-SV 7/20 page 46: 339.3 cm2 each half, 160 bar, 210 kg, 500 x 310 x 274 mm",
+  "unit": "-"
+ },
+ "yaw_stud_n": {
+  "value": 108,
+  "kind": "computed",
+  "why": "M64 on 5320 between bedplate and inner ring, 155 mm apart, tensioner needs 149",
+  "unit": "-"
+ },
+ "yaw_pcd_note": "the ball circle is yaw_ball_circle; yaw_pcd (6300, a first guess) was never the size drawn and is gone"
+}

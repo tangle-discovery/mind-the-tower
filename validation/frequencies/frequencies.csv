@@ -1,0 +1,14 @@
+mode,rpm,ours_Hz,beamdyn_Hz,ours_vs_beamdyn_pct,elastodyn_Hz,ours_vs_elastodyn_pct,report_Hz,ours_vs_report_pct
+first flap,0,0.5360,0.5456,-1.8,0.5432,-1.3,0.555,-3.4
+first edge,0,0.7190,0.7152,0.5,0.7403,-2.9,0.642,12.0
+second flap,0,1.5775,1.4654,7.6,1.6114,-2.1,,
+second edge,0,2.1962,2.1466,2.3,,,,
+third flap,0,3.1767,2.9507,7.7,,,,
+sixth,0,3.7510,4.1013,-8.5,,,,
+first flap,7.5,0.5596,0.5744,-2.6,0.5664,-1.2,,
+first edge,7.5,0.7259,0.7061,2.8,0.746,-2.7,,
+second flap,7.5,1.6023,1.509,6.2,1.6372,-2.1,,
+second edge,7.5,2.2222,2.1725,2.3,,,,
+third flap,7.5,3.1932,2.9618,7.8,,,,
+sixth,7.5,3.7301,4.0888,-8.8,,,,
+first tower (clamped at the mudline),0,0.1718,,,,,0.17,1.1

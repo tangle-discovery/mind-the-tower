@@ -1,0 +1,33 @@
+{
+ "oval_load_N_per_mm": 1276,
+ "clamp_mean_N_per_mm": 8353,
+ "clamp_on_the_pulled_side_N_per_mm": 1989,
+ "cases": [
+  {
+   "friction": 0.15,
+   "local_reserve_on_the_pulled_side": 0.23,
+   "whole_circle_reserve": 1.51,
+   "circle_share_that_slips_if_nothing_spreads": 0.328
+  },
+  {
+   "friction": 0.2,
+   "local_reserve_on_the_pulled_side": 0.31,
+   "whole_circle_reserve": 2.02,
+   "circle_share_that_slips_if_nothing_spreads": 0.174
+  },
+  {
+   "friction": 0.3,
+   "local_reserve_on_the_pulled_side": 0.47,
+   "whole_circle_reserve": 3.03,
+   "circle_share_that_slips_if_nothing_spreads": 0.144
+  },
+  {
+   "friction": 0.4,
+   "local_reserve_on_the_pulled_side": 0.62,
+   "whole_circle_reserve": 4.04,
+   "circle_share_that_slips_if_nothing_spreads": 0.115
+  }
+ ],
+ "reading": "One face, design load. Local below 1 means the faces creep there and the load spreads round the circle; whole circle above 1 means the plate still holds.",
+ "friction_source": "assumed: 0.15 oily, 0.3 clean and blasted; a slip test on the coated faces settles it"
+}

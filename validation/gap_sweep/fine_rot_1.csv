@@ -1,0 +1,8 @@
+way,wind_m_s,seed,min_gap_tip_m,min_gap_anywhere_m,t_min_s,mean_rpm,max_rpm,max_strain_use,max_tower_use,end_mode,broke_at_s,broke_what,wind_at_break_m_s,del_base_MNm,del_mudline_MNm,del_top_MNm
+fine_rot,10.7,2,16.28,16.28,476.9,7.63,9.12,0.278,0.373,run,,,,41.20,79.96,17.66
+fine_rot,11.5,3,13.37,13.37,628.5,8.87,10.96,0.329,0.429,run,,,,45.87,88.99,19.70
+fine_rot,13,1,16.95,16.95,43.1,8.70,11.98,0.310,0.466,broken,64.4,overspeed,13.0,,,
+fine_rot,14,2,16.73,16.73,29.1,8.99,12.00,0.324,0.494,broken,50.8,overspeed,14.0,,,
+fine_rot,16,3,16.88,16.88,31.4,9.05,11.99,0.381,0.497,broken,56.5,overspeed,15.2,,,
+fine_rot,20,1,14.50,14.50,43.1,8.74,12.00,0.360,0.495,broken,58.8,overspeed,15.4,,,
+fine_rot,24,2,15.88,15.88,26.4,8.88,12.00,0.328,0.485,broken,47.2,overspeed,14.3,,,

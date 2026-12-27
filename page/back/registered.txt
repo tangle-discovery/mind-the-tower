@@ -1,0 +1,1 @@
+Power and thrust match within 3%. Turning masses into real parts finds at least one place where the reference is too light.

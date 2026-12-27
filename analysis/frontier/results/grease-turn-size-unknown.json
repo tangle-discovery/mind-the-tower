@@ -1,0 +1,103 @@
+{
+ "id": "grease-turn-size-unknown",
+ "verdict": "cannot say",
+ "number": 0.15,
+ "unit": "% of the energy, strictest rule",
+ "says": "We cannot say how big the turn must be, but we can say what caution costs. The strictest pair in print, 9 degrees after every 50 small rocks, asks for 13000 extra turns a year and 0.15 percent of the energy with the published controller, 0.44 percent if every hour were steady wind with individual pitch.",
+ "inputs": {
+  "bearing": "cad/rotor/params.py: raceway 5333 mm, 228 rollers of 65 mm",
+  "contact_width_mm": 2.08,
+  "sweep_for_29_widths_deg": 2.59,
+  "sweep_to_the_next_roller_deg": 3.13,
+  "one_width_deg": 0.0892,
+  "wind": "site turbulence IEC normal, 370 s counted per speed, seed 1",
+  "turn": "all three blades out and back at 2 degrees a second, output lost read from the rotor torque table at tip speed ratio 9"
+ },
+ "assumed": [
+  "the year at half its full output on average",
+  "a turn above rated costs as much as one below, which is too much"
+ ],
+ "numbers": [
+  {
+   "sweep_deg": 3,
+   "every": 50,
+   "turns_a_year": 1300,
+   "energy_lost_pct": 0.00088
+  },
+  {
+   "sweep_deg": 3,
+   "every": 100,
+   "turns_a_year": 652,
+   "energy_lost_pct": 0.00044
+  },
+  {
+   "sweep_deg": 3,
+   "every": 250,
+   "turns_a_year": 261,
+   "energy_lost_pct": 0.00018
+  },
+  {
+   "sweep_deg": 4,
+   "every": 50,
+   "turns_a_year": 3600,
+   "energy_lost_pct": 0.005
+  },
+  {
+   "sweep_deg": 4,
+   "every": 100,
+   "turns_a_year": 1800,
+   "energy_lost_pct": 0.0025
+  },
+  {
+   "sweep_deg": 4,
+   "every": 250,
+   "turns_a_year": 720,
+   "energy_lost_pct": 0.001
+  },
+  {
+   "sweep_deg": 6,
+   "every": 50,
+   "turns_a_year": 6790,
+   "energy_lost_pct": 0.028
+  },
+  {
+   "sweep_deg": 6,
+   "every": 100,
+   "turns_a_year": 3400,
+   "energy_lost_pct": 0.014
+  },
+  {
+   "sweep_deg": 6,
+   "every": 250,
+   "turns_a_year": 1360,
+   "energy_lost_pct": 0.0056
+  },
+  {
+   "sweep_deg": 9,
+   "every": 50,
+   "turns_a_year": 12600,
+   "energy_lost_pct": 0.15
+  },
+  {
+   "sweep_deg": 9,
+   "every": 100,
+   "turns_a_year": 6320,
+   "energy_lost_pct": 0.077
+  },
+  {
+   "sweep_deg": 9,
+   "every": 250,
+   "turns_a_year": 2530,
+   "energy_lost_pct": 0.031
+  }
+ ],
+ "file": "analysis/frontier/pitch-rocks.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "18b492d0774c"
+}

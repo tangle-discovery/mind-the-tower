@@ -1,0 +1,4 @@
+// The blade's own shapes from the team model, as plain numbers for stability.py. usage: node beam_export.mjs <diameter> [design json] > file
+import { buildBeam } from '../../model/blade.js'; import { makeMachine } from './machine.mjs'; import { interp } from '../../model/machine.js';
+const m = makeMachine(+process.argv[2], JSON.parse(process.argv[3] || '{}')), b = buildBeam(m.blade, m.geometry.blade_length_m, { n: 36, nModes: 12 }), a = x => Array.from(x);
+console.log(JSON.stringify({ D: +process.argv[2], hub_r: m.geometry.hub_radius_m, omega: m.rating.rated_omega_rad_s, n: b.n, K: b.nModes, ds: a(b.ds), s: a(b.sMid), m: a(b.m), chord: a(b.chord), twist: a(b.twist), rthick: a(b.rthick), axis_from_le_m: a(b.etaMid).map(e => interp(e, m.blade.span, m.blade.pitch_axis_offset_m)), ex: a(b.ex), ey: a(b.ey), psi: a(b.psi), freq: b.freq, airfoils: m.airfoils }));

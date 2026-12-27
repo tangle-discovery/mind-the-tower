@@ -1,0 +1,282 @@
+{
+ "simulator at commit 8541ee7, which wrote baseline.json": {
+  "kind": "computed",
+  "P_formula_MN": [
+   14.6208,
+   14.1837
+  ],
+  "P_lever_law_MN": [
+   16.4925,
+   15.4659
+  ],
+  "weight_only": {
+   "hubFz_MN": -2.6814194066080947,
+   "hubMy_MNm": -4.223111991544418,
+   "upwind_formula_MN": 1.4074487922008316,
+   "upwind_lever_law_MN": 17.30715897798656
+  },
+  "bins": [
+   {
+    "wind_m_s": 4,
+    "hubFx_mean_MN": 0.65,
+    "hubFx_std_MN": 0.063,
+    "hubMy_mean_MNm": -3.706,
+    "hubMy_std_MNm": 2.927,
+    "hubMz_mean_MNm": 2.001,
+    "hubMz_std_MNm": 3.63,
+    "upwind_formula_mean_MN": 4.114,
+    "upwind_lever_law_mean_MN": 17.235
+   },
+   {
+    "wind_m_s": 6,
+    "hubFx_mean_MN": 1.098,
+    "hubFx_std_MN": 0.131,
+    "hubMy_mean_MNm": -1.279,
+    "hubMy_std_MNm": 4.247,
+    "hubMz_mean_MNm": -0.777,
+    "hubMz_std_MNm": 5.526,
+    "upwind_formula_mean_MN": 6.257,
+    "upwind_lever_law_mean_MN": 15.556
+   },
+   {
+    "wind_m_s": 8,
+    "hubFx_mean_MN": 1.623,
+    "hubFx_std_MN": 0.198,
+    "hubMy_mean_MNm": 1.056,
+    "hubMy_std_MNm": 5.291,
+    "hubMz_mean_MNm": -2.994,
+    "hubMz_std_MNm": 6.291,
+    "upwind_formula_mean_MN": 8.479,
+    "upwind_lever_law_mean_MN": 14.158
+   },
+   {
+    "wind_m_s": 10,
+    "hubFx_mean_MN": 2.286,
+    "hubFx_std_MN": 0.253,
+    "hubMy_mean_MNm": 2.676,
+    "hubMy_std_MNm": 7.009,
+    "hubMz_mean_MNm": -4.121,
+    "hubMz_std_MNm": 7.76,
+    "upwind_formula_mean_MN": 10.599,
+    "upwind_lever_law_mean_MN": 13.989
+   },
+   {
+    "wind_m_s": 12,
+    "hubFx_mean_MN": 1.904,
+    "hubFx_std_MN": 0.231,
+    "hubMy_mean_MNm": 6.059,
+    "hubMy_std_MNm": 8.586,
+    "hubMz_mean_MNm": -5.345,
+    "hubMz_std_MNm": 9.285,
+    "upwind_formula_mean_MN": 13.571,
+    "upwind_lever_law_mean_MN": 13.295
+   },
+   {
+    "wind_m_s": 14,
+    "hubFx_mean_MN": 1.56,
+    "hubFx_std_MN": 0.172,
+    "hubMy_mean_MNm": 6.643,
+    "hubMy_std_MNm": 10.693,
+    "hubMz_mean_MNm": -3.532,
+    "hubMz_std_MNm": 11.084,
+    "upwind_formula_mean_MN": 15.11,
+    "upwind_lever_law_mean_MN": 14.023
+   },
+   {
+    "wind_m_s": 16,
+    "hubFx_mean_MN": 1.377,
+    "hubFx_std_MN": 0.179,
+    "hubMy_mean_MNm": 7.274,
+    "hubMy_std_MNm": 11.307,
+    "hubMz_mean_MNm": -2.476,
+    "hubMz_std_MNm": 12.173,
+    "upwind_formula_mean_MN": 15.95,
+    "upwind_lever_law_mean_MN": 14.444
+   },
+   {
+    "wind_m_s": 18,
+    "hubFx_mean_MN": 1.246,
+    "hubFx_std_MN": 0.178,
+    "hubMy_mean_MNm": 7.707,
+    "hubMy_std_MNm": 11.813,
+    "hubMz_mean_MNm": -1.403,
+    "hubMz_std_MNm": 13.334,
+    "upwind_formula_mean_MN": 16.739,
+    "upwind_lever_law_mean_MN": 15.081
+   },
+   {
+    "wind_m_s": 20,
+    "hubFx_mean_MN": 1.143,
+    "hubFx_std_MN": 0.189,
+    "hubMy_mean_MNm": 8.367,
+    "hubMy_std_MNm": 12.655,
+    "hubMz_mean_MNm": -0.448,
+    "hubMz_std_MNm": 14.546,
+    "upwind_formula_mean_MN": 17.889,
+    "upwind_lever_law_mean_MN": 15.878
+   },
+   {
+    "wind_m_s": 22,
+    "hubFx_mean_MN": 1.077,
+    "hubFx_std_MN": 0.206,
+    "hubMy_mean_MNm": 8.305,
+    "hubMy_std_MNm": 13.509,
+    "hubMz_mean_MNm": 1.332,
+    "hubMz_std_MNm": 16.04,
+    "upwind_formula_mean_MN": 19.037,
+    "upwind_lever_law_mean_MN": 17.172
+   },
+   {
+    "wind_m_s": 24,
+    "hubFx_mean_MN": 1.008,
+    "hubFx_std_MN": 0.21,
+    "hubMy_mean_MNm": 8.573,
+    "hubMy_std_MNm": 14.051,
+    "hubMz_mean_MNm": 0.926,
+    "hubMz_std_MNm": 16.322,
+    "upwind_formula_mean_MN": 19.247,
+    "upwind_lever_law_mean_MN": 17.423
+   }
+  ]
+ },
+ "simulator at commit 8e8a49c": {
+  "kind": "computed",
+  "P_formula_MN": [
+   12.266,
+   12.7087
+  ],
+  "P_lever_law_MN": [
+   16.617,
+   15.4459
+  ],
+  "weight_only": {
+   "hubFz_MN": -2.6814220276739555,
+   "hubMy_MNm": -4.219637435315499,
+   "upwind_formula_MN": 1.4091044165181597,
+   "upwind_lever_law_MN": 17.304223588008323
+  },
+  "bins": [
+   {
+    "wind_m_s": 4,
+    "hubFx_mean_MN": 0.648,
+    "hubFx_std_MN": 0.07,
+    "hubMy_mean_MNm": -4.203,
+    "hubMy_std_MNm": 2.905,
+    "hubMz_mean_MNm": 0.014,
+    "hubMz_std_MNm": 3.601,
+    "upwind_formula_mean_MN": 3.67,
+    "upwind_lever_law_mean_MN": 17.525
+   },
+   {
+    "wind_m_s": 6,
+    "hubFx_mean_MN": 1.095,
+    "hubFx_std_MN": 0.132,
+    "hubMy_mean_MNm": -2.452,
+    "hubMy_std_MNm": 3.749,
+    "hubMz_mean_MNm": 0.08,
+    "hubMz_std_MNm": 4.068,
+    "upwind_formula_mean_MN": 4.847,
+    "upwind_lever_law_mean_MN": 16.16
+   },
+   {
+    "wind_m_s": 8,
+    "hubFx_mean_MN": 1.609,
+    "hubFx_std_MN": 0.222,
+    "hubMy_mean_MNm": -0.709,
+    "hubMy_std_MNm": 4.788,
+    "hubMz_mean_MNm": -1.157,
+    "hubMz_std_MNm": 5.063,
+    "upwind_formula_mean_MN": 6.65,
+    "upwind_lever_law_mean_MN": 14.962
+   },
+   {
+    "wind_m_s": 10,
+    "hubFx_mean_MN": 2.239,
+    "hubFx_std_MN": 0.241,
+    "hubMy_mean_MNm": 0.211,
+    "hubMy_std_MNm": 6.494,
+    "hubMz_mean_MNm": -1.784,
+    "hubMz_std_MNm": 6.716,
+    "upwind_formula_mean_MN": 8.575,
+    "upwind_lever_law_mean_MN": 14.807
+   },
+   {
+    "wind_m_s": 12,
+    "hubFx_mean_MN": 1.945,
+    "hubFx_std_MN": 0.205,
+    "hubMy_mean_MNm": 3.156,
+    "hubMy_std_MNm": 8.07,
+    "hubMz_mean_MNm": -2.026,
+    "hubMz_std_MNm": 7.435,
+    "upwind_formula_mean_MN": 10.693,
+    "upwind_lever_law_mean_MN": 13.198
+   },
+   {
+    "wind_m_s": 14,
+    "hubFx_mean_MN": 1.593,
+    "hubFx_std_MN": 0.167,
+    "hubMy_mean_MNm": 5.102,
+    "hubMy_std_MNm": 9.354,
+    "hubMz_mean_MNm": -0.447,
+    "hubMz_std_MNm": 9.056,
+    "upwind_formula_mean_MN": 12.695,
+    "upwind_lever_law_mean_MN": 12.906
+   },
+   {
+    "wind_m_s": 16,
+    "hubFx_mean_MN": 1.395,
+    "hubFx_std_MN": 0.169,
+    "hubMy_mean_MNm": 6.506,
+    "hubMy_std_MNm": 10.11,
+    "hubMz_mean_MNm": -1.537,
+    "hubMz_std_MNm": 10.133,
+    "upwind_formula_mean_MN": 14.193,
+    "upwind_lever_law_mean_MN": 13.05
+   },
+   {
+    "wind_m_s": 18,
+    "hubFx_mean_MN": 1.267,
+    "hubFx_std_MN": 0.174,
+    "hubMy_mean_MNm": 7.489,
+    "hubMy_std_MNm": 10.411,
+    "hubMz_mean_MNm": -1.231,
+    "hubMz_std_MNm": 10.716,
+    "upwind_formula_mean_MN": 15.041,
+    "upwind_lever_law_mean_MN": 13.04
+   },
+   {
+    "wind_m_s": 20,
+    "hubFx_mean_MN": 1.169,
+    "hubFx_std_MN": 0.188,
+    "hubMy_mean_MNm": 8.036,
+    "hubMy_std_MNm": 11.134,
+    "hubMz_mean_MNm": -0.198,
+    "hubMz_std_MNm": 11.796,
+    "upwind_formula_mean_MN": 16.033,
+    "upwind_lever_law_mean_MN": 13.718
+   },
+   {
+    "wind_m_s": 22,
+    "hubFx_mean_MN": 1.094,
+    "hubFx_std_MN": 0.199,
+    "hubMy_mean_MNm": 7.326,
+    "hubMy_std_MNm": 12.466,
+    "hubMz_mean_MNm": 0.907,
+    "hubMz_std_MNm": 12.752,
+    "upwind_formula_mean_MN": 16.644,
+    "upwind_lever_law_mean_MN": 15.069
+   },
+   {
+    "wind_m_s": 24,
+    "hubFx_mean_MN": 1.03,
+    "hubFx_std_MN": 0.21,
+    "hubMy_mean_MNm": 8.258,
+    "hubMy_std_MNm": 12.696,
+    "hubMz_mean_MNm": 2.033,
+    "hubMz_std_MNm": 13.721,
+    "upwind_formula_mean_MN": 17.662,
+    "upwind_lever_law_mean_MN": 15.517
+   }
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": "brackets-nobody-took-out",
+ "verdict": "agrees",
+ "number": 18.928,
+ "unit": "percent of the weight held by pinching on a quiet day",
+ "says": "Give our machine such a joint: a smooth collar on a smooth pile, twelve metres of cement and no ribs. 2081 tonnes sit on it. The bending of the wind pinches the joint and helps it hold: in a working day by 71 percent of what is needed, on a quiet day by 19. Once the cement has let go of the steel, it holds in a blow and slips in a calm, a little every quiet night. On six brackets that is 347 tonnes each. Ours has flanges and bolts there.",
+ "why_this_test": "When does such a joint slip: in the storm or in the calm?",
+ "inputs": {
+  "weight_t": 2081.2,
+  "joint_length_m": 12.0,
+  "friction": 0.4,
+  "radius_m": 5.0
+ },
+ "assumed": [
+  "the glue between cement and steel is already gone",
+  "pressure falls in a straight line from each end of the joint",
+  "collar of 280 t as in cad/support"
+ ],
+ "would_change_it": "A gauge on the gap under one bracket, read beside the wind for a month.",
+ "numbers": {
+  "days": {
+   "a quiet day, 40 MNm": {
+    "pinch_MN": 3.7927,
+    "can_hold_MN": 3.8632,
+    "share_of_weight": 0.18928
+   },
+   "a working day, 150 MNm": {
+    "pinch_MN": 14.223,
+    "can_hold_MN": 14.487,
+    "share_of_weight": 0.70981
+   },
+   "a gale, 400 MNm": {
+    "pinch_MN": 37.927,
+    "can_hold_MN": 38.632,
+    "share_of_weight": 1.8928
+   }
+  },
+  "moment_that_holds_all_MNm": 211.33,
+  "on_each_of_six_brackets_t": 346.87
+ },
+ "file": "analysis/frontier/foot.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "599574ac8792"
+}

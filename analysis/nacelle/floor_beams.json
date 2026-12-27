@@ -1,0 +1,51 @@
+{
+ "source": "analysis/nacelle/floor_beams.py",
+ "kind": "computed by hand; weights and factors assumed, see the head of the script",
+ "allowed_MPa": 214,
+ "beams": {
+  "cross beam at x -1750": {
+   "length_mm": 1089,
+   "carries_kN": 12.8,
+   "stress_MPa": 9,
+   "sag_mm": 0.07,
+   "on_the_lip_kN": 8.1,
+   "on_the_long_beam_kN": 6.7
+  },
+  "cross beam at x -620": {
+   "length_mm": 1730,
+   "carries_kN": 23.5,
+   "stress_MPa": 53,
+   "sag_mm": 0.9,
+   "on_the_lip_kN": 10.2,
+   "on_the_long_beam_kN": 17.1
+  },
+  "cross beam at x 620": {
+   "length_mm": 1730,
+   "carries_kN": 9.4,
+   "stress_MPa": 25,
+   "sag_mm": 0.44,
+   "on_the_lip_kN": 5.2,
+   "on_the_long_beam_kN": 8.0
+  },
+  "long beam at y 620, 200 deep": {
+   "length_mm": 4823,
+   "stress_MPa": 101,
+   "sag_mm": 10.7,
+   "feet_kN": [
+    22.3,
+    14.4
+   ],
+   "first_swing_Hz": 5.9
+  },
+  "long beam as first drawn, 160 deep": {
+   "length_mm": 4823,
+   "stress_MPa": 153,
+   "sag_mm": 20.3,
+   "feet_kN": [
+    22.3,
+    14.4
+   ],
+   "first_swing_Hz": 4.3
+  }
+ }
+}

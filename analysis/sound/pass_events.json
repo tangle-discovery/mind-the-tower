@@ -1,0 +1,77 @@
+{
+ "what": "tip, 11.2 m/s, rain 6 mm/h unless said; loudest sample of every 10 ms above 300 Hz, floor = its median; an event starts when it passes the floor by so many dB",
+ "runs": [
+  {
+   "slow": 1,
+   "rain_mm_h": 6,
+   "seed": 4,
+   "floor": 0.1405,
+   "events_per_second": {
+    "over_6_dB": 0,
+    "over_10_dB": 0,
+    "over_16_dB": 0
+   },
+   "drops_a_second_on_the_last_blade_metre": 188061
+  },
+  {
+   "slow": 0.1,
+   "rain_mm_h": 6,
+   "seed": 4,
+   "floor": 0.0436,
+   "events_per_second": {
+    "over_6_dB": 4.31,
+    "over_10_dB": 1.46,
+    "over_16_dB": 0.15
+   },
+   "drops_a_second_on_the_last_blade_metre": 185108
+  },
+  {
+   "slow": 0.05,
+   "rain_mm_h": 6,
+   "seed": 4,
+   "floor": 0.0329,
+   "events_per_second": {
+    "over_6_dB": 4.93,
+    "over_10_dB": 1.85,
+    "over_16_dB": 0.31
+   },
+   "drops_a_second_on_the_last_blade_metre": 185571
+  },
+  {
+   "slow": 0.05,
+   "rain_mm_h": 6,
+   "seed": 5,
+   "floor": 0.0346,
+   "events_per_second": {
+    "over_6_dB": 3.24,
+    "over_10_dB": 0.62,
+    "over_16_dB": 0.15
+   },
+   "drops_a_second_on_the_last_blade_metre": 191019
+  },
+  {
+   "slow": 0.05,
+   "rain_mm_h": 1,
+   "seed": 4,
+   "floor": 0.0157,
+   "events_per_second": {
+    "over_6_dB": 3.54,
+    "over_10_dB": 1.08,
+    "over_16_dB": 0.31
+   },
+   "drops_a_second_on_the_last_blade_metre": 127379
+  },
+  {
+   "slow": 0.05,
+   "rain_mm_h": 0,
+   "seed": 4,
+   "floor": 0.01,
+   "events_per_second": {
+    "over_6_dB": 0.54,
+    "over_10_dB": 0.23,
+    "over_16_dB": 0
+   },
+   "drops_a_second_on_the_last_blade_metre": 0
+  }
+ ]
+}

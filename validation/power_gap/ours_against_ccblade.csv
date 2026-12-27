@@ -1,0 +1,11 @@
+id,definition,ours_CP,ccblade_CP,CP_diff_pct,ours_CT,ccblade_CT,CT_diff_pct
+A1,"no tilt, no shear, cone and prebend",0.4881,0.48207,1.26,0.7944,0.79101,0.43
+A7,"as A1, no cone",0.4908,0.48806,0.56,0.7990,0.79761,0.18
+A8,"as A1, no prebend",0.4921,0.48858,0.71,0.8021,0.79897,0.39
+A8c,"flat rotor",0.4922,0.49012,0.41,0.8016,0.79934,0.29
+A8d,"flat, no tip or hub loss",0.5158,0.51389,0.37,0.8127,0.81057,0.26
+A8e,"flat, no tip or hub loss, no drag",0.5617,0.55971,0.36,0.8104,0.80836,0.26
+A10,"as A1, tilt 6",0.4802,0.47353,1.41,0.7895,0.78579,0.47
+A11,"as A1, shear 0.12",0.4750,0.46829,1.43,0.7857,0.782,0.47
+W1,"WISDEM definition: tilt 6, shear 0.12, 4 sectors",0.4678,0.46258,1.13,0.7807,0.77728,0.44
+S1,"ROSCO definition: tilt 6, shear 0.20, 8 sectors, no prebend, R 120.97 (our polars)",0.4649,0.46543,-0.11,0.7777,0.77775,-0.01

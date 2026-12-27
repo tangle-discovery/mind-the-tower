@@ -1,0 +1,266 @@
+{
+ "id": "juul-melting-plug",
+ "verdict": "cannot say",
+ "number": 1.2028,
+ "unit": "hours to melt at five times the friction, oil stopped",
+ "says": "It hangs on which ring takes the heat. With the oil stopped and friction five times normal, a 110 degree plug on our fixed ring melts in 1.2 hours, in time if the heat splits evenly. If the fixed ring takes two thirds, the rings have squeezed themselves past the tightest fit we checked 30 minutes before it goes. And while the cooling oil still runs, a bearing at 2 times its friction never melts it at all.",
+ "why_this_test": "Friction heat from the bearing work, times 1 to 10, into the steel round the two main bearings, with the oil running and stopped.",
+ "inputs": {
+  "heat_now_kW": 64.475,
+  "plug_melts_C": 110.0,
+  "start_C": 45.0,
+  "oil_in_C": 40
+ },
+ "assumed": [
+  "heat split between the rings 35 to 65 percent",
+  "steel within 0.2 m of the rings warms with them",
+  "one tenth of the friction follows the squeeze",
+  "air takes 15 W per square metre and degree"
+ ],
+ "missing": "How the friction heat divides between the ring that turns and the ring that stands: our model has no oil film.",
+ "would_change_it": "Two thermometers, one in each ring, through one warm up from cold. A plug in the oil return pipe would feel the trouble while the oil still runs.",
+ "numbers": {
+  "cases": [
+   {
+    "friction_times": 1,
+    "inner_share": 0.35,
+    "oil": "running",
+    "melts_after_h": null,
+    "settles_at_C": 46.02,
+    "rings_apart_K": -4.8011,
+    "squeeze_times": 0.25923,
+    "past_8_MN_preload_at_h": null
+   },
+   {
+    "friction_times": 1,
+    "inner_share": 0.5,
+    "oil": "running",
+    "melts_after_h": null,
+    "settles_at_C": 49.334,
+    "rings_apart_K": 0.29992,
+    "squeeze_times": 1.0489,
+    "past_8_MN_preload_at_h": null
+   },
+   {
+    "friction_times": 1,
+    "inner_share": 0.65,
+    "oil": "running",
+    "melts_after_h": null,
+    "settles_at_C": 53.387,
+    "rings_apart_K": 6.4101,
+    "squeeze_times": 2.0861,
+    "past_8_MN_preload_at_h": null
+   },
+   {
+    "friction_times": 2,
+    "inner_share": 0.35,
+    "oil": "running",
+    "melts_after_h": null,
+    "settles_at_C": 51.704,
+    "rings_apart_K": -9.3333,
+    "squeeze_times": 0.0,
+    "past_8_MN_preload_at_h": null
+   },
+   {
+    "friction_times": 2,
+    "inner_share": 0.5,
+    "oil": "running",
+    "melts_after_h": null,
+    "settles_at_C": 58.76,
+    "rings_apart_K": 0.60281,
+    "squeeze_times": 1.0985,
+    "past_8_MN_preload_at_h": null
+   },
+   {
+    "friction_times": 2,
+    "inner_share": 0.65,
+    "oil": "running",
+    "melts_after_h": null,
+    "settles_at_C": 70.293,
+    "rings_apart_K": 14.506,
+    "squeeze_times": 3.5435,
+    "past_8_MN_preload_at_h": 1.1333
+   },
+   {
+    "friction_times": 5,
+    "inner_share": 0.35,
+    "oil": "running",
+    "melts_after_h": null,
+    "settles_at_C": 69.259,
+    "rings_apart_K": -23.333,
+    "squeeze_times": 0.0,
+    "past_8_MN_preload_at_h": null
+   },
+   {
+    "friction_times": 5,
+    "inner_share": 0.5,
+    "oil": "running",
+    "melts_after_h": null,
+    "settles_at_C": 87.612,
+    "rings_apart_K": 1.5299,
+    "squeeze_times": 1.2518,
+    "past_8_MN_preload_at_h": null
+   },
+   {
+    "friction_times": 5,
+    "inner_share": 0.65,
+    "oil": "running",
+    "melts_after_h": 1.3972,
+    "rings_apart_K": 34.561,
+    "squeeze_times": 7.3865,
+    "past_8_MN_preload_at_h": 0.29722
+   },
+   {
+    "friction_times": 10,
+    "inner_share": 0.35,
+    "oil": "running",
+    "melts_after_h": null,
+    "settles_at_C": 98.518,
+    "rings_apart_K": -46.666,
+    "squeeze_times": 0.0,
+    "past_8_MN_preload_at_h": null
+   },
+   {
+    "friction_times": 10,
+    "inner_share": 0.5,
+    "oil": "running",
+    "melts_after_h": 1.0167,
+    "rings_apart_K": 5.5759,
+    "squeeze_times": 1.9401,
+    "past_8_MN_preload_at_h": null
+   },
+   {
+    "friction_times": 10,
+    "inner_share": 0.65,
+    "oil": "running",
+    "melts_after_h": 0.46944,
+    "rings_apart_K": 34.635,
+    "squeeze_times": 7.3682,
+    "past_8_MN_preload_at_h": 0.13889
+   },
+   {
+    "friction_times": 1,
+    "inner_share": 0.35,
+    "oil": "stopped",
+    "melts_after_h": 22.489,
+    "rings_apart_K": -24.846,
+    "squeeze_times": 0.0,
+    "past_8_MN_preload_at_h": null
+   },
+   {
+    "friction_times": 1,
+    "inner_share": 0.5,
+    "oil": "stopped",
+    "melts_after_h": 7.5806,
+    "rings_apart_K": 13.028,
+    "squeeze_times": 3.2711,
+    "past_8_MN_preload_at_h": 5.7861
+   },
+   {
+    "friction_times": 1,
+    "inner_share": 0.65,
+    "oil": "stopped",
+    "melts_after_h": 4.2694,
+    "rings_apart_K": 36.766,
+    "squeeze_times": 7.8287,
+    "past_8_MN_preload_at_h": 1.2611
+   },
+   {
+    "friction_times": 2,
+    "inner_share": 0.35,
+    "oil": "stopped",
+    "melts_after_h": 6.3778,
+    "rings_apart_K": -34.538,
+    "squeeze_times": 0.0,
+    "past_8_MN_preload_at_h": null
+   },
+   {
+    "friction_times": 2,
+    "inner_share": 0.5,
+    "oil": "stopped",
+    "melts_after_h": 3.2528,
+    "rings_apart_K": 10.471,
+    "squeeze_times": 2.8058,
+    "past_8_MN_preload_at_h": 3.0389
+   },
+   {
+    "friction_times": 2,
+    "inner_share": 0.65,
+    "oil": "stopped",
+    "melts_after_h": 1.9722,
+    "rings_apart_K": 35.593,
+    "squeeze_times": 7.5884,
+    "past_8_MN_preload_at_h": 0.625
+   },
+   {
+    "friction_times": 5,
+    "inner_share": 0.35,
+    "oil": "stopped",
+    "melts_after_h": 2.1222,
+    "rings_apart_K": -38.513,
+    "squeeze_times": 0.0,
+    "past_8_MN_preload_at_h": null
+   },
+   {
+    "friction_times": 5,
+    "inner_share": 0.5,
+    "oil": "stopped",
+    "melts_after_h": 1.2028,
+    "rings_apart_K": 9.0064,
+    "squeeze_times": 2.5409,
+    "past_8_MN_preload_at_h": null
+   },
+   {
+    "friction_times": 5,
+    "inner_share": 0.65,
+    "oil": "stopped",
+    "melts_after_h": 0.75556,
+    "rings_apart_K": 34.887,
+    "squeeze_times": 7.4284,
+    "past_8_MN_preload_at_h": 0.25
+   },
+   {
+    "friction_times": 10,
+    "inner_share": 0.35,
+    "oil": "stopped",
+    "melts_after_h": 1.0083,
+    "rings_apart_K": -39.676,
+    "squeeze_times": 0.0,
+    "past_8_MN_preload_at_h": null
+   },
+   {
+    "friction_times": 10,
+    "inner_share": 0.5,
+    "oil": "stopped",
+    "melts_after_h": 0.58889,
+    "rings_apart_K": 8.5615,
+    "squeeze_times": 2.4579,
+    "past_8_MN_preload_at_h": null
+   },
+   {
+    "friction_times": 10,
+    "inner_share": 0.65,
+    "oil": "stopped",
+    "melts_after_h": 0.375,
+    "rings_apart_K": 34.904,
+    "squeeze_times": 7.3986,
+    "past_8_MN_preload_at_h": 0.12778
+   }
+  ],
+  "steel_kg": {
+   "inner": 23204.0,
+   "outer": 26488.0
+  },
+  "melted_in_time": 6,
+  "melted": 12
+ },
+ "file": "analysis/frontier/hand.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "6404bdebf1c6"
+}

@@ -1,0 +1,39 @@
+{
+ "source": "analysis/nacelle/cooling.py",
+ "kind": "computed by hand; losses of converter and transformer, coefficients and 40 C air are assumed",
+ "heat_kW": {
+  "generator": 680,
+  "converter": 313,
+  "transformer": 120,
+  "bearing_oil": 60,
+  "total": 1174
+ },
+ "water": {
+  "flow_kg_s": 33.1,
+  "flow_l_min": 1899,
+  "rise_K": 10.0,
+  "pipe": "two DN150",
+  "speed_m_s": 0.9,
+  "pump_kW": 8.4
+ },
+ "generator_air": {
+  "flow_m3_s": 30.0,
+  "in_C": 40.0,
+  "out_C": 59.8,
+  "closed": true
+ },
+ "roof": {
+  "modules": 5,
+  "face_m2": 15.9,
+  "wind_m_s": 11.0,
+  "face_speed_m_s": 4.95,
+  "air_flow_m3_s": 78.6,
+  "effectiveness": 0.77,
+  "air_rise_K": 13.5,
+  "water_in_C": 57.6,
+  "water_out_C": 47.6
+ },
+ "generator_air_possible_C": 55.6,
+ "hottest_outside_for_40C_generator_air": 24.4,
+ "verdict": "At 40 C outside and 11 m/s the water comes back at 48 C, so the generator gets air at 56 C, 16 K more than the 40 C the winding sum uses. The 40 C holds up to 24 C outside. Above that the turbine must give up power or accept a hotter winding."
+}

@@ -1,0 +1,46 @@
+{
+ "id": "sockets-came-out-bare",
+ "verdict": "agrees",
+ "number": 2,
+ "unit": "dead sockets side by side start the run in the worst gust",
+ "says": "Our root would go the same way. In the worst gust the glass beside a socket works at 13 of the 20 MPa it is good for. Let 2 sockets side by side lose their grip and the next one gets 1.6 times its share, too much. Then the next, all along the side that is pulled. The highest pull of an ordinary windy day still leaves room for 6 dead neighbours. So a root can lose its grip in one corner, look well for years, and go in one gust.",
+ "inputs": {
+  "root": "analysis/rotor/root_joint.json, sector model of one socket and the lowest of ten shear tests over 1.35"
+ },
+ "assumed": [
+  "the blade wall as a sheet that hands the load sideways in shear, Hedgepeth 1961, which is on the hard side",
+  "dead sockets carry nothing, not even by friction",
+  "worst gust with its safety factor 1.35 on the load and 1.35 on the glass",
+  "ordinary windy day: highest root moment of the normal turbulence runs, one series a wind speed, no safety factor",
+  "the sound sockets as strong as new ones"
+ ],
+ "would_change_it": "the ring of 156 sockets as solids, with two of them unbonded",
+ "numbers": {
+  "pull_on_next_by_dead": {
+   "1": 1.3333,
+   "2": 1.6,
+   "3": 1.8286,
+   "4": 2.0317,
+   "6": 2.3869,
+   "10": 2.9729,
+   "20": 4.0854,
+   "30": 4.9542
+  },
+  "dead_to_run_storm": 2,
+  "dead_to_run_ordinary": 7,
+  "shear_worst_gust_MPa": 13.333,
+  "shear_ordinary_MPa": 8.1306,
+  "ordinary_moment_MNm": 79.873,
+  "strength_MPa": 19.778,
+  "shear_with_three_dead_MPa": 24.38
+ },
+ "file": "analysis/frontier/parts.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "7048f90e31ec"
+}

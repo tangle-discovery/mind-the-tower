@@ -1,0 +1,6 @@
+// Bytes inside a web page that stays plain ASCII text: seven bits in one sign. Four signs cannot stand as they are in a page (0, the carriage return, < and the escape sign itself, 127); they are written as two.
+// Random bytes grow by 18 %, base64 by 33 %. Any host, editor or checker may read and write the page as text; nothing in it is above 127.
+const E = 127, BAD = v => v === 0 || v === 13 || v === 60 || v === E;
+export function seven(b) { const o = []; let u = [], a = 0, n = 0; const put = v => { if (BAD(v)) u.push(E, v ^ 64); else u.push(v); if (u.length > 8000) { o.push(String.fromCharCode(...u)); u = []; } }; for (let i = 0; i < b.length; i++) { a |= b[i] << n; n += 8; while (n >= 7) { put(a & 127); a >>>= 7; n -= 7; } } if (n) put(a); return o.join('') + String.fromCharCode(...u); }
+// the way back, as text for the page's first script: bytes(id) reads an element and takes it out of the page
+export const BACK = "const bytes=i=>{const e=document.getElementById(i),t=e.textContent,l=t.length,o=new Uint8Array(l);let k=0,a=0,n=0;for(let j=0;j<l;j++){let v=t.charCodeAt(j);if(v===127)v=t.charCodeAt(++j)^64;a|=v<<n;n+=7;if(n>7){o[k++]=a;a>>>=8;n-=8}}e.remove();return o.subarray(0,k)};";

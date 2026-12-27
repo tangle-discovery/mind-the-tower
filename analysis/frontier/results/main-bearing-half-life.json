@@ -1,0 +1,49 @@
+{
+ "id": "main-bearing-half-life",
+ "verdict": "cannot say",
+ "leans": "neither",
+ "number": 120,
+ "unit": "% more load at most turns our sum into the field's 10.5 years",
+ "says": "The standard sum gives our drawn pair 27 to 140 years until one in ten is gone. To come down to the field's 10.5, the loads would have to be 33 percent above what we think at the low end and 120 at the high. All that lies between the two is how heavy the rotor and its castings came out and how the rollers share the load. So the sum cannot tell tired steel from wear. The way the field counts climb, slope 1.4, fits tired steel as well as it fits most things.",
+ "inputs": {
+  "field": "one in ten by 10.5 years, 22 to 25 percent by 20 years",
+  "bearing": "the pair drawn in analysis/nacelle/bearings"
+ },
+ "assumed": [
+  "our bearing stands for theirs; most of theirs sat on geared land machines",
+  "a third more load is the most we would forgive the sum, as the row proposes"
+ ],
+ "missing": "The loads and the bearings of the machines that were counted. Ours stands in for theirs.",
+ "would_change_it": "Field records with the load measured beside them.",
+ "numbers": {
+  "life_years": {
+   "running_model_as_built": 27.3,
+   "running_model_reference_weights": 137,
+   "lamina_model": 44.8
+  },
+  "load_factor_to_match": [
+   1.33,
+   2.16,
+   1.55
+  ],
+  "gone_by_year_20_percent": [
+   7.21,
+   1.26,
+   4.25
+  ],
+  "slope_of_field_counts": 1.37,
+  "thrust_over_radial_above_0_3": [
+   0,
+   0.0158
+  ]
+ },
+ "file": "analysis/frontier/bearings.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "43e6729f715b"
+}

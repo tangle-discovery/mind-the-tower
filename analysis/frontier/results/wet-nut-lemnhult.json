@@ -1,0 +1,64 @@
+{
+ "id": "wet-nut-lemnhult",
+ "verdict": "agrees",
+ "number": 0.12578,
+ "unit": "years with wet nuts",
+ "says": "On our M80 the same torque that gives full pull at a friction of 0.10 gives 42 percent at 0.25, as in the Swedish tests (33 to 53). With that pull and the half millimetre gap that is normal under such a ring, our tower base bolts last 0.13 years in place of 17. Our design is stretched with a hydraulic tensioner, which does not care about friction.",
+ "inputs": {
+  "joint": "164 M80 at the tower base, analysis/support/flange.py",
+  "torque": "thread pitch, thread friction and nut friction, same coefficient in both",
+  "gap": "none, or 0.5 mm over 30 degrees"
+ },
+ "assumed": [
+  "friction 0.25 for washed wax, from the size of the Swedish loss"
+ ],
+ "numbers": {
+  "pull_share_by_friction": {
+   "0.1": 1.0,
+   "0.12": 0.84555,
+   "0.15": 0.68651,
+   "0.2": 0.52266,
+   "0.25": 0.42195,
+   "0.3": 0.35378
+  },
+  "measured_in_sweden": [
+   0.5316,
+   0.3653,
+   0.32982
+  ],
+  "life_years_by_pull_share": {
+   "0": {
+    "1": 74.049,
+    "0.8": 17.526,
+    "0.6": 3.1731,
+    "0.5": 0.71825,
+    "0.42": 0.30998,
+    "0.35": 0.17096,
+    "0.33": 0.14808
+   },
+   "0.5": {
+    "1": 17.093,
+    "0.8": 5.8842,
+    "0.6": 0.57579,
+    "0.5": 0.22462,
+    "0.42": 0.12418,
+    "0.35": 0.083163,
+    "0.33": 0.075585
+   }
+  },
+  "swedish_case": {
+   "share": 0.41667,
+   "report_years": 3.46,
+   "ours_with_gap": 0.1215
+  }
+ },
+ "file": "analysis/frontier/bolts.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15.0,
+  "tip_speed_m_s": 95.0,
+  "hub_height_m": 150.0,
+  "water_depth_m": 30.0
+ },
+ "script_sha": "f73032adb657"
+}

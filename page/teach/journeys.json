@@ -1,0 +1,52 @@
+{
+ "about": "What the light says on its way. Keys are the stops in paths.json. n: the number (numbers.mjs), t: the line after it, more: the second touch. {n:key} puts another live number into a line, {count:part} the count of a part in this machine. {w:key} a force as a weight in tonnes. size: metres the picture should show, from: where the eye stands (x downwind, y left, z up).",
+ "force": {"offer": "Send the push home", "end": "That was one breath of wind, from the skin of a blade into the sand.", "stops": {
+  "skin": {"n": "skin", "t": "on this one metre of me, as if {w:skin} hung there. Only {n:skin_turns} of it pulls me round. The rest just bends me.", "size": 60, "from": [-0.75, -0.6, 0.1]},
+  "cap": {"n": "cap", "t": "pull along a black strip of carbon under my skin. That is {w:cap}. It carries the push home.", "size": 26, "from": [0.8, -0.5, 0.2]},
+  "root": {"n": "root", "t": "more on the bolt that is pulled hardest. Each was stretched with 975 kN before any wind came. That is why the joint stays shut.", "size": 9, "from": [0.75, -0.6, 0.25]},
+  "pitch": {"n": "pitch", "t": "try to tip this ring over. It has to hold that and still turn like a door.", "size": 9, "from": [0.7, -0.65, 0.2]},
+  "hub": {"n": "hub", "t": "from three blades together, or {w:hub}. This is the whole push of a wind of {n:wind} m/s.", "size": 14, "from": [-0.75, -0.6, 0.2]},
+  "bearing": {"n": "bearing", "t": "on the front row of rollers. Little of it is wind. Most is the weight of hub and blades hanging out in front.", "size": 8, "from": [-0.15, -0.95, 0.25]},
+  "nose": {"n": "nose", "t": "along the shaft. From here on nothing turns any more: the nose stands still inside the shaft.", "size": 8, "from": [0.1, -0.95, 0.25]},
+  "bedplate": {"n": "bedplate", "t": "in this bend. The rotor's weight leans me forward, the wind leans me back. A steady push makes it easier for me.", "size": 14, "from": [0.35, -0.9, 0.2]},
+  "yaw": {"n": "yaw", "t": "on the hardest pressed of {count:yaw_ball} balls. Everything up here stands on them.", "size": 10, "from": [0.6, -0.75, 0.1]},
+  "tower": {"n": "lean", "t": "is how far my head leans right now. Pushed once and let go, I swing back and forth in {n:sway} seconds.", "size": 170, "from": [0.35, -0.93, 0.05]},
+  "flange": {"n": "flange", "t": "at my foot. The push has not grown, only its lever: {v:lever} metres.", "size": 26, "from": [0.6, -0.78, 0.2]},
+  "joint": {"n": "joint", "t": "left for the bolt that is pulled hardest. The weight above holds the joint shut for free.", "size": 16, "from": [0.6, -0.78, 0.15]},
+  "pile": {"n": "pile", "t": "where I enter the sand. The waves have joined in, with {n:wave} MN just now.", "size": 40, "from": [0.6, -0.78, 0.15]},
+  "sand": {"n": "sand", "t": "the sand pushes back. No plate, no anchor. That is all that holds me.", "size": 40, "from": [0.6, -0.78, 0.1]}
+ }},
+ "current": {"offer": "Follow the current", "end": "From a magnet to the sea in no time at all. It carried everything the wind gave, less a few hundred kettles of heat.", "stops": {
+  "magnet": {"n": "magnet", "t": "a pair of poles comes past each coil. There is no gearbox. The magnets turn as slowly as the blades.", "size": 5, "from": [-0.35, -0.9, 0.25]},
+  "coil": {"n": "coil", "t": "in each strip of copper here. Ten millimetres of air lie between it and the magnet, and nothing touches.", "size": 4, "from": [0.35, -0.9, 0.25]},
+  "cable": {"n": "cable", "t": "in each phase, at {n:volts} volts. Four windings share the work.", "size": 7, "from": [0.5, -0.75, 0.4]},
+  "converter": {"n": "converter", "t": "stay here as heat. In come {n:magnet} waves a second, faster or slower with the wind. Out go 60, always.", "size": 8, "from": [0.1, 0.9, 0.3]},
+  "transformer": {"n": "transformer", "t": "leave me here. {n:amps_low} A came in. Twenty times the voltage, a twentieth of the current.", "size": 7, "from": [-0.2, -0.9, 0.4]},
+  "switch": {"n": "switch", "t": "pass this breaker. It is built to cut 25 000.", "size": 6, "from": [0.1, 0.9, 0.2]},
+  "tower_cable": {"n": "tower_cable", "t": "are lost on the whole way down. All of me runs through three cables as thick as a wrist, and they stay cool.", "size": 60, "from": [-0.7, 0.65, 0.05]},
+  "bay": {"n": "power", "t": "reach this switch. Open it, and I am cut off from my neighbours.", "size": 9, "from": [0.9, 0.2, 0.2]},
+  "sea": {"n": "sea", "t": "go out to sea. That is {n:share} percent of what the wind gave the shaft.", "size": 50, "from": [-0.5, 0.8, 0.15]}
+ }},
+ "heat": {"offer": "Follow the heat", "end": "The wind that made it takes it away again.", "stops": {
+  "copper": {"n": "copper", "t": "in the copper. The insulation may see 155. At full power the hottest spot comes to 136.", "size": 5, "from": [0.35, -0.9, 0.3]},
+  "gap": {"n": "gap", "t": "the air has when it leaves the gap. It is blown through a slit of ten millimetres.", "size": 4, "from": [0.35, -0.9, 0.3]},
+  "cooler": {"n": "cooler", "t": "go from air into water, in each of twenty coolers. The same air goes round and round, so no salt gets in.", "size": 6, "from": [0.6, -0.7, 0.35]},
+  "warm_main": {"n": "roof", "t": "ride in this pipe. {n:friction} of them come from the main bearing. Its rollers would be happy in grease, the heat would not. So it runs in oil, and the oil gives its heat to me.", "size": 14, "from": [0.4, 0.8, 0.45]},
+  "roof": {"n": "warm", "t": "the water has when it reaches the roof, and {n:cold} when it leaves. That is on a day of 25 degrees.", "size": 14, "from": [0.85, 0.45, 0.3]},
+  "wind": {"n": "windwarm", "t": "warmer. That is all the wind behind me feels of it. The harder it blows, the less.", "size": 24, "from": [0.6, 0.75, 0.25]}
+ }},
+ "water": {"offer": "Follow the water", "end": "And round again, as long as I turn.", "stops": {
+  "pump": {"n": "pump", "t": "leave this pump. The second one stands and waits for the day the first one fails.", "size": 5, "from": [0.2, -0.85, 0.45]},
+  "main": {"n": "cold", "t": "it has on the way in, and {n:warm} on the way out. That small step carries {n:roof} kW.", "size": 12, "from": [0.4, 0.8, 0.45]},
+  "cooler": {"n": "cooler", "t": "wait here in the air of one segment. Twenty coolers hang round the ring. With one shut off the machine runs on.", "size": 6, "from": [0.6, -0.7, 0.35]},
+  "warm_main": {"n": "warm", "t": "it has now. It took {n:cooler} kW out of each cooler on the way.", "size": 14, "from": [0.4, 0.8, 0.45]},
+  "roof": {"n": "roof", "t": "leave me here, into the wind. That is {n:kettles} kettles on the boil.", "size": 14, "from": [0.85, 0.45, 0.3]},
+  "valve": {"n": "cold", "t": "it has when it is back. In the cold this valve sends it past the roof.", "size": 6, "from": [0.2, -0.85, 0.45]}
+ }},
+ "oil": {"offer": "Follow the oil", "end": "It does not flow on. It stands there and pushes.", "stops": {
+  "tank": {"n": "tank", "t": "of oil. It drives nothing round. It only has to press.", "size": 4, "from": [-0.2, -0.9, 0.35]},
+  "oil_pump": {"n": "bar", "t": "is what the pump makes of it. A car tyre has two and a half.", "size": 4, "from": [-0.2, -0.9, 0.35]},
+  "accumulator": {"n": "bar", "t": "are kept in here over a cushion of nitrogen, for the moment when the pump stands still.", "size": 4, "from": [-0.2, -0.9, 0.35]},
+  "yaw_brake": {"n": "yawtwist", "t": "the wind twists me with, right now. These brakes hold 49, with clean pads. With dirty ones, 39.", "size": 6, "from": [0.5, -0.75, 0.35]}
+ }}
+}

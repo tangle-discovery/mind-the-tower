@@ -1,0 +1,18 @@
+// In rough wind, does the hunting cost fatigue life? The running model, class B turbulence, ten minutes after a 60 s lead in, same seeds for every setting.
+// Settings: pitch drive (rad/s) and a factor on the published pitch gains. In steady 12 m/s the model with drive 20 is calm at gains x 1, hunts at x 1.15 (hunting_actuator.mjs); OpenFAST hunts at x 1. So x 1.15 against x 0.85 here stands for x 1 against x 0.85 there, or nearly.
+// REPO=<a copy of the repo> node hunting_turbulence.mjs [wind] [seeds]
+import { readFileSync, writeFileSync, rmSync } from 'node:fs'; import { join } from 'node:path';
+const root = process.env.REPO; if (!root) throw new Error('give REPO=<a copy of the repo>, this writes a file beside sim.js');
+const d0 = JSON.parse(readFileSync(join(root, 'build/derived.json'))), src = readFileSync(join(root, 'model/sim.js'), 'utf8'), key = 'Math.max(d.control.pitch_act_rad_s, 3.14)'; if (!src.includes(key)) throw new Error('sim.js has moved');
+const tmp = join(root, `model/_skeptic_${process.pid}.js`); writeFileSync(tmp, src.replace(key, '(d.control.actTest || 3.14)')); const { createSim } = await import(tmp); rmSync(tmp);
+const V = +(process.argv[2] || 12), NS = +(process.argv[3] || 4), LEAD = 60, LEN = 600;
+// ranges by rainflow (four point rule, the rest counted as half swings), then the one steady range at 1 Hz that does the same damage
+function equivalent(y, m) { const p = [y[0]]; for (let i = 1; i < y.length - 1; i++) if ((y[i] - p.at(-1)) * (y[i + 1] - y[i]) < 0) p.push(y[i]); p.push(y.at(-1)); let D = 0; const st = []; for (const v of p) { st.push(v); while (st.length > 3) { const n = st.length, a = Math.abs(st[n - 3] - st[n - 4]), b = Math.abs(st[n - 2] - st[n - 3]), c = Math.abs(st[n - 1] - st[n - 2]); if (b <= a && b <= c) { D += b ** m; st.splice(n - 3, 2); } else break; } } for (let i = 1; i < st.length; i++) D += .5 * Math.abs(st[i] - st[i - 1]) ** m; return (D / LEN) ** (1 / m); }
+const sd = y => { const m = y.reduce((a, v) => a + v, 0) / y.length; return Math.sqrt(y.reduce((a, v) => a + (v - m) ** 2, 0) / y.length); };
+if (process.env.TEST) { const y = Float64Array.from({ length: LEN * 20 }, (_, i) => 5 * Math.sin(2 * Math.PI * i / 20)); console.log('a 1 Hz sine of 10 from side to side must give 10:', equivalent([...y], 10).toFixed(3), equivalent([...y], 4).toFixed(3)); process.exit(); }
+console.log('wind_m_s,seed,drive_rad_s,gains,pitch_sd_deg,speed_sd_rpm,pitch_travel_deg_s,root_flap_del_m10_MNm,tower_base_del_m4_MNm,power_sd_MW,pitch_at_stop_pct');
+for (let seed = 1; seed <= NS; seed++) for (const [act, g] of [[20, .85], [20, 1], [20, 1.15], [3.14, 1]]) {
+  const d = structuredClone(d0); d.control.actTest = act; for (const q of ['pitch_kp_s', 'pitch_ki']) d.control[q].values = d.control[q].values.map(v => v * g);
+  const sim = createSim(d, { site: { V, TI: .14 * (.75 * V + 5.6) / V, seed, Hs: 1.84, Tp: 8.2 }, box: { nx: 1024, dx: Math.max(4, V * 720 / 1024) } }), s = sim.s, F = [], T = [], P = [], W = [], G = []; let k = 0; const every = Math.round(.05 / sim.dt);
+  while (s.t < LEAD + LEN) { sim.step(); if (s.broken) break; if (s.t > LEAD && k++ % every === 0) { F.push(s.blade[0].rootFlap / 1e6); T.push(s.loads.towerBaseFA / 1e6); P.push(s.pitch[0]); W.push(s.rpm); G.push((s.power ?? s.powerElectric ?? 0) / 1e6); } }
+  console.log([V, seed, act, g, sd(P).toFixed(3), sd(W).toFixed(4), (P.reduce((a, v, i) => a + (i ? Math.abs(v - P[i - 1]) : 0), 0) / LEN).toFixed(3), equivalent(F, 10).toFixed(2), equivalent(T, 4).toFixed(1), sd(G).toFixed(3), (100 * P.filter(v => v < .05).length / P.length).toFixed(1), s.broken ? 'broke ' + s.broken.what : ''].join(',')); }

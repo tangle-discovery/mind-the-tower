@@ -1,0 +1,755 @@
+{
+ "note": "Both support structures at the scale of the build, station list as tower.sections in build/derived.json (metres above still water, outside diameter, wall). Written by cad/support/size.py. A stored corrected design is used only while its stamp fits the dials, the tower top mass, the loads and the rules.",
+ "scale": 1,
+ "reference": {
+  "sections": [
+   {
+    "z_m": -75,
+    "od_m": 10,
+    "wall_mm": 55.5
+   },
+   {
+    "z_m": -30,
+    "od_m": 10,
+    "wall_mm": 55.5
+   },
+   {
+    "z_m": -30.0,
+    "od_m": 10,
+    "wall_mm": 55.5
+   },
+   {
+    "z_m": -25,
+    "od_m": 10,
+    "wall_mm": 55.5
+   },
+   {
+    "z_m": -25.0,
+    "od_m": 10,
+    "wall_mm": 53.5
+   },
+   {
+    "z_m": -20,
+    "od_m": 10,
+    "wall_mm": 53.5
+   },
+   {
+    "z_m": -20.0,
+    "od_m": 10,
+    "wall_mm": 51.5
+   },
+   {
+    "z_m": -15,
+    "od_m": 10,
+    "wall_mm": 51.5
+   },
+   {
+    "z_m": -15.0,
+    "od_m": 10,
+    "wall_mm": 49.5
+   },
+   {
+    "z_m": -10,
+    "od_m": 10,
+    "wall_mm": 49.5
+   },
+   {
+    "z_m": -10.0,
+    "od_m": 10,
+    "wall_mm": 47.5
+   },
+   {
+    "z_m": -5,
+    "od_m": 10,
+    "wall_mm": 47.5
+   },
+   {
+    "z_m": -5.0,
+    "od_m": 10,
+    "wall_mm": 45.5
+   },
+   {
+    "z_m": 0,
+    "od_m": 10,
+    "wall_mm": 45.5
+   },
+   {
+    "z_m": 0.0,
+    "od_m": 10,
+    "wall_mm": 43.5
+   },
+   {
+    "z_m": 5,
+    "od_m": 10,
+    "wall_mm": 43.5
+   },
+   {
+    "z_m": 5.0,
+    "od_m": 10,
+    "wall_mm": 42.5
+   },
+   {
+    "z_m": 10,
+    "od_m": 10,
+    "wall_mm": 42.5
+   },
+   {
+    "z_m": 10.0,
+    "od_m": 10,
+    "wall_mm": 41.0
+   },
+   {
+    "z_m": 15,
+    "od_m": 10,
+    "wall_mm": 41.0
+   },
+   {
+    "z_m": 15,
+    "od_m": 10,
+    "wall_mm": 39.5
+   },
+   {
+    "z_m": 28,
+    "od_m": 10,
+    "wall_mm": 39.5
+   },
+   {
+    "z_m": 28.0,
+    "od_m": 10,
+    "wall_mm": 36.5
+   },
+   {
+    "z_m": 41,
+    "od_m": 9.926,
+    "wall_mm": 36.5
+   },
+   {
+    "z_m": 41.0,
+    "od_m": 9.926,
+    "wall_mm": 34.0
+   },
+   {
+    "z_m": 54,
+    "od_m": 9.443,
+    "wall_mm": 34.0
+   },
+   {
+    "z_m": 54.0,
+    "od_m": 9.443,
+    "wall_mm": 32.5
+   },
+   {
+    "z_m": 67,
+    "od_m": 8.833,
+    "wall_mm": 32.5
+   },
+   {
+    "z_m": 67.0,
+    "od_m": 8.833,
+    "wall_mm": 31.0
+   },
+   {
+    "z_m": 80,
+    "od_m": 8.151,
+    "wall_mm": 31.0
+   },
+   {
+    "z_m": 80.0,
+    "od_m": 8.151,
+    "wall_mm": 29.0
+   },
+   {
+    "z_m": 93,
+    "od_m": 7.39,
+    "wall_mm": 29.0
+   },
+   {
+    "z_m": 93.0,
+    "od_m": 7.39,
+    "wall_mm": 27.5
+   },
+   {
+    "z_m": 106,
+    "od_m": 6.909,
+    "wall_mm": 27.5
+   },
+   {
+    "z_m": 106.0,
+    "od_m": 6.909,
+    "wall_mm": 24.0
+   },
+   {
+    "z_m": 119,
+    "od_m": 6.748,
+    "wall_mm": 24.0
+   },
+   {
+    "z_m": 119.0,
+    "od_m": 6.748,
+    "wall_mm": 21.0
+   },
+   {
+    "z_m": 132,
+    "od_m": 6.572,
+    "wall_mm": 21.0
+   },
+   {
+    "z_m": 132.0,
+    "od_m": 6.572,
+    "wall_mm": 24.0
+   },
+   {
+    "z_m": 144.386,
+    "od_m": 6.5,
+    "wall_mm": 24.0
+   }
+  ],
+  "damper": null,
+  "plate_t": 1923.1
+ },
+ "corrected": {
+  "stamp": "7d193a135fd6",
+  "sections": [
+   {
+    "z_m": -75,
+    "od_m": 10.0,
+    "wall_mm": 83.5
+   },
+   {
+    "z_m": -40,
+    "od_m": 10.0,
+    "wall_mm": 83.5
+   },
+   {
+    "z_m": -40,
+    "od_m": 10.0,
+    "wall_mm": 87.0
+   },
+   {
+    "z_m": -30,
+    "od_m": 10.0,
+    "wall_mm": 87.0
+   },
+   {
+    "z_m": -30.0,
+    "od_m": 10.0,
+    "wall_mm": 87.0
+   },
+   {
+    "z_m": -25,
+    "od_m": 10.0,
+    "wall_mm": 87.0
+   },
+   {
+    "z_m": -25.0,
+    "od_m": 10.0,
+    "wall_mm": 85.5
+   },
+   {
+    "z_m": -20,
+    "od_m": 10.0,
+    "wall_mm": 85.5
+   },
+   {
+    "z_m": -20.0,
+    "od_m": 10.0,
+    "wall_mm": 83.0
+   },
+   {
+    "z_m": -15,
+    "od_m": 10.0,
+    "wall_mm": 83.0
+   },
+   {
+    "z_m": -15.0,
+    "od_m": 10.0,
+    "wall_mm": 80.0
+   },
+   {
+    "z_m": -10,
+    "od_m": 10.0,
+    "wall_mm": 80.0
+   },
+   {
+    "z_m": -10.0,
+    "od_m": 10.0,
+    "wall_mm": 77.0
+   },
+   {
+    "z_m": -5,
+    "od_m": 10.0,
+    "wall_mm": 77.0
+   },
+   {
+    "z_m": -5.0,
+    "od_m": 10.0,
+    "wall_mm": 73.5
+   },
+   {
+    "z_m": 0,
+    "od_m": 10.0,
+    "wall_mm": 73.5
+   },
+   {
+    "z_m": 0.0,
+    "od_m": 10.0,
+    "wall_mm": 70.0
+   },
+   {
+    "z_m": 5,
+    "od_m": 10.0,
+    "wall_mm": 70.0
+   },
+   {
+    "z_m": 5.0,
+    "od_m": 10.0,
+    "wall_mm": 61.0
+   },
+   {
+    "z_m": 10,
+    "od_m": 10.0,
+    "wall_mm": 61.0
+   },
+   {
+    "z_m": 10.0,
+    "od_m": 10.0,
+    "wall_mm": 59.5
+   },
+   {
+    "z_m": 15,
+    "od_m": 10.0,
+    "wall_mm": 59.5
+   },
+   {
+    "z_m": 15,
+    "od_m": 10.0,
+    "wall_mm": 56.0
+   },
+   {
+    "z_m": 28,
+    "od_m": 10.0,
+    "wall_mm": 56.0
+   },
+   {
+    "z_m": 28.0,
+    "od_m": 10.0,
+    "wall_mm": 52.0
+   },
+   {
+    "z_m": 41,
+    "od_m": 9.926,
+    "wall_mm": 52.0
+   },
+   {
+    "z_m": 41.0,
+    "od_m": 9.926,
+    "wall_mm": 48.0
+   },
+   {
+    "z_m": 54,
+    "od_m": 9.443,
+    "wall_mm": 48.0
+   },
+   {
+    "z_m": 54.0,
+    "od_m": 9.443,
+    "wall_mm": 45.5
+   },
+   {
+    "z_m": 67,
+    "od_m": 8.833,
+    "wall_mm": 45.5
+   },
+   {
+    "z_m": 67.0,
+    "od_m": 8.833,
+    "wall_mm": 44.5
+   },
+   {
+    "z_m": 80,
+    "od_m": 8.4411,
+    "wall_mm": 44.5
+   },
+   {
+    "z_m": 80.0,
+    "od_m": 8.4411,
+    "wall_mm": 43.0
+   },
+   {
+    "z_m": 93,
+    "od_m": 8.0492,
+    "wall_mm": 43.0
+   },
+   {
+    "z_m": 93.0,
+    "od_m": 8.0492,
+    "wall_mm": 41.5
+   },
+   {
+    "z_m": 106,
+    "od_m": 7.6572,
+    "wall_mm": 41.5
+   },
+   {
+    "z_m": 106.0,
+    "od_m": 7.6572,
+    "wall_mm": 39.0
+   },
+   {
+    "z_m": 119,
+    "od_m": 7.2653,
+    "wall_mm": 39.0
+   },
+   {
+    "z_m": 119.0,
+    "od_m": 7.2653,
+    "wall_mm": 37.5
+   },
+   {
+    "z_m": 132,
+    "od_m": 6.8734,
+    "wall_mm": 37.5
+   },
+   {
+    "z_m": 132.0,
+    "od_m": 6.8734,
+    "wall_mm": 36.5
+   },
+   {
+    "z_m": 144.386,
+    "od_m": 6.5,
+    "wall_mm": 36.5
+   }
+  ],
+  "stations": [
+   {
+    "z0": -75,
+    "z1": -40,
+    "od0": 10.0,
+    "od1": 10.0,
+    "t": 0.0835,
+    "t_ref": 0.0835,
+    "ground": true,
+    "why": "weld life"
+   },
+   {
+    "z0": -40,
+    "z1": -30,
+    "od0": 10.0,
+    "od1": 10.0,
+    "t": 0.087,
+    "t_ref": 0.087,
+    "ground": true,
+    "why": "weld life"
+   },
+   {
+    "z0": -30.0,
+    "z1": -25,
+    "od0": 10.0,
+    "od1": 10.0,
+    "t": 0.087,
+    "t_ref": 0.087,
+    "ground": true,
+    "why": "weld life"
+   },
+   {
+    "z0": -25.0,
+    "z1": -20,
+    "od0": 10.0,
+    "od1": 10.0,
+    "t": 0.0855,
+    "t_ref": 0.0855,
+    "ground": true,
+    "why": "weld life"
+   },
+   {
+    "z0": -20.0,
+    "z1": -15,
+    "od0": 10.0,
+    "od1": 10.0,
+    "t": 0.083,
+    "t_ref": 0.083,
+    "ground": true,
+    "why": "weld life"
+   },
+   {
+    "z0": -15.0,
+    "z1": -10,
+    "od0": 10.0,
+    "od1": 10.0,
+    "t": 0.08,
+    "t_ref": 0.08,
+    "ground": true,
+    "why": "weld life"
+   },
+   {
+    "z0": -10.0,
+    "z1": -5,
+    "od0": 10.0,
+    "od1": 10.0,
+    "t": 0.077,
+    "t_ref": 0.077,
+    "ground": true,
+    "why": "weld life"
+   },
+   {
+    "z0": -5.0,
+    "z1": 0,
+    "od0": 10.0,
+    "od1": 10.0,
+    "t": 0.0735,
+    "t_ref": 0.0735,
+    "ground": true,
+    "why": "weld life"
+   },
+   {
+    "z0": 0.0,
+    "z1": 5,
+    "od0": 10.0,
+    "od1": 10.0,
+    "t": 0.07,
+    "t_ref": 0.07,
+    "ground": true,
+    "why": "weld life"
+   },
+   {
+    "z0": 5.0,
+    "z1": 10,
+    "od0": 10.0,
+    "od1": 10.0,
+    "t": 0.061,
+    "t_ref": 0.061,
+    "ground": true,
+    "why": "weld life"
+   },
+   {
+    "z0": 10.0,
+    "z1": 15,
+    "od0": 10.0,
+    "od1": 10.0,
+    "t": 0.0595,
+    "t_ref": 0.0595,
+    "ground": true,
+    "why": "weld life"
+   },
+   {
+    "z0": 15,
+    "z1": 28,
+    "od0": 10.0,
+    "od1": 10.0,
+    "t": 0.056,
+    "t_ref": 0.056,
+    "why": "weld life"
+   },
+   {
+    "z0": 28.0,
+    "z1": 41,
+    "od0": 10.0,
+    "od1": 9.926,
+    "t": 0.052,
+    "t_ref": 0.052,
+    "why": "weld life"
+   },
+   {
+    "z0": 41.0,
+    "z1": 54,
+    "od0": 9.926,
+    "od1": 9.443,
+    "t": 0.048,
+    "t_ref": 0.048,
+    "why": "weld life"
+   },
+   {
+    "z0": 54.0,
+    "z1": 67,
+    "od0": 9.443,
+    "od1": 8.833,
+    "t": 0.0455,
+    "t_ref": 0.0455,
+    "why": "weld life"
+   },
+   {
+    "z0": 67.0,
+    "z1": 80,
+    "od0": 8.833,
+    "od1": 8.441081565140982,
+    "t": 0.0445,
+    "t_ref": 0.0445,
+    "why": "weld life"
+   },
+   {
+    "z0": 80.0,
+    "z1": 93,
+    "od0": 8.441081565140982,
+    "od1": 8.049163130281963,
+    "t": 0.043,
+    "t_ref": 0.043,
+    "why": "weld life"
+   },
+   {
+    "z0": 93.0,
+    "z1": 106,
+    "od0": 8.049163130281963,
+    "od1": 7.6572446954229445,
+    "t": 0.0415,
+    "t_ref": 0.0415,
+    "why": "weld life"
+   },
+   {
+    "z0": 106.0,
+    "z1": 119,
+    "od0": 7.6572446954229445,
+    "od1": 7.265326260563926,
+    "t": 0.039,
+    "t_ref": 0.039,
+    "why": "weld life"
+   },
+   {
+    "z0": 119.0,
+    "z1": 132,
+    "od0": 7.265326260563926,
+    "od1": 6.873407825704907,
+    "t": 0.0375,
+    "t_ref": 0.0375,
+    "why": "buckling"
+   },
+   {
+    "z0": 132.0,
+    "z1": 144.386,
+    "od0": 6.873407825704907,
+    "od1": 6.5,
+    "t": 0.0365,
+    "t_ref": 0.0365,
+    "why": "buckling"
+   }
+  ],
+  "joints": [
+   {
+    "d": 80,
+    "edge": 1.6,
+    "tf_factor": 2.0,
+    "result": {
+     "id": "F0_pile_tp",
+     "n": 156,
+     "use": 0.855,
+     "life_flat": 0.2427,
+     "life_at_flatness": 0.74,
+     "worst_arc": 120,
+     "pair_t": 39.3
+    }
+   },
+   {
+    "d": 72,
+    "edge": 1.6,
+    "tf_factor": 2.0,
+    "result": {
+     "id": "F1_tower_base",
+     "n": 176,
+     "use": 0.851,
+     "life_flat": 0.2,
+     "life_at_flatness": 0.671,
+     "worst_arc": 120,
+     "pair_t": 32.5
+    }
+   },
+   {
+    "d": 64,
+    "edge": 1.25,
+    "tf_factor": 2.0,
+    "result": {
+     "id": "F2_section",
+     "n": 196,
+     "use": 0.899,
+     "life_flat": 0.1109,
+     "life_at_flatness": 0.459,
+     "worst_arc": 120,
+     "pair_t": 23.0
+    }
+   },
+   {
+    "d": 64,
+    "edge": 1.6,
+    "tf_factor": 2.0,
+    "result": {
+     "id": "F3_section",
+     "n": 172,
+     "use": 0.945,
+     "life_flat": 0.0177,
+     "life_at_flatness": 0.086,
+     "worst_arc": 120,
+     "pair_t": 22.0
+    }
+   },
+   {
+    "d": 64,
+    "edge": 1.6,
+    "tf_factor": 2.0,
+    "result": {
+     "id": "F4_section",
+     "n": 148,
+     "use": 0.935,
+     "life_flat": 0.0219,
+     "life_at_flatness": 0.071,
+     "worst_arc": 120,
+     "pair_t": 18.4
+    }
+   },
+   {
+    "d": 72,
+    "edge": null,
+    "tf_factor": 2.0,
+    "fixed": {
+     "d": 72,
+     "bolt_circle": 6.197,
+     "n": 112,
+     "inside_diameter": 5.864,
+     "thickness": 0.145
+    },
+    "result": {
+     "id": "F5_tower_top",
+     "n": 112,
+     "use": 0.748,
+     "life_flat": 0.2474,
+     "life_at_flatness": 0.465
+    }
+   }
+  ],
+  "damper": {
+   "mass_kg": 35300.0,
+   "z_m": 142.84,
+   "f_Hz": 0.1595,
+   "length_m": 9.77,
+   "damping_ratio": 0.12,
+   "free_swing_m": 1.85,
+   "block_radius_m": 0.78,
+   "swing_running_m": 1.62,
+   "stop_m": 2.05,
+   "buffers_around": 16,
+   "stop_force_MN": 0.53
+  },
+  "plate_t": 2941.5,
+  "tower_top_t": 1311.5,
+  "first_mode_Hz": {
+   "damper_locked": 0.1611,
+   "with_scour_hole": 0.148,
+   "once_a_turn": 0.125,
+   "three_times_at_slowest": 0.25
+  },
+  "foot_diameter_m": 10.0,
+  "straight_cone": true,
+  "top_joint_we_would_choose": {
+   "d": 72,
+   "edge": 1.25,
+   "tf_factor": 2.0,
+   "result": {
+    "id": "F5_tower_top",
+    "n": 112,
+    "use": 0.748,
+    "life_flat": 0.247,
+    "life_at_flatness": 0.465,
+    "worst_arc": 120,
+    "pair_t": 9.2
+   }
+  }
+ }
+}

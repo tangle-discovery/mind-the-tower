@@ -1,0 +1,11 @@
+# blade: from commit 1c50985, checked 07:43 UTC. 10 overlaps, 0 loose, 0 islands
+overlap      162.8 cm3, 1.5 mm deep: blade.pressure_shell_inner_laminate_pack  x  blade.suction_shell_inner_laminate_pack   at [-10917, 2702, 160003]
+overlap       77.8 cm3, 1.0 mm deep: blade.leading_edge_adhesive  x  blade.pressure_shell_inner_laminate   at [-26128, -84686, 101356]
+overlap       55.8 cm3, 1.0 mm deep: blade.pressure_shell_outer_laminate_pack  x  blade.suction_shell_outer_laminate_pack   at [-10977, 2639, 158567]
+overlap       46.8 cm3, 1.3 mm deep: blade.gurney_strip  x  blade.pressure_shell_outer_laminate   at [-13239, -18564, 143216]
+overlap       11.2 cm3, 2.2 mm deep: blade.down_conductor_clip  x  blade.main_web_foam_core   at [-9959, 323, 183730]
+overlap        3.0 cm3, 3.6 mm deep: blade.cap_bonding_strap  x  blade.lightning_down_conductor   at [-23901, -76526, 107297]
+overlap        1.1 cm3, 2.9 mm deep: blade.lightning_down_conductor  x  blade.receptor_lead   at [-29721, -101059, 93696]
+overlap        0.6 cm3, 1.4 mm deep: blade.leading_edge_lip  x  blade.sensor_cable_clip   at [-13639, -3848, 145150]
+overlap        0.2 cm3, 1.8 mm deep: blade.load_sensor_lead  x  blade.sensor_cable_clip   at [-14452, 4022, 145647]
+overlap        0.1 cm3, 1.2 mm deep: blade.receptor_block  x  blade.receptor_lead   at [-11608, 496, 266958]

@@ -1,0 +1,15 @@
+{
+ "site_GWh": 67.9,
+ "site_published_curve_GWh": 67.9,
+ "published_GWh": 77.4,
+ "gap_percent": -12.2,
+ "class_I_GWh": 77.8,
+ "class_I_gap_percent": 0.5,
+ "step_check": {
+  "dv_0_05": 67.865,
+  "dv_0_01": 67.865
+ },
+ "after_losses_GWh": 57.5,
+ "losses": "assumed: wake 8%, availability 95%, cables 3%. Settled by the farm layout and a service record.",
+ "reading": "The published 77.4 GWh is the energy in an IEC class I wind (10 m/s mean, Rayleigh), not at the site of the same report (8.65 m/s). The report does not say which wind it used; the match within 1% is our inference."
+}

@@ -1,0 +1,97 @@
+{
+ "id": "eight-yaw-motors",
+ "verdict": "agrees",
+ "number": 17,
+ "unit": "MNm of twist, left and right, once every turn",
+ "says": "One blade 4 degrees out twists the nacelle 17 MNm left and right once a turn, 3.2 million times a year; a true rotor gives none. On top of the gusts it reaches 58 MNm at 22 m/s, past the 21.1 our yaw brakes were first drawn for, though the gusts alone already make 37. In even wind the tower top sways 140 times as far; in gusts only 2.1 times, which is how it can go unnoticed for years.",
+ "why_this_test": "One blade 4 degrees off in even wind and in two seeds of normal turbulence at 10, 16 and 22 m/s, against the same air with a true rotor.",
+ "inputs": {
+  "yaw_brake_drawn_for_MNm": 21.1,
+  "yaw_drives": 10
+ },
+ "assumed": [
+  "the yaw joint holds; slip is not modelled"
+ ],
+ "would_change_it": "Play in the yaw teeth: then the twist arrives as a blow.",
+ "numbers": {
+  "even": {
+   "right": {
+    "out": [
+     0,
+     0,
+     0
+    ],
+    "once_a_turn": {
+     "yaw_MNm": 0.000333,
+     "tilt_MNm": 0.00163,
+     "side_push_kN": 0.0076
+    },
+    "yaw_peak_MNm": 0.716,
+    "yaw_swing_MNm": 0.401,
+    "power_MW": 12.1,
+    "rpm": 6.94,
+    "sway_fore_aft_m": 0.000617,
+    "sway_side_m": 0.000921,
+    "top_acceleration_g": 0.000977
+   },
+   "wrong": {
+    "out": [
+     4,
+     0,
+     0
+    ],
+    "once_a_turn": {
+     "yaw_MNm": 17.3,
+     "tilt_MNm": 17.3,
+     "side_push_kN": 34.5
+    },
+    "yaw_peak_MNm": 17.6,
+    "yaw_swing_MNm": 12.2,
+    "power_MW": 11.2,
+    "rpm": 7.1,
+    "sway_fore_aft_m": 0.153,
+    "sway_side_m": 0.017,
+    "top_acceleration_g": 0.013
+   }
+  },
+  "rough": {
+   "10": {
+    "right_yaw_peak": 24.8,
+    "wrong_yaw_peak": 38.6,
+    "right_yaw_swing": 7.51,
+    "wrong_yaw_swing": 14.2,
+    "once_right": 0.105,
+    "once_wrong": 16.9,
+    "sway_ratio": 1.72
+   },
+   "16": {
+    "right_yaw_peak": 33.1,
+    "wrong_yaw_peak": 51.3,
+    "right_yaw_swing": 11,
+    "wrong_yaw_swing": 20.2,
+    "once_right": 0.163,
+    "once_wrong": 24,
+    "sway_ratio": 2.27
+   },
+   "22": {
+    "right_yaw_peak": 37,
+    "wrong_yaw_peak": 58.2,
+    "right_yaw_swing": 12.8,
+    "wrong_yaw_swing": 20.6,
+    "once_right": 0.239,
+    "once_wrong": 22.8,
+    "sway_ratio": 2.42
+   }
+  },
+  "sway_ratio_in_even_wind": 139
+ },
+ "file": "analysis/frontier/wrong.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "e5180f5d8a76"
+}

@@ -1,0 +1,6 @@
+bond_line_mm,glue_a_blade_kg,against_the_drawing_kg,out_of_balance_t_m,share_of_blade_moment_pct,push_once_a_turn_kN,sways_mm,peak_milli_g,shear_slip_at_5_MPa_mm,note
+3,427,-996,-57.1,-2.57,35.2,49.8,3.13,0.013,thin: the two halves touch in places and squeeze the glue out
+6,854,-569,-32.6,-1.47,20.1,28.4,1.79,0.025,
+10,1423,0,0.0,0.0,0.0,0.0,0.0,0.042,as drawn
+15,2135,712,40.8,1.84,25.2,35.5,2.23,0.062,
+20,2847,1423,81.6,3.67,50.3,71.1,4.47,0.083,a shell 10 mm out of shape

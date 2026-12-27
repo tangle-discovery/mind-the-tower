@@ -1,0 +1,51 @@
+check,published,"published walls, tower top as drawn",corrected,unit,limit
+tower top on the flange,947.785,1311.4614,1311.4614,t,
+pile shell,1034.4301,1034.4301,1603.0607,t,
+transition piece shell,96.3799,96.3799,140.2291,t,
+tower shell,792.2789,792.2789,1198.1962,t,
+plate altogether,1923.0889,1923.0889,2941.486,t,
+ring flanges,104.9877,104.9877,125.3927,t,
+sway damper,0.0,0.0,35.3,t,
+"steel made, dollars of 2024",6.961,6.961,10.5296,M USD,
+"first frequency, dense sand",0.1563,0.1341,0.1626,Hz,0.1375
+least it may be: 1.1 times once a turn,0.1375,0.1375,0.1375,Hz,
+same with a scour hole of 1.3 pile widths,0.144,0.1239,0.1494,Hz,0.1375
+same with a hole of 2 pile widths,0.1373,0.1182,0.1418,Hz,0.1375
+"buckling, tower",271.0318,292.4633,97.4609,%,100
+"buckling, transition piece",101.792,103.1697,65.0581,%,100
+"buckling, pile",113.9391,114.8919,75.2514,%,100
+pile width over wall in the driven part,180.1802,180.1802,119.7605,,120.5
+"pile welds, side waves, factor 3 and driving",7.9227,28.5592,0.147,lives,1
+"pile welds, wind and waves, factor 3 and driving",18.093,18.093,0.897,lives,1
+"  the same, our own load, no factor at all",5.998,5.998,0.266,lives,
+"  the same, 22 MW report scaled, no factor at all",4.461,4.461,0.266,lives,
+"  the same, worse load, wind from all sides alike, no factor",2.124,2.124,0.091,lives,
+weld under the hammered flange,9.9685,9.9685,0.8521,lives,1
+"transition piece welds, wind and waves, factor 3",11.568,11.568,0.877,lives,1
+"tower ring welds, factor 1.15 on stress",11.7944,11.7944,0.8892,lives,1
+"ring welds ground flush, pile and transition piece",0,0,31,welds,
+foot of the pile: sand in which a 25 mm dent grows,18.6743,18.6743,115.4693,MPa,40
+F0_pile_tp: strength,100.2504,98.9865,85.4695,%,100
+"F0_pile_tp: bolts, flanges flat",3.4377,1.8347,0.2425,lives,1
+"F0_pile_tp: bolts, flanges as the drawing allows",5.8131,3.2813,0.7395,lives,1
+F0_pile_tp: preload kept in the worst gust,94.8148,94.4102,97.9884,%,100
+F1_tower_base: strength,92.874,91.6071,85.0641,%,100
+"F1_tower_base: bolts, flanges flat",1.4579,0.7176,0.1998,lives,1
+"F1_tower_base: bolts, flanges as the drawing allows",2.4883,1.3098,0.6708,lives,1
+F1_tower_base: preload kept in the worst gust,92.8833,92.5206,98.2883,%,100
+F2_section: strength,92.8663,92.6335,89.8784,%,100
+"F2_section: bolts, flanges flat",0.6679,0.2419,0.1108,lives,1
+"F2_section: bolts, flanges as the drawing allows",1.292,0.5247,0.4592,lives,1
+F2_section: preload kept in the worst gust,92.8483,92.7187,99.2009,%,100
+F3_section: strength,111.0691,112.7388,94.5144,%,100
+"F3_section: bolts, flanges flat",0.8887,0.2015,0.0177,lives,1
+"F3_section: bolts, flanges as the drawing allows",1.6298,0.4347,0.0862,lives,1
+F3_section: preload kept in the worst gust,97.65,97.9748,99.785,%,100
+F4_section: strength,152.8589,162.1727,93.4613,%,100
+"F4_section: bolts, flanges flat",0.9004,5.0642,0.0219,lives,1
+"F4_section: bolts, flanges as the drawing allows",1.4863,7.3352,0.0714,lives,1
+F4_section: preload kept in the worst gust,111.0422,114.1886,99.399,%,100
+F5_tower_top: strength,96.7901,113.4156,74.8188,%,100
+"F5_tower_top: bolts, flanges flat",3.2447,10.8226,0.2474,lives,1
+"F5_tower_top: bolts, flanges as the drawing allows",5.4503,16.0374,0.4654,lives,1
+F5_tower_top: preload kept in the worst gust,93.5899,97.7155,96.3238,%,100

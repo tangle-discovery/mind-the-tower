@@ -1,0 +1,5 @@
+joint,size_mm,hole,shaft,tight_mm_plus_loose_minus,why,how_it_goes_together,kind
+front outer ring in the main shaft,3980.0,shaft bore S7,ring 0 / -0.150,1.88 to 2.32,the load turns against this ring; needs 0.90 so as not to creep,heat the shaft by 62 K,computed
+rear outer ring in the main shaft,3980.0,shaft bore S7,ring 0 / -0.150,1.88 to 2.32,the same,the same,computed
+front inner ring on the nose,2850.0,ring 0 / -0.120,"seat g6, -0.037 / -0.172",-0.17 to 0.08,load stands still; the ring must slide when the clamp ring sets the preload,"measure the ring first, finish the seat 0.05 to 0.10 below it: with g6 alone a ring at its lower limit would stick",computed
+rear inner ring on the nose,2850.0,ring 0 / -0.120,"seat h6, 0 / -0.135",-0.14 to 0.12,load stands still; this ring stays where it is put,heat the ring by 19 K for half a millimetre of room,computed

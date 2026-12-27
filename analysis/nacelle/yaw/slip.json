@@ -1,0 +1,5625 @@
+{
+ "source": "analysis/nacelle/yaw/slip.py",
+ "kind": "computed; dry friction, stiff tower",
+ "caliper": {
+  "maker": "Svendborg BSAB 120 dual action, catalogue P-7575-SV 7/20, page 46",
+  "kind": "published",
+  "piston_cm2_each_side": 339.3,
+  "clamp_kN": 543,
+  "braking_kN": 434,
+  "mass_kg": 210
+ },
+ "calipers": 24,
+ "pad_radius_mm": 2485,
+ "brake_MNm": 25.9,
+ "drives": 10,
+ "motor_brake_slip_at_pinion_kNm": 140,
+ "drives_MNm": 21.4,
+ "bearing_friction_MNm": 1.47,
+ "holds_MNm": {
+  "dirty pads, friction 0.30": 39.1,
+  "as in the catalogue, friction 0.40": 48.8,
+  "fresh and dry, friction 0.50": 58.5
+ },
+ "moments_MNm": {
+  "ordinary_turbulence_largest": 46.4,
+  "gust_that_turns_our_model": 44.4,
+  "gust_that_turns_openfast": 66.1,
+  "with_load_factor": 89.2
+ },
+ "head_inertia_kgm2": 287000000.0,
+ "air_damping_MNm_per_deg_s": 11.5,
+ "turbulence_runs": {
+  "dirty pads, friction 0.30": [
+   {
+    "slips": 0,
+    "turned_deg": 0.0,
+    "farthest_deg": 0.0,
+    "path_deg": 0.0,
+    "heat_MJ": 0.0,
+    "fastest_deg_s": 0.0
+   },
+   {
+    "slips": 1,
+    "turned_deg": 0.06,
+    "farthest_deg": 0.06,
+    "path_deg": 0.06,
+    "heat_MJ": 0.03,
+    "fastest_deg_s": 0.19
+   },
+   {
+    "slips": 0,
+    "turned_deg": 0.0,
+    "farthest_deg": 0.0,
+    "path_deg": 0.0,
+    "heat_MJ": 0.0,
+    "fastest_deg_s": 0.0
+   },
+   {
+    "slips": 1,
+    "turned_deg": -0.02,
+    "farthest_deg": 0.02,
+    "path_deg": 0.02,
+    "heat_MJ": 0.01,
+    "fastest_deg_s": 0.1
+   },
+   {
+    "slips": 3,
+    "turned_deg": 0.59,
+    "farthest_deg": 0.59,
+    "path_deg": 0.59,
+    "heat_MJ": 0.36,
+    "fastest_deg_s": 0.7
+   },
+   {
+    "slips": 0,
+    "turned_deg": 0.0,
+    "farthest_deg": 0.0,
+    "path_deg": 0.0,
+    "heat_MJ": 0.0,
+    "fastest_deg_s": 0.0
+   }
+  ],
+  "as in the catalogue, friction 0.40": [
+   {
+    "slips": 0,
+    "turned_deg": 0.0,
+    "farthest_deg": 0.0,
+    "path_deg": 0.0,
+    "heat_MJ": 0.0,
+    "fastest_deg_s": 0.0
+   },
+   {
+    "slips": 0,
+    "turned_deg": 0.0,
+    "farthest_deg": 0.0,
+    "path_deg": 0.0,
+    "heat_MJ": 0.0,
+    "fastest_deg_s": 0.0
+   },
+   {
+    "slips": 0,
+    "turned_deg": 0.0,
+    "farthest_deg": 0.0,
+    "path_deg": 0.0,
+    "heat_MJ": 0.0,
+    "fastest_deg_s": 0.0
+   },
+   {
+    "slips": 0,
+    "turned_deg": 0.0,
+    "farthest_deg": 0.0,
+    "path_deg": 0.0,
+    "heat_MJ": 0.0,
+    "fastest_deg_s": 0.0
+   },
+   {
+    "slips": 0,
+    "turned_deg": 0.0,
+    "farthest_deg": 0.0,
+    "path_deg": 0.0,
+    "heat_MJ": 0.0,
+    "fastest_deg_s": 0.0
+   },
+   {
+    "slips": 0,
+    "turned_deg": 0.0,
+    "farthest_deg": 0.0,
+    "path_deg": 0.0,
+    "heat_MJ": 0.0,
+    "fastest_deg_s": 0.0
+   }
+  ],
+  "fresh and dry, friction 0.50": [
+   {
+    "slips": 0,
+    "turned_deg": 0.0,
+    "farthest_deg": 0.0,
+    "path_deg": 0.0,
+    "heat_MJ": 0.0,
+    "fastest_deg_s": 0.0
+   },
+   {
+    "slips": 0,
+    "turned_deg": 0.0,
+    "farthest_deg": 0.0,
+    "path_deg": 0.0,
+    "heat_MJ": 0.0,
+    "fastest_deg_s": 0.0
+   },
+   {
+    "slips": 0,
+    "turned_deg": 0.0,
+    "farthest_deg": 0.0,
+    "path_deg": 0.0,
+    "heat_MJ": 0.0,
+    "fastest_deg_s": 0.0
+   },
+   {
+    "slips": 0,
+    "turned_deg": 0.0,
+    "farthest_deg": 0.0,
+    "path_deg": 0.0,
+    "heat_MJ": 0.0,
+    "fastest_deg_s": 0.0
+   },
+   {
+    "slips": 0,
+    "turned_deg": 0.0,
+    "farthest_deg": 0.0,
+    "path_deg": 0.0,
+    "heat_MJ": 0.0,
+    "fastest_deg_s": 0.0
+   },
+   {
+    "slips": 0,
+    "turned_deg": 0.0,
+    "farthest_deg": 0.0,
+    "path_deg": 0.0,
+    "heat_MJ": 0.0,
+    "fastest_deg_s": 0.0
+   }
+  ]
+ },
+ "gust_runs": [
+  {
+   "hold": "dirty pads, friction 0.30",
+   "load": "as our model has it",
+   "side": "left",
+   "slips": 2,
+   "turned_deg": -0.23,
+   "farthest_deg": 0.23,
+   "path_deg": 0.23,
+   "seconds": 1.68,
+   "fastest_deg_s": 0.21,
+   "heat_MJ": 0.14,
+   "wind_moment_max_MNm": 39.2,
+   "hold_MNm": 39.1,
+   "air_damping": "full",
+   "load_scale": 1
+  },
+  {
+   "hold": "dirty pads, friction 0.30",
+   "load": "as our model has it",
+   "side": "right",
+   "slips": 1,
+   "turned_deg": 1.5,
+   "farthest_deg": 1.5,
+   "path_deg": 1.5,
+   "seconds": 3.68,
+   "fastest_deg_s": 0.6,
+   "heat_MJ": 0.92,
+   "wind_moment_max_MNm": 40,
+   "hold_MNm": 39.1,
+   "air_damping": "full",
+   "load_scale": 1
+  },
+  {
+   "hold": "dirty pads, friction 0.30",
+   "load": "as our model has it",
+   "side": "left",
+   "slips": 2,
+   "turned_deg": -0.32,
+   "farthest_deg": 0.32,
+   "path_deg": 0.32,
+   "seconds": 1.82,
+   "fastest_deg_s": 0.28,
+   "heat_MJ": 0.2,
+   "wind_moment_max_MNm": 39.3,
+   "hold_MNm": 39.1,
+   "air_damping": "half",
+   "load_scale": 1
+  },
+  {
+   "hold": "dirty pads, friction 0.30",
+   "load": "as our model has it",
+   "side": "right",
+   "slips": 1,
+   "turned_deg": 2.71,
+   "farthest_deg": 2.71,
+   "path_deg": 2.71,
+   "seconds": 3.84,
+   "fastest_deg_s": 0.93,
+   "heat_MJ": 1.67,
+   "wind_moment_max_MNm": 41.2,
+   "hold_MNm": 39.1,
+   "air_damping": "half",
+   "load_scale": 1
+  },
+  {
+   "hold": "dirty pads, friction 0.30",
+   "load": "scaled to the peak of OpenFAST",
+   "side": "left",
+   "slips": 2,
+   "turned_deg": -5.6,
+   "farthest_deg": 5.6,
+   "path_deg": 5.6,
+   "seconds": 6.04,
+   "fastest_deg_s": 1.73,
+   "heat_MJ": 3.44,
+   "wind_moment_max_MNm": 46,
+   "hold_MNm": 39.1,
+   "air_damping": "full",
+   "load_scale": 1.49
+  },
+  {
+   "hold": "dirty pads, friction 0.30",
+   "load": "scaled to the peak of OpenFAST",
+   "side": "right",
+   "slips": 2,
+   "turned_deg": 7.84,
+   "farthest_deg": 7.84,
+   "path_deg": 7.84,
+   "seconds": 5.48,
+   "fastest_deg_s": 2.35,
+   "heat_MJ": 4.81,
+   "wind_moment_max_MNm": 47.8,
+   "hold_MNm": 39.1,
+   "air_damping": "full",
+   "load_scale": 1.49
+  },
+  {
+   "hold": "dirty pads, friction 0.30",
+   "load": "scaled to the peak of OpenFAST",
+   "side": "left",
+   "slips": 11,
+   "turned_deg": -9.71,
+   "farthest_deg": 9.71,
+   "path_deg": 9.71,
+   "seconds": 9.3,
+   "fastest_deg_s": 2.73,
+   "heat_MJ": 5.96,
+   "wind_moment_max_MNm": 50.1,
+   "hold_MNm": 39.1,
+   "air_damping": "half",
+   "load_scale": 1.49
+  },
+  {
+   "hold": "dirty pads, friction 0.30",
+   "load": "scaled to the peak of OpenFAST",
+   "side": "right",
+   "slips": 17,
+   "turned_deg": 14.59,
+   "farthest_deg": 14.59,
+   "path_deg": 14.85,
+   "seconds": 10.8,
+   "fastest_deg_s": 4.07,
+   "heat_MJ": 9.12,
+   "wind_moment_max_MNm": 52.7,
+   "hold_MNm": 39.1,
+   "air_damping": "half",
+   "load_scale": 1.49
+  },
+  {
+   "hold": "dirty pads, friction 0.30",
+   "load": "the same with the load factor 1.35",
+   "side": "left",
+   "slips": 39,
+   "turned_deg": -16.91,
+   "farthest_deg": 16.91,
+   "path_deg": 21.24,
+   "seconds": 24.76,
+   "fastest_deg_s": 3.42,
+   "heat_MJ": 13.05,
+   "wind_moment_max_MNm": 64.4,
+   "hold_MNm": 39.1,
+   "air_damping": "full",
+   "load_scale": 2.01
+  },
+  {
+   "hold": "dirty pads, friction 0.30",
+   "load": "the same with the load factor 1.35",
+   "side": "right",
+   "slips": 45,
+   "turned_deg": 18.46,
+   "farthest_deg": 18.46,
+   "path_deg": 25.4,
+   "seconds": 27.26,
+   "fastest_deg_s": 4.27,
+   "heat_MJ": 15.6,
+   "wind_moment_max_MNm": 64.3,
+   "hold_MNm": 39.1,
+   "air_damping": "full",
+   "load_scale": 2.01
+  },
+  {
+   "hold": "dirty pads, friction 0.30",
+   "load": "the same with the load factor 1.35",
+   "side": "left",
+   "slips": 17,
+   "turned_deg": -18.62,
+   "farthest_deg": 19.16,
+   "path_deg": 23.59,
+   "seconds": 13.9,
+   "fastest_deg_s": 5.57,
+   "heat_MJ": 14.49,
+   "wind_moment_max_MNm": 65.3,
+   "hold_MNm": 39.1,
+   "air_damping": "half",
+   "load_scale": 2.01
+  },
+  {
+   "hold": "dirty pads, friction 0.30",
+   "load": "the same with the load factor 1.35",
+   "side": "right",
+   "slips": 53,
+   "turned_deg": 31.45,
+   "farthest_deg": 31.45,
+   "path_deg": 48.11,
+   "seconds": 33.7,
+   "fastest_deg_s": 7.51,
+   "heat_MJ": 29.55,
+   "wind_moment_max_MNm": 90.7,
+   "hold_MNm": 39.1,
+   "air_damping": "half",
+   "load_scale": 2.01
+  },
+  {
+   "hold": "as in the catalogue, friction 0.40",
+   "load": "as our model has it",
+   "side": "left",
+   "slips": 0,
+   "turned_deg": 0,
+   "farthest_deg": 0,
+   "path_deg": 0,
+   "seconds": 0,
+   "fastest_deg_s": 0,
+   "heat_MJ": 0,
+   "wind_moment_max_MNm": 39.8,
+   "hold_MNm": 48.8,
+   "air_damping": "full",
+   "load_scale": 1
+  },
+  {
+   "hold": "as in the catalogue, friction 0.40",
+   "load": "as our model has it",
+   "side": "right",
+   "slips": 0,
+   "turned_deg": 0,
+   "farthest_deg": 0,
+   "path_deg": 0,
+   "seconds": 0,
+   "fastest_deg_s": 0,
+   "heat_MJ": 0,
+   "wind_moment_max_MNm": 43.7,
+   "hold_MNm": 48.8,
+   "air_damping": "full",
+   "load_scale": 1
+  },
+  {
+   "hold": "as in the catalogue, friction 0.40",
+   "load": "as our model has it",
+   "side": "left",
+   "slips": 0,
+   "turned_deg": 0,
+   "farthest_deg": 0,
+   "path_deg": 0,
+   "seconds": 0,
+   "fastest_deg_s": 0,
+   "heat_MJ": 0,
+   "wind_moment_max_MNm": 39.8,
+   "hold_MNm": 48.8,
+   "air_damping": "half",
+   "load_scale": 1
+  },
+  {
+   "hold": "as in the catalogue, friction 0.40",
+   "load": "as our model has it",
+   "side": "right",
+   "slips": 0,
+   "turned_deg": 0,
+   "farthest_deg": 0,
+   "path_deg": 0,
+   "seconds": 0,
+   "fastest_deg_s": 0,
+   "heat_MJ": 0,
+   "wind_moment_max_MNm": 43.7,
+   "hold_MNm": 48.8,
+   "air_damping": "half",
+   "load_scale": 1
+  },
+  {
+   "hold": "as in the catalogue, friction 0.40",
+   "load": "scaled to the peak of OpenFAST",
+   "keep": true,
+   "side": "left",
+   "slips": 3,
+   "turned_deg": -2.35,
+   "farthest_deg": 2.35,
+   "path_deg": 2.35,
+   "seconds": 4.36,
+   "fastest_deg_s": 1.01,
+   "heat_MJ": 1.8,
+   "wind_moment_max_MNm": 52.2,
+   "hold_MNm": 48.8,
+   "air_damping": "full",
+   "load_scale": 1.49
+  },
+  {
+   "hold": "as in the catalogue, friction 0.40",
+   "load": "scaled to the peak of OpenFAST",
+   "keep": true,
+   "side": "right",
+   "slips": 1,
+   "turned_deg": 4.8,
+   "farthest_deg": 4.8,
+   "path_deg": 4.8,
+   "seconds": 4.16,
+   "fastest_deg_s": 1.6,
+   "heat_MJ": 3.68,
+   "wind_moment_max_MNm": 54.2,
+   "hold_MNm": 48.8,
+   "air_damping": "full",
+   "load_scale": 1.49
+  },
+  {
+   "hold": "as in the catalogue, friction 0.40",
+   "load": "scaled to the peak of OpenFAST",
+   "side": "left",
+   "slips": 3,
+   "turned_deg": -3.54,
+   "farthest_deg": 3.54,
+   "path_deg": 3.54,
+   "seconds": 4.74,
+   "fastest_deg_s": 1.48,
+   "heat_MJ": 2.72,
+   "wind_moment_max_MNm": 54.4,
+   "hold_MNm": 48.8,
+   "air_damping": "half",
+   "load_scale": 1.49
+  },
+  {
+   "hold": "as in the catalogue, friction 0.40",
+   "load": "scaled to the peak of OpenFAST",
+   "side": "right",
+   "slips": 1,
+   "turned_deg": 8.55,
+   "farthest_deg": 8.55,
+   "path_deg": 8.55,
+   "seconds": 4.28,
+   "fastest_deg_s": 2.66,
+   "heat_MJ": 6.55,
+   "wind_moment_max_MNm": 57.3,
+   "hold_MNm": 48.8,
+   "air_damping": "half",
+   "load_scale": 1.49
+  },
+  {
+   "hold": "as in the catalogue, friction 0.40",
+   "load": "the same with the load factor 1.35",
+   "side": "left",
+   "slips": 12,
+   "turned_deg": -9.6,
+   "farthest_deg": 9.6,
+   "path_deg": 9.6,
+   "seconds": 10.08,
+   "fastest_deg_s": 2.65,
+   "heat_MJ": 7.36,
+   "wind_moment_max_MNm": 59.3,
+   "hold_MNm": 48.8,
+   "air_damping": "full",
+   "load_scale": 2.01
+  },
+  {
+   "hold": "as in the catalogue, friction 0.40",
+   "load": "the same with the load factor 1.35",
+   "side": "right",
+   "slips": 2,
+   "turned_deg": 11.38,
+   "farthest_deg": 11.38,
+   "path_deg": 11.38,
+   "seconds": 5.36,
+   "fastest_deg_s": 3.5,
+   "heat_MJ": 8.72,
+   "wind_moment_max_MNm": 61.7,
+   "hold_MNm": 48.8,
+   "air_damping": "full",
+   "load_scale": 2.01
+  },
+  {
+   "hold": "as in the catalogue, friction 0.40",
+   "load": "the same with the load factor 1.35",
+   "side": "left",
+   "slips": 23,
+   "turned_deg": -16.64,
+   "farthest_deg": 16.64,
+   "path_deg": 17.64,
+   "seconds": 14.5,
+   "fastest_deg_s": 4.18,
+   "heat_MJ": 13.52,
+   "wind_moment_max_MNm": 69.4,
+   "hold_MNm": 48.8,
+   "air_damping": "half",
+   "load_scale": 2.01
+  },
+  {
+   "hold": "as in the catalogue, friction 0.40",
+   "load": "the same with the load factor 1.35",
+   "side": "right",
+   "slips": 53,
+   "turned_deg": 27.71,
+   "farthest_deg": 27.71,
+   "path_deg": 50.79,
+   "seconds": 34.76,
+   "fastest_deg_s": 6.09,
+   "heat_MJ": 38.92,
+   "wind_moment_max_MNm": 95.3,
+   "hold_MNm": 48.8,
+   "air_damping": "half",
+   "load_scale": 2.01
+  },
+  {
+   "hold": "fresh and dry, friction 0.50",
+   "load": "as our model has it",
+   "side": "left",
+   "slips": 0,
+   "turned_deg": 0,
+   "farthest_deg": 0,
+   "path_deg": 0,
+   "seconds": 0,
+   "fastest_deg_s": 0,
+   "heat_MJ": 0,
+   "wind_moment_max_MNm": 39.8,
+   "hold_MNm": 58.5,
+   "air_damping": "full",
+   "load_scale": 1
+  },
+  {
+   "hold": "fresh and dry, friction 0.50",
+   "load": "as our model has it",
+   "side": "right",
+   "slips": 0,
+   "turned_deg": 0,
+   "farthest_deg": 0,
+   "path_deg": 0,
+   "seconds": 0,
+   "fastest_deg_s": 0,
+   "heat_MJ": 0,
+   "wind_moment_max_MNm": 43.7,
+   "hold_MNm": 58.5,
+   "air_damping": "full",
+   "load_scale": 1
+  },
+  {
+   "hold": "fresh and dry, friction 0.50",
+   "load": "as our model has it",
+   "side": "left",
+   "slips": 0,
+   "turned_deg": 0,
+   "farthest_deg": 0,
+   "path_deg": 0,
+   "seconds": 0,
+   "fastest_deg_s": 0,
+   "heat_MJ": 0,
+   "wind_moment_max_MNm": 39.8,
+   "hold_MNm": 58.5,
+   "air_damping": "half",
+   "load_scale": 1
+  },
+  {
+   "hold": "fresh and dry, friction 0.50",
+   "load": "as our model has it",
+   "side": "right",
+   "slips": 0,
+   "turned_deg": 0,
+   "farthest_deg": 0,
+   "path_deg": 0,
+   "seconds": 0,
+   "fastest_deg_s": 0,
+   "heat_MJ": 0,
+   "wind_moment_max_MNm": 43.7,
+   "hold_MNm": 58.5,
+   "air_damping": "half",
+   "load_scale": 1
+  },
+  {
+   "hold": "fresh and dry, friction 0.50",
+   "load": "scaled to the peak of OpenFAST",
+   "side": "left",
+   "slips": 2,
+   "turned_deg": -0.3,
+   "farthest_deg": 0.3,
+   "path_deg": 0.3,
+   "seconds": 1.58,
+   "fastest_deg_s": 0.3,
+   "heat_MJ": 0.28,
+   "wind_moment_max_MNm": 58.6,
+   "hold_MNm": 58.5,
+   "air_damping": "full",
+   "load_scale": 1.49
+  },
+  {
+   "hold": "fresh and dry, friction 0.50",
+   "load": "scaled to the peak of OpenFAST",
+   "side": "right",
+   "slips": 1,
+   "turned_deg": 2.15,
+   "farthest_deg": 2.15,
+   "path_deg": 2.15,
+   "seconds": 3.62,
+   "fastest_deg_s": 0.87,
+   "heat_MJ": 1.97,
+   "wind_moment_max_MNm": 59.9,
+   "hold_MNm": 58.5,
+   "air_damping": "full",
+   "load_scale": 1.49
+  },
+  {
+   "hold": "fresh and dry, friction 0.50",
+   "load": "scaled to the peak of OpenFAST",
+   "side": "left",
+   "slips": 2,
+   "turned_deg": -0.41,
+   "farthest_deg": 0.41,
+   "path_deg": 0.41,
+   "seconds": 1.72,
+   "fastest_deg_s": 0.38,
+   "heat_MJ": 0.38,
+   "wind_moment_max_MNm": 58.7,
+   "hold_MNm": 58.5,
+   "air_damping": "half",
+   "load_scale": 1.49
+  },
+  {
+   "hold": "fresh and dry, friction 0.50",
+   "load": "scaled to the peak of OpenFAST",
+   "side": "right",
+   "slips": 1,
+   "turned_deg": 3.85,
+   "farthest_deg": 3.85,
+   "path_deg": 3.85,
+   "seconds": 3.74,
+   "fastest_deg_s": 1.36,
+   "heat_MJ": 3.54,
+   "wind_moment_max_MNm": 61.6,
+   "hold_MNm": 58.5,
+   "air_damping": "half",
+   "load_scale": 1.49
+  },
+  {
+   "hold": "fresh and dry, friction 0.50",
+   "load": "the same with the load factor 1.35",
+   "side": "left",
+   "slips": 2,
+   "turned_deg": -5.26,
+   "farthest_deg": 5.26,
+   "path_deg": 5.26,
+   "seconds": 5.54,
+   "fastest_deg_s": 1.91,
+   "heat_MJ": 4.83,
+   "wind_moment_max_MNm": 65.9,
+   "hold_MNm": 58.5,
+   "air_damping": "full",
+   "load_scale": 2.01
+  },
+  {
+   "hold": "fresh and dry, friction 0.50",
+   "load": "the same with the load factor 1.35",
+   "side": "right",
+   "slips": 1,
+   "turned_deg": 8.4,
+   "farthest_deg": 8.4,
+   "path_deg": 8.4,
+   "seconds": 4.34,
+   "fastest_deg_s": 2.75,
+   "heat_MJ": 7.72,
+   "wind_moment_max_MNm": 68.5,
+   "hold_MNm": 58.5,
+   "air_damping": "full",
+   "load_scale": 2.01
+  },
+  {
+   "hold": "fresh and dry, friction 0.50",
+   "load": "the same with the load factor 1.35",
+   "side": "left",
+   "slips": 4,
+   "turned_deg": -8.42,
+   "farthest_deg": 8.42,
+   "path_deg": 8.42,
+   "seconds": 5.86,
+   "fastest_deg_s": 2.9,
+   "heat_MJ": 7.73,
+   "wind_moment_max_MNm": 70.4,
+   "hold_MNm": 58.5,
+   "air_damping": "half",
+   "load_scale": 2.01
+  },
+  {
+   "hold": "fresh and dry, friction 0.50",
+   "load": "the same with the load factor 1.35",
+   "side": "right",
+   "slips": 21,
+   "turned_deg": 16.46,
+   "farthest_deg": 16.46,
+   "path_deg": 17.24,
+   "seconds": 11.94,
+   "fastest_deg_s": 4.67,
+   "heat_MJ": 15.83,
+   "wind_moment_max_MNm": 74.1,
+   "hold_MNm": 58.5,
+   "air_damping": "half",
+   "load_scale": 2.01
+  }
+ ],
+ "gust_trace_0p1s_moment_and_angle": [
+  [
+   [
+    0.5,
+    0
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.7,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1.5,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2.4,
+    0
+   ],
+   [
+    2.6,
+    0
+   ],
+   [
+    2.8,
+    0
+   ],
+   [
+    2.9,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3.3,
+    0
+   ],
+   [
+    3.6,
+    0
+   ],
+   [
+    3.7,
+    0
+   ],
+   [
+    3.8,
+    0
+   ],
+   [
+    3.7,
+    0
+   ],
+   [
+    3.4,
+    0
+   ],
+   [
+    3.1,
+    0
+   ],
+   [
+    2.8,
+    0
+   ],
+   [
+    2.4,
+    0
+   ],
+   [
+    2.1,
+    0
+   ],
+   [
+    1.8,
+    0
+   ],
+   [
+    1.5,
+    0
+   ],
+   [
+    1.3,
+    0
+   ],
+   [
+    1.1,
+    0
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    0.8,
+    0
+   ],
+   [
+    0.7,
+    0
+   ],
+   [
+    0.7,
+    0
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1.1,
+    0
+   ],
+   [
+    1.5,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2.5,
+    0
+   ],
+   [
+    2.8,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3.1,
+    0
+   ],
+   [
+    3.2,
+    0
+   ],
+   [
+    3.4,
+    0
+   ],
+   [
+    3.7,
+    0
+   ],
+   [
+    3.9,
+    0
+   ],
+   [
+    3.9,
+    0
+   ],
+   [
+    3.9,
+    0
+   ],
+   [
+    3.6,
+    0
+   ],
+   [
+    3.4,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    2.7,
+    0
+   ],
+   [
+    2.3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1.7,
+    0
+   ],
+   [
+    1.5,
+    0
+   ],
+   [
+    1.3,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    0.8,
+    0
+   ],
+   [
+    0.8,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1.3,
+    0
+   ],
+   [
+    1.7,
+    0
+   ],
+   [
+    2.3,
+    0
+   ],
+   [
+    2.9,
+    0
+   ],
+   [
+    3.3,
+    0
+   ],
+   [
+    3.6,
+    0
+   ],
+   [
+    3.8,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    4.3,
+    0
+   ],
+   [
+    4.8,
+    0
+   ],
+   [
+    5.2,
+    0
+   ],
+   [
+    5.5,
+    0
+   ],
+   [
+    5.6,
+    0
+   ],
+   [
+    5.7,
+    0
+   ],
+   [
+    5.6,
+    0
+   ],
+   [
+    5.5,
+    0
+   ],
+   [
+    5.4,
+    0
+   ],
+   [
+    5.3,
+    0
+   ],
+   [
+    5.3,
+    0
+   ],
+   [
+    5.3,
+    0
+   ],
+   [
+    5.4,
+    0
+   ],
+   [
+    5.6,
+    0
+   ],
+   [
+    5.7,
+    0
+   ],
+   [
+    6,
+    0
+   ],
+   [
+    6.4,
+    0
+   ],
+   [
+    6.8,
+    0
+   ],
+   [
+    7.5,
+    0
+   ],
+   [
+    8.3,
+    0
+   ],
+   [
+    9.2,
+    0
+   ],
+   [
+    10.2,
+    0
+   ],
+   [
+    11.2,
+    0
+   ],
+   [
+    11.8,
+    0
+   ],
+   [
+    12.3,
+    0
+   ],
+   [
+    12.8,
+    0
+   ],
+   [
+    13.3,
+    0
+   ],
+   [
+    14.1,
+    0
+   ],
+   [
+    15,
+    0
+   ],
+   [
+    15.6,
+    0
+   ],
+   [
+    16.1,
+    0
+   ],
+   [
+    16.3,
+    0
+   ],
+   [
+    16.3,
+    0
+   ],
+   [
+    16.2,
+    0
+   ],
+   [
+    16,
+    0
+   ],
+   [
+    15.8,
+    0
+   ],
+   [
+    15.7,
+    0
+   ],
+   [
+    15.7,
+    0
+   ],
+   [
+    15.7,
+    0
+   ],
+   [
+    15.7,
+    0
+   ],
+   [
+    16,
+    0
+   ],
+   [
+    16.4,
+    0
+   ],
+   [
+    16.9,
+    0
+   ],
+   [
+    17.8,
+    0
+   ],
+   [
+    19.1,
+    0
+   ],
+   [
+    20.7,
+    0
+   ],
+   [
+    22.2,
+    0
+   ],
+   [
+    23,
+    0
+   ],
+   [
+    23.5,
+    0
+   ],
+   [
+    24.2,
+    0
+   ],
+   [
+    24.8,
+    0
+   ],
+   [
+    25.4,
+    0
+   ],
+   [
+    25.3,
+    0
+   ],
+   [
+    24,
+    0
+   ],
+   [
+    21.8,
+    0
+   ],
+   [
+    18.9,
+    0
+   ],
+   [
+    14.8,
+    0
+   ],
+   [
+    10.1,
+    0
+   ],
+   [
+    5.4,
+    0
+   ],
+   [
+    0.4,
+    0
+   ],
+   [
+    -4.6,
+    0
+   ],
+   [
+    -9.3,
+    0
+   ],
+   [
+    -13.6,
+    0
+   ],
+   [
+    -17.2,
+    0
+   ],
+   [
+    -20.6,
+    0
+   ],
+   [
+    -23.2,
+    0
+   ],
+   [
+    -24.5,
+    0
+   ],
+   [
+    -25.4,
+    0
+   ],
+   [
+    -26.4,
+    0
+   ],
+   [
+    -27.1,
+    0
+   ],
+   [
+    -27.4,
+    0
+   ],
+   [
+    -27.4,
+    0
+   ],
+   [
+    -27.3,
+    0
+   ],
+   [
+    -27.5,
+    0
+   ],
+   [
+    -28.5,
+    0
+   ],
+   [
+    -30.4,
+    0
+   ],
+   [
+    -32.9,
+    0
+   ],
+   [
+    -35.8,
+    0
+   ],
+   [
+    -39,
+    0
+   ],
+   [
+    -42.4,
+    0
+   ],
+   [
+    -46.1,
+    0
+   ],
+   [
+    -49.7,
+    0
+   ],
+   [
+    -52.8,
+    -0.01
+   ],
+   [
+    -55.4,
+    -0.04
+   ],
+   [
+    -57.4,
+    -0.08
+   ],
+   [
+    -58.6,
+    -0.14
+   ],
+   [
+    -59.3,
+    -0.22
+   ],
+   [
+    -59.1,
+    -0.3
+   ],
+   [
+    -58,
+    -0.4
+   ],
+   [
+    -56.2,
+    -0.5
+   ],
+   [
+    -53.8,
+    -0.6
+   ],
+   [
+    -51.1,
+    -0.69
+   ],
+   [
+    -48.4,
+    -0.78
+   ],
+   [
+    -45.7,
+    -0.86
+   ],
+   [
+    -43.1,
+    -0.92
+   ],
+   [
+    -40.8,
+    -0.97
+   ],
+   [
+    -39,
+    -1
+   ],
+   [
+    -37.7,
+    -1.02
+   ],
+   [
+    -36.9,
+    -1.02
+   ],
+   [
+    -36.9,
+    -1.02
+   ],
+   [
+    -37.5,
+    -1.02
+   ],
+   [
+    -38.5,
+    -1.02
+   ],
+   [
+    -40.2,
+    -1.02
+   ],
+   [
+    -42.3,
+    -1.02
+   ],
+   [
+    -44.8,
+    -1.02
+   ],
+   [
+    -47.6,
+    -1.02
+   ],
+   [
+    -50.3,
+    -1.02
+   ],
+   [
+    -52.8,
+    -1.03
+   ],
+   [
+    -55.1,
+    -1.06
+   ],
+   [
+    -56.9,
+    -1.11
+   ],
+   [
+    -58,
+    -1.17
+   ],
+   [
+    -58.5,
+    -1.24
+   ],
+   [
+    -58.4,
+    -1.32
+   ],
+   [
+    -57.7,
+    -1.41
+   ],
+   [
+    -56.2,
+    -1.51
+   ],
+   [
+    -54.2,
+    -1.61
+   ],
+   [
+    -51.8,
+    -1.71
+   ],
+   [
+    -49.2,
+    -1.79
+   ],
+   [
+    -46.3,
+    -1.87
+   ],
+   [
+    -43.2,
+    -1.94
+   ],
+   [
+    -39.8,
+    -1.99
+   ],
+   [
+    -36.3,
+    -2.02
+   ],
+   [
+    -32.7,
+    -2.03
+   ],
+   [
+    -29.2,
+    -2.03
+   ],
+   [
+    -26,
+    -2.03
+   ],
+   [
+    -23.3,
+    -2.03
+   ],
+   [
+    -21.2,
+    -2.03
+   ],
+   [
+    -19.9,
+    -2.03
+   ],
+   [
+    -19.3,
+    -2.03
+   ],
+   [
+    -19.6,
+    -2.03
+   ],
+   [
+    -20.6,
+    -2.03
+   ],
+   [
+    -22.5,
+    -2.03
+   ],
+   [
+    -24.8,
+    -2.03
+   ],
+   [
+    -27.6,
+    -2.03
+   ],
+   [
+    -30.6,
+    -2.03
+   ],
+   [
+    -33.8,
+    -2.03
+   ],
+   [
+    -37,
+    -2.03
+   ],
+   [
+    -40.1,
+    -2.03
+   ],
+   [
+    -43,
+    -2.03
+   ],
+   [
+    -45.8,
+    -2.03
+   ],
+   [
+    -48.2,
+    -2.03
+   ],
+   [
+    -50.1,
+    -2.03
+   ],
+   [
+    -51.6,
+    -2.04
+   ],
+   [
+    -52.5,
+    -2.07
+   ],
+   [
+    -52.6,
+    -2.11
+   ],
+   [
+    -51.9,
+    -2.15
+   ],
+   [
+    -50.2,
+    -2.2
+   ],
+   [
+    -47.6,
+    -2.25
+   ],
+   [
+    -44.1,
+    -2.29
+   ],
+   [
+    -40,
+    -2.33
+   ],
+   [
+    -35.3,
+    -2.35
+   ],
+   [
+    -30.3,
+    -2.35
+   ],
+   [
+    -24.9,
+    -2.35
+   ],
+   [
+    -19.6,
+    -2.35
+   ],
+   [
+    -14.4,
+    -2.35
+   ],
+   [
+    -8.9,
+    -2.35
+   ],
+   [
+    -2.7,
+    -2.35
+   ],
+   [
+    3.9,
+    -2.35
+   ],
+   [
+    9.7,
+    -2.35
+   ],
+   [
+    13.7,
+    -2.35
+   ],
+   [
+    15.8,
+    -2.35
+   ],
+   [
+    16.1,
+    -2.35
+   ],
+   [
+    14.9,
+    -2.35
+   ],
+   [
+    11.9,
+    -2.35
+   ],
+   [
+    7.1,
+    -2.35
+   ],
+   [
+    2.1,
+    -2.35
+   ],
+   [
+    -1.9,
+    -2.35
+   ],
+   [
+    -4.8,
+    -2.35
+   ],
+   [
+    -7,
+    -2.35
+   ],
+   [
+    -8.1,
+    -2.35
+   ],
+   [
+    -7.9,
+    -2.35
+   ],
+   [
+    -7.3,
+    -2.35
+   ],
+   [
+    -7,
+    -2.35
+   ],
+   [
+    -7.4,
+    -2.35
+   ],
+   [
+    -8.1,
+    -2.35
+   ],
+   [
+    -9.1,
+    -2.35
+   ],
+   [
+    -11.1,
+    -2.35
+   ],
+   [
+    -14.8,
+    -2.35
+   ],
+   [
+    -19.3,
+    -2.35
+   ],
+   [
+    -23.3,
+    -2.35
+   ],
+   [
+    -26.3,
+    -2.35
+   ],
+   [
+    -28.4,
+    -2.35
+   ],
+   [
+    -29.8,
+    -2.35
+   ],
+   [
+    -30,
+    -2.35
+   ],
+   [
+    -29.5,
+    -2.35
+   ],
+   [
+    -28.8,
+    -2.35
+   ],
+   [
+    -28.7,
+    -2.35
+   ],
+   [
+    -28.9,
+    -2.35
+   ],
+   [
+    -29.4,
+    -2.35
+   ],
+   [
+    -30.1,
+    -2.35
+   ],
+   [
+    -31.1,
+    -2.35
+   ],
+   [
+    -32.2,
+    -2.35
+   ],
+   [
+    -32.7,
+    -2.35
+   ],
+   [
+    -32.1,
+    -2.35
+   ],
+   [
+    -30.1,
+    -2.35
+   ],
+   [
+    -26.3,
+    -2.35
+   ],
+   [
+    -21,
+    -2.35
+   ],
+   [
+    -14.6,
+    -2.35
+   ],
+   [
+    -8.2,
+    -2.35
+   ],
+   [
+    -2.7,
+    -2.35
+   ],
+   [
+    1.3,
+    -2.35
+   ],
+   [
+    3.5,
+    -2.35
+   ],
+   [
+    4.2,
+    -2.35
+   ],
+   [
+    3.2,
+    -2.35
+   ],
+   [
+    1.1,
+    -2.35
+   ],
+   [
+    -1.6,
+    -2.35
+   ],
+   [
+    -4.5,
+    -2.35
+   ],
+   [
+    -7,
+    -2.35
+   ],
+   [
+    -8.1,
+    -2.35
+   ],
+   [
+    -7.4,
+    -2.35
+   ],
+   [
+    -4.4,
+    -2.35
+   ],
+   [
+    0.7,
+    -2.35
+   ],
+   [
+    6.9,
+    -2.35
+   ],
+   [
+    13,
+    -2.35
+   ],
+   [
+    17.8,
+    -2.35
+   ],
+   [
+    20.6,
+    -2.35
+   ],
+   [
+    21.1,
+    -2.35
+   ],
+   [
+    19.6,
+    -2.35
+   ],
+   [
+    16.5,
+    -2.35
+   ],
+   [
+    12.4,
+    -2.35
+   ],
+   [
+    7.7,
+    -2.35
+   ],
+   [
+    3.2,
+    -2.35
+   ],
+   [
+    -0.5,
+    -2.35
+   ],
+   [
+    -2.5,
+    -2.35
+   ],
+   [
+    -2.1,
+    -2.35
+   ],
+   [
+    0.1,
+    -2.35
+   ],
+   [
+    3.2,
+    -2.35
+   ],
+   [
+    6.7,
+    -2.35
+   ],
+   [
+    10,
+    -2.35
+   ],
+   [
+    12.2,
+    -2.35
+   ],
+   [
+    12.6,
+    -2.35
+   ],
+   [
+    11.2,
+    -2.35
+   ],
+   [
+    8.7,
+    -2.35
+   ],
+   [
+    5.5,
+    -2.35
+   ],
+   [
+    2.1,
+    -2.35
+   ],
+   [
+    -1.1,
+    -2.35
+   ],
+   [
+    -3.2,
+    -2.35
+   ],
+   [
+    -3.4,
+    -2.35
+   ],
+   [
+    -1.8,
+    -2.35
+   ],
+   [
+    0.8,
+    -2.35
+   ],
+   [
+    3.5,
+    -2.35
+   ],
+   [
+    5.9,
+    -2.35
+   ],
+   [
+    7.4,
+    -2.35
+   ],
+   [
+    7.3,
+    -2.35
+   ],
+   [
+    5.3,
+    -2.35
+   ],
+   [
+    1.6,
+    -2.35
+   ],
+   [
+    -2.9,
+    -2.35
+   ],
+   [
+    -7.4,
+    -2.35
+   ],
+   [
+    -11.1,
+    -2.35
+   ],
+   [
+    -14,
+    -2.35
+   ],
+   [
+    -14.9,
+    -2.35
+   ],
+   [
+    -13.9,
+    -2.35
+   ],
+   [
+    -10.8,
+    -2.35
+   ],
+   [
+    -6.7,
+    -2.35
+   ],
+   [
+    -2.5,
+    -2.35
+   ],
+   [
+    0.8,
+    -2.35
+   ],
+   [
+    2.8,
+    -2.35
+   ],
+   [
+    3.1,
+    -2.35
+   ],
+   [
+    1.3,
+    -2.35
+   ],
+   [
+    -2.1,
+    -2.35
+   ],
+   [
+    -6.7,
+    -2.35
+   ],
+   [
+    -11.5,
+    -2.35
+   ],
+   [
+    -15.7,
+    -2.35
+   ],
+   [
+    -18.4,
+    -2.35
+   ],
+   [
+    -18.9,
+    -2.35
+   ],
+   [
+    -17.2,
+    -2.35
+   ],
+   [
+    -13.7,
+    -2.35
+   ],
+   [
+    -9.5,
+    -2.35
+   ],
+   [
+    -5.3,
+    -2.35
+   ],
+   [
+    -1.8,
+    -2.35
+   ],
+   [
+    0.3,
+    -2.35
+   ],
+   [
+    0.5,
+    -2.35
+   ],
+   [
+    -1,
+    -2.35
+   ],
+   [
+    -4.2,
+    -2.35
+   ],
+   [
+    -8.2,
+    -2.35
+   ],
+   [
+    -12.2,
+    -2.35
+   ],
+   [
+    -15.5,
+    -2.35
+   ],
+   [
+    -17.2,
+    -2.35
+   ],
+   [
+    -16.6,
+    -2.35
+   ],
+   [
+    -14.2,
+    -2.35
+   ],
+   [
+    -10.7,
+    -2.35
+   ],
+   [
+    -6.5,
+    -2.35
+   ],
+   [
+    -2.6,
+    -2.35
+   ],
+   [
+    0.2,
+    -2.35
+   ],
+   [
+    1.2,
+    -2.35
+   ],
+   [
+    0.2,
+    -2.35
+   ],
+   [
+    -2.7,
+    -2.35
+   ],
+   [
+    -6.6,
+    -2.35
+   ],
+   [
+    -11,
+    -2.35
+   ],
+   [
+    -15.1,
+    -2.35
+   ],
+   [
+    -17.9,
+    -2.35
+   ],
+   [
+    -18.7,
+    -2.35
+   ],
+   [
+    -17.2,
+    -2.35
+   ],
+   [
+    -13.7,
+    -2.35
+   ],
+   [
+    -9.2,
+    -2.35
+   ],
+   [
+    -4.2,
+    -2.35
+   ],
+   [
+    0.3,
+    -2.35
+   ],
+   [
+    3.4,
+    -2.35
+   ],
+   [
+    4,
+    -2.35
+   ],
+   [
+    2.1,
+    -2.35
+   ],
+   [
+    -1.8,
+    -2.35
+   ],
+   [
+    -7,
+    -2.35
+   ],
+   [
+    -12.6,
+    -2.35
+   ],
+   [
+    -17.5,
+    -2.35
+   ],
+   [
+    -21,
+    -2.35
+   ],
+   [
+    -22.3,
+    -2.35
+   ],
+   [
+    -20.9,
+    -2.35
+   ],
+   [
+    -17.4,
+    -2.35
+   ],
+   [
+    -12.1,
+    -2.35
+   ],
+   [
+    -6.1,
+    -2.35
+   ],
+   [
+    -0.5,
+    -2.35
+   ],
+   [
+    3.5,
+    -2.35
+   ],
+   [
+    5,
+    -2.35
+   ],
+   [
+    3.8,
+    -2.35
+   ],
+   [
+    0.2,
+    -2.35
+   ],
+   [
+    -5.1,
+    -2.35
+   ],
+   [
+    -11,
+    -2.35
+   ],
+   [
+    -16.5,
+    -2.35
+   ],
+   [
+    -20.6,
+    -2.35
+   ],
+   [
+    -22.3,
+    -2.35
+   ],
+   [
+    -21.5,
+    -2.35
+   ],
+   [
+    -18.2,
+    -2.35
+   ],
+   [
+    -13,
+    -2.35
+   ],
+   [
+    -6.9,
+    -2.35
+   ],
+   [
+    -1.2,
+    -2.35
+   ],
+   [
+    3,
+    -2.35
+   ],
+   [
+    5,
+    -2.35
+   ],
+   [
+    4.4,
+    -2.35
+   ],
+   [
+    1.3,
+    -2.35
+   ],
+   [
+    -3.5,
+    -2.35
+   ],
+   [
+    -9.2,
+    -2.35
+   ],
+   [
+    -14.7,
+    -2.35
+   ],
+   [
+    -18.8,
+    -2.35
+   ],
+   [
+    -20.8,
+    -2.35
+   ],
+   [
+    -20.1,
+    -2.35
+   ],
+   [
+    -16.9,
+    -2.35
+   ],
+   [
+    -11.8,
+    -2.35
+   ],
+   [
+    -5.9,
+    -2.35
+   ],
+   [
+    -0.3,
+    -2.35
+   ],
+   [
+    4,
+    -2.35
+   ],
+   [
+    6.1,
+    -2.35
+   ],
+   [
+    5.7,
+    -2.35
+   ],
+   [
+    2.9,
+    -2.35
+   ],
+   [
+    -1.8,
+    -2.35
+   ],
+   [
+    -7.5,
+    -2.35
+   ],
+   [
+    -13.2,
+    -2.35
+   ],
+   [
+    -17.5,
+    -2.35
+   ],
+   [
+    -19.7,
+    -2.35
+   ],
+   [
+    -19.3,
+    -2.35
+   ],
+   [
+    -16.5,
+    -2.35
+   ],
+   [
+    -11.9,
+    -2.35
+   ],
+   [
+    -6.3,
+    -2.35
+   ],
+   [
+    -1,
+    -2.35
+   ],
+   [
+    3.1,
+    -2.35
+   ],
+   [
+    5.2,
+    -2.35
+   ],
+   [
+    5.1,
+    -2.35
+   ],
+   [
+    2.6,
+    -2.35
+   ],
+   [
+    -1.8,
+    -2.35
+   ],
+   [
+    -7.3,
+    -2.35
+   ],
+   [
+    -12.7,
+    -2.35
+   ],
+   [
+    -16.9,
+    -2.35
+   ],
+   [
+    -19.2,
+    -2.35
+   ],
+   [
+    -19.1,
+    -2.35
+   ],
+   [
+    -16.7,
+    -2.35
+   ],
+   [
+    -12.7,
+    -2.35
+   ],
+   [
+    -7.8,
+    -2.35
+   ],
+   [
+    -3,
+    -2.35
+   ],
+   [
+    0.7,
+    -2.35
+   ],
+   [
+    2.7,
+    -2.35
+   ],
+   [
+    2.6,
+    -2.35
+   ],
+   [
+    0.3,
+    -2.35
+   ],
+   [
+    -3.6,
+    -2.35
+   ],
+   [
+    -8.3,
+    -2.35
+   ],
+   [
+    -12.9,
+    -2.35
+   ],
+   [
+    -16.4,
+    -2.35
+   ],
+   [
+    -18.1,
+    -2.35
+   ],
+   [
+    -17.8,
+    -2.35
+   ],
+   [
+    -15.4,
+    -2.35
+   ],
+   [
+    -11.6,
+    -2.35
+   ],
+   [
+    -7.1,
+    -2.35
+   ],
+   [
+    -2.9,
+    -2.35
+   ],
+   [
+    0.2,
+    -2.35
+   ],
+   [
+    1.7,
+    -2.35
+   ],
+   [
+    1.3,
+    -2.35
+   ],
+   [
+    -0.9,
+    -2.35
+   ],
+   [
+    -4.3,
+    -2.35
+   ],
+   [
+    -8.4,
+    -2.35
+   ],
+   [
+    -12.2,
+    -2.35
+   ],
+   [
+    -14.9,
+    -2.35
+   ],
+   [
+    -15.9,
+    -2.35
+   ],
+   [
+    -15.1,
+    -2.35
+   ],
+   [
+    -12.5,
+    -2.35
+   ],
+   [
+    -8.8,
+    -2.35
+   ],
+   [
+    -4.7,
+    -2.35
+   ],
+   [
+    -1.1,
+    -2.35
+   ],
+   [
+    1.4,
+    -2.35
+   ],
+   [
+    2.3,
+    -2.35
+   ],
+   [
+    1.5,
+    -2.35
+   ],
+   [
+    -0.8,
+    -2.35
+   ],
+   [
+    -4.2,
+    -2.35
+   ],
+   [
+    -7.9,
+    -2.35
+   ],
+   [
+    -11.2,
+    -2.35
+   ],
+   [
+    -13.4,
+    -2.35
+   ],
+   [
+    -14,
+    -2.35
+   ],
+   [
+    -12.9,
+    -2.35
+   ],
+   [
+    -10.3,
+    -2.35
+   ],
+   [
+    -6.8,
+    -2.35
+   ],
+   [
+    -3.1,
+    -2.35
+   ],
+   [
+    0,
+    -2.35
+   ],
+   [
+    2,
+    -2.35
+   ],
+   [
+    2.3,
+    -2.35
+   ],
+   [
+    0.9,
+    -2.35
+   ],
+   [
+    -1.8,
+    -2.35
+   ],
+   [
+    -5.3,
+    -2.35
+   ],
+   [
+    -8.9,
+    -2.35
+   ],
+   [
+    -11.9,
+    -2.35
+   ],
+   [
+    -13.7,
+    -2.35
+   ],
+   [
+    -13.9,
+    -2.35
+   ],
+   [
+    -12.5,
+    -2.35
+   ],
+   [
+    -9.7,
+    -2.35
+   ],
+   [
+    -6.2,
+    -2.35
+   ],
+   [
+    -2.7,
+    -2.35
+   ],
+   [
+    0.1,
+    -2.35
+   ],
+   [
+    1.7,
+    -2.35
+   ],
+   [
+    1.7,
+    -2.35
+   ],
+   [
+    0,
+    -2.35
+   ],
+   [
+    -3,
+    -2.35
+   ],
+   [
+    -6.6,
+    -2.35
+   ],
+   [
+    -10.2,
+    -2.35
+   ],
+   [
+    -13.1,
+    -2.35
+   ],
+   [
+    -14.6,
+    -2.35
+   ],
+   [
+    -14.4,
+    -2.35
+   ],
+   [
+    -12.7,
+    -2.35
+   ],
+   [
+    -9.7,
+    -2.35
+   ],
+   [
+    -6,
+    -2.35
+   ],
+   [
+    -2.4,
+    -2.35
+   ],
+   [
+    0.4,
+    -2.35
+   ],
+   [
+    2,
+    -2.35
+   ],
+   [
+    2,
+    -2.35
+   ],
+   [
+    0.3,
+    -2.35
+   ],
+   [
+    -2.6,
+    -2.35
+   ],
+   [
+    -6.2,
+    -2.35
+   ],
+   [
+    -9.8,
+    -2.35
+   ],
+   [
+    -12.6,
+    -2.35
+   ],
+   [
+    -14,
+    -2.35
+   ],
+   [
+    -13.9,
+    -2.35
+   ],
+   [
+    -12.1,
+    -2.35
+   ],
+   [
+    -9.1,
+    -2.35
+   ],
+   [
+    -5.4,
+    -2.35
+   ],
+   [
+    -1.8,
+    -2.35
+   ],
+   [
+    1.2,
+    -2.35
+   ],
+   [
+    2.9,
+    -2.35
+   ],
+   [
+    3,
+    -2.35
+   ],
+   [
+    1.5,
+    -2.35
+   ],
+   [
+    -1.2,
+    -2.35
+   ],
+   [
+    -4.7,
+    -2.35
+   ],
+   [
+    -8.2,
+    -2.35
+   ],
+   [
+    -11.1,
+    -2.35
+   ],
+   [
+    -12.7,
+    -2.35
+   ],
+   [
+    -12.7,
+    -2.35
+   ],
+   [
+    -11.2,
+    -2.35
+   ],
+   [
+    -8.5,
+    -2.35
+   ],
+   [
+    -5,
+    -2.35
+   ],
+   [
+    -1.5,
+    -2.35
+   ],
+   [
+    1.3,
+    -2.35
+   ],
+   [
+    3,
+    -2.35
+   ],
+   [
+    3.2,
+    -2.35
+   ],
+   [
+    1.9,
+    -2.35
+   ],
+   [
+    -0.7,
+    -2.35
+   ],
+   [
+    -4.1,
+    -2.35
+   ],
+   [
+    -7.6,
+    -2.35
+   ],
+   [
+    -10.5,
+    -2.35
+   ],
+   [
+    -12.3,
+    -2.35
+   ],
+   [
+    -12.7,
+    -2.35
+   ],
+   [
+    -11.5,
+    -2.35
+   ],
+   [
+    -9.1,
+    -2.35
+   ],
+   [
+    -6,
+    -2.35
+   ],
+   [
+    -2.7,
+    -2.35
+   ],
+   [
+    0,
+    -2.35
+   ],
+   [
+    1.7,
+    -2.35
+   ],
+   [
+    2,
+    -2.35
+   ],
+   [
+    0.8,
+    -2.35
+   ],
+   [
+    -1.6,
+    -2.35
+   ],
+   [
+    -4.7,
+    -2.35
+   ],
+   [
+    -8,
+    -2.35
+   ],
+   [
+    -10.8,
+    -2.35
+   ],
+   [
+    -12.6,
+    -2.35
+   ],
+   [
+    -13.1,
+    -2.35
+   ],
+   [
+    -12.2,
+    -2.35
+   ],
+   [
+    -10,
+    -2.35
+   ],
+   [
+    -7.1,
+    -2.35
+   ],
+   [
+    -4.1,
+    -2.35
+   ],
+   [
+    -1.5,
+    -2.35
+   ],
+   [
+    0.2,
+    -2.35
+   ],
+   [
+    0.6,
+    -2.35
+   ],
+   [
+    -0.2,
+    -2.35
+   ],
+   [
+    -2.2,
+    -2.35
+   ],
+   [
+    -4.9,
+    -2.35
+   ],
+   [
+    -7.8,
+    -2.35
+   ],
+   [
+    -10.2,
+    -2.35
+   ],
+   [
+    -11.7,
+    -2.35
+   ],
+   [
+    -12.1,
+    -2.35
+   ],
+   [
+    -11.2,
+    -2.35
+   ],
+   [
+    -9.3,
+    -2.35
+   ],
+   [
+    -6.7,
+    -2.35
+   ],
+   [
+    -3.9,
+    -2.35
+   ],
+   [
+    -1.5,
+    -2.35
+   ],
+   [
+    0,
+    -2.35
+   ],
+   [
+    0.4,
+    -2.35
+   ],
+   [
+    -0.3,
+    -2.35
+   ],
+   [
+    -2,
+    -2.35
+   ],
+   [
+    -4.4,
+    -2.35
+   ],
+   [
+    -6.8,
+    -2.35
+   ],
+   [
+    -8.9,
+    -2.35
+   ],
+   [
+    -10.1,
+    -2.35
+   ],
+   [
+    -10.4,
+    -2.35
+   ],
+   [
+    -9.5,
+    -2.35
+   ],
+   [
+    -7.7,
+    -2.35
+   ],
+   [
+    -5.4,
+    -2.35
+   ],
+   [
+    -3,
+    -2.35
+   ],
+   [
+    -1,
+    -2.35
+   ],
+   [
+    0.2,
+    -2.35
+   ],
+   [
+    0.4,
+    -2.35
+   ],
+   [
+    -0.5,
+    -2.35
+   ],
+   [
+    -2.2,
+    -2.35
+   ],
+   [
+    -4.4,
+    -2.35
+   ],
+   [
+    -6.7,
+    -2.35
+   ],
+   [
+    -8.6,
+    -2.35
+   ],
+   [
+    -9.7,
+    -2.35
+   ],
+   [
+    -9.8,
+    -2.35
+   ],
+   [
+    -9,
+    -2.35
+   ],
+   [
+    -7.3,
+    -2.35
+   ],
+   [
+    -5.3,
+    -2.35
+   ],
+   [
+    -3.2,
+    -2.35
+   ],
+   [
+    -1.6,
+    -2.35
+   ]
+  ],
+  [
+   [
+    0.5,
+    0
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.7,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1.5,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2.4,
+    0
+   ],
+   [
+    2.6,
+    0
+   ],
+   [
+    2.8,
+    0
+   ],
+   [
+    2.9,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3.3,
+    0
+   ],
+   [
+    3.6,
+    0
+   ],
+   [
+    3.7,
+    0
+   ],
+   [
+    3.8,
+    0
+   ],
+   [
+    3.7,
+    0
+   ],
+   [
+    3.4,
+    0
+   ],
+   [
+    3.1,
+    0
+   ],
+   [
+    2.8,
+    0
+   ],
+   [
+    2.4,
+    0
+   ],
+   [
+    2.1,
+    0
+   ],
+   [
+    1.8,
+    0
+   ],
+   [
+    1.5,
+    0
+   ],
+   [
+    1.3,
+    0
+   ],
+   [
+    1.1,
+    0
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    0.8,
+    0
+   ],
+   [
+    0.7,
+    0
+   ],
+   [
+    0.7,
+    0
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1.1,
+    0
+   ],
+   [
+    1.5,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2.5,
+    0
+   ],
+   [
+    2.8,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3.1,
+    0
+   ],
+   [
+    3.2,
+    0
+   ],
+   [
+    3.4,
+    0
+   ],
+   [
+    3.7,
+    0
+   ],
+   [
+    3.9,
+    0
+   ],
+   [
+    3.9,
+    0
+   ],
+   [
+    3.9,
+    0
+   ],
+   [
+    3.6,
+    0
+   ],
+   [
+    3.4,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    2.7,
+    0
+   ],
+   [
+    2.3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1.7,
+    0
+   ],
+   [
+    1.5,
+    0
+   ],
+   [
+    1.3,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    0.8,
+    0
+   ],
+   [
+    0.8,
+    0
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1.1,
+    0
+   ],
+   [
+    1.5,
+    0
+   ],
+   [
+    1.9,
+    0
+   ],
+   [
+    2.4,
+    0
+   ],
+   [
+    2.7,
+    0
+   ],
+   [
+    2.8,
+    0
+   ],
+   [
+    2.9,
+    0
+   ],
+   [
+    2.9,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3.2,
+    0
+   ],
+   [
+    3.3,
+    0
+   ],
+   [
+    3.3,
+    0
+   ],
+   [
+    3.1,
+    0
+   ],
+   [
+    2.7,
+    0
+   ],
+   [
+    2.2,
+    0
+   ],
+   [
+    1.6,
+    0
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    0.2,
+    0
+   ],
+   [
+    -0.5,
+    0
+   ],
+   [
+    -1.2,
+    0
+   ],
+   [
+    -1.9,
+    0
+   ],
+   [
+    -2.6,
+    0
+   ],
+   [
+    -3.3,
+    0
+   ],
+   [
+    -3.8,
+    0
+   ],
+   [
+    -4.3,
+    0
+   ],
+   [
+    -4.6,
+    0
+   ],
+   [
+    -4.8,
+    0
+   ],
+   [
+    -4.7,
+    0
+   ],
+   [
+    -4.5,
+    0
+   ],
+   [
+    -4,
+    0
+   ],
+   [
+    -3.4,
+    0
+   ],
+   [
+    -3.2,
+    0
+   ],
+   [
+    -3.3,
+    0
+   ],
+   [
+    -3.6,
+    0
+   ],
+   [
+    -4.1,
+    0
+   ],
+   [
+    -4.5,
+    0
+   ],
+   [
+    -5,
+    0
+   ],
+   [
+    -5.8,
+    0
+   ],
+   [
+    -7,
+    0
+   ],
+   [
+    -8.6,
+    0
+   ],
+   [
+    -10.7,
+    0
+   ],
+   [
+    -12.9,
+    0
+   ],
+   [
+    -15.2,
+    0
+   ],
+   [
+    -17.6,
+    0
+   ],
+   [
+    -19.7,
+    0
+   ],
+   [
+    -21.5,
+    0
+   ],
+   [
+    -23,
+    0
+   ],
+   [
+    -24.1,
+    0
+   ],
+   [
+    -24.7,
+    0
+   ],
+   [
+    -24.6,
+    0
+   ],
+   [
+    -23.9,
+    0
+   ],
+   [
+    -22.5,
+    0
+   ],
+   [
+    -20.5,
+    0
+   ],
+   [
+    -17.6,
+    0
+   ],
+   [
+    -14.1,
+    0
+   ],
+   [
+    -10.8,
+    0
+   ],
+   [
+    -8.3,
+    0
+   ],
+   [
+    -6,
+    0
+   ],
+   [
+    -3.2,
+    0
+   ],
+   [
+    -0.5,
+    0
+   ],
+   [
+    1.7,
+    0
+   ],
+   [
+    3.9,
+    0
+   ],
+   [
+    5.8,
+    0
+   ],
+   [
+    6.8,
+    0
+   ],
+   [
+    7.6,
+    0
+   ],
+   [
+    8.5,
+    0
+   ],
+   [
+    9.2,
+    0
+   ],
+   [
+    9.9,
+    0
+   ],
+   [
+    10.8,
+    0
+   ],
+   [
+    11.9,
+    0
+   ],
+   [
+    13.6,
+    0
+   ],
+   [
+    15.7,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    20.8,
+    0
+   ],
+   [
+    24.4,
+    0
+   ],
+   [
+    28.7,
+    0
+   ],
+   [
+    33.3,
+    0
+   ],
+   [
+    37.7,
+    0
+   ],
+   [
+    41.6,
+    0
+   ],
+   [
+    45.3,
+    0
+   ],
+   [
+    49.4,
+    0
+   ],
+   [
+    53.5,
+    0.01
+   ],
+   [
+    57,
+    0.04
+   ],
+   [
+    60,
+    0.08
+   ],
+   [
+    62.1,
+    0.15
+   ],
+   [
+    63.6,
+    0.24
+   ],
+   [
+    64.7,
+    0.34
+   ],
+   [
+    65.2,
+    0.46
+   ],
+   [
+    65.2,
+    0.6
+   ],
+   [
+    64.9,
+    0.74
+   ],
+   [
+    64.4,
+    0.9
+   ],
+   [
+    63.6,
+    1.05
+   ],
+   [
+    62.8,
+    1.21
+   ],
+   [
+    61.9,
+    1.37
+   ],
+   [
+    60.8,
+    1.53
+   ],
+   [
+    59.9,
+    1.69
+   ],
+   [
+    59.3,
+    1.84
+   ],
+   [
+    58.9,
+    1.99
+   ],
+   [
+    59,
+    2.13
+   ],
+   [
+    59.1,
+    2.27
+   ],
+   [
+    59.3,
+    2.41
+   ],
+   [
+    59.1,
+    2.55
+   ],
+   [
+    58.9,
+    2.69
+   ],
+   [
+    58.9,
+    2.82
+   ],
+   [
+    59.3,
+    2.96
+   ],
+   [
+    59.7,
+    3.09
+   ],
+   [
+    59.9,
+    3.23
+   ],
+   [
+    60,
+    3.36
+   ],
+   [
+    59.8,
+    3.5
+   ],
+   [
+    59.4,
+    3.64
+   ],
+   [
+    58.8,
+    3.77
+   ],
+   [
+    58,
+    3.91
+   ],
+   [
+    57.1,
+    4.04
+   ],
+   [
+    55.9,
+    4.17
+   ],
+   [
+    54.3,
+    4.29
+   ],
+   [
+    52.2,
+    4.4
+   ],
+   [
+    49.8,
+    4.51
+   ],
+   [
+    47,
+    4.6
+   ],
+   [
+    44,
+    4.68
+   ],
+   [
+    40.9,
+    4.74
+   ],
+   [
+    37.9,
+    4.78
+   ],
+   [
+    35.3,
+    4.8
+   ],
+   [
+    33.4,
+    4.8
+   ],
+   [
+    32.4,
+    4.8
+   ],
+   [
+    32.4,
+    4.8
+   ],
+   [
+    33.4,
+    4.8
+   ],
+   [
+    35.2,
+    4.8
+   ],
+   [
+    37.4,
+    4.8
+   ],
+   [
+    39.6,
+    4.8
+   ],
+   [
+    41.5,
+    4.8
+   ],
+   [
+    42.8,
+    4.8
+   ],
+   [
+    43.5,
+    4.8
+   ],
+   [
+    43.4,
+    4.8
+   ],
+   [
+    42.4,
+    4.8
+   ],
+   [
+    40.8,
+    4.8
+   ],
+   [
+    38.7,
+    4.8
+   ],
+   [
+    36.2,
+    4.8
+   ],
+   [
+    33.4,
+    4.8
+   ],
+   [
+    30.6,
+    4.8
+   ],
+   [
+    27.7,
+    4.8
+   ],
+   [
+    24.9,
+    4.8
+   ],
+   [
+    22.1,
+    4.8
+   ],
+   [
+    19.1,
+    4.8
+   ],
+   [
+    16.1,
+    4.8
+   ],
+   [
+    13.4,
+    4.8
+   ],
+   [
+    10.8,
+    4.8
+   ],
+   [
+    8.7,
+    4.8
+   ],
+   [
+    7.4,
+    4.8
+   ],
+   [
+    7,
+    4.8
+   ],
+   [
+    7.8,
+    4.8
+   ],
+   [
+    9.7,
+    4.8
+   ],
+   [
+    12.2,
+    4.8
+   ],
+   [
+    15.1,
+    4.8
+   ],
+   [
+    18,
+    4.8
+   ],
+   [
+    20.6,
+    4.8
+   ],
+   [
+    22.6,
+    4.8
+   ],
+   [
+    24,
+    4.8
+   ],
+   [
+    24.9,
+    4.8
+   ],
+   [
+    25.2,
+    4.8
+   ],
+   [
+    25.2,
+    4.8
+   ],
+   [
+    25,
+    4.8
+   ],
+   [
+    24.6,
+    4.8
+   ],
+   [
+    24.3,
+    4.8
+   ],
+   [
+    23.9,
+    4.8
+   ],
+   [
+    23.5,
+    4.8
+   ],
+   [
+    22.8,
+    4.8
+   ],
+   [
+    21.8,
+    4.8
+   ],
+   [
+    20.5,
+    4.8
+   ],
+   [
+    18.5,
+    4.8
+   ],
+   [
+    16.2,
+    4.8
+   ],
+   [
+    13.6,
+    4.8
+   ],
+   [
+    11.1,
+    4.8
+   ],
+   [
+    8.7,
+    4.8
+   ],
+   [
+    6.7,
+    4.8
+   ],
+   [
+    4.6,
+    4.8
+   ],
+   [
+    2.5,
+    4.8
+   ],
+   [
+    0.4,
+    4.8
+   ],
+   [
+    -1.5,
+    4.8
+   ],
+   [
+    -3.4,
+    4.8
+   ],
+   [
+    -5.6,
+    4.8
+   ],
+   [
+    -7.8,
+    4.8
+   ],
+   [
+    -9.7,
+    4.8
+   ],
+   [
+    -11.3,
+    4.8
+   ],
+   [
+    -12,
+    4.8
+   ],
+   [
+    -11.9,
+    4.8
+   ],
+   [
+    -10.9,
+    4.8
+   ],
+   [
+    -8.9,
+    4.8
+   ],
+   [
+    -6.1,
+    4.8
+   ],
+   [
+    -2.5,
+    4.8
+   ],
+   [
+    1.3,
+    4.8
+   ],
+   [
+    4.7,
+    4.8
+   ],
+   [
+    7,
+    4.8
+   ],
+   [
+    8.2,
+    4.8
+   ],
+   [
+    8.2,
+    4.8
+   ],
+   [
+    7.2,
+    4.8
+   ],
+   [
+    5.4,
+    4.8
+   ],
+   [
+    3.1,
+    4.8
+   ],
+   [
+    1.4,
+    4.8
+   ],
+   [
+    0.6,
+    4.8
+   ],
+   [
+    0.9,
+    4.8
+   ],
+   [
+    2.5,
+    4.8
+   ],
+   [
+    5.2,
+    4.8
+   ],
+   [
+    8.7,
+    4.8
+   ],
+   [
+    12.4,
+    4.8
+   ],
+   [
+    15,
+    4.8
+   ],
+   [
+    16,
+    4.8
+   ],
+   [
+    15.5,
+    4.8
+   ],
+   [
+    14,
+    4.8
+   ],
+   [
+    11.2,
+    4.8
+   ],
+   [
+    7.7,
+    4.8
+   ],
+   [
+    4.2,
+    4.8
+   ],
+   [
+    1.7,
+    4.8
+   ],
+   [
+    0.5,
+    4.8
+   ],
+   [
+    0.4,
+    4.8
+   ],
+   [
+    1.2,
+    4.8
+   ],
+   [
+    3.1,
+    4.8
+   ],
+   [
+    5.6,
+    4.8
+   ],
+   [
+    8,
+    4.8
+   ],
+   [
+    9.7,
+    4.8
+   ],
+   [
+    10.6,
+    4.8
+   ],
+   [
+    10.9,
+    4.8
+   ],
+   [
+    10,
+    4.8
+   ],
+   [
+    7.3,
+    4.8
+   ],
+   [
+    2.9,
+    4.8
+   ],
+   [
+    -2.1,
+    4.8
+   ],
+   [
+    -6.9,
+    4.8
+   ],
+   [
+    -10.6,
+    4.8
+   ],
+   [
+    -13,
+    4.8
+   ],
+   [
+    -13.7,
+    4.8
+   ],
+   [
+    -12.7,
+    4.8
+   ],
+   [
+    -10.2,
+    4.8
+   ],
+   [
+    -7,
+    4.8
+   ],
+   [
+    -3.5,
+    4.8
+   ],
+   [
+    0,
+    4.8
+   ],
+   [
+    3.1,
+    4.8
+   ],
+   [
+    5.1,
+    4.8
+   ],
+   [
+    5.6,
+    4.8
+   ],
+   [
+    4.4,
+    4.8
+   ],
+   [
+    1.9,
+    4.8
+   ],
+   [
+    -1.7,
+    4.8
+   ],
+   [
+    -6.1,
+    4.8
+   ],
+   [
+    -10.2,
+    4.8
+   ],
+   [
+    -13.1,
+    4.8
+   ],
+   [
+    -14.2,
+    4.8
+   ],
+   [
+    -13.8,
+    4.8
+   ],
+   [
+    -11.9,
+    4.8
+   ],
+   [
+    -8.5,
+    4.8
+   ],
+   [
+    -3.7,
+    4.8
+   ],
+   [
+    1.3,
+    4.8
+   ],
+   [
+    5,
+    4.8
+   ],
+   [
+    6.9,
+    4.8
+   ],
+   [
+    7.5,
+    4.8
+   ],
+   [
+    6.5,
+    4.8
+   ],
+   [
+    3.5,
+    4.8
+   ],
+   [
+    -1.4,
+    4.8
+   ],
+   [
+    -6.7,
+    4.8
+   ],
+   [
+    -10.9,
+    4.8
+   ],
+   [
+    -12.9,
+    4.8
+   ],
+   [
+    -12.9,
+    4.8
+   ],
+   [
+    -10.9,
+    4.8
+   ],
+   [
+    -6.6,
+    4.8
+   ],
+   [
+    -0.1,
+    4.8
+   ],
+   [
+    6.7,
+    4.8
+   ],
+   [
+    11.8,
+    4.8
+   ],
+   [
+    14.6,
+    4.8
+   ],
+   [
+    15.1,
+    4.8
+   ],
+   [
+    13.5,
+    4.8
+   ],
+   [
+    9.4,
+    4.8
+   ],
+   [
+    3.2,
+    4.8
+   ],
+   [
+    -3.3,
+    4.8
+   ],
+   [
+    -8.2,
+    4.8
+   ],
+   [
+    -10.7,
+    4.8
+   ],
+   [
+    -10.9,
+    4.8
+   ],
+   [
+    -8.7,
+    4.8
+   ],
+   [
+    -3.8,
+    4.8
+   ],
+   [
+    3.2,
+    4.8
+   ],
+   [
+    10.5,
+    4.8
+   ],
+   [
+    16.2,
+    4.8
+   ],
+   [
+    19.5,
+    4.8
+   ],
+   [
+    20.3,
+    4.8
+   ],
+   [
+    18.5,
+    4.8
+   ],
+   [
+    14,
+    4.8
+   ],
+   [
+    7.3,
+    4.8
+   ],
+   [
+    0.4,
+    4.8
+   ],
+   [
+    -5,
+    4.8
+   ],
+   [
+    -8,
+    4.8
+   ],
+   [
+    -8.6,
+    4.8
+   ],
+   [
+    -6.7,
+    4.8
+   ],
+   [
+    -2.5,
+    4.8
+   ],
+   [
+    3.5,
+    4.8
+   ],
+   [
+    9.6,
+    4.8
+   ],
+   [
+    14.4,
+    4.8
+   ],
+   [
+    17,
+    4.8
+   ],
+   [
+    17.6,
+    4.8
+   ],
+   [
+    15.9,
+    4.8
+   ],
+   [
+    12.1,
+    4.8
+   ],
+   [
+    6.7,
+    4.8
+   ],
+   [
+    1.2,
+    4.8
+   ],
+   [
+    -2.8,
+    4.8
+   ],
+   [
+    -4.9,
+    4.8
+   ],
+   [
+    -5,
+    4.8
+   ],
+   [
+    -3.1,
+    4.8
+   ],
+   [
+    0.6,
+    4.8
+   ],
+   [
+    5.3,
+    4.8
+   ],
+   [
+    9.9,
+    4.8
+   ],
+   [
+    13,
+    4.8
+   ],
+   [
+    14.2,
+    4.8
+   ],
+   [
+    13.5,
+    4.8
+   ],
+   [
+    11,
+    4.8
+   ],
+   [
+    6.9,
+    4.8
+   ],
+   [
+    2.1,
+    4.8
+   ],
+   [
+    -2.1,
+    4.8
+   ],
+   [
+    -4.6,
+    4.8
+   ],
+   [
+    -5.1,
+    4.8
+   ],
+   [
+    -3.7,
+    4.8
+   ],
+   [
+    -0.7,
+    4.8
+   ],
+   [
+    3.8,
+    4.8
+   ],
+   [
+    8.7,
+    4.8
+   ],
+   [
+    12.9,
+    4.8
+   ],
+   [
+    15.1,
+    4.8
+   ],
+   [
+    15.3,
+    4.8
+   ],
+   [
+    13.6,
+    4.8
+   ],
+   [
+    10.1,
+    4.8
+   ],
+   [
+    5.4,
+    4.8
+   ],
+   [
+    0.5,
+    4.8
+   ],
+   [
+    -3.4,
+    4.8
+   ],
+   [
+    -5.3,
+    4.8
+   ],
+   [
+    -5,
+    4.8
+   ],
+   [
+    -2.7,
+    4.8
+   ],
+   [
+    1.4,
+    4.8
+   ],
+   [
+    6.6,
+    4.8
+   ],
+   [
+    11.9,
+    4.8
+   ],
+   [
+    15.8,
+    4.8
+   ],
+   [
+    17.7,
+    4.8
+   ],
+   [
+    17.4,
+    4.8
+   ],
+   [
+    15,
+    4.8
+   ],
+   [
+    10.8,
+    4.8
+   ],
+   [
+    5.6,
+    4.8
+   ],
+   [
+    0.5,
+    4.8
+   ],
+   [
+    -3.2,
+    4.8
+   ],
+   [
+    -4.8,
+    4.8
+   ],
+   [
+    -4.4,
+    4.8
+   ],
+   [
+    -1.7,
+    4.8
+   ],
+   [
+    2.7,
+    4.8
+   ],
+   [
+    8.1,
+    4.8
+   ],
+   [
+    13.2,
+    4.8
+   ],
+   [
+    16.8,
+    4.8
+   ],
+   [
+    18.3,
+    4.8
+   ],
+   [
+    17.5,
+    4.8
+   ],
+   [
+    14.6,
+    4.8
+   ],
+   [
+    10,
+    4.8
+   ],
+   [
+    4.5,
+    4.8
+   ],
+   [
+    -0.6,
+    4.8
+   ],
+   [
+    -4.3,
+    4.8
+   ],
+   [
+    -6,
+    4.8
+   ],
+   [
+    -5.4,
+    4.8
+   ],
+   [
+    -2.6,
+    4.8
+   ],
+   [
+    1.9,
+    4.8
+   ],
+   [
+    7.3,
+    4.8
+   ],
+   [
+    12.3,
+    4.8
+   ],
+   [
+    15.8,
+    4.8
+   ],
+   [
+    17.2,
+    4.8
+   ],
+   [
+    16.4,
+    4.8
+   ],
+   [
+    13.3,
+    4.8
+   ],
+   [
+    8.4,
+    4.8
+   ],
+   [
+    2.7,
+    4.8
+   ],
+   [
+    -2.7,
+    4.8
+   ],
+   [
+    -6.6,
+    4.8
+   ],
+   [
+    -8.5,
+    4.8
+   ],
+   [
+    -8,
+    4.8
+   ],
+   [
+    -5.2,
+    4.8
+   ],
+   [
+    -0.5,
+    4.8
+   ],
+   [
+    5.1,
+    4.8
+   ],
+   [
+    10.5,
+    4.8
+   ],
+   [
+    14.6,
+    4.8
+   ],
+   [
+    16.6,
+    4.8
+   ],
+   [
+    16.3,
+    4.8
+   ],
+   [
+    13.5,
+    4.8
+   ],
+   [
+    8.7,
+    4.8
+   ],
+   [
+    2.9,
+    4.8
+   ],
+   [
+    -2.7,
+    4.8
+   ],
+   [
+    -7,
+    4.8
+   ],
+   [
+    -9.4,
+    4.8
+   ],
+   [
+    -9.3,
+    4.8
+   ],
+   [
+    -6.7,
+    4.8
+   ],
+   [
+    -2.1,
+    4.8
+   ],
+   [
+    3.7,
+    4.8
+   ],
+   [
+    9.5,
+    4.8
+   ],
+   [
+    14.2,
+    4.8
+   ],
+   [
+    16.9,
+    4.8
+   ],
+   [
+    17.1,
+    4.8
+   ],
+   [
+    14.8,
+    4.8
+   ],
+   [
+    10.4,
+    4.8
+   ],
+   [
+    4.7,
+    4.8
+   ],
+   [
+    -1,
+    4.8
+   ],
+   [
+    -5.8,
+    4.8
+   ],
+   [
+    -8.6,
+    4.8
+   ],
+   [
+    -9.1,
+    4.8
+   ],
+   [
+    -7,
+    4.8
+   ],
+   [
+    -2.5,
+    4.8
+   ],
+   [
+    3.4,
+    4.8
+   ],
+   [
+    9.4,
+    4.8
+   ],
+   [
+    14.3,
+    4.8
+   ],
+   [
+    17.4,
+    4.8
+   ],
+   [
+    18.1,
+    4.8
+   ],
+   [
+    16.2,
+    4.8
+   ],
+   [
+    11.9,
+    4.8
+   ],
+   [
+    6.1,
+    4.8
+   ],
+   [
+    0.1,
+    4.8
+   ],
+   [
+    -4.9,
+    4.8
+   ],
+   [
+    -8.1,
+    4.8
+   ],
+   [
+    -8.8,
+    4.8
+   ],
+   [
+    -6.7,
+    4.8
+   ],
+   [
+    -2.4,
+    4.8
+   ],
+   [
+    3.3,
+    4.8
+   ],
+   [
+    9.2,
+    4.8
+   ],
+   [
+    14.1,
+    4.8
+   ],
+   [
+    17.2,
+    4.8
+   ],
+   [
+    17.9,
+    4.8
+   ],
+   [
+    16,
+    4.8
+   ],
+   [
+    11.9,
+    4.8
+   ],
+   [
+    6.4,
+    4.8
+   ],
+   [
+    0.8,
+    4.8
+   ],
+   [
+    -3.9,
+    4.8
+   ],
+   [
+    -6.9,
+    4.8
+   ],
+   [
+    -7.5,
+    4.8
+   ],
+   [
+    -5.6,
+    4.8
+   ],
+   [
+    -1.6,
+    4.8
+   ],
+   [
+    3.7,
+    4.8
+   ],
+   [
+    9.3,
+    4.8
+   ],
+   [
+    14,
+    4.8
+   ],
+   [
+    17,
+    4.8
+   ],
+   [
+    17.6,
+    4.8
+   ],
+   [
+    16,
+    4.8
+   ],
+   [
+    12.4,
+    4.8
+   ],
+   [
+    7.5,
+    4.8
+   ],
+   [
+    2.4,
+    4.8
+   ],
+   [
+    -1.9,
+    4.8
+   ],
+   [
+    -4.5,
+    4.8
+   ],
+   [
+    -5,
+    4.8
+   ],
+   [
+    -3.1,
+    4.8
+   ],
+   [
+    0.5,
+    4.8
+   ],
+   [
+    5.3,
+    4.8
+   ],
+   [
+    10.3,
+    4.8
+   ],
+   [
+    14.4,
+    4.8
+   ],
+   [
+    16.9,
+    4.8
+   ],
+   [
+    17.3,
+    4.8
+   ],
+   [
+    15.7,
+    4.8
+   ],
+   [
+    12.4,
+    4.8
+   ],
+   [
+    8,
+    4.8
+   ],
+   [
+    3.4,
+    4.8
+   ],
+   [
+    -0.3,
+    4.8
+   ],
+   [
+    -2.4,
+    4.8
+   ],
+   [
+    -2.6,
+    4.8
+   ],
+   [
+    -0.8,
+    4.8
+   ],
+   [
+    2.5,
+    4.8
+   ],
+   [
+    6.7,
+    4.8
+   ],
+   [
+    10.9,
+    4.8
+   ],
+   [
+    14.1,
+    4.8
+   ],
+   [
+    15.9,
+    4.8
+   ],
+   [
+    15.8,
+    4.8
+   ],
+   [
+    14,
+    4.8
+   ],
+   [
+    10.7,
+    4.8
+   ],
+   [
+    6.7,
+    4.8
+   ],
+   [
+    2.8,
+    4.8
+   ],
+   [
+    -0.2,
+    4.8
+   ],
+   [
+    -1.8,
+    4.8
+   ],
+   [
+    -1.5,
+    4.8
+   ],
+   [
+    0.3,
+    4.8
+   ],
+   [
+    3.5,
+    4.8
+   ],
+   [
+    7.3,
+    4.8
+   ],
+   [
+    10.8,
+    4.8
+   ],
+   [
+    13.4,
+    4.8
+   ],
+   [
+    14.4,
+    4.8
+   ],
+   [
+    13.8,
+    4.8
+   ],
+   [
+    11.7,
+    4.8
+   ],
+   [
+    8.4,
+    4.8
+   ],
+   [
+    4.7,
+    4.8
+   ],
+   [
+    1.4,
+    4.8
+   ],
+   [
+    -1,
+    4.8
+   ],
+   [
+    -1.8,
+    4.8
+   ],
+   [
+    -1,
+    4.8
+   ],
+   [
+    1.3,
+    4.8
+   ],
+   [
+    4.6,
+    4.8
+   ],
+   [
+    8.2,
+    4.8
+   ],
+   [
+    11.4,
+    4.8
+   ],
+   [
+    13.5,
+    4.8
+   ],
+   [
+    14.1,
+    4.8
+   ],
+   [
+    13,
+    4.8
+   ],
+   [
+    10.5,
+    4.8
+   ],
+   [
+    7.2,
+    4.8
+   ],
+   [
+    3.6,
+    4.8
+   ],
+   [
+    0.6,
+    4.8
+   ],
+   [
+    -1.2,
+    4.8
+   ],
+   [
+    -1.4,
+    4.8
+   ],
+   [
+    0,
+    4.8
+   ],
+   [
+    2.7,
+    4.8
+   ],
+   [
+    6.3,
+    4.8
+   ],
+   [
+    10,
+    4.8
+   ],
+   [
+    13.1,
+    4.8
+   ],
+   [
+    15,
+    4.8
+   ],
+   [
+    15.2,
+    4.8
+   ],
+   [
+    13.7,
+    4.8
+   ],
+   [
+    10.9,
+    4.8
+   ],
+   [
+    7.2,
+    4.8
+   ],
+   [
+    3.5,
+    4.8
+   ],
+   [
+    0.4,
+    4.8
+   ],
+   [
+    -1.3,
+    4.8
+   ],
+   [
+    -1.4,
+    4.8
+   ],
+   [
+    0.3,
+    4.8
+   ],
+   [
+    3.2,
+    4.8
+   ],
+   [
+    7,
+    4.8
+   ],
+   [
+    10.9,
+    4.8
+   ],
+   [
+    14.1,
+    4.8
+   ],
+   [
+    15.9,
+    4.8
+   ],
+   [
+    16,
+    4.8
+   ],
+   [
+    14.3,
+    4.8
+   ],
+   [
+    11.1,
+    4.8
+   ],
+   [
+    7.1,
+    4.8
+   ],
+   [
+    3,
+    4.8
+   ],
+   [
+    -0.3,
+    4.8
+   ],
+   [
+    -2.3,
+    4.8
+   ],
+   [
+    -2.4,
+    4.8
+   ],
+   [
+    -0.8,
+    4.8
+   ],
+   [
+    2.3,
+    4.8
+   ],
+   [
+    6.2,
+    4.8
+   ],
+   [
+    10.3,
+    4.8
+   ],
+   [
+    13.7,
+    4.8
+   ],
+   [
+    15.6,
+    4.8
+   ],
+   [
+    15.8,
+    4.8
+   ],
+   [
+    14.2,
+    4.8
+   ],
+   [
+    10.9,
+    4.8
+   ],
+   [
+    6.8,
+    4.8
+   ],
+   [
+    2.5,
+    4.8
+   ],
+   [
+    -1.1,
+    4.8
+   ],
+   [
+    -3.3,
+    4.8
+   ],
+   [
+    -3.6,
+    4.8
+   ],
+   [
+    -2.1,
+    4.8
+   ],
+   [
+    1,
+    4.8
+   ],
+   [
+    5.1,
+    4.8
+   ],
+   [
+    9.4,
+    4.8
+   ],
+   [
+    13.1,
+    4.8
+   ],
+   [
+    15.4,
+    4.8
+   ]
+  ]
+ ],
+ "worst_slip_in_the_gust": {
+  "hold": "dirty pads, friction 0.30",
+  "load": "scaled to the peak of OpenFAST",
+  "side": "right",
+  "slips": 17,
+  "turned_deg": 14.59,
+  "farthest_deg": 14.59,
+  "path_deg": 14.85,
+  "seconds": 10.8,
+  "fastest_deg_s": 4.07,
+  "heat_MJ": 9.12,
+  "wind_moment_max_MNm": 52.7,
+  "hold_MNm": 39.1,
+  "air_damping": "half",
+  "load_scale": 1.49
+ },
+ "worst_with_load_factor": {
+  "hold": "as in the catalogue, friction 0.40",
+  "load": "the same with the load factor 1.35",
+  "side": "right",
+  "slips": 53,
+  "turned_deg": 27.71,
+  "farthest_deg": 27.71,
+  "path_deg": 50.79,
+  "seconds": 34.76,
+  "fastest_deg_s": 6.09,
+  "heat_MJ": 38.92,
+  "wind_moment_max_MNm": 95.3,
+  "hold_MNm": 48.8,
+  "air_damping": "half",
+  "load_scale": 2.01
+ },
+ "tilt_from_slipping_MNm": {
+  "value": 19.6,
+  "how": "rotor inertia x speed x slip rate: a spinning rotor that turns sideways pushes the nose up or down"
+ },
+ "most_the_tower_can_feel_MNm": 58.5,
+ "disc": {
+  "warms_by_K": 28.4,
+  "dust_per_worst_slip_cm3": 0.269,
+  "slewing_drag_MNm": 4.9,
+  "dust_per_year_from_slewing_cm3": 68,
+  "pads_on_board_cm3": 16800,
+  "wear_rate_assumed": "0.2 cm3 per kWh, usual for organic linings as the designer remembers it; the pad maker settles it",
+  "slewing_assumed": "40 full turns a year in all, assumed; a yaw log settles it"
+ },
+ "wind_moment_90_percent_MNm": 20.7,
+ "share_of_time_the_wind_drags_the_drives_backwards": {
+  "20": 0.012,
+  "25": 0.03
+ },
+ "share_of_time_the_drives_cannot_turn_against_the_wind": {
+  "20": 0.1,
+  "25": 0.125
+ }
+}

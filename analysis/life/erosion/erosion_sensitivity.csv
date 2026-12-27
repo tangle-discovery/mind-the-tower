@@ -1,0 +1,41 @@
+what,coating,value,tip_years
+strength,gelcoat,H100=2 m=5.7,0.20
+strength,gelcoat,H100=2 m=9.5,0.24
+strength,gelcoat,H100=4.3 m=5.7,0.43
+strength,gelcoat,H100=4.3 m=9.5,0.51
+strength,topcoat,H100=16.4 m=7.8,1.83
+strength,topcoat,H100=16.4 m=11.2,2.08
+strength,topcoat,H100=24.4 m=7.8,2.72
+strength,topcoat,H100=24.4 m=11.2,3.09
+strength,oldtopcoat,H100=2.9 m=5.7,0.29
+strength,oldtopcoat,H100=2.9 m=9.5,0.35
+strength,oldtopcoat,H100=15.2 m=5.7,1.53
+strength,oldtopcoat,H100=15.2 m=9.5,1.82
+strength,tape,H100=29 m=5.7,2.92
+strength,tape,H100=29 m=9.5,3.47
+strength,tape,H100=210 m=5.7,21.13
+strength,tape,H100=210 m=9.5,25.10
+exponent, held at 125 m/s,topcoat,m=7,1.48
+exponent, held at 125 m/s,topcoat,m=8,1.93
+exponent, held at 125 m/s,topcoat,m=9,2.51
+exponent, held at 125 m/s,topcoat,m=9.58,2.93
+exponent, held at 125 m/s,topcoat,m=10,3.26
+exponent, held at 125 m/s,topcoat,m=11,4.22
+exponent, held at 125 m/s,topcoat,m=12,5.44
+tip speed,topcoat,70,46.32
+tip speed,topcoat,75,25.79
+tip speed,topcoat,80,14.75
+tip speed,topcoat,85,8.54
+tip speed,topcoat,90,5.16
+tip speed,topcoat,95,3.14
+tip speed,topcoat,100,2.00
+tip speed,topcoat,105,1.28
+tip speed,topcoat,110,0.85
+tip speed,topcoat,120,0.39
+rain a year, mm,topcoat,400,7.93
+rain a year, mm,topcoat,600,5.29
+rain a year, mm,topcoat,800,3.97
+rain a year, mm,topcoat,1011,3.14
+rain a year, mm,topcoat,1500,2.12
+rain a year, mm,topcoat,2500,1.27
+site,topcoat,dekooy,4.44

@@ -1,0 +1,76 @@
+{
+ "id": "ten-centimetres-of-slack",
+ "verdict": "agrees",
+ "number": 1.4683,
+ "unit": "times less pull on the hook in a short slip",
+ "says": "Let the pile run away under a hammer of 500 tonnes. If it runs for half a second, 38 cm, a tight sling takes 1.5 times the hammer's weight, a sling with ten centimetres of slack 1.0. If it runs for two seconds, six metres, the slack changes little: 3.3 times against 2.7, and half a metre of it makes it 4.6. So ten centimetres are for the small slips that come every day. Against the great run only one thing helps, a hook that pays out as fast as the pile falls.",
+ "why_this_test": "What do ten centimetres buy, and against which slip?",
+ "inputs": {
+  "hammer_t": 500,
+  "pile_falls_with_m_s2": 3,
+  "hoist_pays_out_m_s": 0.2,
+  "crane_MN_per_m": {
+   "soft": 8000000.0,
+   "stiff": 25000000.0
+  }
+ },
+ "assumed": [
+  "one weight on one spring",
+  "crane and rope 8 or 25 MN per metre: assumed",
+  "the pile stops dead at the end of its run"
+ ],
+ "would_change_it": "The stiffness of the real crane with its real rope length.",
+ "numbers": {
+  "pull_over_weight": {
+   "soft crane, pile runs 0.25 s (0.09 m)": {
+    "0 cm": 0.10995,
+    "10 cm": 0.0,
+    "50 cm": 0.0
+   },
+   "soft crane, pile runs 0.5 s (0.38 m)": {
+    "0 cm": 0.51573,
+    "10 cm": 0.36,
+    "50 cm": 0.0
+   },
+   "soft crane, pile runs 1.0 s (1.50 m)": {
+    "0 cm": 2.1676,
+    "10 cm": 2.0244,
+    "50 cm": 1.4245
+   },
+   "soft crane, pile runs 2.0 s (6.00 m)": {
+    "0 cm": 2.5664,
+    "10 cm": 2.7943,
+    "50 cm": 3.4212
+   },
+   "stiff crane, pile runs 0.25 s (0.09 m)": {
+    "0 cm": 0.288,
+    "10 cm": 0.0,
+    "50 cm": 0.0
+   },
+   "stiff crane, pile runs 0.5 s (0.38 m)": {
+    "0 cm": 1.4805,
+    "10 cm": 1.0083,
+    "50 cm": 0.0
+   },
+   "stiff crane, pile runs 1.0 s (1.50 m)": {
+    "0 cm": 2.6878,
+    "10 cm": 3.259,
+    "50 cm": 4.1557
+   },
+   "stiff crane, pile runs 2.0 s (6.00 m)": {
+    "0 cm": 2.6878,
+    "10 cm": 3.259,
+    "50 cm": 4.5823
+   }
+  }
+ },
+ "file": "analysis/frontier/foot.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "599574ac8792"
+}

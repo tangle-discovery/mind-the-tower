@@ -1,0 +1,215 @@
+{
+ "loads_used": {
+  "value": "analysis/loads/design_loads.json, 2026-12-24T04:47Z",
+  "unit": "-",
+  "kind": "computed",
+  "from": "cad/rotor/params.py",
+  "why": "largest blade root resultant over the cases on file, times 1.35"
+ },
+ "blade_root_design_moment": {
+  "value": 131.0,
+  "unit": "MNm",
+  "kind": "computed",
+  "from": "analysis/loads/design_loads.json, 2026-12-24T04:47Z",
+  "why": ""
+ },
+ "root_stud_thread": {
+  "value": "M48",
+  "unit": "-",
+  "kind": "computed",
+  "from": "cad/rotor/params.py size_root",
+  "why": "the insert with its cover must stay inside the published 100 mm root laminate"
+ },
+ "root_stud_count": {
+  "value": 156,
+  "unit": "-",
+  "kind": "computed",
+  "from": "inserts 1.28 diameters apart; a tested 84.5 m blade has 1.27 (Coatings 2024 14(1) 129)",
+  "why": "as many as the tensioner allows: 156 leaves 102.7 mm between studs and the catalogue tool wants 100.5 (Tentec Aero WTB48, data sheet TDR189R1). 160 missed it by 0.4 mm"
+ },
+ "root_stud_circle": {
+  "value": 5100.0,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "middle of the published laminate",
+  "why": "the published 5.2 m root is wide enough, so it stays"
+ },
+ "root_stud_preload": {
+  "value": 975,
+  "unit": "kN",
+  "kind": "computed",
+  "from": "0.7 x 1040 MPa x 1473 mm2 / 1.1",
+  "why": "keeps the joint shut at the design moment with 1.31 in reserve"
+ },
+ "root_stud_shank": {
+  "value": 39.4,
+  "unit": "mm",
+  "kind": "assumed",
+  "from": "0.82 of the thread",
+  "why": "a slim shank stretches and bends more easily; its peak stress is in root_joint.json"
+ },
+ "root_stud_collar": {
+  "value": "ring 4880 to 5224 x 300",
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/rotor/bearing_section.py, root_sector_n156_*.json",
+  "why": "one deep ring under the inner ring in place of loose sleeves: the ring rolls about the plate when the blade pulls, and only depth resists. Loose sleeves of the same height left the studs at 0.102 MPa per kN once the raceway was free to roll"
+ },
+ "root_stud_length": {
+  "value": 982,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "cad/rotor/params.py",
+  "why": ""
+ },
+ "root_stud_stress_per_kN_of_pull": {
+  "value": 0.0704,
+  "unit": "MPa/kN",
+  "kind": "computed",
+  "from": "axial plus bending at the first thread, sector model n156_plate30",
+  "why": "pull and bending together at the first thread. The life engineer reads this with the count"
+ },
+ "root_stud_load_share": {
+  "value": 0.1037,
+  "unit": "-",
+  "kind": "computed",
+  "from": "stress per kN times the stress area",
+  "why": "pull alone is 0.067"
+ },
+ "root_stud_fatigue_reserve_IEC_line": {
+  "value": 1.31,
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/rotor/root_joint.py",
+  "why": "class 50 with the size factor (30/d)^0.1 and factor 1.1 of the IEC 61400-6 amendment, see analysis/support/rules.json, at 8.4e+07 cycles, slope 5"
+ },
+ "root_stud_fatigue_reserve_EC3_line": {
+  "value": 1.17,
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/rotor/root_joint.py",
+  "why": "EN 1993-1-9 class 50, bolts in tension, size factor (30/d)^0.25, gamma 1.15, at 8.4e+07 cycles, slope 5, no threshold"
+ },
+ "root_insert": {
+  "value": "78 x 624",
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/rotor/root_joint.json",
+  "why": "bonded in by infusion; shear peak 13.3327 MPa against 19.8"
+ },
+ "root_thread_start": {
+  "value": 53,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "root_sector_deep45.json",
+  "why": "deeper is worse: at 264 mm the hollow insert in front of the thread hands half as much pull again to the stud"
+ },
+ "stiffener_plate": {
+  "value": 30,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/rotor/plate_buckling.json",
+  "why": "keeps the bearing seat round now that the hub has no cast floors; 20 mm would buckle at half the load"
+ },
+ "pitch_bearing_type": {
+  "value": "three row roller, internal gear",
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/rotor/pitch_bearing.json",
+  "why": "static factor 1.51; two rows of 120 mm balls would give 1.3596"
+ },
+ "outer_ring_stud": {
+  "value": "140 x M64",
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/rotor/bearing_section.py",
+  "why": "the rollers pull 150 mm inside these bolts; 156 M48 let the ring roll open at 40% of the design load"
+ },
+ "outer_ring_lips": {
+  "value": [
+   155,
+   45
+  ],
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/rotor/bearing_section.py",
+  "why": "the upper lip carries the pull on an arm, the lower one lies on the pad"
+ },
+ "outer_ring_land": {
+  "value": 80,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/rotor/bearing_section.py",
+  "why": "steel outside the bolt holes, the lever that holds the ring down"
+ },
+ "pitch_roller": {
+  "value": "70 x 70",
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/rotor/pitch_bearing.json",
+  "why": "square rollers slip little at their ends"
+ },
+ "pitch_drive": {
+  "value": "4 pinions m20 z17 on 240 teeth",
+  "unit": "-",
+  "kind": "computed",
+  "from": "analysis/rotor/pitch_drive.json",
+  "why": "three can do it with one dead; 47 kW peak each"
+ },
+ "main_shaft_studs": {
+  "value": "84 x M64",
+  "unit": "-",
+  "kind": "computed",
+  "from": "cad/rotor/params.py",
+  "why": "divides by three blades; 157 mm between studs, the tool wants 124"
+ },
+ "main_shaft_joint_clamp_over_pull": {
+  "value": 1.48,
+  "unit": "-",
+  "kind": "computed",
+  "from": "0.88 x preload over 4 M / (n D)",
+  "why": "preload 1771 kN less 12% loss, worst pull 1051 kN from the hub bending moment times 1.35"
+ },
+ "main_shaft_joint_slip_reserve": {
+  "value": 2.6,
+  "unit": "-",
+  "kind": "computed",
+  "from": "friction 0.25, assumed for bare milled faces",
+  "why": "turning grip over the rated torque times 1.35; the moment does not lower the sum of the clamp"
+ },
+ "hub_wall": {
+  "value": 52,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/rotor/hub_mass.md",
+  "why": "lightest that passes in ultimate and fatigue"
+ },
+ "drive_bracket_shelf": {
+  "value": 42,
+  "unit": "mm",
+  "kind": "computed",
+  "from": "analysis/rotor/pitch_drive.json",
+  "why": "bolted bracket carries each pitch drive in place of a cast floor"
+ },
+ "spar_cap_plank": {
+  "value": "5 x 150, six side by side",
+  "unit": "mm",
+  "kind": "assumed",
+  "from": "ordinary pultrusion size",
+  "why": "cap 0.9 m wide and up to 96 mm: 19 layers; each plank end is ground to 1 in 100, a butt end would peel. A coupon with a ply drop settles the slope"
+ },
+ "web_bond": {
+  "value": 10,
+  "unit": "mm",
+  "kind": "assumed",
+  "from": "ordinary for blades of this size",
+  "why": "tolerances/rotor says how much it can vary"
+ },
+ "leading_edge_shell_from": {
+  "value": 0.619,
+  "unit": "span",
+  "kind": "computed",
+  "from": "blade passes 60 m/s there",
+  "why": "rain wear grows steeply with speed; analysis/life/erosion"
+ }
+}

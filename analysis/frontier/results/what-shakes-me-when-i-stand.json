@@ -1,0 +1,427 @@
+{
+ "id": "what-shakes-me-when-i-stand",
+ "verdict": "cannot say",
+ "leans": "neither",
+ "number": 5.5,
+ "unit": "m of swing each way after 200 s, from stall alone; the flow simulation says 9.5 at 180 s",
+ "says": "The test we planned cannot tell the two sides apart. We held the angle and raised the wind: a wake that locks should start, peak and stop, stall should start and never stop. Our blade has no wake in it at all, only stall, and it still fades: it feeds hardest at 25 m/s and 8.8 times more slowly at 50. The reason is twist: the wind turns the soft blade out of the bad angle. Make it a hundred times stiffer in twist and it feeds as hard at 50 m/s as at 25, up to 28 m. So this test could tell them: compute the flow round a blade that cannot twist, at 50 m/s. If it goes calm there, it is the wake. What we can say, in the words agreed with the skeptic (fault F05): stopped and feathered, with a storm about 30 to 45 degrees off the nose, our model shakes its blades until something breaks; in rough wind even at 60. OpenFAST, run at 0, 20, 30, 40 and 90 degrees in 50 m/s, shakes at 20, 30 and 40 as well. Both work from lift and drag tables, with no vortices behind a standing blade. A flow computation of this blade shakes between 30 and 43 degrees and is calm at 60. Believe that it happens somewhere between 20 and 45 degrees; the angle where it starts, the size of the swing and the breaking are not shown. We found no measurement of a machine this large. Stood as in the paper ours swings 5.5 m each way after 200 s, 8.9 with the tower free to move; they have 9.5. Which blade swings most is open: at 50 m/s and 30 degrees it is our upper one; in OpenFAST it is the lower two when the stall lags behind the swing and the upper one when it does not. Turning our rotor on by 30 degrees did not change ours.",
+ "why_this_test": "Hold the angle, raise the wind: a wake that locks makes a window, stall makes a floor. Then move the lift curves by 20 percent: a stall answer moves, a wake answer does not.",
+ "run": "short version",
+ "inputs": {
+  "stand": "one feathered blade 30 degrees off upright leaning away from the wind, rotor locked, tower rigid, wind 37 degrees off, 35 m/s",
+  "edge_log_decrement_percent": 2.98
+ },
+ "assumed": [
+  "the published lift and drag tables hold at 20 to 50 degrees on a blade that swings",
+  "a stall lag of one time constant (Oye)",
+  "neither our model nor OpenFAST has a wake behind a standing blade: both can only show whether stall is enough"
+ ],
+ "missing": "The wake behind a standing blade: our model has none.",
+ "would_change_it": "A flow simulation of this blade held stiff in twist at 50 m/s, or strain gauges on one parked blade of this size in a storm 30 to 45 degrees off the nose.",
+ "numbers": {
+  "paper": {
+   "swing_m": 9.5,
+   "shakes_between_deg": [
+    30,
+    43
+   ],
+   "calm_at_deg": 60
+  },
+  "sector_that_grows_at_35_m_s": {
+   "as_is": [
+    35,
+    60
+   ],
+   "lift_down_20": [
+    37,
+    37
+   ],
+   "lift_up_20": [
+    37,
+    37
+   ],
+   "no_stall_lag": [
+    37,
+    37
+   ]
+  },
+  "change_of_damping_at_37_when_lift_moves_20_percent": [
+   -0.873,
+   0.725
+  ],
+  "wind_sweep_at_37_degrees": [
+   {
+    "V": 5,
+    "yaw": 37,
+    "angle_of_attack_deg": -25.3,
+    "tip_twist_deg": 0.473,
+    "final_swing_m": 0.2,
+    "ran_away": false,
+    "damping_pct": -0.437,
+    "beats_Hz": 0.7,
+    "direction_deg": 175,
+    "first_swing_m": 0.00483
+   },
+   {
+    "V": 15,
+    "yaw": 37,
+    "angle_of_attack_deg": -25.1,
+    "tip_twist_deg": 0.562,
+    "final_swing_m": 4.19,
+    "ran_away": false,
+    "damping_pct": -1.96,
+    "beats_Hz": 0.7,
+    "direction_deg": 175,
+    "first_swing_m": 0.00598
+   },
+   {
+    "V": 25,
+    "yaw": 37,
+    "angle_of_attack_deg": -24.5,
+    "tip_twist_deg": 0.744,
+    "final_swing_m": 5.98,
+    "ran_away": false,
+    "damping_pct": -2.96,
+    "beats_Hz": 0.7,
+    "direction_deg": 170,
+    "first_swing_m": 0.00702
+   },
+   {
+    "V": 35,
+    "yaw": 37,
+    "angle_of_attack_deg": -23.5,
+    "tip_twist_deg": 1.03,
+    "final_swing_m": 5.49,
+    "ran_away": false,
+    "damping_pct": -1.95,
+    "beats_Hz": 0.7,
+    "direction_deg": 170,
+    "first_swing_m": 0.00574
+   },
+   {
+    "V": 50,
+    "yaw": 37,
+    "angle_of_attack_deg": -21.3,
+    "tip_twist_deg": 1.66,
+    "final_swing_m": 0.0952,
+    "ran_away": false,
+    "damping_pct": -0.336,
+    "beats_Hz": 0.7,
+    "direction_deg": 175,
+    "first_swing_m": 0.00486
+   }
+  ],
+  "sixty_degrees_200_s": {
+   "V": 35,
+   "yaw": 60,
+   "angle_of_attack_deg": -46.5,
+   "tip_twist_deg": 2.02,
+   "final_swing_m": 2.83,
+   "ran_away": false,
+   "damping_pct": -0.717,
+   "beats_Hz": 0.7,
+   "direction_deg": 170,
+   "first_swing_m": 0.00516
+  },
+  "tower_free": {
+   "V": 35,
+   "yaw": 37,
+   "angle_of_attack_deg": -20,
+   "tip_twist_deg": 0.847,
+   "final_swing_m": 8.91,
+   "ran_away": false,
+   "damping_pct": -1.44,
+   "beats_Hz": 0.65,
+   "direction_deg": 170,
+   "first_swing_m": 0.362
+  },
+  "openfast_50_m_s_feathered": [
+   {
+    "yaw": 0,
+    "stall_lag": "off",
+    "tip_edge_amplitude_m": [
+     0.11,
+     0.06,
+     0.04
+    ]
+   },
+   {
+    "yaw": 20,
+    "stall_lag": "off",
+    "tip_edge_amplitude_m": [
+     6.1,
+     3.39,
+     4.1
+    ]
+   },
+   {
+    "yaw": 30,
+    "stall_lag": "off",
+    "tip_edge_amplitude_m": [
+     23.6,
+     19.1,
+     18.3
+    ]
+   },
+   {
+    "yaw": 40,
+    "stall_lag": "off",
+    "tip_edge_amplitude_m": [
+     20.7,
+     28.3,
+     27
+    ]
+   },
+   {
+    "yaw": 0,
+    "stall_lag": "on",
+    "tip_edge_amplitude_m": [
+     0.13,
+     0.07,
+     0.05
+    ]
+   },
+   {
+    "yaw": 20,
+    "stall_lag": "on",
+    "tip_edge_amplitude_m": [
+     2.3,
+     1.87,
+     1.3
+    ]
+   },
+   {
+    "yaw": 30,
+    "stall_lag": "on",
+    "tip_edge_amplitude_m": [
+     2.35,
+     7.53,
+     6.12
+    ]
+   },
+   {
+    "yaw": 90,
+    "stall_lag": "on",
+    "tip_edge_amplitude_m": [
+     0.14,
+     0.05,
+     0.05
+    ]
+   }
+  ],
+  "ours_50_m_s_feathered": [
+   {
+    "yaw": 0,
+    "tip_swing_m": [
+     0.0188,
+     0.0392,
+     0.0424
+    ]
+   },
+   {
+    "yaw": 30,
+    "tip_swing_m": [
+     7.21,
+     1.65,
+     2
+    ]
+   },
+   {
+    "yaw": 90,
+    "tip_swing_m": [
+     0.0361,
+     0.0208,
+     0.0257
+    ]
+   }
+  ],
+  "ours_turned_on_by_30_degrees": [
+   {
+    "yaw": 30,
+    "blades_at_deg": [
+     30,
+     150,
+     270
+    ],
+    "tip_swing_m": [
+     8.47,
+     4.18,
+     1.93
+    ]
+   }
+  ],
+  "soft_and_stiff_in_twist_at_37_degrees": [
+   {
+    "soft": {
+     "V": 25,
+     "meets_wind_at_deg": -24.5,
+     "tip_twist_deg": 0.744,
+     "damping_pct": -2.96,
+     "final_swing_m": 5.98
+    },
+    "stiff": {
+     "V": 25,
+     "meets_wind_at_deg": -25.4,
+     "tip_twist_deg": 0.00887,
+     "damping_pct": -4.09,
+     "final_swing_m": 11.4
+    }
+   },
+   {
+    "soft": {
+     "V": 50,
+     "meets_wind_at_deg": -21.3,
+     "tip_twist_deg": 1.66,
+     "damping_pct": -0.34,
+     "final_swing_m": 0.0987
+    },
+    "stiff": {
+     "V": 50,
+     "meets_wind_at_deg": -23.4,
+     "tip_twist_deg": 0.0209,
+     "damping_pct": -4.1,
+     "final_swing_m": 28
+    }
+   }
+  ],
+  "angles": {
+   "as_is": [
+    {
+     "V": 35,
+     "yaw": 20,
+     "angle_of_attack_deg": -9.86,
+     "tip_twist_deg": 0.286,
+     "final_swing_m": 1.34e-7,
+     "ran_away": false,
+     "damping_pct": null,
+     "beats_Hz": 0.45,
+     "direction_deg": 0,
+     "first_swing_m": 0.00371
+    },
+    {
+     "V": 35,
+     "yaw": 30,
+     "angle_of_attack_deg": -17.4,
+     "tip_twist_deg": 0.784,
+     "final_swing_m": 0.00012,
+     "ran_away": false,
+     "damping_pct": null,
+     "beats_Hz": 0.7,
+     "direction_deg": 165,
+     "first_swing_m": 0.00399
+    },
+    {
+     "V": 35,
+     "yaw": 35,
+     "angle_of_attack_deg": -21.7,
+     "tip_twist_deg": 0.958,
+     "final_swing_m": 0.02,
+     "ran_away": false,
+     "damping_pct": -0.327,
+     "beats_Hz": 0.7,
+     "direction_deg": 175,
+     "first_swing_m": 0.00477
+    },
+    {
+     "V": 35,
+     "yaw": 37,
+     "angle_of_attack_deg": -23.5,
+     "tip_twist_deg": 1.03,
+     "final_swing_m": 4.76,
+     "ran_away": false,
+     "damping_pct": -1.95,
+     "beats_Hz": 0.7,
+     "direction_deg": 170,
+     "first_swing_m": 0.00574
+    },
+    {
+     "V": 35,
+     "yaw": 45,
+     "angle_of_attack_deg": -31.4,
+     "tip_twist_deg": 1.33,
+     "final_swing_m": 9.13,
+     "ran_away": false,
+     "damping_pct": -3.42,
+     "beats_Hz": 0.65,
+     "direction_deg": 170,
+     "first_swing_m": 0.00721
+    },
+    {
+     "V": 35,
+     "yaw": 60,
+     "angle_of_attack_deg": -46.5,
+     "tip_twist_deg": 2.02,
+     "final_swing_m": 0.115,
+     "ran_away": false,
+     "damping_pct": -0.714,
+     "beats_Hz": 0.7,
+     "direction_deg": 170,
+     "first_swing_m": 0.00516
+    },
+    {
+     "V": 35,
+     "yaw": 75,
+     "angle_of_attack_deg": -63.8,
+     "tip_twist_deg": 2.37,
+     "final_swing_m": 0.000181,
+     "ran_away": false,
+     "damping_pct": null,
+     "beats_Hz": 0.7,
+     "direction_deg": 175,
+     "first_swing_m": 0.00438
+    }
+   ],
+   "lift_down_20": [
+    {
+     "V": 35,
+     "yaw": 37,
+     "angle_of_attack_deg": -24,
+     "tip_twist_deg": 0.916,
+     "final_swing_m": 6.61,
+     "ran_away": false,
+     "damping_pct": -2.82,
+     "beats_Hz": 0.7,
+     "direction_deg": 170,
+     "first_swing_m": 0.00708
+    }
+   ],
+   "lift_up_20": [
+    {
+     "V": 35,
+     "yaw": 37,
+     "angle_of_attack_deg": -23,
+     "tip_twist_deg": 1.15,
+     "final_swing_m": 1.71,
+     "ran_away": false,
+     "damping_pct": -1.23,
+     "beats_Hz": 0.7,
+     "direction_deg": 0,
+     "first_swing_m": 0.00504
+    }
+   ],
+   "no_stall_lag": [
+    {
+     "V": 35,
+     "yaw": 37,
+     "angle_of_attack_deg": -23.5,
+     "tip_twist_deg": 1.03,
+     "final_swing_m": 8.21,
+     "ran_away": false,
+     "damping_pct": -4.54,
+     "beats_Hz": 0.7,
+     "direction_deg": 170,
+     "first_swing_m": 0.0085
+    }
+   ]
+  }
+ },
+ "file": "analysis/frontier/stall.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "fffaeb01ddd5"
+}

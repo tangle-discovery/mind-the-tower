@@ -1,0 +1,46 @@
+case,scour_m,factor_on_soil_springs,first_swing_Hz,first_swing_Hz_foot_spring_left_alone
+"published pile, tower top as drawn",0.0,1,0.1341,0.1341
+"published pile, tower top as drawn",0.0,2,0.1355,0.1355
+"published pile, tower top as drawn",0.0,5,0.1369,0.1369
+"published pile, tower top as drawn",0.0,10,0.1377,0.1377
+"published pile, tower top as drawn",0.0,1000,0.1403,0.1403
+"published pile, tower top as drawn",15.0,1,0.1223,0.1223
+"published pile, tower top as drawn",15.0,2,0.1237,0.1236
+"published pile, tower top as drawn",15.0,5,0.125,0.125
+"published pile, tower top as drawn",15.0,10,0.1258,0.1258
+"published pile, tower top as drawn",15.0,1000,0.1283,0.1283
+"published pile, tower top as drawn",20.0,1,0.1182,0.1182
+"published pile, tower top as drawn",20.0,2,0.1198,0.1197
+"published pile, tower top as drawn",20.0,5,0.1212,0.1211
+"published pile, tower top as drawn",20.0,10,0.122,0.1219
+"published pile, tower top as drawn",20.0,1000,0.1244,0.1244
+"published pile, published tower top",0.0,1,0.1563,0.1563
+"published pile, published tower top",0.0,2,0.1579,0.1579
+"published pile, published tower top",0.0,5,0.1596,0.1596
+"published pile, published tower top",0.0,10,0.1606,0.1606
+"published pile, published tower top",0.0,1000,0.1637,0.1637
+"published pile, published tower top",15.0,1,0.1422,0.1422
+"published pile, published tower top",15.0,2,0.1438,0.1438
+"published pile, published tower top",15.0,5,0.1454,0.1454
+"published pile, published tower top",15.0,10,0.1464,0.1464
+"published pile, published tower top",15.0,1000,0.1493,0.1493
+"published pile, published tower top",20.0,1,0.1373,0.1373
+"published pile, published tower top",20.0,2,0.1391,0.139
+"published pile, published tower top",20.0,5,0.1408,0.1407
+"published pile, published tower top",20.0,10,0.1418,0.1417
+"published pile, published tower top",20.0,1000,0.1447,0.1447
+"pile we would build, tower top as drawn",0.0,1,0.1611,0.1611
+"pile we would build, tower top as drawn",0.0,2,0.163,0.163
+"pile we would build, tower top as drawn",0.0,5,0.165,0.165
+"pile we would build, tower top as drawn",0.0,10,0.1662,0.1662
+"pile we would build, tower top as drawn",0.0,1000,0.17,0.17
+"pile we would build, tower top as drawn",15.0,1,0.146,0.146
+"pile we would build, tower top as drawn",15.0,2,0.148,0.1479
+"pile we would build, tower top as drawn",15.0,5,0.15,0.1499
+"pile we would build, tower top as drawn",15.0,10,0.1511,0.1511
+"pile we would build, tower top as drawn",15.0,1000,0.1547,0.1547
+"pile we would build, tower top as drawn",20.0,1,0.1405,0.1405
+"pile we would build, tower top as drawn",20.0,2,0.143,0.1428
+"pile we would build, tower top as drawn",20.0,5,0.1451,0.145
+"pile we would build, tower top as drawn",20.0,10,0.1463,0.1461
+"pile we would build, tower top as drawn",20.0,1000,0.1498,0.1498

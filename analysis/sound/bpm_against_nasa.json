@@ -1,0 +1,47 @@
+{
+ "note": "computed minus measured, dB. Laminar vortex shedding is not in our code, so the small chords, where it rules, are expected to come out too quiet.",
+ "every_band": {
+  "n": 1503,
+  "mean_dB": -2.13,
+  "rms_dB": 5.3,
+  "spread_dB": 4.86
+ },
+ "chords_229_and_305_mm": {
+  "n": 454,
+  "mean_dB": -1.2,
+  "rms_dB": 2.9,
+  "spread_dB": 2.64
+ },
+ "overall_level_all_cases": {
+  "n": 106,
+  "mean_dB": -1.91,
+  "rms_dB": 3.66,
+  "spread_dB": 3.13
+ },
+ "overall_level_large_chords": {
+  "n": 30,
+  "mean_dB": -1.78,
+  "rms_dB": 2.29,
+  "spread_dB": 1.45
+ },
+ "overall_level_by_angle_large_chords": {
+  "0 to 0.1 deg": {
+   "n": 8,
+   "mean_dB": -1.57,
+   "rms_dB": 1.69,
+   "spread_dB": 0.6
+  },
+  "1 to 6 deg": {
+   "n": 18,
+   "mean_dB": -1.58,
+   "rms_dB": 1.84,
+   "spread_dB": 0.94
+  },
+  "6 to 12.6 deg": {
+   "n": 4,
+   "mean_dB": -3.1,
+   "rms_dB": 4.31,
+   "spread_dB": 2.99
+  }
+ }
+}

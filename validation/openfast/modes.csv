@@ -1,0 +1,21 @@
+part_and_model,rotor_speed_rpm,mode,frequency_Hz,damping_ratio_pct,published_Hz,difference_pct,note
+"blade, ElastoDyn",0,flap 1,0.5432,0.48,0.555,-2.13,
+"blade, ElastoDyn",0,edge 1,0.7403,0.477,0.642,15.3,
+"blade, ElastoDyn",0,flap 2,1.611,0.487,,,
+"blade, BeamDyn",0,flap 1,0.5456,0.462,0.555,-1.69,tip flap:edge:twist = 1 m basis 1.00 : 0.09 : 0.4 deg
+"blade, BeamDyn",0,edge 1,0.7152,0.321,0.642,11.4,tip flap:edge:twist = 1 m basis 0.38 : 0.92 : 0.4 deg
+"blade, BeamDyn",0,flap 2,1.465,1.33,,,tip flap:edge:twist = 1 m basis 1.00 : 0.06 : 0.2 deg
+"blade, BeamDyn",0,edge 2,2.147,1.4,,,tip flap:edge:twist = 1 m basis 0.21 : 0.98 : 3.0 deg
+"blade, BeamDyn",0,torsion 1,4.101,1.42,,,tip flap:edge:twist = 1 m basis 0.33 : 0.94 : 143.0 deg
+"blade, ElastoDyn",7.5,flap 1,0.5662,0.459,0.555,2.02,
+"blade, ElastoDyn",7.5,edge 1,0.7462,0.475,0.642,16.2,
+"blade, ElastoDyn",7.5,flap 2,1.637,0.48,,,
+"blade, BeamDyn",7.5,flap 1,0.5421,0.6,0.555,-2.32,"NOT CONFIRMED (turning lowers the edge frequency here, which is suspicious; free decay check to come); tip flap:edge:twist = 1 m basis 0.98 : 0.21 : 0.3 deg"
+"blade, BeamDyn",7.5,edge 1,0.6552,0.659,0.642,2.06,"NOT CONFIRMED (turning lowers the edge frequency here, which is suspicious; free decay check to come); tip flap:edge:twist = 1 m basis 0.54 : 0.84 : 0.4 deg"
+"blade, BeamDyn",7.5,flap 2,1.509,1.43,,,"NOT CONFIRMED (turning lowers the edge frequency here, which is suspicious; free decay check to come); tip flap:edge:twist = 1 m basis 1.00 : 0.06 : 0.2 deg"
+"blade, BeamDyn",7.5,edge 2,2.165,1.55,,,"NOT CONFIRMED (turning lowers the edge frequency here, which is suspicious; free decay check to come); tip flap:edge:twist = 1 m basis 0.17 : 0.99 : 2.5 deg"
+"blade, BeamDyn",7.5,torsion 1,4.065,1.34,,,"NOT CONFIRMED (turning lowers the edge frequency here, which is suspicious; free decay check to come); tip flap:edge:twist = 1 m basis 0.49 : 0.87 : 180.8 deg"
+"tower and monopile clamped at the seabed, with water",0,tower 1 fore-aft,0.1794,-0.0149,0.17,5.53,"rotor parked, blades feathered; damping from a single precision linearisation, not reliable below 0.3 pct"
+"tower and monopile clamped at the seabed, with water",0,tower 1 side-side,0.1861,0.227,0.17,9.47,"rotor parked, blades feathered; damping from a single precision linearisation, not reliable below 0.3 pct"
+"tower clamped at its base (15 m), no monopile",0,tower 1 fore-aft,0.2322,0.162,0.17,36.6,"rotor parked, blades feathered; damping from a single precision linearisation, not reliable below 0.3 pct"
+"tower clamped at its base (15 m), no monopile",0,tower 1 side-side,0.2502,0.41,0.17,47.2,"rotor parked, blades feathered; damping from a single precision linearisation, not reliable below 0.3 pct"

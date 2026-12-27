@@ -1,0 +1,14 @@
+quantity,unit,published table 5-4,our field model of the published design,our design,note
+torque at rated current,MNm,21.03,14.28,19.95,need 19.95
+phase emf at rated speed,V,4770 (called line voltage),3891,1450,ours is one of four systems
+line voltage under load,V,not given,7494,2897,converter class 3.3 kV
+power factor,-,not given,0.777,0.822,
+gap field over the magnet,T,1.06,1.041,0.961,published 1.28 T magnets at 20 C; ours at 85 C
+slot depth,mm,400.03,400.03,141.3,
+current density,A/mm2,3.39,3.39,2.65,
+copper,t,9.01,12.93,22.83,published copper does not match its own turns and section
+iron,t,180.95,166.43,92.94,"teeth, stator yoke, 63.62 mm rotor yoke"
+magnets,t,24.20,24.58,24.58,
+active mass,t,214.16,,140.34,
+efficiency at rated,%,96.55,,95.66,"ours counts eddy loss in strips, magnets, rotor yoke, and fans"
+phase resistance,ohm,0.16,0.107,,published value does not match its own copper

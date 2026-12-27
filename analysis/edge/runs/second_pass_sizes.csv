@@ -1,0 +1,37 @@
+limit,machine,120 m,180 m,242 m,270 m,300 m,340 m
+"Main bearings, rolling life",similar,3.01,3.13,3.62,3.87,4.17,4.57
+"Blade root studs, fatigue",similar,0.647,0.908,1.39,1.68,2.03,2.55
+"Pile weld at the seabed, waves in line",similar,2.22,1.74,1.37,1.26,1.26,1.22
+"Pile weld at the seabed, waves from the side",similar,2.78,2.04,1.63,1.5,1.37,1.21
+Leading edge rain erosion,similar,1.26,1.26,1.26,1.26,1.26,1.26
+"Spar cap strain, worst gust",similar,1.07,1.1,1.1,1.15,1.11,1.13
+Blade root on a road,similar,0.586,0.879,1.18,1.32,1.47,1.66
+Tower base weld,similar,1.41,1.06,0.818,0.819,0.853,0.908
+Trailing edge at widest chord,similar,0.608,0.742,0.91,0.993,1.08,1.2
+Crane hook height,similar,0.451,0.652,0.859,0.953,1.05,1.19
+Crane lift of the nacelle,similar,0.0501,0.169,0.411,0.571,0.783,1.14
+Blade tip to tower gap,similar,0.816,0.862,0.785,0.852,0.851,0.797
+Flutter,similar,0.828,0.828,0.828,0.828,0.828,0.828
+Tower beat between 1 and 3 a turn,similar,1.2,0.926,0.8,0.796,0.824,0.856
+"Pitch bearing, worst gust",similar,0.681,0.701,0.726,0.726,0.704,0.722
+"Blade root strength, worst gust",similar,0.338,0.348,0.36,0.361,0.349,0.358
+"Pitch bearing wear, small moves",similar,0.0722,0.121,0.238,0.448,0.429,0.531
+"Blade root laminate, own weight",similar,0.172,0.204,0.254,0.278,0.305,0.342
+"Main bearings, rolling life",redesigned,,,,,,
+"Blade root studs, fatigue",redesigned,,,,,,
+"Pile weld at the seabed, waves in line",redesigned,,,,,,
+"Pile weld at the seabed, waves from the side",redesigned,,,,,,
+Leading edge rain erosion,redesigned,,,,,,
+"Spar cap strain, worst gust",redesigned,,,,,,
+Blade root on a road,redesigned,,,,,,
+Tower base weld,redesigned,,,,,,
+Trailing edge at widest chord,redesigned,,,,,,
+Crane hook height,redesigned,,,,,,
+Crane lift of the nacelle,redesigned,,,,,,
+Blade tip to tower gap,redesigned,,,,,,
+Flutter,redesigned,,,,,,
+Tower beat between 1 and 3 a turn,redesigned,,,,,,
+"Pitch bearing, worst gust",redesigned,,,,,,
+"Blade root strength, worst gust",redesigned,,,,,,
+"Pitch bearing wear, small moves",redesigned,,,,,,
+"Blade root laminate, own weight",redesigned,,,,,,

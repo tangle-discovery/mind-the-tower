@@ -1,0 +1,15 @@
+rotor_m,place,hub_m,rated_MW,rated_rpm,blade_t,thinnest_skin_mm,chord_reynolds_million,blade_flap_Hz,tower_Hz,tower_swings_per_rotor_turn,rpm_at_4_m_s,s_to_run_up_in_11_m_s,power_at_11_m_s_share_of_rated,cp_at_8_m_s,s_to_stop_from_rated,rough_11_m_s_power_share,rough_smallest_gap_m,gap_over_reference_scaled,rough_blade_strain_use,rough_tower_use,rpm_range_share,works,why_not
+20,"land",39.03,0.1025,90.72,0.0387,0.04297,1.167,6.478,0.7485,0.4951,60.47,37.97,0.9997,0.4486,3.303,0.82,1.471,1.024,0.2374,0.3927,0.4464,"yes",
+30,"land",44.03,0.2306,60.48,0.1306,0.06445,1.751,4.318,0.6762,0.6709,40.32,36.72,0.9999,0.4527,4.876,0.8396,2.172,1.007,0.2454,0.3999,0.3989,"yes",
+50,"land",54.03,0.6406,36.29,0.6048,0.1074,2.918,2.591,1.103,1.824,24.2,31.27,1,0.4575,8.147,0.8748,3.287,0.9147,0.2519,0.2754,0.3025,"yes",
+80,"land",69.03,1.64,22.68,2.477,0.1719,4.669,1.619,0.5648,1.494,15.12,29.26,1,0.4591,13.04,0.9075,5.832,1.014,0.2473,0.3372,0.1896,"yes",
+120,"sea",89.03,3.69,15.12,8.36,0.2578,7.004,1.08,0.4135,1.641,10.08,47.17,1,0.4598,19.54,0.9477,7.769,0.9008,0.2572,0.2664,0.175,"yes",
+180,"sea",119,8.303,10.08,28.22,0.3867,10.51,0.7197,0.2435,1.449,6.721,47.75,0.9997,0.4604,29.3,0.9504,12.36,0.9557,0.2577,0.2684,0.1472,"yes",
+241.9,"sea",150,15,7.499,68.52,0.5198,14.12,0.5355,0.1718,1.374,5,77.5,0.9999,0.4602,39.44,0.9544,17.39,1,0.2475,0.3058,0.1484,"yes",
+300,"sea",179,23.06,6.048,130.6,0.6445,17.51,0.4318,0.1496,1.484,4.032,91.16,0.9999,0.4602,48.68,0.9616,22.01,1.021,0.2494,0.2996,0.1262,"yes",
+340,"sea",199,29.62,5.336,190.2,0.7305,19.85,0.381,0.137,1.541,3.558,100.5,0.9999,0.4604,55.14,0.9674,24.74,1.012,0.2482,0.3411,0.105,"yes",
+"refused: 300 m on the 150 m hub",,,,,,,,,,,,,,,,,,,,,,,"machine.json: the blade tip would pass 0.0 m above the water. Raise hub_height_m or shrink rotor_diameter_m (at least 10 m of air is asked for)"
+"refused: power -1",,,,,,,,,,,,,,,,,,,,,,,"machine.json: rated_power_MW must be a positive number, it is -1"
+"refused: tip speed 200 m/s",,,,,,,,,,,,,,,,,,,,,,,"machine.json: a tip speed of 200 m/s is 0.59 times the speed of sound; the section data hold for slow air only (we stop at 0.4)"
+"refused: 19 m",,,,,,,,,,,,,,,,,,,,,,,"scaled: rotor_diameter_m is 19; this model stands behind 20 to 340 m"
+"refused: 341 m",,,,,,,,,,,,,,,,,,,,,,,"scaled: rotor_diameter_m is 341; this model stands behind 20 to 340 m"

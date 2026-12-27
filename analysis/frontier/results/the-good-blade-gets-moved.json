@@ -1,0 +1,151 @@
+{
+ "id": "the-good-blade-gets-moved",
+ "verdict": "agrees",
+ "number": 2.4,
+ "unit": "% between the shake of one wrong blade and of two",
+ "says": "Set one blade 1 degree wrong and the tower top is twisted by 3.8 MNm once a turn. Set the two others wrong instead and it is 3.7: the shake cannot tell which it was. Set all three wrong and the shake is gone, and 3.7 percent of the power with it.",
+ "why_this_test": "Four rotors in even wind of 10 m/s with the normal shear; once a turn read out against the rotor angle.",
+ "inputs": {
+  "wind_m_s": 10,
+  "turbulence": 0,
+  "wrong_by_degrees": 1
+ },
+ "assumed": [
+  "blades of equal weight"
+ ],
+ "would_change_it": "A mark on the blade that belongs to the drawing; or the once a turn load on each blade by itself, not on the tower.",
+ "numbers": {
+  "right": {
+   "out": [
+    0,
+    0,
+    0
+   ],
+   "once_a_turn": {
+    "yaw_MNm": 0.000333,
+    "tilt_MNm": 0.00163,
+    "side_push_kN": 0.0076
+   },
+   "yaw_peak_MNm": 0.716,
+   "yaw_swing_MNm": 0.401,
+   "power_MW": 12.1,
+   "rpm": 6.94,
+   "sway_fore_aft_m": 0.000617,
+   "sway_side_m": 0.000921,
+   "top_acceleration_g": 0.000977
+  },
+  "one_wrong": {
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "once_a_turn": {
+    "yaw_MNm": 3.77,
+    "tilt_MNm": 3.83,
+    "side_push_kN": 9.48
+   },
+   "yaw_peak_MNm": 3.94,
+   "yaw_swing_MNm": 2.7,
+   "power_MW": 12,
+   "rpm": 6.96,
+   "sway_fore_aft_m": 0.0319,
+   "sway_side_m": 0.00427,
+   "top_acceleration_g": 0.00303
+  },
+  "two_wrong": {
+   "out": [
+    0,
+    1,
+    1
+   ],
+   "once_a_turn": {
+    "yaw_MNm": 3.68,
+    "tilt_MNm": 3.77,
+    "side_push_kN": 9.12
+   },
+   "yaw_peak_MNm": 4.4,
+   "yaw_swing_MNm": 2.64,
+   "power_MW": 11.8,
+   "rpm": 6.88,
+   "sway_fore_aft_m": 0.0312,
+   "sway_side_m": 0.00411,
+   "top_acceleration_g": 0.003
+  },
+  "three_wrong": {
+   "out": [
+    1,
+    1,
+    1
+   ],
+   "once_a_turn": {
+    "yaw_MNm": 0.00423,
+    "tilt_MNm": 0.00471,
+    "side_push_kN": 0.0517
+   },
+   "yaw_peak_MNm": 0.898,
+   "yaw_swing_MNm": 0.403,
+   "power_MW": 11.7,
+   "rpm": 6.9,
+   "sway_fore_aft_m": 0.000635,
+   "sway_side_m": 0.00139,
+   "top_acceleration_g": 0.0011
+  },
+  "other_way": {
+   "one_wrong": {
+    "out": [
+     -1,
+     0,
+     0
+    ],
+    "once_a_turn": {
+     "yaw_MNm": 3.5,
+     "tilt_MNm": 3.52,
+     "side_push_kN": 10.2
+    },
+    "yaw_peak_MNm": 4.05,
+    "yaw_swing_MNm": 2.5,
+    "power_MW": 12.2,
+    "rpm": 6.99,
+    "sway_fore_aft_m": 0.0293,
+    "sway_side_m": 0.00488,
+    "top_acceleration_g": 0.00301
+   },
+   "three_wrong": {
+    "out": [
+     -1,
+     -1,
+     -1
+    ],
+    "once_a_turn": {
+     "yaw_MNm": 0.00545,
+     "tilt_MNm": 0.00851,
+     "side_push_kN": 0.0326
+    },
+    "yaw_peak_MNm": 0.615,
+    "yaw_swing_MNm": 0.399,
+    "power_MW": 12.3,
+    "rpm": 7.02,
+    "sway_fore_aft_m": 0.000604,
+    "sway_side_m": 0.00107,
+    "top_acceleration_g": 0.001
+   }
+  },
+  "power_lost_percent": {
+   "one": 1.18,
+   "two": 2.57,
+   "three": 3.74,
+   "one_other_way": -0.718,
+   "three_other_way": -1.96
+  }
+ },
+ "file": "analysis/frontier/wrong.mjs",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "e5180f5d8a76"
+}

@@ -1,0 +1,2937 @@
+{
+ "draws": 20000,
+ "by_hand": {
+  "crane_height": [
+   0.93,
+   1.08,
+   "deck and rigging 10 m either way"
+  ],
+  "crane_weight": [
+   0.8,
+   1.25,
+   "ship at another reach, nacelle split or not"
+  ],
+  "root_on_a_road": [
+   0.9,
+   1.05,
+   "bridges of 4.2 to 4.9 m"
+  ],
+  "tower_above_1P": [
+   0.95,
+   1.12,
+   "soil softer than clamped, plus or minus the drawn weight"
+  ],
+  "tower_below_3P": [
+   0.88,
+   1.05,
+   "same"
+  ],
+  "tower_clearance": [
+   0.95,
+   1.15,
+   "OpenFAST with a twisting blade came 1.4 m closer in this gust"
+  ]
+ },
+ "load_size": {
+  "tower_base_weld": [
+   0.95,
+   1.4
+  ],
+  "pile_weld_mudline": [
+   0.95,
+   1.2
+  ]
+ },
+ "published_weights": {
+  "words": "same machine, published weights",
+  "first": [
+   {
+    "limit": "Blade root on a road",
+    "first_in_pct": 80,
+    "crossing_m_5_50_95": [
+     198,
+     210,
+     227
+    ]
+   },
+   {
+    "limit": "Tower shell, gust that turns",
+    "first_in_pct": 16,
+    "crossing_m_5_50_95": [
+     204,
+     210,
+     218
+    ]
+   },
+   {
+    "limit": "Trailing edge at widest chord",
+    "first_in_pct": 4,
+    "crossing_m_5_50_95": [
+     209,
+     214,
+     224
+    ]
+   }
+  ],
+  "first_in_the_machine": [
+   {
+    "limit": "Trailing edge at widest chord",
+    "first_in_pct": 49,
+    "crossing_m_5_50_95": [
+     212,
+     258,
+     318
+    ]
+   },
+   {
+    "limit": "Tower shell, gust that turns",
+    "first_in_pct": 30,
+    "crossing_m_5_50_95": [
+     204,
+     211,
+     218
+    ]
+   },
+   {
+    "limit": "Main bearings, the rows we drew",
+    "first_in_pct": 13,
+    "crossing_m_5_50_95": [
+     285,
+     301,
+     331
+    ]
+   },
+   {
+    "limit": "Pitch bearing wear, small moves",
+    "first_in_pct": 3,
+    "crossing_m_5_50_95": [
+     304,
+     314,
+     334
+    ]
+   },
+   {
+    "limit": "Blade root studs, fatigue",
+    "first_in_pct": 2,
+    "crossing_m_5_50_95": [
+     311,
+     320,
+     335
+    ]
+   },
+   {
+    "limit": "Pitch bearing, worst gust",
+    "first_in_pct": 1,
+    "crossing_m_5_50_95": [
+     314,
+     321,
+     334
+    ]
+   },
+   {
+    "limit": "Blade tip to tower gap",
+    "first_in_pct": 0,
+    "crossing_m_5_50_95": [
+     325,
+     329,
+     337
+    ]
+   },
+   {
+    "limit": "Spar cap strain, worst gust",
+    "first_in_pct": 0,
+    "crossing_m_5_50_95": [
+     322,
+     329,
+     338
+    ]
+   }
+  ],
+  "none_pct": 0,
+  "sizes": {
+   "180": [
+    {
+     "limit": "Pile weld, waves from the side",
+     "utilisation": 2.04,
+     "over_in_pct": 100,
+     "first_in_pct": 76,
+     "place_5_50_95": [
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from ahead",
+     "utilisation": 1.87,
+     "over_in_pct": 100,
+     "first_in_pct": 24,
+     "place_5_50_95": [
+      1,
+      2,
+      2
+     ]
+    },
+    {
+     "limit": "Leading edge rain erosion",
+     "utilisation": 1.26,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "limit": "Tower base weld",
+     "utilisation": 1.17,
+     "over_in_pct": 99,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      3,
+      5
+     ]
+    },
+    {
+     "limit": "Tower shell, gust that turns",
+     "utilisation": 1,
+     "over_in_pct": 23,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      5,
+      8,
+      12
+     ]
+    },
+    {
+     "limit": "Tower beat, once a turn",
+     "utilisation": 0.93,
+     "over_in_pct": 22,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "limit": "Spar cap strain, worst gust",
+     "utilisation": 0.88,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      6,
+      9,
+      11
+     ]
+    },
+    {
+     "limit": "Blade root on a road",
+     "utilisation": 0.88,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      6,
+      8,
+      10
+     ]
+    },
+    {
+     "limit": "Flutter",
+     "utilisation": 0.83,
+     "over_in_pct": 35,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      8,
+      15
+     ]
+    },
+    {
+     "limit": "Trailing edge at widest chord",
+     "utilisation": 0.75,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      7,
+      11,
+      15
+     ]
+    },
+    {
+     "limit": "Blade tip to tower gap",
+     "utilisation": 0.75,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      7,
+      9,
+      11
+     ]
+    },
+    {
+     "limit": "Tower beat, passing blades",
+     "utilisation": 0.66,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      11,
+      14,
+      15
+     ]
+    },
+    {
+     "limit": "Crane hook height",
+     "utilisation": 0.65,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      11,
+      13,
+      15
+     ]
+    },
+    {
+     "limit": "Pitch bearing, worst gust",
+     "utilisation": 0.65,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      6,
+      11,
+      15
+     ]
+    },
+    {
+     "limit": "Main bearings, the rows we drew",
+     "utilisation": 0.62,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      11,
+      13,
+      15
+     ]
+    },
+    {
+     "limit": "Blade root studs, fatigue",
+     "utilisation": 0.35,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      16,
+      16,
+      17
+     ]
+    },
+    {
+     "limit": "Blade root strength, worst gust",
+     "utilisation": 0.32,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      16,
+      17,
+      17
+     ]
+    },
+    {
+     "limit": "Root laminate, own weight",
+     "utilisation": 0.21,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      18,
+      18,
+      19
+     ]
+    },
+    {
+     "limit": "Crane lift of the nacelle",
+     "utilisation": 0.17,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "limit": "Pitch bearing wear, small moves",
+     "utilisation": 0.1,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      19,
+      20,
+      20
+     ]
+    }
+   ],
+   "242": [
+    {
+     "limit": "Tower shell, gust that turns",
+     "utilisation": 2.01,
+     "over_in_pct": 100,
+     "first_in_pct": 51,
+     "place_5_50_95": [
+      1,
+      1,
+      3
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from the side",
+     "utilisation": 1.63,
+     "over_in_pct": 100,
+     "first_in_pct": 47,
+     "place_5_50_95": [
+      1,
+      2,
+      4
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from ahead",
+     "utilisation": 1.39,
+     "over_in_pct": 100,
+     "first_in_pct": 2,
+     "place_5_50_95": [
+      2,
+      3,
+      5
+     ]
+    },
+    {
+     "limit": "Leading edge rain erosion",
+     "utilisation": 1.26,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "limit": "Blade root on a road",
+     "utilisation": 1.18,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "limit": "Trailing edge at widest chord",
+     "utilisation": 0.93,
+     "over_in_pct": 24,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      6,
+      8,
+      14
+     ]
+    },
+    {
+     "limit": "Spar cap strain, worst gust",
+     "utilisation": 0.9,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      7,
+      10,
+      14
+     ]
+    },
+    {
+     "limit": "Tower base weld",
+     "utilisation": 0.88,
+     "over_in_pct": 47,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      5,
+      7,
+      11
+     ]
+    },
+    {
+     "limit": "Crane hook height",
+     "utilisation": 0.86,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      7,
+      9,
+      12
+     ]
+    },
+    {
+     "limit": "Flutter",
+     "utilisation": 0.83,
+     "over_in_pct": 35,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      9,
+      15
+     ]
+    },
+    {
+     "limit": "Blade tip to tower gap",
+     "utilisation": 0.81,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      7,
+      10,
+      13
+     ]
+    },
+    {
+     "limit": "Tower beat, once a turn",
+     "utilisation": 0.8,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      8,
+      11,
+      13
+     ]
+    },
+    {
+     "limit": "Main bearings, the rows we drew",
+     "utilisation": 0.77,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      8,
+      12,
+      15
+     ]
+    },
+    {
+     "limit": "Tower beat, passing blades",
+     "utilisation": 0.76,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      11,
+      14,
+      15
+     ]
+    },
+    {
+     "limit": "Pitch bearing, worst gust",
+     "utilisation": 0.65,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      7,
+      14,
+      16
+     ]
+    },
+    {
+     "limit": "Blade root studs, fatigue",
+     "utilisation": 0.53,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "limit": "Crane lift of the nacelle",
+     "utilisation": 0.41,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "limit": "Blade root strength, worst gust",
+     "utilisation": 0.32,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "limit": "Root laminate, own weight",
+     "utilisation": 0.26,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      18,
+      20,
+      20
+     ]
+    },
+    {
+     "limit": "Pitch bearing wear, small moves",
+     "utilisation": 0.22,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      17,
+      18,
+      20
+     ]
+    }
+   ],
+   "300": [
+    {
+     "limit": "Tower shell, gust that turns",
+     "utilisation": 2.27,
+     "over_in_pct": 100,
+     "first_in_pct": 87,
+     "place_5_50_95": [
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "limit": "Blade root on a road",
+     "utilisation": 1.47,
+     "over_in_pct": 100,
+     "first_in_pct": 1,
+     "place_5_50_95": [
+      2,
+      3,
+      3
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from the side",
+     "utilisation": 1.37,
+     "over_in_pct": 100,
+     "first_in_pct": 12,
+     "place_5_50_95": [
+      1,
+      2,
+      7
+     ]
+    },
+    {
+     "limit": "Leading edge rain erosion",
+     "utilisation": 1.26,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from ahead",
+     "utilisation": 1.23,
+     "over_in_pct": 96,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      5,
+      7
+     ]
+    },
+    {
+     "limit": "Trailing edge at widest chord",
+     "utilisation": 1.09,
+     "over_in_pct": 60,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      7,
+      12
+     ]
+    },
+    {
+     "limit": "Crane hook height",
+     "utilisation": 1.05,
+     "over_in_pct": 86,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      5,
+      7,
+      9
+     ]
+    },
+    {
+     "limit": "Main bearings, the rows we drew",
+     "utilisation": 0.9,
+     "over_in_pct": 19,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      7,
+      9,
+      13
+     ]
+    },
+    {
+     "limit": "Spar cap strain, worst gust",
+     "utilisation": 0.88,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      13,
+      17
+     ]
+    },
+    {
+     "limit": "Tower base weld",
+     "utilisation": 0.84,
+     "over_in_pct": 35,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      6,
+      9,
+      15
+     ]
+    },
+    {
+     "limit": "Blade tip to tower gap",
+     "utilisation": 0.84,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      8,
+      11,
+      14
+     ]
+    },
+    {
+     "limit": "Flutter",
+     "utilisation": 0.83,
+     "over_in_pct": 35,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      11,
+      18
+     ]
+    },
+    {
+     "limit": "Tower beat, passing blades",
+     "utilisation": 0.82,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      11,
+      14,
+      16
+     ]
+    },
+    {
+     "limit": "Crane lift of the nacelle",
+     "utilisation": 0.78,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      14,
+      17
+     ]
+    },
+    {
+     "limit": "Blade root studs, fatigue",
+     "utilisation": 0.76,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      10,
+      16,
+      18
+     ]
+    },
+    {
+     "limit": "Tower beat, once a turn",
+     "utilisation": 0.74,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      12,
+      15,
+      17
+     ]
+    },
+    {
+     "limit": "Pitch bearing, worst gust",
+     "utilisation": 0.65,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      16,
+      18
+     ]
+    },
+    {
+     "limit": "Pitch bearing wear, small moves",
+     "utilisation": 0.49,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      16,
+      18
+     ]
+    },
+    {
+     "limit": "Blade root strength, worst gust",
+     "utilisation": 0.32,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      19,
+      20,
+      20
+     ]
+    },
+    {
+     "limit": "Root laminate, own weight",
+     "utilisation": 0.31,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      19,
+      19,
+      20
+     ]
+    }
+   ],
+   "340": [
+    {
+     "limit": "Tower shell, gust that turns",
+     "utilisation": 2.46,
+     "over_in_pct": 100,
+     "first_in_pct": 94,
+     "place_5_50_95": [
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "limit": "Blade root on a road",
+     "utilisation": 1.66,
+     "over_in_pct": 100,
+     "first_in_pct": 5,
+     "place_5_50_95": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "limit": "Leading edge rain erosion",
+     "utilisation": 1.26,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      4,
+      6
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from ahead",
+     "utilisation": 1.21,
+     "over_in_pct": 94,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      7,
+      10
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from the side",
+     "utilisation": 1.21,
+     "over_in_pct": 86,
+     "first_in_pct": 1,
+     "place_5_50_95": [
+      2,
+      5,
+      12
+     ]
+    },
+    {
+     "limit": "Trailing edge at widest chord",
+     "utilisation": 1.21,
+     "over_in_pct": 81,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      7,
+      12
+     ]
+    },
+    {
+     "limit": "Crane hook height",
+     "utilisation": 1.19,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      6,
+      9
+     ]
+    },
+    {
+     "limit": "Crane lift of the nacelle",
+     "utilisation": 1.14,
+     "over_in_pct": 80,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      7,
+      12
+     ]
+    },
+    {
+     "limit": "Main bearings, the rows we drew",
+     "utilisation": 1,
+     "over_in_pct": 61,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      7,
+      10,
+      13
+     ]
+    },
+    {
+     "limit": "Blade root studs, fatigue",
+     "utilisation": 0.94,
+     "over_in_pct": 29,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      7,
+      13,
+      18
+     ]
+    },
+    {
+     "limit": "Spar cap strain, worst gust",
+     "utilisation": 0.93,
+     "over_in_pct": 9,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      10,
+      14,
+      17
+     ]
+    },
+    {
+     "limit": "Tower base weld",
+     "utilisation": 0.9,
+     "over_in_pct": 53,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      5,
+      10,
+      15
+     ]
+    },
+    {
+     "limit": "Blade tip to tower gap",
+     "utilisation": 0.89,
+     "over_in_pct": 10,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      12,
+      15
+     ]
+    },
+    {
+     "limit": "Tower beat, passing blades",
+     "utilisation": 0.86,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      13,
+      15,
+      17
+     ]
+    },
+    {
+     "limit": "Flutter",
+     "utilisation": 0.83,
+     "over_in_pct": 35,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      14,
+      18
+     ]
+    },
+    {
+     "limit": "Tower beat, once a turn",
+     "utilisation": 0.71,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      15,
+      17,
+      18
+     ]
+    },
+    {
+     "limit": "Pitch bearing, worst gust",
+     "utilisation": 0.71,
+     "over_in_pct": 10,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      10,
+      16,
+      18
+     ]
+    },
+    {
+     "limit": "Pitch bearing wear, small moves",
+     "utilisation": 0.63,
+     "over_in_pct": 32,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      6,
+      13,
+      18
+     ]
+    },
+    {
+     "limit": "Blade root strength, worst gust",
+     "utilisation": 0.35,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      19,
+      20,
+      20
+     ]
+    },
+    {
+     "limit": "Root laminate, own weight",
+     "utilisation": 0.35,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      19,
+      19,
+      20
+     ]
+    }
+   ]
+  }
+ },
+ "drawn_weights": {
+  "words": "same machine, weights as drawn",
+  "first": [
+   {
+    "limit": "Blade root on a road",
+    "first_in_pct": 70,
+    "crossing_m_5_50_95": [
+     198,
+     211,
+     227
+    ]
+   },
+   {
+    "limit": "Trailing edge at widest chord",
+    "first_in_pct": 13,
+    "crossing_m_5_50_95": [
+     190,
+     201,
+     220
+    ]
+   },
+   {
+    "limit": "Tower shell, gust that turns",
+    "first_in_pct": 11,
+    "crossing_m_5_50_95": [
+     123,
+     153,
+     180
+    ]
+   },
+   {
+    "limit": "Main bearings, the rows we drew",
+    "first_in_pct": 6,
+    "crossing_m_5_50_95": [
+     211,
+     216,
+     225
+    ]
+   }
+  ],
+  "first_in_the_machine": [
+   {
+    "limit": "Main bearings, the rows we drew",
+    "first_in_pct": 57,
+    "crossing_m_5_50_95": [
+     213,
+     238,
+     279
+    ]
+   },
+   {
+    "limit": "Trailing edge at widest chord",
+    "first_in_pct": 31,
+    "crossing_m_5_50_95": [
+     192,
+     218,
+     264
+    ]
+   },
+   {
+    "limit": "Tower shell, gust that turns",
+    "first_in_pct": 11,
+    "crossing_m_5_50_95": [
+     123,
+     153,
+     180
+    ]
+   }
+  ],
+  "none_pct": 0,
+  "sizes": {
+   "180": [
+    {
+     "limit": "Pile weld, waves from ahead",
+     "utilisation": 2.41,
+     "over_in_pct": 100,
+     "first_in_pct": 72,
+     "place_5_50_95": [
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from the side",
+     "utilisation": 2.09,
+     "over_in_pct": 100,
+     "first_in_pct": 28,
+     "place_5_50_95": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "limit": "Tower shell, gust that turns",
+     "utilisation": 1.6,
+     "over_in_pct": 99,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      4,
+      7
+     ]
+    },
+    {
+     "limit": "Tower base weld",
+     "utilisation": 1.6,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "limit": "Leading edge rain erosion",
+     "utilisation": 1.26,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "limit": "Tower beat, once a turn",
+     "utilisation": 1.18,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "limit": "Spar cap strain, worst gust",
+     "utilisation": 0.89,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      7,
+      9,
+      12
+     ]
+    },
+    {
+     "limit": "Blade root on a road",
+     "utilisation": 0.88,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      7,
+      9,
+      11
+     ]
+    },
+    {
+     "limit": "Flutter",
+     "utilisation": 0.83,
+     "over_in_pct": 34,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      5,
+      9,
+      14
+     ]
+    },
+    {
+     "limit": "Trailing edge at widest chord",
+     "utilisation": 0.81,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      7,
+      11,
+      14
+     ]
+    },
+    {
+     "limit": "Main bearings, the rows we drew",
+     "utilisation": 0.77,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      8,
+      10,
+      13
+     ]
+    },
+    {
+     "limit": "Blade tip to tower gap",
+     "utilisation": 0.75,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      8,
+      10,
+      12
+     ]
+    },
+    {
+     "limit": "Crane hook height",
+     "utilisation": 0.65,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "limit": "Pitch bearing, worst gust",
+     "utilisation": 0.64,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      7,
+      12,
+      14
+     ]
+    },
+    {
+     "limit": "Tower beat, passing blades",
+     "utilisation": 0.52,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      15,
+      15,
+      15
+     ]
+    },
+    {
+     "limit": "Blade root studs, fatigue",
+     "utilisation": 0.36,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      16,
+      16,
+      18
+     ]
+    },
+    {
+     "limit": "Blade root strength, worst gust",
+     "utilisation": 0.32,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "limit": "Crane lift of the nacelle",
+     "utilisation": 0.26,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      16,
+      18,
+      19
+     ]
+    },
+    {
+     "limit": "Root laminate, own weight",
+     "utilisation": 0.22,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      18,
+      19,
+      19
+     ]
+    },
+    {
+     "limit": "Pitch bearing wear, small moves",
+     "utilisation": 0.06,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      20,
+      20,
+      20
+     ]
+    }
+   ],
+   "242": [
+    {
+     "limit": "Tower shell, gust that turns",
+     "utilisation": 2.53,
+     "over_in_pct": 100,
+     "first_in_pct": 89,
+     "place_5_50_95": [
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from the side",
+     "utilisation": 1.6,
+     "over_in_pct": 100,
+     "first_in_pct": 10,
+     "place_5_50_95": [
+      1,
+      2,
+      5
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from ahead",
+     "utilisation": 1.46,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "limit": "Leading edge rain erosion",
+     "utilisation": 1.26,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "limit": "Blade root on a road",
+     "utilisation": 1.18,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "limit": "Tower beat, once a turn",
+     "utilisation": 1.03,
+     "over_in_pct": 84,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      6,
+      7,
+      9
+     ]
+    },
+    {
+     "limit": "Tower base weld",
+     "utilisation": 0.98,
+     "over_in_pct": 74,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      6,
+      10
+     ]
+    },
+    {
+     "limit": "Main bearings, the rows we drew",
+     "utilisation": 0.97,
+     "over_in_pct": 47,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      6,
+      8,
+      10
+     ]
+    },
+    {
+     "limit": "Trailing edge at widest chord",
+     "utilisation": 0.97,
+     "over_in_pct": 33,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      6,
+      10,
+      13
+     ]
+    },
+    {
+     "limit": "Spar cap strain, worst gust",
+     "utilisation": 0.88,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      12,
+      14
+     ]
+    },
+    {
+     "limit": "Crane hook height",
+     "utilisation": 0.86,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      11,
+      13
+     ]
+    },
+    {
+     "limit": "Flutter",
+     "utilisation": 0.83,
+     "over_in_pct": 34,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      11,
+      16
+     ]
+    },
+    {
+     "limit": "Blade tip to tower gap",
+     "utilisation": 0.81,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      11,
+      13
+     ]
+    },
+    {
+     "limit": "Pitch bearing, worst gust",
+     "utilisation": 0.64,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      10,
+      14,
+      17
+     ]
+    },
+    {
+     "limit": "Crane lift of the nacelle",
+     "utilisation": 0.62,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      13,
+      15,
+      17
+     ]
+    },
+    {
+     "limit": "Tower beat, passing blades",
+     "utilisation": 0.6,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      14,
+      16,
+      17
+     ]
+    },
+    {
+     "limit": "Blade root studs, fatigue",
+     "utilisation": 0.55,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      14,
+      17,
+      17
+     ]
+    },
+    {
+     "limit": "Blade root strength, worst gust",
+     "utilisation": 0.32,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "limit": "Root laminate, own weight",
+     "utilisation": 0.27,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "limit": "Pitch bearing wear, small moves",
+     "utilisation": 0.18,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      18,
+      19,
+      20
+     ]
+    }
+   ],
+   "300": [
+    {
+     "limit": "Tower shell, gust that turns",
+     "utilisation": 2.99,
+     "over_in_pct": 100,
+     "first_in_pct": 100,
+     "place_5_50_95": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "limit": "Blade root on a road",
+     "utilisation": 1.47,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "limit": "Leading edge rain erosion",
+     "utilisation": 1.26,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      4,
+      6
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from the side",
+     "utilisation": 1.18,
+     "over_in_pct": 74,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      2,
+      6,
+      12
+     ]
+    },
+    {
+     "limit": "Crane lift of the nacelle",
+     "utilisation": 1.18,
+     "over_in_pct": 88,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      2,
+      6,
+      10
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from ahead",
+     "utilisation": 1.17,
+     "over_in_pct": 88,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      7,
+      10
+     ]
+    },
+    {
+     "limit": "Main bearings, the rows we drew",
+     "utilisation": 1.15,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      6,
+      8
+     ]
+    },
+    {
+     "limit": "Trailing edge at widest chord",
+     "utilisation": 1.13,
+     "over_in_pct": 67,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      8,
+      12
+     ]
+    },
+    {
+     "limit": "Crane hook height",
+     "utilisation": 1.05,
+     "over_in_pct": 86,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      6,
+      8,
+      10
+     ]
+    },
+    {
+     "limit": "Tower beat, once a turn",
+     "utilisation": 0.95,
+     "over_in_pct": 40,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      8,
+      10,
+      12
+     ]
+    },
+    {
+     "limit": "Spar cap strain, worst gust",
+     "utilisation": 0.87,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      11,
+      14,
+      16
+     ]
+    },
+    {
+     "limit": "Blade tip to tower gap",
+     "utilisation": 0.84,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      10,
+      12,
+      15
+     ]
+    },
+    {
+     "limit": "Flutter",
+     "utilisation": 0.83,
+     "over_in_pct": 34,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      13,
+      18
+     ]
+    },
+    {
+     "limit": "Tower base weld",
+     "utilisation": 0.81,
+     "over_in_pct": 24,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      7,
+      12,
+      15
+     ]
+    },
+    {
+     "limit": "Blade root studs, fatigue",
+     "utilisation": 0.78,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      11,
+      15,
+      18
+     ]
+    },
+    {
+     "limit": "Tower beat, passing blades",
+     "utilisation": 0.64,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      15,
+      17,
+      18
+     ]
+    },
+    {
+     "limit": "Pitch bearing, worst gust",
+     "utilisation": 0.64,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      11,
+      16,
+      18
+     ]
+    },
+    {
+     "limit": "Pitch bearing wear, small moves",
+     "utilisation": 0.44,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      13,
+      17,
+      18
+     ]
+    },
+    {
+     "limit": "Blade root strength, worst gust",
+     "utilisation": 0.32,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      19,
+      20,
+      20
+     ]
+    },
+    {
+     "limit": "Root laminate, own weight",
+     "utilisation": 0.32,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      19,
+      19,
+      20
+     ]
+    }
+   ],
+   "340": [
+    {
+     "limit": "Tower shell, gust that turns",
+     "utilisation": 3.27,
+     "over_in_pct": 100,
+     "first_in_pct": 99,
+     "place_5_50_95": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "limit": "Crane lift of the nacelle",
+     "utilisation": 1.72,
+     "over_in_pct": 100,
+     "first_in_pct": 1,
+     "place_5_50_95": [
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "limit": "Blade root on a road",
+     "utilisation": 1.66,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      2,
+      3,
+      3
+     ]
+    },
+    {
+     "limit": "Main bearings, the rows we drew",
+     "utilisation": 1.28,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "limit": "Leading edge rain erosion",
+     "utilisation": 1.26,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "limit": "Trailing edge at widest chord",
+     "utilisation": 1.25,
+     "over_in_pct": 88,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      7,
+      10
+     ]
+    },
+    {
+     "limit": "Crane hook height",
+     "utilisation": 1.19,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      5,
+      7,
+      8
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from ahead",
+     "utilisation": 1.12,
+     "over_in_pct": 75,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      6,
+      8,
+      12
+     ]
+    },
+    {
+     "limit": "Blade root studs, fatigue",
+     "utilisation": 0.97,
+     "over_in_pct": 34,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      7,
+      12,
+      16
+     ]
+    },
+    {
+     "limit": "Spar cap strain, worst gust",
+     "utilisation": 0.92,
+     "over_in_pct": 5,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      13,
+      16
+     ]
+    },
+    {
+     "limit": "Tower beat, once a turn",
+     "utilisation": 0.92,
+     "over_in_pct": 18,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      11,
+      14
+     ]
+    },
+    {
+     "limit": "Blade tip to tower gap",
+     "utilisation": 0.89,
+     "over_in_pct": 14,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      11,
+      14
+     ]
+    },
+    {
+     "limit": "Flutter",
+     "utilisation": 0.83,
+     "over_in_pct": 34,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      5,
+      13,
+      18
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from the side",
+     "utilisation": 0.82,
+     "over_in_pct": 9,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      15,
+      18
+     ]
+    },
+    {
+     "limit": "Tower base weld",
+     "utilisation": 0.8,
+     "over_in_pct": 22,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      8,
+      12,
+      16
+     ]
+    },
+    {
+     "limit": "Pitch bearing, worst gust",
+     "utilisation": 0.7,
+     "over_in_pct": 7,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      15,
+      18
+     ]
+    },
+    {
+     "limit": "Tower beat, passing blades",
+     "utilisation": 0.66,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "limit": "Pitch bearing wear, small moves",
+     "utilisation": 0.5,
+     "over_in_pct": 1,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      10,
+      16,
+      18
+     ]
+    },
+    {
+     "limit": "Root laminate, own weight",
+     "utilisation": 0.36,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      19,
+      19,
+      20
+     ]
+    },
+    {
+     "limit": "Blade root strength, worst gust",
+     "utilisation": 0.35,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      19,
+      20,
+      20
+     ]
+    }
+   ]
+  }
+ },
+ "redesigned": {
+  "words": "drawn weights, one design change per limit",
+  "first": [
+   {
+    "limit": "Blade root on a road",
+    "first_in_pct": 87,
+    "crossing_m_5_50_95": [
+     172,
+     184,
+     198
+    ]
+   },
+   {
+    "limit": "Pile weld, waves from ahead",
+    "first_in_pct": 13,
+    "crossing_m_5_50_95": [
+     156,
+     158,
+     162
+    ]
+   }
+  ],
+  "first_in_the_machine": [
+   {
+    "limit": "Main bearings, the rows we drew",
+    "first_in_pct": 87,
+    "crossing_m_5_50_95": [
+     234,
+     234,
+     234
+    ]
+   },
+   {
+    "limit": "Pile weld, waves from ahead",
+    "first_in_pct": 13,
+    "crossing_m_5_50_95": [
+     156,
+     158,
+     162
+    ]
+   }
+  ],
+  "none_pct": 0,
+  "sizes": {
+   "180": [
+    {
+     "limit": "Leading edge rain erosion",
+     "utilisation": 1.26,
+     "over_in_pct": 100,
+     "first_in_pct": 100,
+     "place_5_50_95": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "limit": "Blade root on a road",
+     "utilisation": 1.01,
+     "over_in_pct": 39,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      2,
+      3,
+      3
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from ahead",
+     "utilisation": 0.94,
+     "over_in_pct": 50,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "limit": "Tower beat, once a turn",
+     "utilisation": 0.84,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      4,
+      6
+     ]
+    },
+    {
+     "limit": "Flutter",
+     "utilisation": 0.83,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      5,
+      5
+     ]
+    },
+    {
+     "limit": "Main bearings, the rows we drew",
+     "utilisation": 0.82,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      5,
+      6,
+      6
+     ]
+    },
+    {
+     "limit": "Spar cap strain, worst gust",
+     "utilisation": 0.79,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      7,
+      7,
+      7
+     ]
+    },
+    {
+     "limit": "Tower beat, passing blades",
+     "utilisation": 0.73,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      8,
+      9,
+      11
+     ]
+    },
+    {
+     "limit": "Trailing edge at widest chord",
+     "utilisation": 0.69,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      8,
+      9,
+      11
+     ]
+    },
+    {
+     "limit": "Crane hook height",
+     "utilisation": 0.65,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      11,
+      12
+     ]
+    },
+    {
+     "limit": "Blade tip to tower gap",
+     "utilisation": 0.65,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      8,
+      10,
+      12
+     ]
+    },
+    {
+     "limit": "Tower shell, gust that turns",
+     "utilisation": 0.6,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      12,
+      13,
+      13
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from the side",
+     "utilisation": 0.59,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      13,
+      14,
+      14
+     ]
+    },
+    {
+     "limit": "Tower base weld",
+     "utilisation": 0.56,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      8,
+      11,
+      14
+     ]
+    },
+    {
+     "limit": "Pitch bearing, worst gust",
+     "utilisation": 0.53,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      15,
+      15,
+      15
+     ]
+    },
+    {
+     "limit": "Blade root studs, fatigue",
+     "utilisation": 0.38,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      16,
+      16,
+      16
+     ]
+    },
+    {
+     "limit": "Crane lift of the nacelle",
+     "utilisation": 0.26,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      17,
+      18,
+      18
+     ]
+    },
+    {
+     "limit": "Blade root strength, worst gust",
+     "utilisation": 0.26,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      17,
+      17,
+      18
+     ]
+    },
+    {
+     "limit": "Root laminate, own weight",
+     "utilisation": 0.19,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      19,
+      19,
+      19
+     ]
+    },
+    {
+     "limit": "Pitch bearing wear, small moves",
+     "utilisation": 0.16,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      20,
+      20,
+      20
+     ]
+    }
+   ],
+   "242": [
+    {
+     "limit": "Blade root on a road",
+     "utilisation": 1.36,
+     "over_in_pct": 100,
+     "first_in_pct": 81,
+     "place_5_50_95": [
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "limit": "Leading edge rain erosion",
+     "utilisation": 1.26,
+     "over_in_pct": 100,
+     "first_in_pct": 19,
+     "place_5_50_95": [
+      1,
+      2,
+      2
+     ]
+    },
+    {
+     "limit": "Main bearings, the rows we drew",
+     "utilisation": 1.03,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      4,
+      4
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from ahead",
+     "utilisation": 0.99,
+     "over_in_pct": 73,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      3,
+      4
+     ]
+    },
+    {
+     "limit": "Tower shell, gust that turns",
+     "utilisation": 0.91,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      5,
+      5,
+      6
+     ]
+    },
+    {
+     "limit": "Crane hook height",
+     "utilisation": 0.86,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      5,
+      7,
+      9
+     ]
+    },
+    {
+     "limit": "Trailing edge at widest chord",
+     "utilisation": 0.85,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "limit": "Tower beat, once a turn",
+     "utilisation": 0.85,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      5,
+      6,
+      9
+     ]
+    },
+    {
+     "limit": "Flutter",
+     "utilisation": 0.83,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      8,
+      9,
+      9
+     ]
+    },
+    {
+     "limit": "Spar cap strain, worst gust",
+     "utilisation": 0.75,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      10,
+      10,
+      12
+     ]
+    },
+    {
+     "limit": "Tower beat, passing blades",
+     "utilisation": 0.72,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      11,
+      12,
+      14
+     ]
+    },
+    {
+     "limit": "Blade tip to tower gap",
+     "utilisation": 0.67,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      10,
+      12,
+      14
+     ]
+    },
+    {
+     "limit": "Crane lift of the nacelle",
+     "utilisation": 0.62,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      10,
+      14,
+      15
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from the side",
+     "utilisation": 0.61,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "limit": "Tower base weld",
+     "utilisation": 0.6,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      10,
+      12,
+      15
+     ]
+    },
+    {
+     "limit": "Pitch bearing, worst gust",
+     "utilisation": 0.51,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      16,
+      16,
+      16
+     ]
+    },
+    {
+     "limit": "Blade root studs, fatigue",
+     "utilisation": 0.48,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      17,
+      17,
+      17
+     ]
+    },
+    {
+     "limit": "Blade root strength, worst gust",
+     "utilisation": 0.25,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      18,
+      18,
+      18
+     ]
+    },
+    {
+     "limit": "Root laminate, own weight",
+     "utilisation": 0.24,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      19,
+      19,
+      19
+     ]
+    },
+    {
+     "limit": "Pitch bearing wear, small moves",
+     "utilisation": 0.23,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      20,
+      20,
+      20
+     ]
+    }
+   ],
+   "300": [
+    {
+     "limit": "Blade root on a road",
+     "utilisation": 1.69,
+     "over_in_pct": 100,
+     "first_in_pct": 100,
+     "place_5_50_95": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "limit": "Leading edge rain erosion",
+     "utilisation": 1.26,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "limit": "Main bearings, the rows we drew",
+     "utilisation": 1.23,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      3,
+      4
+     ]
+    },
+    {
+     "limit": "Crane lift of the nacelle",
+     "utilisation": 1.18,
+     "over_in_pct": 88,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      2,
+      4,
+      8
+     ]
+    },
+    {
+     "limit": "Crane hook height",
+     "utilisation": 1.05,
+     "over_in_pct": 86,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      5,
+      8
+     ]
+    },
+    {
+     "limit": "Tower shell, gust that turns",
+     "utilisation": 1.04,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "limit": "Trailing edge at widest chord",
+     "utilisation": 1.01,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from ahead",
+     "utilisation": 0.92,
+     "over_in_pct": 43,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      5,
+      8,
+      8
+     ]
+    },
+    {
+     "limit": "Flutter",
+     "utilisation": 0.83,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      9,
+      10
+     ]
+    },
+    {
+     "limit": "Tower beat, once a turn",
+     "utilisation": 0.79,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      10,
+      12
+     ]
+    },
+    {
+     "limit": "Tower beat, passing blades",
+     "utilisation": 0.77,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      10,
+      12,
+      14
+     ]
+    },
+    {
+     "limit": "Spar cap strain, worst gust",
+     "utilisation": 0.74,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      11,
+      12,
+      14
+     ]
+    },
+    {
+     "limit": "Blade tip to tower gap",
+     "utilisation": 0.7,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      11,
+      13,
+      14
+     ]
+    },
+    {
+     "limit": "Tower base weld",
+     "utilisation": 0.62,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      13,
+      14
+     ]
+    },
+    {
+     "limit": "Blade root studs, fatigue",
+     "utilisation": 0.59,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      15,
+      15,
+      15
+     ]
+    },
+    {
+     "limit": "Pitch bearing, worst gust",
+     "utilisation": 0.51,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      16,
+      16,
+      16
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from the side",
+     "utilisation": 0.5,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      17,
+      17,
+      17
+     ]
+    },
+    {
+     "limit": "Pitch bearing wear, small moves",
+     "utilisation": 0.31,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      18,
+      18,
+      18
+     ]
+    },
+    {
+     "limit": "Root laminate, own weight",
+     "utilisation": 0.29,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      19,
+      19,
+      19
+     ]
+    },
+    {
+     "limit": "Blade root strength, worst gust",
+     "utilisation": 0.25,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      20,
+      20,
+      20
+     ]
+    }
+   ],
+   "340": [
+    {
+     "limit": "Blade root on a road",
+     "utilisation": 1.91,
+     "over_in_pct": 100,
+     "first_in_pct": 67,
+     "place_5_50_95": [
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "limit": "Crane lift of the nacelle",
+     "utilisation": 1.72,
+     "over_in_pct": 100,
+     "first_in_pct": 33,
+     "place_5_50_95": [
+      1,
+      2,
+      2
+     ]
+    },
+    {
+     "limit": "Main bearings, the rows we drew",
+     "utilisation": 1.37,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "limit": "Leading edge rain erosion",
+     "utilisation": 1.26,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      4,
+      5
+     ]
+    },
+    {
+     "limit": "Tower shell, gust that turns",
+     "utilisation": 1.19,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      5,
+      6,
+      6
+     ]
+    },
+    {
+     "limit": "Crane hook height",
+     "utilisation": 1.19,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "limit": "Trailing edge at widest chord",
+     "utilisation": 1.12,
+     "over_in_pct": 100,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      6,
+      7,
+      7
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from ahead",
+     "utilisation": 0.86,
+     "over_in_pct": 13,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      8,
+      8,
+      9
+     ]
+    },
+    {
+     "limit": "Flutter",
+     "utilisation": 0.83,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "limit": "Tower beat, passing blades",
+     "utilisation": 0.8,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      12,
+      14
+     ]
+    },
+    {
+     "limit": "Spar cap strain, worst gust",
+     "utilisation": 0.78,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      10,
+      12,
+      13
+     ]
+    },
+    {
+     "limit": "Blade tip to tower gap",
+     "utilisation": 0.76,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      8,
+      11,
+      14
+     ]
+    },
+    {
+     "limit": "Tower beat, once a turn",
+     "utilisation": 0.76,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      12,
+      14
+     ]
+    },
+    {
+     "limit": "Blade root studs, fatigue",
+     "utilisation": 0.67,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      14,
+      15,
+      15
+     ]
+    },
+    {
+     "limit": "Tower base weld",
+     "utilisation": 0.63,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      9,
+      14,
+      15
+     ]
+    },
+    {
+     "limit": "Pitch bearing, worst gust",
+     "utilisation": 0.56,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      16,
+      16,
+      16
+     ]
+    },
+    {
+     "limit": "Pile weld, waves from the side",
+     "utilisation": 0.43,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      17,
+      17,
+      17
+     ]
+    },
+    {
+     "limit": "Pitch bearing wear, small moves",
+     "utilisation": 0.34,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      18,
+      18,
+      18
+     ]
+    },
+    {
+     "limit": "Root laminate, own weight",
+     "utilisation": 0.32,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      19,
+      19,
+      19
+     ]
+    },
+    {
+     "limit": "Blade root strength, worst gust",
+     "utilisation": 0.28,
+     "over_in_pct": 0,
+     "first_in_pct": 0,
+     "place_5_50_95": [
+      20,
+      20,
+      20
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "fatigue-test-in-the-bedroom",
+ "verdict": "agrees",
+ "number": 2.2,
+ "unit": "percent of the root's stiffness lost when the sound changes by 1 dB",
+ "says": "Shake our blade edgewise at its own 0.73 Hz and let the first ten metres lose stiffness. A tenth of it moves the note by only 0.7 percent, far too little for an ear. But the shaker keeps its beat and the blade slides away from it: the swing drops by a step an ear can just hear, 1 dB, when 2 to 7 percent is gone. So the sleeper would wake at the loudness, not at the note. How soon depends on whether the shaker sits on the peak or beside it.",
+ "why_this_test": "What would a microphone in the hub have to change by to wake a man a mile away?",
+ "inputs": {
+  "edge_note_Hz": 0.72908,
+  "soft_part_m": 10
+ },
+ "assumed": [
+  "damping 0.5 and 1 percent of critical",
+  "shaker on the peak or 1 percent below it",
+  "1 dB is the smallest step a listener notices"
+ ],
+ "would_change_it": "His rig: how it was driven is not in the source.",
+ "numbers": {
+  "note_falls_percent": {
+   "0.01": 0.06563,
+   "0.02": 0.13257,
+   "0.05": 0.34108,
+   "0.1": 0.71663,
+   "0.2": 1.5947
+  },
+  "loudness_change_dB": {
+   "0.005": {
+    "0": {
+     "0.01": -0.07994,
+     "0.02": -0.30694,
+     "0.05": -1.6938,
+     "0.1": -4.9325,
+     "0.2": -10.685
+    },
+    "-0.01": {
+     "0.01": 0.4582,
+     "0.02": 0.94484,
+     "0.05": 2.5855,
+     "0.1": 5.7343,
+     "0.2": 2.9896
+    }
+   },
+   "0.01": {
+    "0": {
+     "0.01": -0.024381,
+     "0.02": -0.087282,
+     "0.05": -0.50917,
+     "0.1": -1.8731,
+     "0.2": -5.6839
+    },
+    "-0.01": {
+     "0.01": 0.27926,
+     "0.02": 0.56296,
+     "0.05": 1.4187,
+     "0.1": 2.6287,
+     "0.2": 1.5475
+    }
+   }
+  },
+  "stiffness_loss_for_1_dB": {
+   "0.005, beat +0%": 0.038,
+   "0.005, beat -1%": 0.022,
+   "0.01, beat +0%": 0.072,
+   "0.01, beat -1%": 0.036
+  }
+ },
+ "file": "analysis/frontier/touch.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "eb6261bc2973"
+}

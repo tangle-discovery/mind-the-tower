@@ -1,0 +1,19 @@
+Every line is from its own commit and its own time (UTC): the check runs subsystem by subsystem, so one can be a round behind another. Pieces and kinds are counted in the newest build.
+overlap: two pieces share volume more than 1 mm deep. loose: touches nothing within 2 mm. islands: groups that touch only each other.
+The faults one by one: machine/faults/<subsystem>.txt. A fault between two subsystems stands in both lists.
+
+subsystem       pieces  wanted  kinds  overlap  loose  islands   commit    time
+hub             10,737   1,700    332       70      3        1   09d999a2  07:56
+blade            6,549   2,300    118       10      0        0   1c50985   07:43
+main_bearing     4,297     900    281        3      0        0   09d999a2  07:56
+gen_rotor       16,188   2,800    153        1      0        0   09d999a2  07:57
+stator          14,844   2,600    241       17      2        0   09d999a2  07:51
+bedplate         5,905   1,900    220       23      0        2   1c50985   07:47
+electrical      14,103   1,900    590       55      8        1   09d999a2  07:55
+cooling         10,179   1,500    383       13      0        0   09d999a2  07:51
+services         8,766   1,500    689       47      1        0   09d999a2  08:00
+access           8,801   1,700    277      135      0        1   1c50985   07:43
+cover            9,381   1,300    275       93      0        0   09d999a2  07:59
+tower            6,494   2,600    164       80      2        0   1c50985   07:42
+foundation       6,319   1,500    372      412     13       17   09d999a2  07:50
+vessel           3,786   1,500    361       15      1        0   09d999a2  07:50

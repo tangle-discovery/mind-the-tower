@@ -1,0 +1,150 @@
+{
+ "source": "analysis/nacelle/bedplate/hole_spots.py",
+ "kind": "computed, solid model h 300, own foot; damage of 25 years, 1 is the end; notches 2.5 and 1.5 assumed",
+ "built": "pipe stands on bosses 30 mm proud with the thread 26 deep, cooler tapped into the bulkhead",
+ "rows": [
+  {
+   "hole": "pipe stand 1, M12",
+   "at_mm": [
+    -4770,
+    483,
+    3394
+   ],
+   "nearest_mm": 79,
+   "farthest_mm": 195,
+   "gust_MPa": 90.8,
+   "damage_tapped_into_the_wall": 0.29,
+   "damage_at_the_foot_of_a_boss": 0.00032
+  },
+  {
+   "hole": "pipe stand 2, M12",
+   "at_mm": [
+    -4043,
+    538,
+    3157
+   ],
+   "nearest_mm": 78,
+   "farthest_mm": 183,
+   "gust_MPa": 96.4,
+   "damage_tapped_into_the_wall": 0.3,
+   "damage_at_the_foot_of_a_boss": 0.00035
+  },
+  {
+   "hole": "pipe stand 3, M12",
+   "at_mm": [
+    -3405,
+    632,
+    2776
+   ],
+   "nearest_mm": 71,
+   "farthest_mm": 183,
+   "gust_MPa": 98.7,
+   "damage_tapped_into_the_wall": 0.066,
+   "damage_at_the_foot_of_a_boss": 4.2e-05
+  },
+  {
+   "hole": "pipe stand 4, M12",
+   "at_mm": [
+    -1891,
+    648,
+    5760
+   ],
+   "nearest_mm": 88,
+   "farthest_mm": 187,
+   "gust_MPa": 76.8,
+   "damage_tapped_into_the_wall": 0.0078,
+   "damage_at_the_foot_of_a_boss": 1.3e-06
+  },
+  {
+   "hole": "pipe stand 5, M12",
+   "at_mm": [
+    -2748,
+    424,
+    6042
+   ],
+   "nearest_mm": 85,
+   "farthest_mm": 181,
+   "gust_MPa": 75.4,
+   "damage_tapped_into_the_wall": 0.027,
+   "damage_at_the_foot_of_a_boss": 6.2e-06
+  },
+  {
+   "hole": "pipe stand 6, M12",
+   "at_mm": [
+    -3597,
+    384,
+    6182
+   ],
+   "nearest_mm": 64,
+   "farthest_mm": 173,
+   "gust_MPa": 93.6,
+   "damage_tapped_into_the_wall": 0.86,
+   "damage_at_the_foot_of_a_boss": 0.00074
+  },
+  {
+   "hole": "pipe stand 7, M12",
+   "at_mm": [
+    -4410,
+    386,
+    6276
+   ],
+   "nearest_mm": 86,
+   "farthest_mm": 172,
+   "gust_MPa": 82.9,
+   "damage_tapped_into_the_wall": 0.32,
+   "damage_at_the_foot_of_a_boss": 0.00021
+  },
+  {
+   "hole": "cooler foot 1, M16",
+   "at_mm": [
+    -1266,
+    735,
+    3908
+   ],
+   "nearest_mm": 73,
+   "farthest_mm": 129,
+   "gust_MPa": 128.0,
+   "damage_tapped_into_the_wall": 0.0071,
+   "damage_at_the_foot_of_a_boss": 2.2e-06
+  },
+  {
+   "hole": "cooler foot 2, M16",
+   "at_mm": [
+    -1266,
+    1165,
+    3908
+   ],
+   "nearest_mm": 26,
+   "farthest_mm": 134,
+   "gust_MPa": 96.7,
+   "damage_tapped_into_the_wall": 0.0002,
+   "damage_at_the_foot_of_a_boss": 3.7e-08
+  },
+  {
+   "hole": "cooler foot 3, M16",
+   "at_mm": [
+    -653,
+    735,
+    4677
+   ],
+   "nearest_mm": 49,
+   "farthest_mm": 134,
+   "gust_MPa": 82.1,
+   "damage_tapped_into_the_wall": 3.6e-06,
+   "damage_at_the_foot_of_a_boss": 6e-10
+  },
+  {
+   "hole": "cooler foot 4, M16",
+   "at_mm": [
+    -653,
+    1165,
+    4677
+   ],
+   "nearest_mm": 62,
+   "farthest_mm": 154,
+   "gust_MPa": 85.4,
+   "damage_tapped_into_the_wall": 7.2e-06,
+   "damage_at_the_foot_of_a_boss": 1.2e-09
+  }
+ ]
+}

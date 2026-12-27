@@ -1,0 +1,12 @@
+case,wind_m_s,fault,pitch_at_gust_start_deg,rotor_speed_before_rpm,max_rotor_speed_rpm,time_of_max_speed_s,overspeed_percent_of_7.56_rpm,max_thrust_MN,min_thrust_MN,min_tip_tower_clearance_m,time_of_min_clearance_s,max_root_flap_moment_MNm,min_root_flap_moment_MNm,max_abs_tower_base_moment_MNm,max_electric_power_MW,seconds_from_gust_to_below_1_rpm,rotor_speed_at_end_rpm,data_used_up_to_s
+stuck/u14_control,14,controller working,10.08,7.559,8.197,47.35,8.4,2.392,0.756,22.73,46.25,53.60,13.06,329.1,16.26,not within run,7.572,85.0
+stuck/u14_held,14,"pitch held from gust start, generator stays on",10.08,7.559,8.109,47.45,7.3,2.287,1.283,23.31,46.25,51.01,24.33,309.3,16.09,not within run,7.560,85.0
+stuck/u14_feather2,14,"feather at 2 deg/s, generator off",10.08,7.559,8.479,43.45,12.2,1.652,-1.093,26.10,40.95,40.26,-37.91,372.4,15.02,29.0,0.048,85.0
+stuck/u14_feather5,14,"feather at 5 deg/s, generator off",10.08,7.559,8.240,42.30,9.0,1.652,-1.305,26.10,40.95,40.26,-41.18,465.6,15.02,15.4,0.060,85.0
+stuck/u18_control,18,controller working,15.41,7.559,8.360,47.00,10.6,2.103,0.505,27.05,46.30,44.63,1.53,302.6,16.59,not within run,7.577,85.0
+stuck/u18_held,18,"pitch held from gust start, generator stays on",15.41,7.559,8.303,47.05,9.8,2.051,0.752,27.25,46.30,43.41,6.86,292.6,16.47,not within run,7.572,85.0
+stuck/u18_feather2,18,"feather at 2 deg/s, generator off",15.41,7.559,8.191,42.30,8.4,1.322,-0.573,29.87,41.00,31.77,-30.69,289.5,15.02,28.7,0.053,85.0
+stuck/u18_feather5,18,"feather at 5 deg/s, generator off",15.41,7.559,8.080,41.70,6.9,1.322,-1.049,29.87,41.00,31.77,-39.96,437.8,15.02,13.6,0.048,85.0
+stuck/u25_control,25,controller working,22.55,7.559,8.644,46.70,14.3,1.902,0.255,32.93,46.45,37.05,-12.80,300.7,17.15,not within run,7.583,85.0
+stuck/u25_feather2,25,"feather at 2 deg/s, generator off",22.55,7.559,8.027,41.70,6.2,1.090,-0.322,28.29,67.55,25.18,-26.14,277.1,15.01,27.7,0.092,85.0
+stuck/u25_feather5,25,"feather at 5 deg/s, generator off",22.55,7.560,7.966,41.70,5.4,1.090,-0.750,29.14,49.25,25.18,-37.17,361.4,15.01,12.2,0.087,85.0

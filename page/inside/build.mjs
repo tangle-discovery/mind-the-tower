@@ -1,0 +1,12 @@
+#!/usr/bin/env node
+// node page/inside/build.mjs -> page/inside/dist/index.html, this scene alone. three and esbuild are the page's own (page/node_modules); the CAD is the page's own (page/assets).
+import { createRequire } from 'node:module'; import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'; import { dirname, join } from 'node:path'; import { fileURLToPath } from 'node:url'; import { gzipSync } from 'node:zlib';
+const here = dirname(fileURLToPath(import.meta.url)), page = join(here, '..'), root = join(page, '..'), { build } = createRequire(join(page, 'package.json'))('esbuild'), T = f => readFileSync(join(root, f), 'utf8'), b64 = f => readFileSync(join(page, f)).toString('base64');
+const rows = {}; for (const f of ['machinery', 'structures']) for (const l of T(`knowledge/rows/${f}.jsonl`).split('\n').filter(Boolean)) { const r = JSON.parse(l); rows[r.id] = r; }
+const v = { '#machine': [T('build/derived.json'), 'json'], '#rows': [JSON.stringify(rows), 'json'] };
+const plug = { name: 'v', setup(b) { b.onResolve({ filter: /^#/ }, a => a.path === '#sim' ? { path: join(root, 'model/sim.js') } : { path: a.path, namespace: 'v' }); b.onLoad({ filter: /.*/, namespace: 'v' }, a => ({ contents: v[a.path][0], loader: v[a.path][1], resolveDir: here })); } };
+const o = { bundle: true, minify: true, write: false, format: 'iife', target: 'es2022', plugins: [plug], legalComments: 'none', logLevel: 'warning', nodePaths: [join(page, 'node_modules')] };
+const r = await build({ ...o, entryPoints: [join(here, 'src/dev.js')] }), own = await build({ ...o, format: 'esm', entryPoints: [join(here, 'src/scene.js')], external: ['three', '#*'] });
+const face = (n, f) => `@font-face{font-family:${n};src:url(data:font/woff2;base64,${b64(f)}) format("woff2")}`; let html = readFileSync(join(here, 'src/index.html'), 'utf8'); const put = (k, x) => { html = html.split(k).join(x); };
+put('%FONTS%', face('Paint', 'ride/font/paint.woff2') + face('Hand', 'ride/font/hand.woff2')); put('%GLB%', ['nacelle', 'rotor', 'support'].map(a => `<script type="text/plain" id="glb-${a}">${b64(`assets/${a}.glb`)}</script>`).join('')); put('%JS%', r.outputFiles[0].text.replace(/<\/script/g, '<\\/script'));
+mkdirSync(join(here, 'dist'), { recursive: true }); writeFileSync(join(here, 'dist/index.html'), html); const c = own.outputFiles[0].text; console.log(`page ${(html.length / 1048576).toFixed(2)} MB, scene code ${(c.length / 1024).toFixed(1)} kB, ${(gzipSync(c).length / 1024).toFixed(1)} kB packed`);

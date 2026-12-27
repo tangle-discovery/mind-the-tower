@@ -1,0 +1,168 @@
+{
+ "load_spread_factor": {
+  "value": 1.4,
+  "unit": "-",
+  "kind": "assumed",
+  "how": "rings and hub are not rigid: worst roller over the cosine value. The hub model gives the pad movement, a full ring model would settle it"
+ },
+ "roller_load": {
+  "value": 664.1408,
+  "unit": "kN",
+  "kind": "computed",
+  "how": "DG03 eq 29 with alpha 90 degrees, times the spread"
+ },
+ "roller_effective_length": {
+  "value": 65.0,
+  "unit": "mm",
+  "kind": "computed",
+  "how": "less the crowned ends"
+ },
+ "roller_contact_stress": {
+  "value": 3250.9771,
+  "unit": "MPa",
+  "kind": "computed",
+  "how": "Hertz line contact"
+ },
+ "static_factor": {
+  "value": 1.5139,
+  "unit": "-",
+  "kind": "computed",
+  "how": "DG03 eq 40"
+ },
+ "radial_roller_stress": {
+  "value": 1192.6887,
+  "unit": "MPa",
+  "kind": "computed",
+  "how": "radial row, 4 F / Z times 1.2"
+ },
+ "half_contact_width": {
+  "value": 2.0008,
+  "unit": "mm",
+  "kind": "computed",
+  "how": ""
+ },
+ "case_depth_needed": {
+  "value": 11.2,
+  "unit": "mm",
+  "kind": "computed",
+  "how": "where shear drops below 0.55 of the core strength 900 MPa over root 3"
+ },
+ "case_depth_specified": {
+  "value": 13,
+  "unit": "mm",
+  "kind": "computed",
+  "how": "550 HV depth, induction hardened"
+ },
+ "dynamic_capacity_axial": {
+  "value": 29240.7002,
+  "unit": "kN",
+  "kind": "computed",
+  "how": "Lundberg-Palmgren line contact: Q_c = 552 D^(29/27) l^(7/9) (D/dm)^(2/9) Z^(-1/4) per roller, times Z"
+ },
+ "equivalent_axial_load": {
+  "value": 26872.4131,
+  "unit": "kN",
+  "kind": "assumed",
+  "how": "DG03 form 0.75 Fr + Fa + 2 M / dm at half the characteristic moment"
+ },
+ "pitch_travel_25_years": {
+  "value": 120532.5,
+  "unit": "turns",
+  "kind": "assumed",
+  "how": "pitching about 55% of the time at a mean 0.1 deg/s; the physicist's pitch counter replaces this"
+ },
+ "L10_turns": {
+  "value": 530066.4669,
+  "unit": "turns",
+  "kind": "computed",
+  "how": "(C / P)^(10/3), times 0.4 for boundary lubrication and hard-case race"
+ },
+ "fatigue_margin": {
+  "value": 4.3977,
+  "unit": "-",
+  "kind": "computed",
+  "how": "L10 over travel"
+ },
+ "angle_between_rollers": {
+  "value": 1.6667,
+  "unit": "deg",
+  "kind": "computed",
+  "how": "pitch moves below this never bring a roller into its neighbour's track"
+ },
+ "dither_angle": {
+  "value": 0.0862,
+  "unit": "deg",
+  "kind": "computed",
+  "how": "moves smaller than one contact width: false brinelling, no grease comes in"
+ },
+ "double_row_ball_80mm_static_factor": {
+  "value": 0.9064,
+  "unit": "-",
+  "kind": "computed",
+  "how": "two rows of 195 balls, 520 kN each, 4340 MPa, 45 degrees, groove 0.53"
+ },
+ "double_row_ball_100mm_static_factor": {
+  "value": 1.133,
+  "unit": "-",
+  "kind": "computed",
+  "how": "two rows of 156 balls, 650 kN each, 4029 MPa, 45 degrees, groove 0.53"
+ },
+ "double_row_ball_120mm_static_factor": {
+  "value": 1.3596,
+  "unit": "-",
+  "kind": "computed",
+  "how": "two rows of 130 balls, 780 kN each, 3791 MPa, 45 degrees, groove 0.53"
+ },
+ "double_row_ball_140mm_static_factor": {
+  "value": 1.5801,
+  "unit": "-",
+  "kind": "computed",
+  "how": "two rows of 111 balls, 914 kN each, 3606 MPa, 45 degrees, groove 0.53"
+ },
+ "friction_torque_ultimate": {
+  "value": 1.2391,
+  "unit": "MNm",
+  "kind": "computed",
+  "how": "DG03 eq 47 with 0.004, the cross roller value; no value for three row roller is on file"
+ },
+ "friction_torque_running": {
+  "value": 0.4568,
+  "unit": "MNm",
+  "kind": "computed",
+  "how": "at half the characteristic moment"
+ },
+ "mass_inner_ring": {
+  "value": 10.8424,
+  "unit": "t",
+  "kind": "computed",
+  "how": "from the section, holes taken out"
+ },
+ "mass_outer_ring": {
+  "value": 13.1492,
+  "unit": "t",
+  "kind": "computed",
+  "how": ""
+ },
+ "mass_rollers": {
+  "value": 1.0386,
+  "unit": "t",
+  "kind": "computed",
+  "how": ""
+ },
+ "mass_plate": {
+  "value": 4.8516,
+  "unit": "t",
+  "kind": "computed",
+  "how": "stiffener plate"
+ },
+ "mass_bearing": {
+  "value": 25.0302,
+  "unit": "t",
+  "kind": "computed",
+  "how": "one bearing without plate"
+ },
+ "checks": {
+  "static factor at least 1.5": true,
+  "rolling fatigue life over 25 years": true
+ }
+}

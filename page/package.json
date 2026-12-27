@@ -1,0 +1,8 @@
+{
+  "name": "wind-turbine-page",
+  "private": true,
+  "type": "module",
+  "scripts": { "ride": "node build.mjs --ride" },
+  "dependencies": { "three": "0.182.0" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}

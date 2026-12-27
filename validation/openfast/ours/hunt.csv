@@ -1,0 +1,39 @@
+case,quantity,value,lowest,highest,runs
+hunt_11.4_instant,pitch_each_way_deg,0.0028550,0.0028550,0.0028550,1
+hunt_11.4_instant,speed_each_way_rpm,0.0023757,0.0023757,0.0023757,1
+hunt_11.4_instant,pitch_mean_deg,2.9291,2.9291,2.9291,1
+hunt_11.4_instant,swing_period_s,never,,,0 of 1
+hunt_11.4_lag,pitch_each_way_deg,0.29687,0.29687,0.29687,1
+hunt_11.4_lag,speed_each_way_rpm,0.044958,0.044958,0.044958,1
+hunt_11.4_lag,pitch_mean_deg,2.9200,2.9200,2.9200,1
+hunt_11.4_lag,swing_period_s,12.754,12.754,12.754,1
+hunt_12_instant,pitch_each_way_deg,0.0028705,0.0028705,0.0028705,1
+hunt_12_instant,speed_each_way_rpm,0.0030388,0.0030388,0.0030388,1
+hunt_12_instant,pitch_mean_deg,4.3942,4.3942,4.3942,1
+hunt_12_instant,swing_period_s,never,,,0 of 1
+hunt_12_lag,pitch_each_way_deg,0.53966,0.53966,0.53966,1
+hunt_12_lag,speed_each_way_rpm,0.082612,0.082612,0.082612,1
+hunt_12_lag,pitch_mean_deg,4.3972,4.3972,4.3972,1
+hunt_12_lag,swing_period_s,12.166,12.166,12.166,1
+hunt_13_instant,pitch_each_way_deg,0.0026651,0.0026651,0.0026651,1
+hunt_13_instant,speed_each_way_rpm,0.0039062,0.0039062,0.0039062,1
+hunt_13_instant,pitch_mean_deg,6.3039,6.3039,6.3039,1
+hunt_13_instant,swing_period_s,never,,,0 of 1
+hunt_13_lag,pitch_each_way_deg,0.0045397,0.0045397,0.0045397,1
+hunt_13_lag,speed_each_way_rpm,0.0043073,0.0043073,0.0043073,1
+hunt_13_lag,pitch_mean_deg,6.3037,6.3037,6.3037,1
+hunt_13_lag,swing_period_s,never,,,0 of 1
+hunt_12_instant_kicked,pitch_mean_deg,4.3909,4.3909,4.3909,1
+hunt_12_instant_kicked,pitch_each_way_100_130s_deg,3.7433,3.7433,3.7433,1
+hunt_12_instant_kicked,pitch_each_way_130_145s_deg,2.1803,2.1803,2.1803,1
+hunt_12_instant_kicked,pitch_each_way_145_160s_deg,1.3721,1.3721,1.3721,1
+hunt_12_instant_kicked,pitch_each_way_160_175s_deg,0.97156,0.97156,0.97156,1
+hunt_12_instant_kicked,pitch_each_way_175_190s_deg,0.64587,0.64587,0.64587,1
+hunt_12_instant_kicked,pitch_each_way_240_300s_deg,0.13624,0.13624,0.13624,1
+hunt_12_lag_kicked,pitch_mean_deg,4.2838,4.2838,4.2838,1
+hunt_12_lag_kicked,pitch_each_way_100_130s_deg,3.9110,3.9110,3.9110,1
+hunt_12_lag_kicked,pitch_each_way_130_145s_deg,2.9583,2.9583,2.9583,1
+hunt_12_lag_kicked,pitch_each_way_145_160s_deg,2.4605,2.4605,2.4605,1
+hunt_12_lag_kicked,pitch_each_way_160_175s_deg,2.0970,2.0970,2.0970,1
+hunt_12_lag_kicked,pitch_each_way_175_190s_deg,1.9014,1.9014,1.9014,1
+hunt_12_lag_kicked,pitch_each_way_240_300s_deg,1.5293,1.5293,1.5293,1

@@ -1,0 +1,842 @@
+{
+ "limits": [
+  {
+   "limit": "Main bearings as published",
+   "key": "main_bearing_as_published",
+   "first_prediction_m": 0,
+   "second_prediction_m": null,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [2.824, 3.136, 3.685, 4.251, 4.657],
+    "crossing_m": 0,
+    "over": "above",
+    "range_factor": [0.6222, 1.4],
+    "crossing_range_m": [0, 0]
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [2.932, 3.292, 3.9, 4.511, 4.948],
+    "crossing_m": 0,
+    "over": "above",
+    "range_factor": [0.6222, 1.4],
+    "crossing_range_m": [0, 0]
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.5732, 0.6995, 0.8651, 1.026, 1.138],
+    "crossing_m": 291.3,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Main bearings, our first rows, 26.75 MN",
+   "key": "first_rows_light",
+   "first_prediction_m": null,
+   "second_prediction_m": 185,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.6993, 0.8384, 1.031, 1.219, 1.351],
+    "crossing_m": 232.9,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.8238, 1.039, 1.305, 1.555, 1.728],
+    "crossing_m": 170.1,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.8716, 1.106, 1.389, 1.657, 1.841],
+    "crossing_m": 154.6,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Main bearings, the rows we drew",
+   "key": "main_bearing_two_tapered_rows_light_hub",
+   "first_prediction_m": null,
+   "second_prediction_m": null,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.519, 0.6223, 0.765, 0.9047, 1.003],
+    "crossing_m": 339,
+    "over": "above",
+    "range_factor": [0.9078, 1.159],
+    "crossing_range_m": [283.6, 999]
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.6114, 0.7712, 0.9683, 1.154, 1.282],
+    "crossing_m": 252.6,
+    "over": "above",
+    "range_factor": [0.9078, 1.159],
+    "crossing_range_m": [210.6, 284.6]
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.6469, 0.8212, 1.031, 1.23, 1.367],
+    "crossing_m": 233.6,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Blade root studs, fatigue",
+   "key": "root_studs_same_bolt",
+   "first_prediction_m": 0,
+   "second_prediction_m": 999,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.2463, 0.3461, 0.5311, 0.7555, 0.9407],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": [0.7042, 1.251],
+    "crossing_range_m": [310.3, 999]
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.2683, 0.3589, 0.5463, 0.7811, 0.9715],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": [0.7042, 1.251],
+    "crossing_range_m": [304.2, 999]
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.3489, 0.3751, 0.4754, 0.5921, 0.674],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Pile weld, waves from ahead",
+   "key": "pile_weld_mudline",
+   "first_prediction_m": 0,
+   "second_prediction_m": null,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [3.169, 1.869, 1.388, 1.225, 1.212],
+    "crossing_m": 0,
+    "over": "below",
+    "range_factor": [0.8025, 1],
+    "crossing_range_m": [0, 292.2]
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [4.605, 2.409, 1.46, 1.172, 1.118],
+    "crossing_m": 0,
+    "over": "below",
+    "range_factor": [0.8024, 1],
+    "crossing_range_m": [0, 283.6]
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.7062, 0.9368, 0.9877, 0.9203, 0.86],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Pile weld, waves from the side",
+   "key": "pile_weld_side_waves",
+   "first_prediction_m": null,
+   "second_prediction_m": null,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [2.78, 2.038, 1.627, 1.368, 1.212],
+    "crossing_m": 0,
+    "over": "below",
+    "range_factor": [0.7522, 1.442],
+    "crossing_range_m": [0, 306.8]
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [3.023, 2.089, 1.603, 1.178, 0.8171],
+    "crossing_m": 317.9,
+    "over": "below",
+    "range_factor": [0.7354, 1.291],
+    "crossing_range_m": [0, 329.6]
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.4001, 0.5885, 0.6084, 0.5001, 0.435],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Leading edge rain erosion",
+   "key": "erosion_speed",
+   "first_prediction_m": 0,
+   "second_prediction_m": 0,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [1.259, 1.259, 1.259, 1.259, 1.259],
+    "crossing_m": 0,
+    "over": "above",
+    "range_factor": [0.9682, 1.064],
+    "crossing_range_m": [0, 0]
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [1.259, 1.259, 1.259, 1.259, 1.259],
+    "crossing_m": 0,
+    "over": "above",
+    "range_factor": [0.9682, 1.064],
+    "crossing_range_m": [0, 0]
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [1.259, 1.259, 1.259, 1.259, 1.259],
+    "crossing_m": 0,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Spar cap strain, worst gust",
+   "key": "spar_cap_strain",
+   "first_prediction_m": 0,
+   "second_prediction_m": null,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.8532, 0.8825, 0.9017, 0.8767, 0.9343],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": [0.7891, 1.102],
+    "crossing_range_m": [321.6, 999]
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.8843, 0.8909, 0.8751, 0.8697, 0.9232],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": [0.7891, 1.102],
+    "crossing_range_m": [328.4, 999]
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.731, 0.7884, 0.7481, 0.7358, 0.7809],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Tower shell, gust that turns",
+   "key": "tower_shell_gust",
+   "first_prediction_m": null,
+   "second_prediction_m": null,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [1.301, 0.997, 2.006, 2.271, 2.459],
+    "crossing_m": 180.3,
+    "over": "above",
+    "range_factor": [0.6439, 1.143],
+    "crossing_range_m": [0, 220.2]
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [1.495, 1.598, 2.532, 2.987, 3.266],
+    "crossing_m": 0,
+    "over": "above",
+    "range_factor": [0.6226, 1.16],
+    "crossing_range_m": [0, 187.7]
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.4765, 0.601, 0.9088, 1.038, 1.189],
+    "crossing_m": 283.7,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Blade root on a road",
+   "key": "root_on_a_road",
+   "first_prediction_m": 205,
+   "second_prediction_m": 205,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.5862, 0.8793, 1.182, 1.465, 1.661],
+    "crossing_m": 207,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.5862, 0.8793, 1.182, 1.465, 1.661],
+    "crossing_m": 207,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.6741, 1.011, 1.359, 1.685, 1.91],
+    "crossing_m": 178.4,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Tower base weld",
+   "key": "tower_base_weld",
+   "first_prediction_m": 265,
+   "second_prediction_m": null,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [2.127, 1.169, 0.8836, 0.8429, 0.9021],
+    "crossing_m": 214.5,
+    "over": "below",
+    "range_factor": [0.8696, 1.087],
+    "crossing_range_m": [183.6, 233]
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [3.357, 1.596, 0.9771, 0.8061, 0.8005],
+    "crossing_m": 239,
+    "over": "below",
+    "range_factor": [0.8696, 1.087],
+    "crossing_range_m": [221.4, 260.1]
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.4314, 0.5595, 0.5972, 0.6168, 0.6251],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Trailing edge at widest chord",
+   "key": "edge_fatigue_trailing_edge",
+   "first_prediction_m": 270,
+   "second_prediction_m": 262,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.6176, 0.7504, 0.9264, 1.094, 1.21],
+    "crossing_m": 268.6,
+    "over": "above",
+    "range_factor": [0.7565, 1.21],
+    "crossing_range_m": [208.1, 999]
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.6246, 0.8056, 0.9659, 1.133, 1.252],
+    "crossing_m": 254.6,
+    "over": "above",
+    "range_factor": [0.7561, 1.21],
+    "crossing_range_m": [189.1, 999]
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.5278, 0.6884, 0.8494, 1.011, 1.118],
+    "crossing_m": 296.4,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Crane hook height",
+   "key": "crane_height",
+   "first_prediction_m": 290,
+   "second_prediction_m": 285,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.4511, 0.6517, 0.8587, 1.053, 1.186],
+    "crossing_m": 285.3,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.4511, 0.6517, 0.8587, 1.053, 1.186],
+    "crossing_m": 285.3,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.4511, 0.6517, 0.8587, 1.053, 1.186],
+    "crossing_m": 285.3,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Crane lift of the nacelle",
+   "key": "crane_weight",
+   "first_prediction_m": 325,
+   "second_prediction_m": 290,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.05009, 0.1691, 0.4105, 0.7827, 1.139],
+    "crossing_m": 326.1,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.07571, 0.2555, 0.6204, 1.183, 1.722],
+    "crossing_m": 284.9,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.07571, 0.2555, 0.6204, 1.183, 1.722],
+    "crossing_m": 284.9,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Blade tip to tower gap",
+   "key": "tower_clearance",
+   "first_prediction_m": 999,
+   "second_prediction_m": 999,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.792, 0.7518, 0.8119, 0.8417, 0.8868],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.763, 0.7535, 0.8134, 0.8444, 0.8945],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.6628, 0.6488, 0.672, 0.696, 0.7641],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Flutter",
+   "key": "flutter",
+   "first_prediction_m": 999,
+   "second_prediction_m": 999,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.8276, 0.8276, 0.8276, 0.8276, 0.8276],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": [0.6304, 1.706],
+    "crossing_range_m": [0, 999]
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.8276, 0.8276, 0.8276, 0.8276, 0.8276],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": [0.6304, 1.706],
+    "crossing_range_m": [0, 999]
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.8276, 0.8276, 0.8276, 0.8276, 0.8276],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Tower beat, once a turn",
+   "key": "tower_above_1P",
+   "first_prediction_m": 999,
+   "second_prediction_m": 205,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [1.201, 0.9259, 0.8003, 0.7412, 0.7139],
+    "crossing_m": 162.3,
+    "over": "below",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [1.511, 1.178, 1.026, 0.9535, 0.9204],
+    "crossing_m": 262.2,
+    "over": "below",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.8319, 0.837, 0.8526, 0.7893, 0.76],
+    "crossing_m": 999,
+    "over": "below",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Tower beat, passing blades",
+   "key": "tower_below_3P",
+   "first_prediction_m": 999,
+   "second_prediction_m": 999,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.5087, 0.66, 0.7635, 0.8244, 0.8559],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.4045, 0.5186, 0.5956, 0.6409, 0.6639],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.7345, 0.73, 0.7167, 0.7741, 0.804],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Pitch bearing, worst gust",
+   "key": "pitch_bearing_static",
+   "first_prediction_m": 999,
+   "second_prediction_m": null,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.6174, 0.6489, 0.6538, 0.6472, 0.708],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": [0.7967, 1.5],
+    "crossing_range_m": [313.2, 999]
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.652, 0.6429, 0.6364, 0.6428, 0.6994],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": [0.7967, 1.5],
+    "crossing_range_m": [317.3, 999]
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.4861, 0.5328, 0.507, 0.5138, 0.5577],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Blade root strength, worst gust",
+   "key": "flapwise_ultimate_root",
+   "first_prediction_m": 999,
+   "second_prediction_m": null,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.3064, 0.322, 0.3245, 0.3212, 0.3514],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": [0.7819, 1],
+    "crossing_range_m": [999, 999]
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.3236, 0.3191, 0.3158, 0.319, 0.3471],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": [0.7819, 1],
+    "crossing_range_m": [999, 999]
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.2407, 0.2639, 0.2511, 0.2545, 0.2762],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Pitch bearing wear, small moves",
+   "key": "pitch_bearing_wear",
+   "first_prediction_m": 999,
+   "second_prediction_m": null,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.04443, 0.09516, 0.2197, 0.4916, 0.6273],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": [1, 2],
+    "crossing_range_m": [302.8, 999]
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.0281, 0.06029, 0.1797, 0.4378, 0.5046],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": [1, 2],
+    "crossing_range_m": [337.4, 999]
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.1317, 0.1637, 0.231, 0.3075, 0.3379],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  },
+  {
+   "limit": "Root laminate, own weight",
+   "key": "edge_fatigue_root_laminate",
+   "first_prediction_m": 999,
+   "second_prediction_m": 999,
+   "published_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.1729, 0.2118, 0.2631, 0.3132, 0.3488],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": [0.758, 1.213],
+    "crossing_range_m": [999, 999]
+   },
+   "drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.1751, 0.2223, 0.2727, 0.3241, 0.3607],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": [0.7571, 1.214],
+    "crossing_range_m": [999, 999]
+   },
+   "redesigned": {
+    "diameters_m": [],
+    "utilisation": [],
+    "crossing_m": null,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   },
+   "redesigned_drawn_weights": {
+    "diameters_m": [120, 180, 241.9, 300, 340],
+    "utilisation": [0.1471, 0.1895, 0.2389, 0.2873, 0.3202],
+    "crossing_m": 999,
+    "over": "above",
+    "range_factor": null,
+    "crossing_range_m": null
+   }
+  }
+ ],
+ "codes": "0 over at every size looked at, 999 under at every size",
+ "seeds": []
+}

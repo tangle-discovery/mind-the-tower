@@ -1,0 +1,10 @@
+machine,wind m/s,turn,foot MNm,seabed MNm,tower top MNm
+published,10.64,one way,438,562,135
+published,10.64,the other way,386,567,73
+published,12.64,one way,378,468,136
+as_drawn,10.64,one way,489,618,138
+as_drawn,10.64,the other way,515,673,102
+as_drawn,12.64,one way,518,635,164
+corrected,10.64,one way,547,685,161
+corrected,10.64,the other way,475,624,103
+corrected,12.64,one way,469,578,161

@@ -1,0 +1,50 @@
+{
+ "id": "black-on-your-hand",
+ "verdict": "cannot say",
+ "leans": "neither",
+ "number": 429.43,
+ "unit": "times its weight: the pull of the magnets on a grain of iron",
+ "says": "If the hand comes back black, look. But on our machine a clean hand proves nothing. The magnets pull a grain of iron 429 times as hard as its weight does, and still hold it 16 cm from their edge, so iron rubbed off in the gap stays on the magnets and never reaches the drain. What falls out would be varnish, glue or copper. Wipe the edge of the magnets instead. The pull itself does not run away: it takes 1 to 7 mm of sag before anything touches.",
+ "why_this_test": "The row does not say what the powder is made of. Would iron ever get as far as the hand?",
+ "inputs": {
+  "field_in_the_gap_T": 0.98786,
+  "pole_pitch_mm": 159.59,
+  "pull_MN_per_mm": 0.29,
+  "stiffness_MN_per_mm": 2.54,
+  "gap_mm": 10.16
+ },
+ "assumed": [
+  "round grains",
+  "the field fades beside the magnets as it does beside a row of poles",
+  "radius of the gap 5.08 m, 100 pole pairs"
+ ],
+ "missing": "What the powder is: the source does not say, and our model wears nothing off.",
+ "would_change_it": "A look at what the powder is made of: a magnet held to it settles that in a second.",
+ "numbers": {
+  "dust": {
+   "iron": {
+    "pull_over_weight_at_the_magnet": 429.43,
+    "still_caught_mm_from_the_magnets": 163.0
+   },
+   "black iron oxide": {
+    "pull_over_weight_at_the_magnet": 183.04,
+    "still_caught_mm_from_the_magnets": 173.0
+   }
+  },
+  "thrown_outward_in_g": 0.31947,
+  "pull_makes_offsets_larger_by": 1.1289,
+  "sag_until_touch_mm": [
+   1.0276,
+   7.0157
+  ]
+ },
+ "file": "analysis/frontier/touch.py",
+ "dial": {
+  "rotor_diameter_m": 241.94,
+  "rated_power_MW": 15,
+  "tip_speed_m_s": 95,
+  "hub_height_m": 150,
+  "water_depth_m": 30
+ },
+ "script_sha": "8eb9a324d13a"
+}

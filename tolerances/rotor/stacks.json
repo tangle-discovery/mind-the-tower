@@ -1,0 +1,301 @@
+{
+ "stud_position": [
+  {
+   "insert_position_mm": 1.0,
+   "ring_hole_position_mm": 0.5,
+   "stud_square_to_face_mm_in_300": 0.2,
+   "root_out_of_round_mm": 0.0,
+   "room_in_hole_mm": 2.0,
+   "worst_stud_median_mm": 0.78,
+   "worst_stud_95_of_100_mm": 0.94,
+   "blades_that_do_not_go_on_pct": 0.0,
+   "note": "as drawn, R-302"
+  },
+  {
+   "insert_position_mm": 1.0,
+   "ring_hole_position_mm": 0.5,
+   "stud_square_to_face_mm_in_300": 0.2,
+   "root_out_of_round_mm": 0.5,
+   "room_in_hole_mm": 2.0,
+   "worst_stud_median_mm": 1.08,
+   "worst_stud_95_of_100_mm": 1.28,
+   "blades_that_do_not_go_on_pct": 0.0,
+   "note": "as drawn, root 0.5 mm out of round in radius"
+  },
+  {
+   "insert_position_mm": 1.0,
+   "ring_hole_position_mm": 0.5,
+   "stud_square_to_face_mm_in_300": 0.2,
+   "root_out_of_round_mm": 1.0,
+   "room_in_hole_mm": 2.0,
+   "worst_stud_median_mm": 1.53,
+   "worst_stud_95_of_100_mm": 1.74,
+   "blades_that_do_not_go_on_pct": 0.1,
+   "note": "root 1 mm out of round"
+  },
+  {
+   "insert_position_mm": 1.0,
+   "ring_hole_position_mm": 0.5,
+   "stud_square_to_face_mm_in_300": 0.2,
+   "root_out_of_round_mm": 2.0,
+   "room_in_hole_mm": 2.0,
+   "worst_stud_median_mm": 2.48,
+   "worst_stud_95_of_100_mm": 2.7,
+   "blades_that_do_not_go_on_pct": 100.0,
+   "note": "root 2 mm out of round"
+  },
+  {
+   "insert_position_mm": 2.0,
+   "ring_hole_position_mm": 0.5,
+   "stud_square_to_face_mm_in_300": 0.2,
+   "root_out_of_round_mm": 0.5,
+   "room_in_hole_mm": 2.0,
+   "worst_stud_median_mm": 1.62,
+   "worst_stud_95_of_100_mm": 1.96,
+   "blades_that_do_not_go_on_pct": 3.8,
+   "note": "insert position twice as loose"
+  },
+  {
+   "insert_position_mm": 3.0,
+   "ring_hole_position_mm": 0.5,
+   "stud_square_to_face_mm_in_300": 0.2,
+   "root_out_of_round_mm": 0.5,
+   "room_in_hole_mm": 2.0,
+   "worst_stud_median_mm": 2.23,
+   "worst_stud_95_of_100_mm": 2.7,
+   "blades_that_do_not_go_on_pct": 86.05,
+   "note": "three times as loose"
+  }
+ ],
+ "root_lying_on_one_line": {
+  "height_lost_mm": 22.1,
+  "room_in_hole_mm": 2.0,
+  "reading": "a bare root on one support goes far more out of round than the holes allow: the root travels and is lifted with a round frame bolted to its studs",
+  "kind": "computed",
+  "assumed": "laminate 20 GPa round the ring, 1900 kg/m3; a tape on the first root settles it"
+ },
+ "bent_stud": {
+  "slim_shank_mm": 39.4,
+  "stress_per_mm_sideways_MPa": 35.5,
+  "stress_from_seat_0_2_in_300_out_of_square_MPa": 13.1,
+  "peak_at_the_design_load_MPa": 826.1,
+  "limit_MPa": 846.0,
+  "sideways_that_uses_the_rest_mm": 0.19,
+  "kind": "computed",
+  "reading": "the nut must be free to slide while it is pulled: oil under the washer, and never drag a blade over with the studs"
+ },
+ "flatness": [
+  {
+   "root_face_flat_mm": 0.3,
+   "ring_face_flat_mm": 0.15,
+   "plate_waviness_mm": 0.1,
+   "clamp_kN": 858,
+   "lost_at_worst_stud_median_kN": 33.8,
+   "lost_at_worst_stud_95_of_100_kN": 45.9,
+   "reserve_against_opening_flat": 1.31,
+   "reserve_against_opening_95_of_100": 1.24,
+   "wave_left_in_ring_95_of_100_mm": 0.282,
+   "extra_on_a_roller_that_flattens_it_kN": 34.5,
+   "worst_roller_kN": 664,
+   "static_factor_flat": 1.51,
+   "static_factor_with_wave": 1.44,
+   "note": "as drawn"
+  },
+  {
+   "root_face_flat_mm": 0.5,
+   "ring_face_flat_mm": 0.15,
+   "plate_waviness_mm": 0.1,
+   "clamp_kN": 858,
+   "lost_at_worst_stud_median_kN": 51.1,
+   "lost_at_worst_stud_95_of_100_kN": 69.8,
+   "reserve_against_opening_flat": 1.31,
+   "reserve_against_opening_95_of_100": 1.21,
+   "wave_left_in_ring_95_of_100_mm": 0.416,
+   "extra_on_a_roller_that_flattens_it_kN": 52.6,
+   "worst_roller_kN": 664,
+   "static_factor_flat": 1.51,
+   "static_factor_with_wave": 1.4,
+   "note": "root face as many mills leave it, assumed"
+  },
+  {
+   "root_face_flat_mm": 1.0,
+   "ring_face_flat_mm": 0.15,
+   "plate_waviness_mm": 0.1,
+   "clamp_kN": 858,
+   "lost_at_worst_stud_median_kN": 97.4,
+   "lost_at_worst_stud_95_of_100_kN": 131.8,
+   "reserve_against_opening_flat": 1.31,
+   "reserve_against_opening_95_of_100": 1.11,
+   "wave_left_in_ring_95_of_100_mm": 0.795,
+   "extra_on_a_roller_that_flattens_it_kN": 99.2,
+   "worst_roller_kN": 664,
+   "static_factor_flat": 1.51,
+   "static_factor_with_wave": 1.32,
+   "note": "root face not milled again after the cure"
+  },
+  {
+   "root_face_flat_mm": 0.3,
+   "ring_face_flat_mm": 0.3,
+   "plate_waviness_mm": 0.1,
+   "clamp_kN": 858,
+   "lost_at_worst_stud_median_kN": 42.3,
+   "lost_at_worst_stud_95_of_100_kN": 58.0,
+   "reserve_against_opening_flat": 1.31,
+   "reserve_against_opening_95_of_100": 1.22,
+   "wave_left_in_ring_95_of_100_mm": 0.344,
+   "extra_on_a_roller_that_flattens_it_kN": 43.7,
+   "worst_roller_kN": 664,
+   "static_factor_flat": 1.51,
+   "static_factor_with_wave": 1.42,
+   "note": "ring face twice as wavy"
+  }
+ ],
+ "pitch_angle": {
+  "one_blade_deg": 0.24,
+  "against_another_deg": 0.339,
+  "measured_in_the_field": "38% of turbines outside the accepted range, and 34.8% with 0.6 to 2.0 degrees between blades (Wind Energ. Sci. 6, 1079, 2021)"
+ },
+ "imbalance": {
+  "first_sway_Hz": 0.1653,
+  "once_a_turn_Hz": 0.125,
+  "a_push_once_a_turn_is_multiplied_by": 2.34,
+  "worst_by_case": {
+   "one blade off by our own stack": {
+    "wind_m_s": 24.0,
+    "rotor_rpm": 7.52,
+    "blade_error_deg": 0.24,
+    "case": "one blade off by our own stack",
+    "thrust_off_one_blade_kN": 18.9,
+    "turning_moment_at_hub_MNm": 1.57,
+    "pull_in_rotor_plane_kN": 7.1,
+    "nods_fore_and_aft_mm": 21.2,
+    "sways_side_to_side_mm": 10.1,
+    "peak_milli_g": 1.34,
+    "swing_from_end_to_end_mm": 42,
+    "seconds_a_swing": 8.0,
+    "power_lost_kW": 0
+   },
+   "the limit of the old rules: one blade up, one down": {
+    "wind_m_s": 24.0,
+    "rotor_rpm": 7.52,
+    "blade_error_deg": 0.3,
+    "case": "the limit of the old rules: one blade up, one down",
+    "thrust_off_one_blade_kN": 23.6,
+    "turning_moment_at_hub_MNm": 3.4,
+    "pull_in_rotor_plane_kN": 15.4,
+    "nods_fore_and_aft_mm": 45.9,
+    "sways_side_to_side_mm": 21.8,
+    "peak_milli_g": 2.9,
+    "swing_from_end_to_end_mm": 92,
+    "seconds_a_swing": 8.0,
+    "power_lost_kW": 0
+   },
+   "one blade 1 degree off, seen on running turbines": {
+    "wind_m_s": 24.0,
+    "rotor_rpm": 7.52,
+    "blade_error_deg": 1.0,
+    "case": "one blade 1 degree off, seen on running turbines",
+    "thrust_off_one_blade_kN": 78.7,
+    "turning_moment_at_hub_MNm": 6.55,
+    "pull_in_rotor_plane_kN": 29.6,
+    "nods_fore_and_aft_mm": 88.4,
+    "sways_side_to_side_mm": 42.0,
+    "peak_milli_g": 5.58,
+    "swing_from_end_to_end_mm": 177,
+    "seconds_a_swing": 8.0,
+    "power_lost_kW": 0
+   },
+   "one blade 2 degrees off, the worst the field study counts as normal": {
+    "wind_m_s": 24.0,
+    "rotor_rpm": 7.52,
+    "blade_error_deg": 2.0,
+    "case": "one blade 2 degrees off, the worst the field study counts as normal",
+    "thrust_off_one_blade_kN": 157.4,
+    "turning_moment_at_hub_MNm": 13.09,
+    "pull_in_rotor_plane_kN": 59.1,
+    "nods_fore_and_aft_mm": 176.7,
+    "sways_side_to_side_mm": 84.0,
+    "peak_milli_g": 11.16,
+    "swing_from_end_to_end_mm": 353,
+    "seconds_a_swing": 8.0,
+    "power_lost_kW": 0
+   }
+  },
+  "damping": 0.0127,
+  "people": "People in an airport control tower that swings at 0.95 Hz begin to notice at a peak of about 2.5 milli-g; slower motion needs more (Denoon and Strobel 2012, on ISO 6897 and their own surveys). Ours swings at 0.125 Hz.",
+  "drawn_with": "tower top as drawn"
+ },
+ "bond_line": {
+  "rows": [
+   {
+    "bond_line_mm": 3,
+    "glue_a_blade_kg": 427,
+    "against_the_drawing_kg": -996,
+    "out_of_balance_t_m": -57.1,
+    "share_of_blade_moment_pct": -2.57,
+    "push_once_a_turn_kN": 35.2,
+    "sways_mm": 49.8,
+    "peak_milli_g": 3.13,
+    "shear_slip_at_5_MPa_mm": 0.013,
+    "note": "thin: the two halves touch in places and squeeze the glue out"
+   },
+   {
+    "bond_line_mm": 6,
+    "glue_a_blade_kg": 854,
+    "against_the_drawing_kg": -569,
+    "out_of_balance_t_m": -32.6,
+    "share_of_blade_moment_pct": -1.47,
+    "push_once_a_turn_kN": 20.1,
+    "sways_mm": 28.4,
+    "peak_milli_g": 1.79,
+    "shear_slip_at_5_MPa_mm": 0.025,
+    "note": ""
+   },
+   {
+    "bond_line_mm": 10,
+    "glue_a_blade_kg": 1423,
+    "against_the_drawing_kg": 0,
+    "out_of_balance_t_m": 0.0,
+    "share_of_blade_moment_pct": 0.0,
+    "push_once_a_turn_kN": 0.0,
+    "sways_mm": 0.0,
+    "peak_milli_g": 0.0,
+    "shear_slip_at_5_MPa_mm": 0.042,
+    "note": "as drawn"
+   },
+   {
+    "bond_line_mm": 15,
+    "glue_a_blade_kg": 2135,
+    "against_the_drawing_kg": 712,
+    "out_of_balance_t_m": 40.8,
+    "share_of_blade_moment_pct": 1.84,
+    "push_once_a_turn_kN": 25.2,
+    "sways_mm": 35.5,
+    "peak_milli_g": 2.23,
+    "shear_slip_at_5_MPa_mm": 0.062,
+    "note": ""
+   },
+   {
+    "bond_line_mm": 20,
+    "glue_a_blade_kg": 2847,
+    "against_the_drawing_kg": 1423,
+    "out_of_balance_t_m": 81.6,
+    "share_of_blade_moment_pct": 3.67,
+    "push_once_a_turn_kN": 50.3,
+    "sways_mm": 71.1,
+    "peak_milli_g": 4.47,
+    "shear_slip_at_5_MPa_mm": 0.083,
+    "note": "a shell 10 mm out of shape"
+   }
+  ],
+  "after_weighing": {
+   "blades_matched_within_pct": 0.1,
+   "out_of_balance_t_m": 2.22,
+   "push_once_a_turn_kN": 1.4,
+   "sways_mm": 1.9,
+   "peak_milli_g": 0.12,
+   "kind": "assumed: three blades weighed at root and tip and topped up in their balance boxes until their moments agree within 0.1%; the maker of the weighing frame settles it"
+  },
+  "glue_is_centred_m_from_shaft": 57.3
+ }
+}
